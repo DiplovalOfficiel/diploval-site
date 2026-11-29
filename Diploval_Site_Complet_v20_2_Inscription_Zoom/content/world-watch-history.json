@@ -40,6 +40,226 @@
       "type": "paix",
       "published_at": "2026-11-28T11:23:00+01:00",
       "validated_on": "2026-11-28"
+    },
+    {
+      "uid": "ww-afr01-hunger-20261127",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-11-27",
+      "title": "Soudan — Perspectives alimentaires FAO–PAM",
+      "summary": "La FAO et le PAM signalent un risque de famine dans 13 zones du Darfour du Nord et du Kordofan du Sud jusqu’en janvier 2027, selon un scénario défavorable.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-afr02-hunger-20261127",
+      "dossier_id": "AFR-02",
+      "event_date": "2026-11-27",
+      "title": "Soudan du Sud — Perspectives alimentaires FAO–PAM",
+      "summary": "Le pays reste parmi les cinq situations les plus préoccupantes. La période de risque de famine citée dans le communiqué s’achevait en juillet 2026 ; elle ne constitue pas une nouvelle prévision.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-afr05-hunger-20261127",
+      "dossier_id": "AFR-05",
+      "event_date": "2026-11-27",
+      "title": "Nigeria — Perspectives alimentaires FAO–PAM",
+      "summary": "Le nord du Nigeria figure parmi les cinq situations alimentaires les plus préoccupantes dans les perspectives de décembre 2026 à mai 2027.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-afr08-hunger-20261127",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-11-27",
+      "title": "Somalie — Perspectives alimentaires FAO–PAM",
+      "summary": "Le risque de famine a reculé, mais les populations déplacées à Baidoa restent confrontées à une urgence alimentaire.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-afr03-hunger-20261127",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-11-27",
+      "title": "RDC — Perspectives alimentaires FAO–PAM",
+      "summary": "La RDC figure parmi les situations de très forte préoccupation alimentaire dans les perspectives de décembre 2026 à mai 2027.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-afr04-hunger-20261127",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-11-27",
+      "title": "Mali — Perspectives alimentaires FAO–PAM",
+      "summary": "Le Mali figure dans la liste des zones exposées à une aggravation de l’insécurité alimentaire.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-afr15-hunger-20261127",
+      "dossier_id": "AFR-15",
+      "event_date": "2026-11-27",
+      "title": "Tchad — Perspectives alimentaires FAO–PAM",
+      "summary": "Le Tchad rejoint la liste des zones préoccupantes en raison des répercussions du conflit soudanais.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-mor06-hunger-20261127",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-11-27",
+      "title": "Yémen — Perspectives alimentaires FAO–PAM",
+      "summary": "Le Yémen demeure parmi les cinq situations alimentaires les plus préoccupantes.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-asi08-hunger-20261127",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-11-27",
+      "title": "Myanmar — Perspectives alimentaires FAO–PAM",
+      "summary": "Le Myanmar reste dans la liste des zones exposées à une aggravation alimentaire.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-asi10-hunger-20261127",
+      "dossier_id": "ASI-10",
+      "event_date": "2026-11-27",
+      "title": "Afghanistan — Perspectives alimentaires FAO–PAM",
+      "summary": "L’Afghanistan figure parmi les situations de très forte préoccupation alimentaire.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-ame01-hunger-20261127",
+      "dossier_id": "AME-01",
+      "event_date": "2026-11-27",
+      "title": "Haïti — Perspectives alimentaires FAO–PAM",
+      "summary": "Haïti figure parmi les situations de très forte préoccupation alimentaire.",
+      "sources": [
+        {
+          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "label": "AFP — Malay Mail, 27 novembre 2026",
+          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-29T02:31:18+01:00",
+      "validated_on": "2026-11-29"
     }
   ],
   "reviews": []
