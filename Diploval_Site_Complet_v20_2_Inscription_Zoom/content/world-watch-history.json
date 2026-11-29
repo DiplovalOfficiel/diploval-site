@@ -202,26 +202,6 @@
       "validated_on": "2026-11-29"
     },
     {
-      "uid": "ww-mor01-hunger-20261127",
-      "dossier_id": "MOR-01",
-      "event_date": "2026-11-27",
-      "title": "Palestine — Perspectives alimentaires FAO–PAM",
-      "summary": "Les progrès alimentaires à Gaza restent fragiles ; une dégradation est anticipée en Cisjordanie.",
-      "sources": [
-        {
-          "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
-          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
-        },
-        {
-          "label": "AFP — Malay Mail, 27 novembre 2026",
-          "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
-        }
-      ],
-      "type": "humanitaire",
-      "published_at": "2026-11-29T02:31:18+01:00",
-      "validated_on": "2026-11-29"
-    },
-    {
       "uid": "ww-asi08-hunger-20261127",
       "dossier_id": "ASI-08",
       "event_date": "2026-11-27",
