@@ -330,19 +330,15 @@
       "sources": [
         {
           "label": "OMS — Communiqué du 27 novembre 2026",
-          "url": "https://www.who.int/fr/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+          "url": "https://www.who.int/kiribati/news/detail-global/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
         },
         {
-          "label": "Reuters — Al Jazeera, 29 novembre 2026",
+          "label": "Reuters et Al Jazeera — 29 novembre 2026",
           "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
-        },
-        {
-          "label": "OMS — Surveillance épidémiologique",
-          "url": "https://www.who.int/emergencies/alert-and-response"
         }
       ],
       "type": "humanitaire",
-      "published_at": "2026-11-30T18:49:00+01:00",
+      "published_at": "2026-11-30T21:46:00+01:00",
       "validated_on": "2026-11-30"
     }
   ],
