@@ -8,6 +8,34 @@
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "Ukraine — Consultations sur les garanties de sécurité",
+          "body": "Le 30 novembre, des représentants de l’Union européenne et le commandant suprême des forces alliées en Europe ont rencontré les autorités ukrainiennes à Kyiv. Les échanges concernent les modalités des garanties de sécurité et la reconstruction. Reuters et Associated Press rapportent ces consultations ; aucun accord définitif avec la Russie n’est annoncé. La déclaration conjointe du 19 novembre précisait déjà les garanties envisagées.",
+          "sources": [
+            {
+              "label": "Reuters — 30 novembre",
+              "url": "https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/",
+              "note": "Déclarations ukrainiennes",
+              "type": "Presse"
+            },
+            {
+              "label": "Associated Press — 30 novembre",
+              "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+              "note": "Compte rendu distinct",
+              "type": "Presse"
+            },
+            {
+              "label": "Déclaration conjointe — 19 novembre",
+              "url": "https://www.president.gov.ua/en/news/spilna-zayava-lideriv-nimechchini-franciyi-velikoyi-britaniy-107409",
+              "note": "Cadre antérieur des discussions",
+              "type": "Institution"
+            }
+          ],
+          "datetime": "2026-11-30T22:00",
+          "event_date": "2026-11-30",
+          "event_label": "30 novembre 2026",
+          "correction": false
+        },
+        {
           "datetime": "2026-11-28T10:44",
           "event_date": "2026-11-27",
           "event_label": "27 novembre 2026",
@@ -754,7 +782,7 @@
         "Clarification ou réduction de l’exposition des personnels militaires français présents en Ukraine.",
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels."
       ],
-      "last_update": "2026-11-28T10:44",
+      "last_update": "2026-11-30T22:00",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1165,6 +1193,34 @@
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza — Autorisation d’un déploiement pilote de la force internationale",
+          "body": "Israël a approuvé le 29 novembre un déploiement initial limité de la force internationale de stabilisation. Le 30 novembre, Nickolay Mladenov a évoqué devant le Conseil de sécurité les contributions annoncées du Maroc, du Kosovo et de l’Albanie. Le mandat de la résolution 2803 couvre également la protection des civils et de l’aide humanitaire. Reuters évoque janvier comme échéance possible, sans calendrier arrêté. L’autorisation ne constitue pas un déploiement effectif ni une garantie de cessation des violences.",
+          "sources": [
+            {
+              "label": "Reuters — 30 novembre",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say",
+              "note": "Calendrier conditionnel",
+              "type": "Presse"
+            },
+            {
+              "label": "The National — 30 novembre",
+              "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+              "note": "Compte rendu du Conseil de sécurité",
+              "type": "Presse"
+            },
+            {
+              "label": "ONU — Résolution 2803",
+              "url": "https://digitallibrary.un.org/record/4093207/files/S_RES_2803_%282025%29-EN.pdf",
+              "note": "Mandat juridique",
+              "type": "Institution"
+            }
+          ],
+          "datetime": "2026-11-30T22:00",
+          "event_date": "2026-11-30",
+          "event_label": "30 novembre 2026",
+          "correction": false
+        },
         {
           "datetime": "2026-11-28T10:44",
           "event_date": "2026-11-27",
@@ -1960,7 +2016,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-11-28T10:44",
+      "last_update": "2026-11-30T22:00",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [
