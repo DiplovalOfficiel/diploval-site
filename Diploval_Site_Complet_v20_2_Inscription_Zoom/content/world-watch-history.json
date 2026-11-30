@@ -260,6 +260,26 @@
       "type": "humanitaire",
       "published_at": "2026-11-29T02:31:18+01:00",
       "validated_on": "2026-11-29"
+    },
+    {
+      "uid": "ww-asi08-civils-20261128",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-11-28",
+      "title": "Myanmar — Nouvelles frappes et protection des civils",
+      "summary": "Les reportages AFP du 28 novembre et Associated Press du 29 novembre font état de frappes attribuées aux forces militaires les 26 et 28 novembre dans plusieurs régions, avec des victimes civiles signalées, dont des enfants et des personnes déplacées. Les autorités militaires reconnaissent une opération dans le Magway mais contestent les pertes civiles pour cet événement, selon AP. Les bilans restent divergents et ne sont pas additionnés. La protection des populations et l’accès aux secours nécessitent une vigilance particulière. Aucun changement de code.",
+      "sources": [
+        {
+          "label": "AFP — Reportage du 28 novembre 2026",
+          "url": "https://www.afp.com/en/airstrikes-wedding-venue-other-sites-kill-least-30-myanmar"
+        },
+        {
+          "label": "Associated Press — Reportage du 29 novembre 2026",
+          "url": "https://apnews.com/article/airstrikes-myanmar-military-school-wedding-civil-war-e4d4d09af55efd4dda796f193ec01cea"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-30T11:17:00+01:00",
+      "validated_on": "2026-11-30"
     }
   ],
   "reviews": []
