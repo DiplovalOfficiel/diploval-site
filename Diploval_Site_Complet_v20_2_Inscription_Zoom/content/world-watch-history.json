@@ -280,6 +280,62 @@
       "type": "humanitaire",
       "published_at": "2026-11-30T11:17:00+01:00",
       "validated_on": "2026-11-30"
+    },
+    {
+      "uid": "ww-ame01-health-20261126",
+      "dossier_id": "AME-01",
+      "event_date": "2026-11-26",
+      "title": "Haïti — Soutien de l’OMS et perspective de réouverture hospitalière",
+      "summary": "L’OMS annonce un million de dollars pour des équipements de l’hôpital universitaire La Paix, dont un scanner et du matériel pour quatre blocs opératoires. Le ministre de la Santé annonce séparément la réouverture de l’Hôpital général le 2 décembre, selon Gazette Haïti. Il s’agit d’engagements et non de la confirmation d’une remise en service effective.",
+      "sources": [
+        {
+          "label": "OMS — Communiqué du 26 novembre",
+          "url": "https://www.who.int/republicofkorea/news/detail-global/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment"
+        },
+        {
+          "label": "Gazette Haïti — 26 novembre",
+          "url": "https://mail.gazettehaiti.com/index.php/node/14602"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-30T11:25:00+01:00",
+      "validated_on": "2026-11-30"
+    },
+    {
+      "uid": "ww-afr03-health-20261124",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-11-24",
+      "title": "Sud-Kivu — Déplacements et accès aux soins dégradé",
+      "summary": "MSF documente la détérioration de la sécurité et des soins à Bunyakiri. KivuMedia rapporte, d’après le bulletin OCHA du 24 novembre, que plus de 447 000 personnes ont été affectées par des mouvements successifs de fuite et de retour à Kalehe et Kabare. Ce chiffre est une estimation des mouvements de population affectés, non un décompte de nouveaux déplacés uniques. Le bulletin OCHA original reste à consulter.",
+      "sources": [
+        {
+          "label": "MSF — Actualisation du 23 novembre",
+          "url": "https://www.msf.fr/actualites/rdc-msf-appelle-a-la-protection-des-populations-civiles-et-des-structures-de-sante-au-sud-kivu"
+        },
+        {
+          "label": "KivuMedia — 25 novembre, citant OCHA",
+          "url": "https://www.kivumedia.com/sud-kivu-plus-de-447-000-personnes-touchees-par-les-deplacements-a-kalehe-et-a-kabare-selon-l-onu/"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-30T11:25:00+01:00",
+      "validated_on": "2026-11-30"
+    },
+    {
+      "uid": "ww-str03-displacement-20261130",
+      "dossier_id": "STR-03",
+      "event_date": "2026-11-12",
+      "title": "Papouasie occidentale — Déplacements prolongés et services essentiels",
+      "summary": "Le rapport Human Rights Monitor daté du 12 novembre, actualisé avec des données de fin novembre, estime à plus de 130 591 les personnes encore déplacées. Il cite également une estimation de 124 000 personnes par une commission du DPD indonésien en octobre. Les périodes et méthodes diffèrent. L’organisation décrit des difficultés d’accès aux soins, à l’éducation et aux terres agricoles. Plusieurs allégations locales restent non corroborées et aucune hausse précise n’est déduite de ces chiffres.",
+      "sources": [
+        {
+          "label": "Human Rights Monitor — Rapport de novembre, consulté le 30 novembre",
+          "url": "https://humanrightsmonitor.org/reports/idp-update-november26-security-operations-and-new-troop-deployments-trigger-further-displacements-across-west-papua/"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-30T11:25:00+01:00",
+      "validated_on": "2026-11-30"
     }
   ],
   "reviews": []
