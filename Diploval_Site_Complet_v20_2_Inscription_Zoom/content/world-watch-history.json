@@ -320,22 +320,6 @@
       "type": "humanitaire",
       "published_at": "2026-11-30T11:25:00+01:00",
       "validated_on": "2026-11-30"
-    },
-    {
-      "uid": "ww-str03-displacement-20261130",
-      "dossier_id": "STR-03",
-      "event_date": "2026-11-12",
-      "title": "Papouasie occidentale — Déplacements prolongés et services essentiels",
-      "summary": "Le rapport Human Rights Monitor daté du 12 novembre, actualisé avec des données de fin novembre, estime à plus de 130 591 les personnes encore déplacées. Il cite également une estimation de 124 000 personnes par une commission du DPD indonésien en octobre. Les périodes et méthodes diffèrent. L’organisation décrit des difficultés d’accès aux soins, à l’éducation et aux terres agricoles. Plusieurs allégations locales restent non corroborées et aucune hausse précise n’est déduite de ces chiffres.",
-      "sources": [
-        {
-          "label": "Human Rights Monitor — Rapport de novembre, consulté le 30 novembre",
-          "url": "https://humanrightsmonitor.org/reports/idp-update-november26-security-operations-and-new-troop-deployments-trigger-further-displacements-across-west-papua/"
-        }
-      ],
-      "type": "humanitaire",
-      "published_at": "2026-11-30T11:25:00+01:00",
-      "validated_on": "2026-11-30"
     }
   ],
   "reviews": []
