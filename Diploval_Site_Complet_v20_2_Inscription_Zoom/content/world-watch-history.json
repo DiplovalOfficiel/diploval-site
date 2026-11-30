@@ -320,6 +320,30 @@
       "type": "humanitaire",
       "published_at": "2026-11-30T11:25:00+01:00",
       "validated_on": "2026-11-30"
+    },
+    {
+      "uid": "ww-afr03-ebola-20261129",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-11-29",
+      "title": "RDC — Ebola : urgence sanitaire internationale maintenue",
+      "summary": "L’OMS annonce le 27 novembre le maintien de l’urgence sanitaire internationale et appelle à sécuriser les interventions et accélérer les essais cliniques. Le bilan gouvernemental relayé par Reuters le 29 novembre atteint 12 254 cas confirmés et 6 025 décès. L’insécurité et les difficultés d’accès aux soins entravent la riposte. Les bilans restent révisables.",
+      "sources": [
+        {
+          "label": "OMS — Communiqué du 27 novembre 2026",
+          "url": "https://www.who.int/fr/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+        },
+        {
+          "label": "Reuters — Al Jazeera, 29 novembre 2026",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        },
+        {
+          "label": "OMS — Surveillance épidémiologique",
+          "url": "https://www.who.int/emergencies/alert-and-response"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-11-30T18:49:00+01:00",
+      "validated_on": "2026-11-30"
     }
   ],
   "reviews": []
