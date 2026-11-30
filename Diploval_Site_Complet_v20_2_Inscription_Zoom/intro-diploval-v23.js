@@ -1,5 +1,7 @@
 /* Introduction facultative, une fois par session. Le site reste accessible si le script échoue. */
 (() => {
+  // L’ouverture est réservée à la page d’accueil.
+  if (!['/', '/index.html'].includes(location.pathname)) return;
   const dialog=document.getElementById('dv-opening');
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   if(!dialog||typeof dialog.showModal!=='function'||motion.matches||document.hidden||location.hash)return;
