@@ -340,6 +340,26 @@
       "type": "humanitaire",
       "published_at": "2026-11-30T21:46:00+01:00",
       "validated_on": "2026-11-30"
+    },
+    {
+      "uid": "ww-afr01-blue-nile-20261129",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-11-29",
+      "title": "Soudan — Forte augmentation des déplacements dans le Nil Bleu",
+      "summary": "Selon l’OIM, environ 257 020 personnes ont été déplacées par l’insécurité entre le 11 janvier et le 25 novembre 2026 dans le Nil Bleu, contre 119 782 recensées au 15 octobre. Ces estimations cumulées ne constituent pas un décompte de nouveaux déplacés uniques sur les seules six dernières semaines.",
+      "sources": [
+        {
+          "label": "OIM — Displacement Tracking Matrix, rapport de situation",
+          "url": "https://dtm.iom.int/taxonomy/term/15"
+        },
+        {
+          "label": "Sudan Tribune — 30 novembre 2026",
+          "url": "https://sudantribune.com/article/321834"
+        }
+      ],
+      "type": "humanitaire",
+      "published_at": "2026-12-01T11:02:00+01:00",
+      "validated_on": "2026-12-01"
     }
   ],
   "reviews": []
