@@ -5,13 +5,17 @@ export function createEditorialRepository({store,authorize}={}){
  const access=async(p,a)=>{if(await authorize(p,a)!==true)throw Error('Accès interdit')};
  const read=async()=>{const r=await store.getWithMetadata(key,{type:'json',consistency:'strong'});if(r&&(!r.etag||!Number.isSafeInteger(r.data?.revision)))throw Error('Stockage incohérent');return r};
  const clone=x=>JSON.parse(JSON.stringify(x));
+ const str=(s,max,required=false)=>{if(typeof s!=='string'||s.length>max||(required&&!s.trim()))throw Error('Champ invalide');return s.trim()};
+ const urls=a=>{if(!Array.isArray(a)||a.length>100)throw Error('Sources invalides');return [...new Set(a.map(s=>{const u=new URL(str(s,4096,true));if(!['http:','https:'].includes(u.protocol)||u.username||u.password)throw Error('URL interdite');return u.href}))]};
+ const ids=a=>{if(!Array.isArray(a)||a.length>100||a.some(s=>typeof s!=='string'||! /^[A-Z]{3}-[0-9]{2,3}$/.test(s)))throw Error('Dossiers invalides');return [...new Set(a)]};
+ const date=s=>{if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s)||!Number.isFinite(Date.parse(s))||new Date(s).toISOString().slice(0,10)!==s)throw Error('Date invalide');return s};
  async function load(p){await access(p,'read');const r=await read();return r?clone(r.data):{revision:0,events:[],proposals:[]}}
  async function save(p,{expectedRevision,events,proposals}={}){
  await access(p,'write');
  if(!Number.isSafeInteger(expectedRevision)||expectedRevision<0||!Array.isArray(events)||!Array.isArray(proposals))throw Error('Format invalide');
- const clean=events.map(e=>{if(!e||typeof e.id!=='string'||typeof e.title!=='string'||typeof e.summary!=='string'||!Array.isArray(e.sources)||!Array.isArray(e.dossier_ids))throw Error('Brouillon invalide');return {id:e.id,title:e.title,summary:e.summary,event_date:String(e.event_date||''),sources:e.sources.map(String),dossier_ids:e.dossier_ids.map(String),regional_scope:String(e.regional_scope||''),contradiction:String(e.contradiction||''),status:'draft'}});
+ const clean=events.map(e=>{if(!e||typeof e.id!=='string'||typeof e.title!=='string'||typeof e.summary!=='string'||!Array.isArray(e.sources)||!Array.isArray(e.dossier_ids))throw Error('Brouillon invalide');return {id:str(e.id,100,true),title:str(e.title,500,true),summary:str(e.summary,50000,true),event_date:date(e.event_date),sources:urls(e.sources),dossier_ids:ids(e.dossier_ids),regional_scope:str(e.regional_scope||'',200),contradiction:str(e.contradiction||'',20000),status:'draft'}});
  if(new Set(clean.map(e=>e.id)).size!==clean.length)throw Error('Identifiants dupliqués');
- const next={revision:expectedRevision+1,events:clean,proposals:proposals.map(p=>{if(!p||typeof p.scope!=='string'||!['1','2','3'].includes(p.proposed)||typeof p.justification!=='string'||!Array.isArray(p.sources))throw Error('Proposition invalide');return {scope:p.scope,proposed:p.proposed,justification:p.justification,sources:p.sources.map(String),status:'pending_review'}})};
+ const next={revision:expectedRevision+1,events:clean,proposals:proposals.map(p=>{if(!p||typeof p.scope!=='string'||!['1','2','3'].includes(p.proposed)||typeof p.justification!=='string'||!Array.isArray(p.sources)||!p.sources.length)throw Error('Proposition invalide');return {scope:str(p.scope,100,true),proposed:p.proposed,justification:str(p.justification,20000,true),sources:urls(p.sources),status:'pending_review'}})};
  const payload=JSON.stringify(next);if(encodeURIComponent(payload).replace(/%[0-9A-F]{2}/g,'x').length>1024*1024)throw Error('Espace trop volumineux');
  const old=await read();if((old?.data.revision||0)!==expectedRevision)throw Error('Conflit de version');
  const result=await store.set(key,payload,old?{onlyIfMatch:old.etag}:{onlyIfNew:true});
