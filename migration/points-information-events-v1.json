@@ -2020,7 +2020,12 @@
         "event_date": "2026-11-30",
         "event_label": "30 novembre 2026",
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-002",
@@ -2060,7 +2065,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-003",
@@ -2100,7 +2110,14 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-004",
@@ -2140,7 +2157,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-005",
@@ -2192,7 +2214,13 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-08",
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-006",
@@ -2232,7 +2260,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-007",
@@ -2272,7 +2305,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-008",
@@ -2312,7 +2350,15 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-09",
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-009",
@@ -2352,7 +2398,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-010",
@@ -2404,7 +2455,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-011",
@@ -2444,7 +2500,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-012",
@@ -2484,7 +2545,13 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01",
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-013",
@@ -2524,7 +2591,12 @@
           }
         ],
         "correction": true
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-014",
@@ -2564,7 +2636,14 @@
           }
         ],
         "correction": true
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-015",
@@ -2604,7 +2683,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-016",
@@ -2656,7 +2740,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-017",
@@ -2708,7 +2797,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-018",
@@ -2748,7 +2842,14 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-019",
@@ -2788,7 +2889,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-020",
@@ -2828,7 +2934,15 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-02"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-08",
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-021",
@@ -2868,7 +2982,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-022",
@@ -2908,7 +3027,14 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-023",
@@ -2960,7 +3086,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-024",
@@ -3012,7 +3143,12 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-025",
@@ -3052,7 +3188,14 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-026",
@@ -3092,7 +3235,14 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-027",
@@ -3132,7 +3282,14 @@
           }
         ],
         "correction": false
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-028",
@@ -3196,7 +3353,12 @@
             "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-029",
@@ -3236,7 +3398,12 @@
             "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-030",
@@ -3276,7 +3443,12 @@
             "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-031",
@@ -3328,7 +3500,12 @@
             "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-032",
@@ -3368,7 +3545,12 @@
             "note": "Bilans attribués aux autorités locales ; justification militaire israélienne également rapportée."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-033",
@@ -3408,7 +3590,12 @@
             "note": "Enquête et soupçons rapportés, non attribution vérifiée."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-034",
@@ -3448,7 +3635,14 @@
             "note": "Rapport vérifié concernant trois navires, nature des projectiles non établie."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-035",
@@ -3488,7 +3682,12 @@
             "note": "Position officielle française et rappel du droit international."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-036",
@@ -3552,7 +3751,14 @@
             "note": "Avis de sécurité maritime distincts des revendications iraniennes."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-10"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-037",
@@ -3604,7 +3810,12 @@
             "note": "Bilan plus récent attribué au ministère houthi, sans confirmation indépendante."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-038",
@@ -3644,7 +3855,12 @@
             "note": "Communiqué officiel sur les désignations et leur motivation."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-039",
@@ -3684,7 +3900,14 @@
             "note": "Rencontres du 23 novembre ; état des médiations et absence d'accord annoncé."
           }
         ]
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-040",
@@ -3710,7 +3933,12 @@
         "body": "Reuters rapporte au moins trois morts lors de deux frappes israéliennes distinctes dans la bande de Gaza, le 23 novembre, selon les autorités sanitaires locales et l’UNRWA. Parmi les victimes figure Adel Al-Helo, employé de l’UNRWA qui participait à des activités près d’un puits à Jabalia ; l’agence des Nations unies a confirmé son décès. Une autre frappe sur un véhicule à Gaza-ville a causé deux morts selon les secours. L’armée israélienne a indiqué examiner les informations relatives au premier incident. Cet épisode touche la sécurité de personnels et de services humanitaires essentiels ; les circonstances militaires exactes restent à établir.",
         "correction": false,
         "sources": []
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-041",
@@ -3736,7 +3964,12 @@
         "body": "Le porte-parole du ministère iranien des Affaires étrangères Esmaeil Baghaei a déclaré le 23 novembre que Téhéran entendait recourir à tous les moyens disponibles pour s’opposer au blocus naval imposé par les États-Unis, qu’il qualifie d’agression militaire. Reuters rapporte cette position officielle ; elle ne prouve pas, à elle seule, une nouvelle frappe, un incident naval supplémentaire ou la rupture des négociations indirectes. La liberté de navigation et le risque d’interception armée demeurent sous surveillance renforcée.",
         "correction": false,
         "sources": []
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-042",
@@ -3762,7 +3995,12 @@
         "body": "Les Houthis ont annoncé le 22 novembre avoir mené une opération visant la raffinerie de Rabigh, sur la côte saoudienne de la mer Rouge, et revendiquent un impact direct. Reuters a confirmé la revendication mais n’a pas établi l’existence de dommages ni leur étendue. Aucune confirmation saoudienne n’était disponible dans la dépêche examinée. Cette entrée constitue donc un signal concernant une infrastructure énergétique vitale, et non la confirmation qu’une raffinerie a été frappée ou endommagée.",
         "correction": false,
         "sources": []
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-043",
@@ -3788,7 +4026,12 @@
         "sources": [],
         "event_date": "2026-11-22",
         "event_label": "21–22 novembre 2026"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-044",
@@ -3814,7 +4057,12 @@
         "sources": [],
         "event_date": "2026-11-22",
         "event_label": "21–22 novembre 2026"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-045",
@@ -3840,7 +4088,12 @@
         "sources": [],
         "event_date": "2026-11-22",
         "event_label": "22 novembre 2026 — révision du bilan du 21 novembre"
-      }
+      },
+      "proposed_dossier_ids": [],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-046",
@@ -3866,7 +4119,14 @@
         "sources": [],
         "event_date": "2026-11-21",
         "event_label": "18–21 novembre 2026"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-047",
@@ -3892,7 +4152,14 @@
         "sources": [],
         "event_date": "2026-11-20",
         "event_label": "19–20 novembre 2026"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-048",
@@ -3918,7 +4185,14 @@
         "sources": [],
         "event_date": "2026-11-20",
         "event_label": "20 novembre 2026"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-06"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-08"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-049",
@@ -3944,7 +4218,16 @@
         "sources": [],
         "event_date": "2026-11-19",
         "event_label": "19 novembre 2026 — point de situation initial"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01",
+        "MOR-02",
+        "MOR-03"
+      ],
+      "proposed_new_dossier_ids": [
+        "MOR-09"
+      ],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "legacy-mor-regional-050",
@@ -3970,7 +4253,12 @@
         "sources": [],
         "event_date": "2026-11-18",
         "event_label": "18 novembre 2026 — rapport sur des faits antérieurs"
-      }
+      },
+      "proposed_dossier_ids": [
+        "MOR-01"
+      ],
+      "proposed_new_dossier_ids": [],
+      "assignment_review": "title_based_pending_body_review"
     },
     {
       "uid": "ww-afr09-minusca-20261112",
