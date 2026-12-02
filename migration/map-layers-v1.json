@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "publication_enabled": false,
+  "layers": [
+    {
+      "id": "vigilance",
+      "label": "Vigilance",
+      "status": "available"
+    },
+    {
+      "id": "diplomatie",
+      "label": "Diplomatie",
+      "status": "pending"
+    },
+    {
+      "id": "paix",
+      "label": "La paix en mouvement",
+      "status": "pending"
+    },
+    {
+      "id": "humanitaire",
+      "label": "Humanitaire",
+      "status": "pending"
+    },
+    {
+      "id": "vivant",
+      "label": "Le Vivant",
+      "status": "pending"
+    },
+    {
+      "id": "odi",
+      "label": "ODI",
+      "status": "pending"
+    }
+  ],
+  "assignments": [],
+  "multiple_layers_per_dossier": true,
+  "require_documentary_review": true
+}
