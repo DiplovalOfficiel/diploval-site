@@ -360,6 +360,26 @@
       "type": "humanitaire",
       "published_at": "2026-12-01T11:02:00+01:00",
       "validated_on": "2026-12-01"
+    },
+    {
+      "uid": "ww-afr01-quad-20261202",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-02",
+      "title": "Soudan — Retrait des Émirats arabes unis du groupe de médiation Quad",
+      "summary": "Les Émirats arabes unis annoncent leur retrait du groupe réunissant également les États-Unis, l’Égypte et l’Arabie saoudite, invoquant des divergences sur le règlement du conflit. Riyad indique poursuivre les efforts de paix. Abou Dhabi nie soutenir les Forces de soutien rapide, soutien allégué notamment par des experts onusiens. Le retrait fragilise le cadre de médiation sans établir la fin de toute initiative diplomatique.",
+      "sources": [
+        {
+          "label": "Reuters — 2 décembre",
+          "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
+        },
+        {
+          "label": "Associated Press — 2 décembre",
+          "url": "https://apnews.com/article/51875c3eaf00c36b7ec17e75d6cc60e4"
+        }
+      ],
+      "type": "diplomatie",
+      "published_at": "2026-12-02T17:00:00+01:00",
+      "validated_on": "2026-12-02"
     }
   ],
   "reviews": []
