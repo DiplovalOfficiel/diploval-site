@@ -1,0 +1,2089 @@
+{
+  "schema_version": "1.0.3-draft",
+  "publication_enabled": false,
+  "sources": [
+    {
+      "id": "SRC-001",
+      "url": "https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-001",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — 30 novembre",
+            "url": "https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/",
+            "note": "Déclarations ukrainiennes",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-002",
+      "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-001",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — 30 novembre",
+            "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+            "note": "Compte rendu distinct",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-003",
+      "url": "https://www.president.gov.ua/en/news/spilna-zayava-lideriv-nimechchini-franciyi-velikoyi-britaniy-107409",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-001",
+          "source_index": 2,
+          "original": {
+            "label": "Déclaration conjointe — 19 novembre",
+            "url": "https://www.president.gov.ua/en/news/spilna-zayava-lideriv-nimechchini-franciyi-velikoyi-britaniy-107409",
+            "note": "Cadre antérieur des discussions",
+            "type": "Institution"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-004",
+      "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-002",
+          "source_index": 0,
+          "original": {
+            "label": "RFE/RL — déclaration du ministre ukrainien",
+            "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
+            "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-005",
+      "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-003",
+          "source_index": 0,
+          "original": {
+            "label": "The Guardian — bulletin du 28 novembre",
+            "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+            "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-006",
+      "url": "https://apnews.com/article/fd025046850b824b2e62def18408c6b6",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-004",
+          "source_index": 0,
+          "original": {
+            "label": "AP — conclusions du sommet",
+            "url": "https://apnews.com/article/fd025046850b824b2e62def18408c6b6",
+            "note": "Compte rendu des déclarations de Costa.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-007",
+      "url": "https://www.reuters.com/business/energy/iaea-working-with-russia-ukraine-ceasefire-repair-power-link-zaporizhzhia-2026-11-27/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-005",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — médiation nucléaire",
+            "url": "https://www.reuters.com/business/energy/iaea-working-with-russia-ukraine-ceasefire-repair-power-link-zaporizhzhia-2026-11-27/",
+            "note": "Dépêche du 26 novembre relayant l’AIEA.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-008",
+      "url": "https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-005",
+          "source_index": 1,
+          "original": {
+            "label": "World Nuclear News — sûreté nucléaire",
+            "url": "https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
+            "note": "Publication spécialisée du 27 novembre.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-009",
+      "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-006",
+          "source_index": 0,
+          "original": {
+            "label": "Al Jazeera — sommet européen",
+            "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+            "note": "Compte rendu du sommet, non décision juridique.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-010",
+      "url": "https://time.com/article/2026/11/26/trump-warns-putin-russia-to-pull-back-military-aggression-europe-ukraine-war/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-007",
+          "source_index": 0,
+          "original": {
+            "label": "Time — déclarations et tensions européennes",
+            "url": "https://time.com/article/2026/11/26/trump-warns-putin-russia-to-pull-back-military-aggression-europe-ukraine-war/",
+            "note": "Déclaration ukrainienne rapportée.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-011",
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/address-by-the-secretary-general-to-the-npa",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-008",
+          "source_index": 0,
+          "original": {
+            "label": "OTAN — discours de Berlin du 23 novembre 2026",
+            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/address-by-the-secretary-general-to-the-npa",
+            "note": "Transcription officielle : quatrième orientation, résilience civile et participation de la société.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-012",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/09/15/2026-resilience-baseline-requirements",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-008",
+          "source_index": 1,
+          "original": {
+            "label": "OTAN — exigences de résilience du 15 septembre 2026",
+            "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/09/15/2026-resilience-baseline-requirements",
+            "note": "Cadre institutionnel antérieur au discours.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-013",
+      "url": "https://commission.europa.eu/topics/preparedness_fr",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-008",
+          "source_index": 2,
+          "original": {
+            "label": "Commission européenne — Union de la préparation",
+            "url": "https://commission.europa.eu/topics/preparedness_fr",
+            "note": "Stratégie multirisque publiée le 26 mars 2025.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-014",
+      "url": "https://www.sgdsn.gouv.fr/publications/renforcer-la-resilience-du-pays-face-lamplification-des-risques-et-des-menaces",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-008",
+          "source_index": 3,
+          "original": {
+            "label": "SGDSN — Comité interministériel pour la résilience nationale",
+            "url": "https://www.sgdsn.gouv.fr/publications/renforcer-la-resilience-du-pays-face-lamplification-des-risques-et-des-menaces",
+            "note": "Réunion du 8 juillet 2026.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-015",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006539796",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-008",
+          "source_index": 4,
+          "original": {
+            "label": "Légifrance — Code de la défense, article L2141-2",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006539796",
+            "note": "En France, la mobilisation générale est décidée par décret en conseil des ministres.",
+            "type": "Source juridique officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-016",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-009",
+          "source_index": 0,
+          "original": {
+            "label": "Maison-Blanche — communiqué du 25 novembre",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+            "note": "Annonce officielle américaine.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-017",
+      "url": "https://www.reuters.com/world/dozens-countries-call-russia-halt-alleged-use-riot-agent-ukraine-war-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-010",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — déclaration internationale du 25 novembre",
+            "url": "https://www.reuters.com/world/dozens-countries-call-russia-halt-alleged-use-riot-agent-ukraine-war-2026-11-25/",
+            "note": "Compte rendu des constatations de l’OIAC et des positions des États ; rapport original non consulté.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-018",
+      "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-011",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — déclaration conjointe Trump–Rutte, 26 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/",
+            "note": "Compte rendu de la rencontre du 25 novembre, publié le 26 à 04 h 20 UTC."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-019",
+      "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-011",
+          "source_index": 1,
+          "original": {
+            "label": "OTAN — annonce officielle de la visite",
+            "type": "Source officielle",
+            "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+            "note": "Confirme le programme, non les conclusions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-020",
+      "url": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-012",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — dommages énergétiques et coupures",
+            "url": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/",
+            "note": "Informations rapportées par Reuters, notamment auprès des autorités et exploitants.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-021",
+      "url": "https://www.marketscreener.com/news/germany-s-merz-defends-aid-for-ukraine-says-russia-poses-growing-threat-to-europe-ce7851dbd08df722",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-013",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters via MarketScreener — discours au Bundestag",
+            "url": "https://www.marketscreener.com/news/germany-s-merz-defends-aid-for-ukraine-says-russia-poses-growing-threat-to-europe-ce7851dbd08df722",
+            "note": "Déclarations du chancelier le 25 novembre.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-022",
+      "url": "https://www.bundesregierung.de/breg-en/news/chancellor-welcomes-rutte-2462370",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-013",
+          "source_index": 1,
+          "original": {
+            "label": "Gouvernement fédéral allemand — rencontre Merz–Rutte du 23 novembre",
+            "url": "https://www.bundesregierung.de/breg-en/news/chancellor-welcomes-rutte-2462370",
+            "note": "Contexte institutionnel antérieur.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-023",
+      "url": "https://www.reuters.com/world/europe/ukraine-insists-attack-russian-ships-libya-was-self-defence-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-014",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — position ukrainienne et bilan libyen",
+            "url": "https://www.reuters.com/world/europe/ukraine-insists-attack-russian-ships-libya-was-self-defence-2026-11-24/",
+            "note": "Déclarations des parties.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-024",
+      "url": "https://apnews.com/article/5719d6750c0619695c7f23a373cecd7b",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-014",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — décès de deux officiers",
+            "url": "https://apnews.com/article/5719d6750c0619695c7f23a373cecd7b",
+            "note": "Bilan attribué à l’armée libyenne.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-025",
+      "url": "https://www.reuters.com/world/russian-strike-kills-two-people-ukraines-odesa-region-governor-says-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-015",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — Odessa et Kyiv",
+            "url": "https://www.reuters.com/world/russian-strike-kills-two-people-ukraines-odesa-region-governor-says-2026-11-25/",
+            "note": "Bilans locaux provisoires.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-026",
+      "url": "https://www.reuters.com/business/energy/putin-says-ukraine-hits-russian-oil-plants-despite-trumps-requests-promises-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-016",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — déclaration de Poutine",
+            "url": "https://www.reuters.com/business/energy/putin-says-ukraine-hits-russian-oil-plants-despite-trumps-requests-promises-2026-11-24/",
+            "note": "Menace déclarée, non opération confirmée.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-027",
+      "url": "https://mobil.aa.com.tr/en/world/russia-so-far-sees-no-added-value-in-europe-s-participation-in-ukraine-peace-talks-kremlin/4135797",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-017",
+          "source_index": 0,
+          "original": {
+            "label": "Anadolu — déclaration du Kremlin",
+            "url": "https://mobil.aa.com.tr/en/world/russia-so-far-sees-no-added-value-in-europe-s-participation-in-ukraine-peace-talks-kremlin/4135797",
+            "note": "Position attribuée au Kremlin.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-028",
+      "url": "https://dppa.un.org/en/news/todays-top-news-ukraine-libya-central-africa",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-018",
+          "source_index": 0,
+          "original": {
+            "label": "Nations unies — synthèse officielle du 23 novembre",
+            "url": "https://dppa.un.org/en/news/todays-top-news-ukraine-libya-central-africa",
+            "note": "Synthèse institutionnelle accessible ; discours intégral non rouvert.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-029",
+      "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-019",
+          "source_index": 0,
+          "original": {
+            "label": "Kyiv Independent — Zelensky confirme la frappe du Sparta II, 24 novembre",
+            "type": "Média",
+            "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+            "note": "Confirmation présidentielle rapportée dans l'entretien avec Bloomberg."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-030",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/24/norway-says-there-is-dialogue-with-ukraine-regarding-need-for-stability-in-our-near-areas",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-019",
+          "source_index": 1,
+          "original": {
+            "label": "Reuters — déclaration du ministre norvégien de la Défense, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/24/norway-says-there-is-dialogue-with-ukraine-regarding-need-for-stability-in-our-near-areas",
+            "note": "Inquiétude norvégienne sur la stabilité maritime."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-031",
+      "url": "https://www.gov.uk/government/news/ceos-from-sensitive-sectors-receive-briefings-on-russia-threats",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-020",
+          "source_index": 0,
+          "original": {
+            "label": "Gouvernement britannique — alerte et séances d'information, 24 novembre",
+            "type": "Source officielle",
+            "url": "https://www.gov.uk/government/news/ceos-from-sensitive-sectors-receive-briefings-on-russia-threats",
+            "note": "Alerte NPSA et échanges avec les entreprises critiques."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-032",
+      "url": "https://www.lse.co.uk/news/uk-warns-of-russian-sabotage-threat-to-companies-that-supply-ukraine-y2vp5gi1mw5ef53.html",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-020",
+          "source_index": 1,
+          "original": {
+            "label": "Reuters — avertissement MI5 et ministère britannique de la Défense",
+            "type": "Agence de presse",
+            "url": "https://www.lse.co.uk/news/uk-warns-of-russian-sabotage-threat-to-companies-that-supply-ukraine-y2vp5gi1mw5ef53.html",
+            "note": "Recoupement de la communication gouvernementale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-033",
+      "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/11/tajani-parla-con-sybiha-espressa-preoccupazione-per-azioni-militari-in-libia/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-021",
+          "source_index": 0,
+          "original": {
+            "label": "Italie — ministère des Affaires étrangères, communiqué du 24 novembre",
+            "type": "Source officielle",
+            "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/11/tajani-parla-con-sybiha-espressa-preoccupazione-per-azioni-militari-in-libia/",
+            "note": "Entretien Tajani–Sybiha, souveraineté de la Libye et risque méditerranéen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-034",
+      "url": "https://www.ukrinform.net/amp/rubric-polytics/4188092-sybiha-tajani-discuss-security-in-black-and-mediterranean-seas-following-strikes-on-russian-vessels-off-libya.html",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-021",
+          "source_index": 1,
+          "original": {
+            "label": "Ukrinform — compte rendu de l'entretien Sybiha–Tajani",
+            "type": "Agence de presse",
+            "url": "https://www.ukrinform.net/amp/rubric-polytics/4188092-sybiha-tajani-discuss-security-in-black-and-mediterranean-seas-following-strikes-on-russian-vessels-off-libya.html",
+            "note": "Éléments communiqués par la partie ukrainienne."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-035",
+      "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-022",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — intrusion du drone et convocation du diplomate russe, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+            "note": "Annonce confirmée par un porte-parole polonais dans la dépêche actualisée."
+          }
+        },
+        {
+          "event_uid": "legacy-eur01-026",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — intrusion et décision de ne pas tirer, 24 novembre",
+            "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+            "type": "Agence de presse",
+            "note": "Informations attribuées à l’armée et au vice-ministre polonais."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-036",
+      "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-022",
+          "source_index": 1,
+          "original": {
+            "label": "The Guardian — suivi diplomatique européen du 24 novembre",
+            "type": "Média",
+            "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
+            "note": "Compte rendu de la protestation polonaise."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-037",
+      "url": "https://www.nato.int/fr/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-023",
+          "source_index": 0,
+          "original": {
+            "label": "OTAN — avis officiel aux médias, 24 novembre",
+            "type": "Source officielle",
+            "url": "https://www.nato.int/fr/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+            "note": "Réunion annoncée pour le 25 novembre, ordre du jour non détaillé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-038",
+      "url": "https://www.reuters.com/business/finance/ukraine-needs-125-billion-external-support-2027-zelenskiy-says-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-024",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — besoins ukrainiens de 115 milliards d'euros pour 2027, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/business/finance/ukraine-needs-125-billion-external-support-2027-zelenskiy-says-2026-11-24/",
+            "note": "Montants déclarés par Zelensky ; distinction engagements et versements."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-039",
+      "url": "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-025",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — 2 morts et 48 blessés à Zaporijjia, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750",
+            "note": "Bilan plus récent cité par les autorités ukrainiennes et rapporté par AP."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-040",
+      "url": "https://www.gov.pl/web/rcb/alert-rcb---atak-z-powietrza-2311",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-026",
+          "source_index": 1,
+          "original": {
+            "label": "Centre gouvernemental de sécurité polonais — alerte du 23 novembre",
+            "url": "https://www.gov.pl/web/rcb/alert-rcb---atak-z-powietrza-2311",
+            "type": "Source officielle",
+            "note": "Alerte préventive liée aux frappes contre l’Ukraine ; absence de menace déclarée sur le sol polonais au moment de l’alerte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-041",
+      "url": "https://www.reuters.com/world/russian-attack-kills-2-people-wounds-22-ukraines-zaporizhzhia-official-says-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-027",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — bilan de Zaporijjia actualisé le 24 novembre",
+            "url": "https://www.reuters.com/world/russian-attack-kills-2-people-wounds-22-ukraines-zaporizhzhia-official-says-2026-11-24/",
+            "type": "Agence de presse",
+            "note": "Deux morts, quarante blessés dont quatre enfants, selon le gouverneur régional ukrainien."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-042",
+      "url": "https://www.tagesschau.de/investigativ/ndr-wdr/satellit-russland-100.html",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-028",
+          "source_index": 0,
+          "original": {
+            "label": "NDR/WDR — enquête sur le projet allégué, 23 novembre",
+            "url": "https://www.tagesschau.de/investigativ/ndr-wdr/satellit-russland-100.html",
+            "type": "Enquête journalistique",
+            "note": "Évaluations de renseignement rapportées, non preuve de lancement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-043",
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/joint-press-conference-by-the-secretary-general-with-the-federal-chancellor-of-germany",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-028",
+          "source_index": 1,
+          "original": {
+            "label": "OTAN — conférence de presse du 23 novembre",
+            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/joint-press-conference-by-the-secretary-general-with-the-federal-chancellor-of-germany",
+            "type": "Déclaration officielle",
+            "note": "Réponse du secrétaire général sur la défense dans l’espace et les incidents."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-044",
+      "url": "https://www.reuters.com/business/aerospace-defense/asked-about-russian-satellite-reports-nato-says-it-constantly-assesses-situation-2026-11-23/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-028",
+          "source_index": 2,
+          "original": {
+            "label": "Reuters — réponse de l’OTAN, 23 novembre",
+            "url": "https://www.reuters.com/business/aerospace-defense/asked-about-russian-satellite-reports-nato-says-it-constantly-assesses-situation-2026-11-23/",
+            "type": "Agence de presse",
+            "note": "L’OTAN ne confirme pas publiquement le scénario de lancement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-045",
+      "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-security-council-maintenance-peace-and-security-ukraine-7_en",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-029",
+          "source_index": 0,
+          "original": {
+            "label": "Union européenne — déclaration au Conseil de sécurité de l’ONU, 23 novembre",
+            "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-security-council-maintenance-peace-and-security-ukraine-7_en",
+            "type": "Déclaration officielle",
+            "note": "Bilan maritime présenté par l’Union européenne, à attribuer explicitement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-046",
+      "url": "https://apnews.com/article/60752c921b031be80b1f7a9e83455a0e",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-037",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — proposition américaine sur la sécurité européenne, 20 novembre",
+            "url": "https://apnews.com/article/60752c921b031be80b1f7a9e83455a0e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-047",
+      "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-037",
+          "source_index": 1,
+          "original": {
+            "label": "Reuters — déclarations de Volodymyr Zelensky, 21 novembre",
+            "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-048",
+      "url": "https://pet.dk/en/about-pet/news-list/russia-uses-danish-criminal-networks-in-assassination-attempt-on-danish-soil/2026/11/20",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-038",
+          "source_index": 0,
+          "original": {
+            "label": "Renseignement danois PET — communiqué du 20 novembre",
+            "url": "https://pet.dk/en/about-pet/news-list/russia-uses-danish-criminal-networks-in-assassination-attempt-on-danish-soil/2026/11/20",
+            "type": "Source officielle",
+            "note": "Évaluation des services, fait déjoué en septembre et procédure judiciaire en cours."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-049",
+      "url": "https://apnews.com/article/03494b78067c9572120deac038addd23",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-038",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — accusation danoise, 20 novembre",
+            "url": "https://apnews.com/article/03494b78067c9572120deac038addd23",
+            "type": "Agence de presse",
+            "note": "Corroboration de l’annonce gouvernementale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-050",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/11/19/declaration-conjointe-des-chefs-detat-et-de-gouvernement-de-lallemagne-de-la-france-du-royaume-uni-et-de-lukraine",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-041",
+          "source_index": 0,
+          "original": {
+            "label": "Élysée — déclaration conjointe du 19 novembre",
+            "url": "https://www.elysee.fr/emmanuel-macron/2026/11/19/declaration-conjointe-des-chefs-detat-et-de-gouvernement-de-lallemagne-de-la-france-du-royaume-uni-et-de-lukraine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-051",
+      "url": "https://apnews.com/article/france-russia-ukraine-lavrov-military-afc33d7b112ceb781932a7d00396373f",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-043",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press",
+            "url": "https://apnews.com/article/france-russia-ukraine-lavrov-military-afc33d7b112ceb781932a7d00396373f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-052",
+      "url": "https://www.euronews.com/2026/11/17/french-foreign-minister-slams-lavrov-accusations-about-direct-participation-in-ukraine-war",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-043",
+          "source_index": 1,
+          "original": {
+            "label": "Euronews — 17 novembre 2026",
+            "url": "https://www.euronews.com/2026/11/17/french-foreign-minister-slams-lavrov-accusations-about-direct-participation-in-ukraine-war"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-053",
+      "url": "https://www.vm.ee/en/news/ministry-foreign-affairs-summons-russian-charge-daffaires-over-attempted-act-sabotage",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-eur01-044",
+          "source_index": 0,
+          "original": {
+            "label": "Ministère estonien des Affaires étrangères — 16 novembre",
+            "url": "https://www.vm.ee/en/news/ministry-foreign-affairs-summons-russian-charge-daffaires-over-attempted-act-sabotage",
+            "type": "Source officielle",
+            "note": "Convocation diplomatique, attribution au GRU et décision de fermeture frontalière annoncée."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-054",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-001",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — 30 novembre",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say",
+            "note": "Calendrier conditionnel",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-055",
+      "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-001",
+          "source_index": 1,
+          "original": {
+            "label": "The National — 30 novembre",
+            "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+            "note": "Compte rendu du Conseil de sécurité",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-056",
+      "url": "https://digitallibrary.un.org/record/4093207/files/S_RES_2803_%282025%29-EN.pdf",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-001",
+          "source_index": 2,
+          "original": {
+            "label": "ONU — Résolution 2803",
+            "url": "https://digitallibrary.un.org/record/4093207/files/S_RES_2803_%282025%29-EN.pdf",
+            "note": "Mandat juridique",
+            "type": "Institution"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-057",
+      "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-002",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — déclarations de MSF et de l’armée israélienne",
+            "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+            "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+            "type": "Presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-003",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — déclarations des parties",
+            "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+            "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+            "type": "Presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-004",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — UKMTO",
+            "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+            "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+            "type": "Presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-058",
+      "url": "https://www.reuters.com/world/asia-pacific/erdogan-completes-turkeys-ratification-mecca-defence-pact-2026-11-27/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-005",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — ratification turque",
+            "url": "https://www.reuters.com/world/asia-pacific/erdogan-completes-turkeys-ratification-mecca-defence-pact-2026-11-27/",
+            "note": "Article ouvert, citant le journal officiel turc.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-059",
+      "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-005",
+          "source_index": 1,
+          "original": {
+            "label": "AP — actualités régionales du 27 novembre",
+            "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+            "note": "Article ouvert, déclarations et bilans attribués.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-006",
+          "source_index": 0,
+          "original": {
+            "label": "AP — actualités régionales du 27 novembre",
+            "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+            "note": "Article ouvert, déclarations et bilans attribués.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-007",
+          "source_index": 0,
+          "original": {
+            "label": "AP — actualités régionales du 27 novembre",
+            "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+            "note": "Article ouvert, déclarations et bilans attribués.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-060",
+      "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-008",
+          "source_index": 0,
+          "original": {
+            "label": "AP — intervention maritime américaine",
+            "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
+            "note": "Déclaration du commandement américain relayée le 27 novembre.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-061",
+      "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-009",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse actualisée du 26 novembre",
+            "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+            "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-010",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse actualisée du 26 novembre",
+            "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+            "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-011",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse actualisée du 26 novembre",
+            "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+            "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-013",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse actualisée du 26 novembre",
+            "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+            "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-014",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse actualisée du 26 novembre",
+            "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+            "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-062",
+      "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-010",
+          "source_index": 1,
+          "original": {
+            "label": "Reuters — marchés et infrastructures, 27 novembre",
+            "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
+            "note": "Dépêche ouverte, conséquences énergétiques.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-063",
+      "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-012",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — alerte alimentaire ONU",
+            "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762",
+            "note": "Article ouvert; incohérence de millésime dans la période rapportée, chiffres non repris.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-064",
+      "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-015",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — bilan du 26 novembre",
+            "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+            "note": "Dépêche ouverte ; informations attribuées aux hôpitaux, autorités israéliennes et UKMTO.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-016",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — bilan du 26 novembre",
+            "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+            "note": "Dépêche ouverte ; informations attribuées aux hôpitaux, autorités israéliennes et UKMTO.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-065",
+      "url": "https://www.arabnews.com/middle-east/ukmto-reports-explosion-near-tanker-west-of-dubai-3014072",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-016",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters via Arab News — 26 novembre",
+            "url": "https://www.arabnews.com/middle-east/ukmto-reports-explosion-near-tanker-west-of-dubai-3014072",
+            "note": "Dépêche citant l’avis UKMTO ; avis original non consulté.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-066",
+      "url": "https://www.reuters.com/world/middle-east/israeli-strike-kills-hamas-official-his-wife-children-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-017",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — frappe du 25 novembre",
+            "url": "https://www.reuters.com/world/middle-east/israeli-strike-kills-hamas-official-his-wife-children-2026-11-25/",
+            "note": "Confirmation israélienne du décès du responsable et bilan familial attribué aux sources locales.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-067",
+      "url": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-017",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — synthèse du 25 novembre",
+            "url": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e",
+            "note": "Bilans locaux et déclarations des parties.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-018",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse du 25 novembre",
+            "url": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e",
+            "note": "Bilans locaux et déclarations des parties.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-068",
+      "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-019",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse du 24 novembre",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et compte rendu américain relayés.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-020",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — synthèse du 24 novembre",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et compte rendu américain relayés.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-028",
+          "source_index": 2,
+          "original": {
+            "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-029",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-030",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-031",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-069",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-021",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — situation économique iranienne, 25 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/",
+            "note": "Déclarations gouvernementales et statistiques iraniennes rapportées."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-070",
+      "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-022",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — proposition transmise par les médiateurs qataris",
+            "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+            "note": "Proposition conditionnelle, non accord.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-027",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — déclaration iranienne sur Ormuz",
+            "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+            "note": "Revendication iranienne non corroborée indépendamment.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-071",
+      "url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-023",
+          "source_index": 0,
+          "original": {
+            "label": "Gouvernement britannique — communiqué du 24 novembre",
+            "url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+            "note": "Décision officielle et exception humanitaire.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-072",
+      "url": "https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Lords-2026-11-24.pdf",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-023",
+          "source_index": 1,
+          "original": {
+            "label": "Parlement britannique — déclaration écrite",
+            "url": "https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Lords-2026-11-24.pdf",
+            "note": "Confirmation parlementaire des mesures.",
+            "type": "Source officielle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-073",
+      "url": "https://www.thenews.pk/liveblog/us-israel-strike-iran",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-024",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters repris par The News — Hodeïda et menaces portuaires, 25 novembre",
+            "url": "https://www.thenews.pk/liveblog/us-israel-strike-iran",
+            "note": "Dépêches attribuant les annonces aux parties.",
+            "type": "Agence de presse"
+          }
+        },
+        {
+          "event_uid": "legacy-mor-regional-025",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters repris par The News — Hodeïda et menaces portuaires, 25 novembre",
+            "url": "https://www.thenews.pk/liveblog/us-israel-strike-iran",
+            "note": "Dépêches attribuant les annonces aux parties.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-074",
+      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-issues-evacuation-warning-yemens-hodeidah-port-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-024",
+          "source_index": 1,
+          "original": {
+            "label": "Reuters — avertissement d’évacuation",
+            "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-issues-evacuation-warning-yemens-hodeidah-port-2026-11-24/",
+            "note": "Annonce de la coalition.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-075",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-026",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — revendication houthie et réponse saoudienne",
+            "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/",
+            "note": "Déclarations contradictoires et observations satellitaires.",
+            "type": "Agence de presse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-076",
+      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-028",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — nouvelle attaque contre une tour de Riyad, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/",
+            "note": "Attaque et bilan rapportés ; attribution à distinguer d’une revendication."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-077",
+      "url": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-028",
+          "source_index": 1,
+          "original": {
+            "label": "Financial Times — attaque contre le siège du fonds souverain saoudien",
+            "type": "Média",
+            "url": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24",
+            "note": "Identification du bâtiment et contexte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-078",
+      "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-senior-hamas-security-official-gaza-hamas-sources-say-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-031",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — décès d’un responsable de la sécurité intérieure du Hamas, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-senior-hamas-security-official-gaza-hamas-sources-say-2026-11-24/",
+            "note": "Identification attribuée aux sources du Hamas ; complément à l’édition du matin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-079",
+      "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-least-three-palestinians-southern-gaza-medics-say-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-032",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — Gaza : au moins six morts dans deux frappes du 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-least-three-palestinians-southern-gaza-medics-say-2026-11-24/",
+            "note": "Bilans attribués aux autorités locales ; justification militaire israélienne également rapportée."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-080",
+      "url": "https://www.reuters.com/world/middle-east/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-033",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — informations du WSJ sur des cyberattaques maritimes, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports-2026-11-24/",
+            "note": "Enquête et soupçons rapportés, non attribution vérifiée."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-081",
+      "url": "https://www.ukmto.org/recent-incidents?gsid=745e071d-c4fc-42ab-8dca-d38952901465",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-034",
+          "source_index": 0,
+          "original": {
+            "label": "UKMTO — avis maritime 219-26, incident du 23 novembre",
+            "type": "Source officielle",
+            "url": "https://www.ukmto.org/recent-incidents?gsid=745e071d-c4fc-42ab-8dca-d38952901465",
+            "note": "Rapport vérifié concernant trois navires, nature des projectiles non établie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-082",
+      "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/israelpalestine-attaques-de-colons-israeliens-en-cisjordanie-durant-la-nuit-du-21-au-22-novembre",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-035",
+          "source_index": 0,
+          "original": {
+            "label": "France Diplomatie — déclaration sur les attaques de colons en Cisjordanie, 23 novembre",
+            "type": "Source officielle",
+            "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/israelpalestine-attaques-de-colons-israeliens-en-cisjordanie-durant-la-nuit-du-21-au-22-novembre",
+            "note": "Position officielle française et rappel du droit international."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-083",
+      "url": "https://www.reuters.com/business/energy/oil-holds-near-three-month-low-rising-supply-offsets-hormuz-threat-2026-11-24/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-036",
+          "source_index": 0,
+          "original": {
+            "label": "Reuters — revendication iranienne concernant trois pétroliers, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/business/energy/oil-holds-near-three-month-low-rising-supply-offsets-hormuz-threat-2026-11-24/",
+            "note": "Revendication rapportée au sujet du 23 novembre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-084",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-corps-navy-says-mine-blasts-set-3-oil-tankers-ablaze-in-strait-of-hormuz/4135182",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-036",
+          "source_index": 1,
+          "original": {
+            "label": "Anadolu — déclaration de la marine des Gardiens de la révolution",
+            "type": "Agence de presse",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-corps-navy-says-mine-blasts-set-3-oil-tankers-ablaze-in-strait-of-hormuz/4135182",
+            "note": "Déclaration iranienne, impacts non vérifiés."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-085",
+      "url": "https://www.ukmto.org/recent-incidents",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-036",
+          "source_index": 2,
+          "original": {
+            "label": "UKMTO — signalements officiels d'incidents maritimes",
+            "type": "Source officielle",
+            "url": "https://www.ukmto.org/recent-incidents",
+            "note": "Avis de sécurité maritime distincts des revendications iraniennes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-086",
+      "url": "https://apnews.com/article/c2cb6de3515f887a5786c1147e918489",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-037",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — frappes alléguées à Hodeïda et Lahj, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/c2cb6de3515f887a5786c1147e918489",
+            "note": "Bilan préliminaire et absence de vérification indépendante."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-087",
+      "url": "https://www.dawn.com/news/2046665/houthis-say-air-strikes-by-saudi-led-coalition-kill-17-in-yemen",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-037",
+          "source_index": 1,
+          "original": {
+            "label": "AFP reprise par Dawn — bilan houthi révisé à dix-sept morts",
+            "type": "Agence de presse",
+            "url": "https://www.dawn.com/news/2046665/houthis-say-air-strikes-by-saudi-led-coalition-kill-17-in-yemen",
+            "note": "Bilan plus récent attribué au ministère houthi, sans confirmation indépendante."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-088",
+      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-038",
+          "source_index": 0,
+          "original": {
+            "label": "Département du Trésor américain — Operation Economic Outcast, 23 novembre",
+            "type": "Source officielle",
+            "url": "https://home.treasury.gov/news/press-releases/sb0699",
+            "note": "Communiqué officiel sur les désignations et leur motivation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-089",
+      "url": "https://apnews.com/article/16e0c2cb05347cfcac068ec4aebb363f",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "legacy-mor-regional-039",
+          "source_index": 0,
+          "original": {
+            "label": "Associated Press — rencontres États-Unis–Qatar, publié le 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/16e0c2cb05347cfcac068ec4aebb363f",
+            "note": "Rencontres du 23 novembre ; état des médiations et absence d'accord annoncé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-090",
+      "url": "https://mandates.un.org/mandate/S/RES/2836%20%282026%29",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr09-minusca-20261112",
+          "source_index": 0,
+          "original": {
+            "label": "ONU — Registre des mandats, résolution 2836",
+            "url": "https://mandates.un.org/mandate/S/RES/2836%20%282026%29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-091",
+      "url": "https://hornreview.org/wp-content/uploads/2026/11/Weekly-Geopolitical-Report-Issue-No-46.pdf",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr09-minusca-20261112",
+          "source_index": 1,
+          "original": {
+            "label": "Horn Review — Bulletin géopolitique du 16 novembre 2026, p. 29",
+            "url": "https://hornreview.org/wp-content/uploads/2026/11/Weekly-Geopolitical-Report-Issue-No-46.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-092",
+      "url": "https://mandates.un.org/mandate/S/RES/2835%20%282026%29",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr12-unsmil-20261030",
+          "source_index": 0,
+          "original": {
+            "label": "ONU — Registre des mandats, résolution 2835",
+            "url": "https://mandates.un.org/mandate/S/RES/2835%20%282026%29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-093",
+      "url": "https://www.libyanexpress.com/un-extends-libya-mission-to-october-2027/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr12-unsmil-20261030",
+          "source_index": 1,
+          "original": {
+            "label": "Libyan Express — 31 octobre 2026",
+            "url": "https://www.libyanexpress.com/un-extends-libya-mission-to-october-2027/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-094",
+      "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr01-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-afr02-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-afr05-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-afr08-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-afr03-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-afr04-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-afr15-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-mor06-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-asi08-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-asi10-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        },
+        {
+          "event_uid": "ww-ame01-hunger-20261127",
+          "source_index": 0,
+          "original": {
+            "label": "FAO–PAM — Communiqué conjoint du 27 novembre 2026",
+            "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-095",
+      "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr01-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-afr02-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-afr05-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-afr08-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-afr03-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-afr04-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-afr15-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-mor06-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-asi08-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-asi10-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        },
+        {
+          "event_uid": "ww-ame01-hunger-20261127",
+          "source_index": 1,
+          "original": {
+            "label": "AFP — Malay Mail, 27 novembre 2026",
+            "url": "https://www.malaymail.com/amp/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-096",
+      "url": "https://www.afp.com/en/airstrikes-wedding-venue-other-sites-kill-least-30-myanmar",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-asi08-civils-20261128",
+          "source_index": 0,
+          "original": {
+            "label": "AFP — Reportage du 28 novembre 2026",
+            "url": "https://www.afp.com/en/airstrikes-wedding-venue-other-sites-kill-least-30-myanmar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-097",
+      "url": "https://apnews.com/article/airstrikes-myanmar-military-school-wedding-civil-war-e4d4d09af55efd4dda796f193ec01cea",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-asi08-civils-20261128",
+          "source_index": 1,
+          "original": {
+            "label": "Associated Press — Reportage du 29 novembre 2026",
+            "url": "https://apnews.com/article/airstrikes-myanmar-military-school-wedding-civil-war-e4d4d09af55efd4dda796f193ec01cea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-098",
+      "url": "https://www.who.int/republicofkorea/news/detail-global/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-ame01-health-20261126",
+          "source_index": 0,
+          "original": {
+            "label": "OMS — Communiqué du 26 novembre",
+            "url": "https://www.who.int/republicofkorea/news/detail-global/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-099",
+      "url": "https://mail.gazettehaiti.com/index.php/node/14602",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-ame01-health-20261126",
+          "source_index": 1,
+          "original": {
+            "label": "Gazette Haïti — 26 novembre",
+            "url": "https://mail.gazettehaiti.com/index.php/node/14602"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-100",
+      "url": "https://www.msf.fr/actualites/rdc-msf-appelle-a-la-protection-des-populations-civiles-et-des-structures-de-sante-au-sud-kivu",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr03-health-20261124",
+          "source_index": 0,
+          "original": {
+            "label": "MSF — Actualisation du 23 novembre",
+            "url": "https://www.msf.fr/actualites/rdc-msf-appelle-a-la-protection-des-populations-civiles-et-des-structures-de-sante-au-sud-kivu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-101",
+      "url": "https://www.kivumedia.com/sud-kivu-plus-de-447-000-personnes-touchees-par-les-deplacements-a-kalehe-et-a-kabare-selon-l-onu/",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr03-health-20261124",
+          "source_index": 1,
+          "original": {
+            "label": "KivuMedia — 25 novembre, citant OCHA",
+            "url": "https://www.kivumedia.com/sud-kivu-plus-de-447-000-personnes-touchees-par-les-deplacements-a-kalehe-et-a-kabare-selon-l-onu/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-102",
+      "url": "https://www.who.int/kiribati/news/detail-global/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr03-ebola-20261129",
+          "source_index": 0,
+          "original": {
+            "label": "OMS — Communiqué du 27 novembre 2026",
+            "url": "https://www.who.int/kiribati/news/detail-global/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-103",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr03-ebola-20261129",
+          "source_index": 1,
+          "original": {
+            "label": "Reuters et Al Jazeera — 29 novembre 2026",
+            "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-104",
+      "url": "https://dtm.iom.int/taxonomy/term/15",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr01-blue-nile-20261129",
+          "source_index": 0,
+          "original": {
+            "label": "OIM — Displacement Tracking Matrix, rapport de situation",
+            "url": "https://dtm.iom.int/taxonomy/term/15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SRC-105",
+      "url": "https://sudantribune.com/article/321834",
+      "verification": "pending",
+      "references": [
+        {
+          "event_uid": "ww-afr01-blue-nile-20261129",
+          "source_index": 1,
+          "original": {
+            "label": "Sudan Tribune — 30 novembre 2026",
+            "url": "https://sudantribune.com/article/321834"
+          }
+        }
+      ]
+    }
+  ]
+}
