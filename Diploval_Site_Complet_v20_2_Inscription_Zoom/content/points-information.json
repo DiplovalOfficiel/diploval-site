@@ -8,6 +8,28 @@
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "Ukraine — Nouvelles frappes et vulnérabilité des infrastructures civiles",
+          "body": "Reuters rapporte le 1er décembre de nouvelles frappes russes en Ukraine et des dommages à des infrastructures civiles, dont un établissement préscolaire à Kyiv. Le président ukrainien dénonce une stratégie de pression sur la population. Les conséquences sur les services essentiels et la protection des civils restent à suivre.",
+          "event_date": "2026-12-01",
+          "sources": [
+            {
+              "label": "Reuters — 1er décembre",
+              "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+              "note": "Compte rendu et déclarations ukrainiennes",
+              "type": "Presse"
+            },
+            {
+              "label": "The Guardian — 1er décembre",
+              "url": "https://www.theguardian.com/world/2026/dec/01/ukraine-war-briefing-russia-seizing-displaced-ukrainians-homes-in-mass-confiscation-un-warns",
+              "note": "Contexte des atteintes aux infrastructures",
+              "type": "Presse"
+            }
+          ],
+          "datetime": "2026-12-02T17:00",
+          "event_label": "1er décembre 2026",
+          "correction": false
+        },
+        {
           "title": "Ukraine — Consultations sur les garanties de sécurité",
           "body": "Le 30 novembre, des représentants de l’Union européenne et le commandant suprême des forces alliées en Europe ont rencontré les autorités ukrainiennes à Kyiv. Les échanges concernent les modalités des garanties de sécurité et la reconstruction. Reuters et Associated Press rapportent ces consultations ; aucun accord définitif avec la Russie n’est annoncé. La déclaration conjointe du 19 novembre précisait déjà les garanties envisagées.",
           "sources": [
@@ -782,7 +804,7 @@
         "Clarification ou réduction de l’exposition des personnels militaires français présents en Ukraine.",
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels."
       ],
-      "last_update": "2026-11-30T22:00",
+      "last_update": "2026-12-02T17:00",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1193,6 +1215,28 @@
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza — Intempéries et dégradation des conditions humanitaires",
+          "body": "Reuters rapporte le 2 décembre des inondations touchant des abris de déplacés et des services hospitaliers. Les dégâts aux réseaux d’évacuation des eaux aggravent la vulnérabilité des populations. Les autorités israéliennes indiquent avoir facilité l’entrée de matériel hivernal ; les Nations unies signalent des besoins et des livraisons encore en attente. L’accès aux abris, aux soins et aux équipements de drainage demeure prioritaire.",
+          "event_date": "2026-12-02",
+          "sources": [
+            {
+              "label": "Reuters — 2 décembre",
+              "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+              "note": "Constats humanitaires et positions attribuées",
+              "type": "Presse"
+            },
+            {
+              "label": "Reuters — 1er décembre",
+              "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+              "note": "Contexte de la trêve et de la stabilisation",
+              "type": "Presse"
+            }
+          ],
+          "datetime": "2026-12-02T17:00",
+          "event_label": "2 décembre 2026",
+          "correction": false
+        },
         {
           "title": "Gaza — Autorisation d’un déploiement pilote de la force internationale",
           "body": "Israël a approuvé le 29 novembre un déploiement initial limité de la force internationale de stabilisation. Le 30 novembre, Nickolay Mladenov a évoqué devant le Conseil de sécurité les contributions annoncées du Maroc, du Kosovo et de l’Albanie. Le mandat de la résolution 2803 couvre également la protection des civils et de l’aide humanitaire. Reuters évoque janvier comme échéance possible, sans calendrier arrêté. L’autorisation ne constitue pas un déploiement effectif ni une garantie de cessation des violences.",
@@ -2016,7 +2060,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-11-30T22:00",
+      "last_update": "2026-12-02T17:00",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [
