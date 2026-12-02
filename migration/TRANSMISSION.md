@@ -1,0 +1,16 @@
+# Transmission — consolidation Diploval
+Date : 2 décembre 2026. Branche : consolidation-points-information-v1. Ne pas fusionner main ni réactiver les automatisations sans accord explicite.
+## Références
+- migration/demo-autonome.html : blob 2a4170c16a06f9502e686412390903689a347489, dernier commit 7def6c3. Carte PC validée par utilisateur au commit f797fb3 (SVG direct, suppression iframe). Préserver carte et interactions. Mobile non testé.
+- migration/prototype-administration.html : blob 699738dc26dc8046ce72f4ef12ddaefdfd1060ab, commit 6351ca5. Atelier local, saisie multi-dossiers, brouillon/review/validated, historique, avertissement doublons titre/date, bulletins groupés/urgents export uniquement, propositions vigilance, registre sources, dashboard, sauvegarde/restauration additive avec retour brouillon. Syntaxe contrôlée, tests navigateur complets non effectués. Pas de stockage partagé, authentification ni publication réelle.
+- migration/points-information-events-v1.json : 113 événements, originaux conservés. 50 événements régionaux MOR : rattachements proposés non validés, revue des corps à terminer. 22 mises à jour sans sources directes.
+- migration/points-information-sources-v1.json : 105 URL, 143 références, vérification intégrale et rapprochement sémantique à faire.
+- migration/points-information-levels-v1.json : EUR-01 Code 2, MOR régional Code One, pas d'héritage individuel. 57 dossiers, 16 versions historiques.
+## Administration existante
+Sous Diploval_Site_Complet_v20_2_Inscription_Zoom/admin : index.html, config.yml (Decap GitHub main), pilotage/, publication-guide.js, news-tools.js. Conserver les autres fonctions. Enregistrement main peut déclencher déploiement. Ne pas exposer de secrets ni brouillons dans le répertoire public. noindex ne constitue pas une authentification.
+## Prochaine étape
+V1.0.7.8 : définir et tester raccordement sécurisé à administration existante. Évaluer stockage privé partagé et séparation brouillons/publication, sans modifier main. Ne pas copier l'atelier dans le répertoire publié avant décision d'accès. Puis tests fonctionnels (y compris restauration, validation, sélection bulletin, carte mobile), critères C01–C12 et états bleu/gris, contrôle de rattachements régionaux, optimisation Netlify, audit, validation humaine avant production.
+## Coûts et contraintes
+Netlify : relevé antérieur 138 déploiements production x15 crédits =2070 crédits, principal poste. Ne pas supprimer tests pour économiser. Préférer publication groupée et exceptions urgentes. Automatisations arrêtées sur demande, ne pas relancer. Aucun déploiement production demandé pour cette branche.
+## Reprise
+Lire ce fichier et récupérer les fichiers de référence sur la branche avant toute écriture. Vérifier SHA courants. Ne pas confondre syntaxe réussie avec test navigateur. Rapporter actions réelles, limites et décisions. Mettre à jour cette transmission aux jalons.
