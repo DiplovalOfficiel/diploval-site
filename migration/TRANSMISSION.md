@@ -36,3 +36,6 @@ Sauvegarde préserve les événements inchangés et refuse modification/suppress
 ## Orientation validée le 3 décembre 2026 — simplification avant audit
 V1.0.7.18–22 : conservation historique, contrôle avant écriture, protection et décisions internes des propositions de vigilance. Référentiel C01–C12 provisoire, intitulés à vérifier sur document original. Tests complets non exécutés.
 Décision utilisateur : suspendre le développement du formulaire détaillé C01–C12 et des analyses contradictoires approfondies, réservés au futur module d’audit. Conserver une administration éditoriale simple : rédaction, sources, vérification, validation, historique, habilitations, proposition motivée de vigilance et publication sécurisée. Prévoir des identifiants et interfaces partagés avec le futur audit sans double saisie. Priorité aux tests réels, à la finalisation éditoriale et à une publication économique. Aucun déploiement administratif ni redémarrage des automatisations sans autorisation. Ne pas supprimer le travail existant.
+
+## État des tests
+Dix tests annoncés réussis lors de la session précédente après réception du ZIP. Conserver le rapport d'exécution local pour vérification. Les décisions de vigilance, l'intégration réelle et la publication restent à tester. Aucun déploiement ni reprise automatique.
