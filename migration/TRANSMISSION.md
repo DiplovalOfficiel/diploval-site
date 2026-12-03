@@ -29,3 +29,6 @@ Lire ce fichier et récupérer les fichiers de référence sur la branche avant 
 
 ## Intégration publique — PR62
 Fusion réussie sur main : 6125e46889b8522f014f24db7a8a398ce14ac45a. Neuf commits : distinction MOR régional/individuel, carte repliable, géométrie Natural Earth reprise de la maquette, pagination 12 dossiers, navigation historique/mondiale. Prévisualisation Netlify réussie et accès confirmé par utilisateur après changement de compte. Tests mobiles complets non effectués. Statut production au contrôle : []. Les deux pages restent distinctes techniquement. Ne pas réactiver la veille. Reprendre administration sécurisée, tests Node et transitions individuelles, sans déployer le prototype privé.
+
+## Administration V1.0.7.14–17
+Sauvegarde préserve les événements inchangés et refuse modification/suppression non brouillon (ee1e1e7). Transitions individuelles avec révision et habilitations (d814213,20bbe68). Auteur authentifié dans historique (9ba6b03,b7f3567,b3570cf). Deux tests supplémentaires écrits, dix tests au total non exécutés. Attention : édition après réouverture peut perdre historique ; vérifier et corriger avant activation. Aucun fournisseur de session réel, aucun endpoint public. Prochaine étape exécution Node et correction des défauts. Automatisations suspendues.
