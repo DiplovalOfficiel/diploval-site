@@ -20,11 +20,12 @@ export function createEditorialRepository({store,authorize,actor}={}){
  const previous=new Map((old?.data.events||[]).map(e=>[e.id,e]));
  for(const e of next.events){const prior=previous.get(e.id);if(!prior)continue;const fields=['id','title','summary','event_date','sources','dossier_ids','regional_scope','contradiction'];if(fields.every(k=>JSON.stringify(prior[k])===JSON.stringify(e[k]))){Object.assign(e,clone(prior))}else if(prior.status!=='draft'){throw Error('Réouverture éditoriale requise avant modification')}else if(prior.history){e.history=clone(prior.history)}}
  for(const prior of previous.values())if((prior.status!=='draft'||prior.history?.length)&&!next.events.some(e=>e.id===prior.id))throw Error('Suppression d’un événement non brouillon interdite');
- return persist(next,old)
+ return persist(next,old,p,'write')
  }
- async function persist(next,old){
+ async function persist(next,old,p,action){
  const payload=JSON.stringify(next);if(encodeURIComponent(payload).replace(/%[0-9A-F]{2}/g,'x').length>1024*1024)throw Error('Espace trop volumineux');
 
+ await access(p,action);
  const result=await store.set(key,payload,old?{onlyIfMatch:old.etag}:{onlyIfNew:true});
  if(!result?.modified||!result.etag)throw Error('Écriture non confirmée');
  const confirmed=await read();if(confirmed?.etag!==result.etag||JSON.stringify(confirmed.data)!==payload)throw Error('Écriture non confirmée');
@@ -39,7 +40,7 @@ export function createEditorialRepository({store,authorize,actor}={}){
  if(to==='review'&&!e.sources.length)throw Error('Sources requises');
  if(to==='validated'&&(!e.sources.length||!e.contradiction.trim()))throw Error('Vérification contradictoire requise');
  const staffId=typeof actor==='function'?await actor(p):null;if(typeof staffId!=='string'||!staffId.trim())throw Error('Auteur non authentifié');await access(p,rules[e.status][to]);
- e.history=[...(e.history||[]),{from:e.status,to,reason:justification,staffId,at:new Date().toISOString()}];e.status=to;next.revision++;return persist(next,old)
+ e.history=[...(e.history||[]),{from:e.status,to,reason:justification,staffId,at:new Date().toISOString()}];e.status=to;next.revision++;return persist(next,old,p,rules[e.history.at(-1).from][to])
  }
  return Object.freeze({load,save,transition})
 }
