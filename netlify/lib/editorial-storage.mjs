@@ -18,8 +18,8 @@ export function createEditorialRepository({store,authorize,actor}={}){
  const next={revision:expectedRevision+1,events:clean,proposals:proposals.map(p=>{if(!p||typeof p.scope!=='string'||!['1','2','3'].includes(p.proposed)||typeof p.justification!=='string'||!Array.isArray(p.sources)||!p.sources.length)throw Error('Proposition invalide');return {scope:str(p.scope,100,true),proposed:p.proposed,justification:str(p.justification,20000,true),sources:urls(p.sources),status:'pending_review'}})};
  const old=await read();if((old?.data.revision||0)!==expectedRevision)throw Error('Conflit de version');
  const previous=new Map((old?.data.events||[]).map(e=>[e.id,e]));
- for(const e of next.events){const prior=previous.get(e.id);if(!prior)continue;const fields=['id','title','summary','event_date','sources','dossier_ids','regional_scope','contradiction'];if(fields.every(k=>JSON.stringify(prior[k])===JSON.stringify(e[k]))){Object.assign(e,clone(prior))}else if(prior.status!=='draft'){throw Error('Réouverture éditoriale requise avant modification')}}
- for(const prior of previous.values())if(prior.status!=='draft'&&!next.events.some(e=>e.id===prior.id))throw Error('Suppression d’un événement non brouillon interdite');
+ for(const e of next.events){const prior=previous.get(e.id);if(!prior)continue;const fields=['id','title','summary','event_date','sources','dossier_ids','regional_scope','contradiction'];if(fields.every(k=>JSON.stringify(prior[k])===JSON.stringify(e[k]))){Object.assign(e,clone(prior))}else if(prior.status!=='draft'){throw Error('Réouverture éditoriale requise avant modification')}else if(prior.history){e.history=clone(prior.history)}}
+ for(const prior of previous.values())if((prior.status!=='draft'||prior.history?.length)&&!next.events.some(e=>e.id===prior.id))throw Error('Suppression d’un événement non brouillon interdite');
  return persist(next,old)
  }
  async function persist(next,old){
