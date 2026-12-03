@@ -84,3 +84,30 @@
 
 /* Agenda diplomatique : cartes lisibles, sans modifier la grille de synthèse ni le registre. */
 .ww .ww-agenda-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:.75rem;list-style:none;padding:0;margin:0 0 .85rem}.ww .ww-agenda-list>.ww-card{margin:0;min-width:0}.ww .ww-agenda-list h3{font-size:1.05rem}.ww .ww-agenda-list p{font-size:.92rem;line-height:1.45}
+
+/* Navigation et lecture progressive : préserver le contenu, limiter la longueur initiale. */
+.ww .ww-quick-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.5rem;margin:1rem 0}
+.ww .ww-quick-nav a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:48px;padding:.65rem .45rem;border:1px solid #bac9d5;border-radius:.6rem;background:#fff;color:#142b43;font-size:.88rem;font-weight:650;text-align:center;text-decoration:none}
+.ww .ww-quick-nav a span{font-size:1.15rem;flex-shrink:0}
+.ww .ww-quick-nav a:hover,.ww .ww-quick-nav a:focus-visible{background:#edf2f7}
+.ww .ww-topics{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0}
+.ww .ww-topics button,.ww .ww-more,.ww #ww-entry-more{font:inherit;font-weight:650;min-height:44px;padding:.55rem .8rem;border:1px solid #8797aa;border-radius:.45rem;background:#fff;color:#142b43;cursor:pointer}
+.ww .ww-topics button{font-size:.86rem}
+.ww .ww-topics button[aria-pressed=true]{background:#142b43;color:#fff;border-color:#142b43}
+.ww .ww-update small{display:block;margin-top:.25rem}
+.ww .ww-agenda-list{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;list-style:none;padding:0;margin:.5rem 0}
+.ww .ww-agenda-item{margin:0;min-width:0}
+.ww .ww-agenda-card{border:1px solid #c7d2dc;border-radius:.6rem;background:#fff;color:#142b43}
+.ww .ww-agenda-card>summary{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:.22rem;cursor:pointer;min-height:48px;padding:.65rem 2rem .65rem .8rem;list-style:none;overflow-wrap:anywhere;line-height:1.35}
+.ww .ww-agenda-card>summary::-webkit-details-marker{display:none}
+.ww .ww-agenda-card>summary .ww-chevron{position:absolute;right:.85rem;top:1.25rem;width:.55rem;height:.55rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
+.ww .ww-agenda-card[open]>summary .ww-chevron{transform:rotate(225deg)}
+.ww .ww-agenda-when{font-size:.8rem;color:#486075;display:flex;flex-wrap:wrap;align-items:center;gap:.25rem}
+.ww .ww-agenda-status{font-size:.74rem;border:1px solid #c7d2dc;border-radius:.25rem;padding:.1rem .35rem;background:#edf2f7;color:#142b43}
+.ww .ww-agenda-place{font-size:.83rem;color:#486075}
+.ww .ww-agenda-content{padding:.1rem .8rem .75rem;border-top:1px solid #d5dfe6}
+.ww .ww-agenda-content p{margin:.5rem 0}
+.ww .ww-more{margin:.5rem 0 .85rem}
+.ww #ww-news-title,.ww #ww-agenda,.ww #ww-method,.ww #ww-map-heading{scroll-margin-top:7rem}
+@media(min-width:760px){.ww .ww-agenda-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+@media(max-width:650px){.ww .ww-quick-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.ww .ww-quick-nav a{justify-content:flex-start;padding:.6rem .65rem;font-size:.88rem}.ww .ww-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}.ww .ww-topics button{text-align:left;padding:.45rem .55rem;min-height:44px}.ww .ww-more,.ww #ww-entry-more{width:100%}.ww .ww-agenda-when{font-size:.78rem}}
