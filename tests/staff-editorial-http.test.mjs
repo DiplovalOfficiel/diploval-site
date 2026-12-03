@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createStaffEditorialHttp} from '../netlify/lib/staff-editorial-http.mjs';
+const origin='https://example.org';
+const request=(body,headers={},method='POST',url=origin+'/staff')=>new Request(url,{method,headers:{origin,'content-type':'application/json',...headers},...(method==='POST'?{body:typeof body==='string'?body:JSON.stringify(body)}:{})});
+function fixture(overrides={}){
+ const calls=[];const service=Object.fromEntries(['load','save','transition','decideProposal','logout'].map(action=>[action,async(r,p)=>{calls.push(action);return action==='logout'?{cookie:'__Host-diploval_staff=; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=0'}:{action,p}}]));Object.assign(service,overrides);
+ return {handle:createStaffEditorialHttp({origin,service}),calls};
+}
+test('same-origin requests only; no service invocation for rejected requests',async()=>{const f=fixture();for(const r of [request({action:'load'},{origin:'https://evil.org'}),request({action:'load'},{'sec-fetch-site':'cross-site'}),request({action:'load'}, {},'POST','https://evil.org/staff'),request({action:'load'},{origin:'null'})])assert.equal((await f.handle(r)).status,403);assert.equal((await f.handle(request({}, {},'GET'))).status,405);assert.deepEqual(f.calls,[])});
+test('reject login, publication and unexpected fields',async()=>{const f=fixture();for(const body of [{action:'login'},{action:'publish'},{action:'save',payload:{},staffId:'github:1'},{action:'load',payload:{}},{action:'save',payload:[]}])assert.equal((await f.handle(request(body))).status,400);assert.deepEqual(f.calls,[])});
+test('reject non-JSON, malformed and oversized body',async()=>{const f=fixture();assert.equal((await f.handle(request({}, {'content-type':'text/plain'}))).status,415);assert.equal((await f.handle(request('{'))).status,400);assert.equal((await f.handle(request('x'.repeat(1024*1024+1)))).status,413);assert.deepEqual(f.calls,[])});
+test('authorized service calls and logout cookie; no caching',async()=>{const f=fixture();const res=await f.handle(request({action:'save',payload:{expectedRevision:0}}));assert.equal(res.status,200);assert.equal(res.headers.get('cache-control'),'private, no-store');assert.deepEqual(await res.json(),{ok:true,data:{action:'save',p:{expectedRevision:0}}});const logout=await f.handle(request({action:'logout'}));assert.match(logout.headers.get('set-cookie'),/Max-Age=0/);assert.deepEqual(f.calls,['save','logout'])});
+test('errors fail closed without leaking unexpected details',async()=>{for(const [message,status] of [['Accès interdit',403],['Conflit de version',409],['Sources requises',400],['secret backend detail',503]]){const f=fixture({load:async()=>{throw Error(message)}});const res=await f.handle(request({action:'load'}));assert.equal(res.status,status);assert.doesNotMatch(await res.text(),/secret backend detail/)}});
