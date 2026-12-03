@@ -472,6 +472,140 @@
       "published_at": "2026-12-03T18:47:00+01:00",
       "validated_on": "2026-12-03",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame01-hospital-reopening-20261202",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-02",
+      "title": "Haïti — Reprise progressive des consultations hospitalières à Port-au-Prince",
+      "summary": "Les autorités haïtiennes ont engagé le 2 décembre la reprise des consultations de l’Hôpital de l’Université d’État d’Haïti. Reuters et Associated Press confirment l’accueil de patients après une longue interruption liée à l’insécurité. Cette reprise constitue une avancée pour l’accès aux soins, mais ne signifie pas que tous les services sont rétablis ni que la sécurité est durablement assurée.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — compte rendu du 3 décembre, faits du 2 décembre",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/haiti-reopens-main-hospital-after-earlier-attempts-ended-in-gunfire"
+        },
+        {
+          "label": "Associated Press — compte rendu de la reprise",
+          "url": "https://apnews.com/article/ae4833e0fd7c8284e96c81624b88af6f"
+        }
+      ],
+      "published_at": "2026-12-03T19:00:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr10-cabo-delgado-displacement-20261201",
+      "dossier_id": "AFR-10",
+      "event_date": "2026-12-01",
+      "title": "Mozambique — Nouveaux déplacements et accès humanitaire à Cabo Delgado",
+      "summary": "Le suivi humanitaire d’ACAPS, actualisé le 1er décembre, signale la persistance de graves difficultés d’accès et des risques de déplacements et de pertes de moyens de subsistance dans le nord du Mozambique. PRISM recense un bulletin OCHA du 1er décembre faisant état d’une aggravation des violences et de nouveaux déplacements au 30 novembre. Le rapport OCHA original n’ayant pas pu être ouvert, aucun chiffre précis de ce nouveau déplacement n’est repris.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ACAPS — profil humanitaire, actualisation du 1er décembre",
+          "url": "https://www.acaps.org/en/countries/mozambique"
+        },
+        {
+          "label": "PRISM — synthèse et référencement du bulletin OCHA du 1er décembre",
+          "url": "https://www.prismonitor.eu/country/MOZ"
+        }
+      ],
+      "published_at": "2026-12-03T19:00:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur06-usa-azerbaijan-partnership-20261201",
+      "dossier_id": "EUR-06",
+      "event_date": "2026-12-01",
+      "title": "Caucase — Partenariat stratégique entre les États-Unis et l’Azerbaïdjan",
+      "summary": "La Maison-Blanche confirme la signature d’une charte de partenariat stratégique avec l’Azerbaïdjan le 1er décembre. Reuters et Associated Press rapportent une décision américaine mettant fin aux restrictions historiques sur l’assistance à Bakou. Cette évolution bilatérale intervient alors que le projet de traité de paix entre l’Arménie et l’Azerbaïdjan, déjà paraphé, reste à signer et à ratifier. Elle ne constitue pas en elle-même la conclusion du traité.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Maison-Blanche — cérémonie de signature du 1er décembre",
+          "url": "https://www.whitehouse.gov/gallery/president-donald-j-trump-hosts-a-bilateral-meeting-with-president-ilham-aliyev-of-azerbaijan-december-1-2026/"
+        },
+        {
+          "label": "Reuters — 1er décembre",
+          "url": "https://www.reuters.com/world/trump-azerbaijan-leader-meet-white-house-deepen-ties-2026-12-01/"
+        },
+        {
+          "label": "Associated Press — 1er décembre",
+          "url": "https://apnews.com/article/282d707c04ea7499829ec9a11a18fb62"
+        }
+      ],
+      "published_at": "2026-12-03T19:00:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-osce-lugano-20261203",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-03",
+      "title": "Sécurité européenne — Conseil ministériel de l’OSCE à Lugano",
+      "summary": "Le Conseil ministériel de l’OSCE se tient les 3 et 4 décembre à Lugano. Les échanges du premier jour témoignent de profondes divergences entre États participants concernant la guerre en Ukraine, tandis que les discussions sur les futures présidences se poursuivent. La réunion est encore en cours ; aucun résultat final ni nouvel accord de désescalade ne peut être annoncé à ce stade.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "OSCE — page officielle du Conseil ministériel",
+          "url": "https://www.osce.org/event/mc_2026"
+        },
+        {
+          "label": "Reuters — compte rendu du 3 décembre",
+          "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/"
+        }
+      ],
+      "published_at": "2026-12-03T19:00:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor02-un-rights-report-20261201",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-01",
+      "title": "Israël–Liban — Conclusions de l’enquête des Nations unies sur les violations du droit international",
+      "summary": "Le Haut-Commissariat des Nations unies aux droits de l’homme a publié le 1er décembre les conclusions d’une enquête sur le conflit au Liban. Il estime avoir des motifs raisonnables de croire que des forces israéliennes ont commis des crimes de guerre et que certains actes pourraient relever de crimes contre l’humanité. Il conclut également que des attaques délibérées ou indiscriminées du Hezbollah contre des civils constituent des crimes de guerre. Israël rejette les conclusions, qu’il estime partiales. Ces constatations d’enquête ne sont pas un jugement pénal définitif. La protection des populations et l’établissement des responsabilités demeurent prioritaires.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Nations unies au Liban — communiqué du 1er décembre",
+          "url": "https://lebanon.un.org/en/326881-lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against-humanity-israel%E2%80%99s"
+        },
+        {
+          "label": "Reuters — conclusions et réaction israélienne, 1er décembre",
+          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/"
+        },
+        {
+          "label": "Reuters — appel du Haut-Commissaire, 2 décembre",
+          "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-tells-states-act-curb-violations-by-israel-hezbollah-2026-12-02/"
+        }
+      ],
+      "published_at": "2026-12-03T19:00:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi04-china-dprk-dialogue-20261203",
+      "dossier_id": "ASI-04",
+      "event_date": "2026-12-03",
+      "title": "Péninsule coréenne — Rapprochement sino-nord-coréen et question nucléaire",
+      "summary": "La visite d’État du dirigeant nord-coréen en Chine et les échanges du 1er décembre ont confirmé la volonté affichée de renforcer les relations bilatérales. Les comptes rendus publics du sommet n’ont pas évoqué la dénucléarisation. Le 3 décembre, Reuters rapporte qu’un responsable sud-coréen, cité par Yonhap, estime que cette omission ne vaut pas reconnaissance du statut nucléaire de Pyongyang. Pékin indique que sa position n’a pas changé. Aucun nouvel accord de dénucléarisation n’est établi.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Associated Press — analyse du sommet, 2 décembre",
+          "url": "https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73"
+        },
+        {
+          "label": "Reuters — réaction sud-coréenne, 3 décembre",
+          "url": "https://www.reuters.com/world/china/south-korea-says-china-is-unlikely-have-accepted-north-koreas-nuclear-status-2026-12-03/"
+        }
+      ],
+      "published_at": "2026-12-03T19:00:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
