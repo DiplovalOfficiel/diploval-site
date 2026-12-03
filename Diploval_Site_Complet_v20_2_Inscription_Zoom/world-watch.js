@@ -51,8 +51,10 @@ function updateNews(){const now=Date.now();for(const label of newLabels){const t
 for(const button of periods)button.addEventListener('click',()=>{period=button.dataset.wwPeriod;limit=PAGE;for(const b of periods)b.setAttribute('aria-pressed',String(b===button));updateNews()});
 more?.addEventListener('click',()=>{limit+=PAGE;updateNews()});
 for(const link of document.querySelectorAll('[data-ww-event-link]'))link.addEventListener('click',ev=>{const target=document.getElementById(link.hash.slice(1));if(target){ev.preventDefault();showEntry(target)}});
+function openSection(target){if(!target)return;const details=target.closest('details')||target.querySelector('details');if(details)details.open=true;target.scrollIntoView({block:'start'})}
+for(const link of document.querySelectorAll('[data-ww-open-section]'))link.addEventListener('click',ev=>{const target=document.getElementById(link.hash.slice(1));if(!target)return;ev.preventDefault();history.replaceState(null,'',link.hash);openSection(target);if(target.id==='ww-map-heading')sizePins()});
 updateNews();window.setInterval(updateNews,60000);
-if(location.hash.startsWith('#ww-')){const t=document.getElementById(location.hash.slice(1));if(t&&t.closest('[data-world-entry]'))requestAnimationFrame(()=>showEntry(t))}
+if(location.hash.startsWith('#ww-')){const t=document.getElementById(location.hash.slice(1));if(t)requestAnimationFrame(()=>{if(t.closest('[data-world-entry]'))showEntry(t);else if(t.id==='ww-map-heading'||t.id==='ww-method')openSection(t)})}
 window.addEventListener('resize',sizePins);if(typeof ResizeObserver!=='undefined')new ResizeObserver(sizePins).observe(map);
 filter();fitVisible();
 })();
