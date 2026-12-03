@@ -197,6 +197,57 @@
         "url": "https://www.consilium.europa.eu/en/meetings/calendar/?filters=-3&p=1"
       },
       "dossiers": []
+    },
+    {
+      "id": "china-dprk-2026-12",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "title": "Rencontre Chine–Corée du Nord",
+      "where": "Pékin, Chine",
+      "status": "tenue",
+      "focus": "Relations bilatérales et enjeux nucléaires ; consulter le suivi documenté.",
+      "source": {
+        "label": "Associated Press — analyse du sommet, 2 décembre",
+        "url": "https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73"
+      },
+      "dossiers": [
+        "ASI-04"
+      ],
+      "event_uid": "ww-asi04-china-dprk-dialogue-20261203"
+    },
+    {
+      "id": "usa-azerbaijan-2026-12",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "title": "Rencontre États-Unis–Azerbaïdjan",
+      "where": "Washington, États-Unis",
+      "status": "tenue",
+      "focus": "Partenariat stratégique ; distinct du traité de paix arméno-azerbaïdjanais.",
+      "source": {
+        "label": "Maison-Blanche — cérémonie de signature du 1er décembre",
+        "url": "https://www.whitehouse.gov/gallery/president-donald-j-trump-hosts-a-bilateral-meeting-with-president-ilham-aliyev-of-azerbaijan-december-1-2026/"
+      },
+      "dossiers": [
+        "EUR-06"
+      ],
+      "event_uid": "ww-eur06-usa-azerbaijan-partnership-20261201"
+    },
+    {
+      "id": "un-yemen-2026-12",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "title": "Conseil de sécurité de l’ONU — Yémen",
+      "where": "New York, États-Unis",
+      "status": "tenue",
+      "focus": "Exposé de l’envoyé spécial et perspectives de négociation.",
+      "source": {
+        "label": "ONU — point de presse du 2 décembre, compte rendu officiel",
+        "url": "https://www.youtube.com/watch?v=6exM5mayVNg"
+      },
+      "dossiers": [
+        "MOR-06"
+      ],
+      "event_uid": "ww-mor06-negotiations-20261202"
     }
   ]
 }
