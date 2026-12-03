@@ -77,3 +77,7 @@
 .ww .ww-map-shell .ww-pin.ww-recent .ww-recent-ring{visibility:visible}
 .ww .ww-key-recent::before{background:#142b43;border:2px solid #fff;box-shadow:0 0 0 1px #142b43}
 @media(max-width:650px){.ww .ww-periods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem}.ww .ww-periods button{padding:.5rem .2rem;font-size:.82rem}.ww .ww-update-meta{display:grid;gap:.15rem}.ww #ww-news-more{width:100%}}
+
+.ww .ww-map-disclosure{margin:1rem 0;border:1px solid #b6c4d2;border-radius:.75rem;padding:.65rem;min-width:0}.ww .ww-map-disclosure>summary{display:list-item;cursor:pointer;font:inherit;font-weight:650;min-height:44px;padding:.65rem;list-style:revert;grid-template-columns:none}.ww .ww-map-disclosure .ww-map-section{margin:.5rem 0}
+
+.ww .ww-land{fill:#d2dfc9;stroke:#829b87;stroke-width:.6}.ww .ww-ocean{fill:#b5d4e5}
