@@ -30,7 +30,7 @@ export function createStagingLimiter({store,key,now=Date.now}={}){
 const denied=(status=404)=>new Response(null,{status,headers:{'Cache-Control':'private, no-store','X-Robots-Tag':'noindex, nofollow'}});
 export function createStaffStaging({env,getStore,fetchImpl=globalThis.fetch,now=Date.now}={}){
  // Fail closed on production and unapproved branches, even with partial config.
- if(env?.DIPLOVAL_STAFF_ENABLED!=='true'||env?.DIPLOVAL_STAFF_ENV!=='staging'||env?.CONTEXT!=='branch-deploy'||env?.BRANCH!=='consolidation-points-information-v1')return async()=>denied();
+ if(env?.DIPLOVAL_STAFF_ENABLED!=='true'||env?.DIPLOVAL_STAFF_ENV!=='staging'||env?.DIPLOVAL_STAFF_BRANCH!=='consolidation-points-information-v1')return async()=>denied();
  const origin=env.DIPLOVAL_STAFF_ORIGIN;
  if(!origin||new URL(origin).origin!==origin||new URL(origin).protocol!=='https:')throw Error('Origine staging invalide');
  const service=createStaffNetlifyRuntime({env,getStore,fetchImpl});
@@ -42,7 +42,7 @@ export function createStaffStaging({env,getStore,fetchImpl=globalThis.fetch,now=
  const editorial=createStaffEditorialHttp({service,origin});
  return async(request,context)=>{
   const url=new URL(request.url);
-  if(url.origin!==origin)return denied();
+  if(context?.deploy?.context!=='branch-deploy'||url.origin!==origin)return denied();
   // context.ip must come from the Netlify platform, never browser headers.
   const allowAttempt=(_request,action)=>limiter(context?.ip,action);
   try{
