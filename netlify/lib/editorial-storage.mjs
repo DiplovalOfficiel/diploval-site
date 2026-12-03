@@ -17,6 +17,11 @@ export function createEditorialRepository({store,authorize,actor}={}){
  if(new Set(clean.map(e=>e.id)).size!==clean.length)throw Error('Identifiants dupliqués');
  const next={revision:expectedRevision+1,events:clean,proposals:proposals.map(p=>{if(!p||typeof p.scope!=='string'||!['1','2','3'].includes(p.proposed)||typeof p.justification!=='string'||!Array.isArray(p.sources)||!p.sources.length)throw Error('Proposition invalide');return {scope:str(p.scope,100,true),proposed:p.proposed,justification:str(p.justification,20000,true),sources:urls(p.sources),status:'pending_review'}})};
  const old=await read();if((old?.data.revision||0)!==expectedRevision)throw Error('Conflit de version');
+ const proposalKey=p=>JSON.stringify([p.scope,p.proposed,p.justification,p.sources]);
+ if(new Set(next.proposals.map(proposalKey)).size!==next.proposals.length)throw Error('Propositions dupliquées');
+ const priorProposals=new Map((old?.data.proposals||[]).map(p=>[proposalKey(p),p]));
+ for(const p of next.proposals){const prior=priorProposals.get(proposalKey(p));if(prior)Object.assign(p,clone(prior))}
+ for(const prior of priorProposals.values())if((prior.status!=='pending_review'||prior.history?.length)&&!next.proposals.some(p=>proposalKey(p)===proposalKey(prior)))throw Error('Proposition examinée non modifiable');
  const previous=new Map((old?.data.events||[]).map(e=>[e.id,e]));
  for(const e of next.events){const prior=previous.get(e.id);if(!prior)continue;const fields=['id','title','summary','event_date','sources','dossier_ids','regional_scope','contradiction'];if(fields.every(k=>JSON.stringify(prior[k])===JSON.stringify(e[k]))){Object.assign(e,clone(prior))}else if(prior.status!=='draft'){throw Error('Réouverture éditoriale requise avant modification')}else if(prior.history){e.history=clone(prior.history)}}
  for(const prior of previous.values())if((prior.status!=='draft'||prior.history?.length)&&!next.events.some(e=>e.id===prior.id))throw Error('Suppression d’un événement non brouillon interdite');
