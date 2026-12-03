@@ -1,5 +1,5 @@
 // Experimental server-only workspace. No HTTP endpoint.
-export function createEditorialRepository({store,authorize}={}){
+export function createEditorialRepository({store,authorize,actor}={}){
  if(!store||typeof store.getWithMetadata!=='function'||typeof store.set!=='function'||typeof authorize!=='function')throw Error('Stockage et autorisation obligatoires');
  const key='editorial-v1/workspace';
  const access=async(p,a)=>{if(await authorize(p,a)!==true)throw Error('Accès interdit')};
@@ -38,7 +38,8 @@ export function createEditorialRepository({store,authorize}={}){
  await access(p,rules[e.status][to]);const justification=str(reason,20000,true);
  if(to==='review'&&!e.sources.length)throw Error('Sources requises');
  if(to==='validated'&&(!e.sources.length||!e.contradiction.trim()))throw Error('Vérification contradictoire requise');
- e.history=[...(e.history||[]),{from:e.status,to,reason:justification,at:new Date().toISOString()}];e.status=to;next.revision++;return persist(next,old)
+ const staffId=typeof actor==='function'?await actor(p):null;if(typeof staffId!=='string'||!staffId.trim())throw Error('Auteur non authentifié');await access(p,rules[e.status][to]);
+ e.history=[...(e.history||[]),{from:e.status,to,reason:justification,staffId,at:new Date().toISOString()}];e.status=to;next.revision++;return persist(next,old)
  }
  return Object.freeze({load,save,transition})
 }
