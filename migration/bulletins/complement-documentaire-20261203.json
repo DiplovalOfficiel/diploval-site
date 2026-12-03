@@ -87,6 +87,86 @@
           "url": "https://www.pna.gov.ph/article/marcos-south-china-sea-code-of-conduct-talks-85-90-complete"
         }
       ]
+    },
+    {
+      "uid": "ww-afr07-border-tensions-20261129",
+      "dossier_id": "AFR-07",
+      "event_date": "2026-11-29",
+      "title": "Éthiopie–Érythrée — Intensification des tensions à proximité de la frontière",
+      "summary": "Les combats entre forces fédérales éthiopiennes et forces tigréennes se sont intensifiés les 28 et 29 novembre dans le nord du Tigré, selon RFI, repris par l’Agence gabonaise de presse le 30 novembre. Reuters avait signalé le 18 novembre un renforcement militaire à proximité de la frontière. Le 1er décembre, Asharq Al-Awsat rapporte la persistance des tensions et les déclarations divergentes concernant les conditions d’un dialogue. Des déplacements de civils sont signalés. Ces éléments ne suffisent pas à établir une nouvelle guerre interétatique ni à attribuer un nouveau niveau de vigilance.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 18 novembre, contexte antérieur",
+          "url": "https://www.reuters.com/world/africa/ethiopia-eritrea-amass-forces-along-border-heightening-war-fears-sources-say-2026-11-18/"
+        },
+        {
+          "label": "Agence gabonaise de presse — 30 novembre, reprise RFI",
+          "url": "https://agpgabon.ga/ethiopie-larmee-federale-se-rapproche-toujours-plus-de-la-frontiere-avec-lerythree/"
+        },
+        {
+          "label": "Asharq Al-Awsat via Arab News — 1er décembre",
+          "url": "https://www.arabnews.com/world/fears-of-an-ethiopian-eritrean-clash-after-renewed-border-tensions-3014710"
+        }
+      ]
+    },
+    {
+      "uid": "ww-str03-civilian-protection-20261203",
+      "dossier_id": "STR-03",
+      "event_date": "2026-12-03",
+      "title": "Papouasie occidentale — Violences et protection des populations",
+      "summary": "Reuters et Associated Press rapportent des violences meurtrières dans plusieurs territoires papous après les commémorations du 1er décembre. Les bilans publiés divergent et leur périmètre n’est pas suffisamment harmonisé pour établir un total fiable ; aucun cumul n’est retenu. Des habitants ont été évacués et des infrastructures civiles endommagées. Les autorités indonésiennes annoncent des mesures de sécurité et des enquêtes. Un représentant du TPNPB nie l’implication de son organisation selon Reuters. Les responsabilités restent à établir ; la protection des civils doit s’appliquer indépendamment de leur origine.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — 3 décembre, bilan et déclarations",
+          "url": "https://www.reuters.com/world/asia-pacific/death-toll-papua-riots-rises-10-officials-say-2026-12-03/"
+        },
+        {
+          "label": "Associated Press — 2 décembre, bilan de périmètre distinct ou incertain",
+          "url": "https://apnews.com/article/8db42b956da9c91183cb512b4b4fabbe"
+        },
+        {
+          "label": "Kompas — 3 décembre, réponse des autorités",
+          "url": "https://go.kompas.com/read/2026/12/03/135435774/indonesian-national-police-sends-300-additional-personnel-to-secure-papua"
+        }
+      ]
+    },
+    {
+      "uid": "ww-asi07-afghan-returns-20261128",
+      "dossier_id": "ASI-07",
+      "event_date": "2026-11-28",
+      "title": "Afghanistan–Pakistan — Retours et besoins de réintégration",
+      "summary": "Les données conjointes du HCR et de l’OIM arrêtées au 28 novembre indiquent 736 200 retours depuis le Pakistan en 2026, dont 75 600 expulsions selon la rubrique distincte des expulsions. Tous les retours ne sont donc pas des expulsions, et les autres retours ne sont pas nécessairement volontaires. Le bilan trimestriel de l’ONU publié le 10 novembre souligne les besoins d’assistance et de réintégration. Ces données humanitaires ne permettent pas de conclure à une nouvelle évolution militaire ou diplomatique frontalière.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "HCR/OIM — tableau de bord, données du 28 novembre",
+          "url": "https://data.unhcr.org/en/situations/afghanistan?gsid=093cd030-a8e6-478f-8d6a-7798d14af48b"
+        },
+        {
+          "label": "ONU en Afghanistan — bilan trimestriel, notice du 10 novembre",
+          "url": "https://afghanistan.un.org/en/326345-afghanistan-returnees-overview-1-july-30-september-2026"
+        }
+      ]
+    },
+    {
+      "uid": "ww-str01-cooperation-security-20261201",
+      "dossier_id": "STR-01",
+      "event_date": "2026-12-01",
+      "title": "Arctique — Coopération civile et enjeux de sécurité",
+      "summary": "Le Conseil de l’Arctique a publié le 20 novembre un compte rendu de l’atelier des 10 au 13 novembre à Ilulissat, associant des représentants étatiques et autochtones autour du développement durable. Dans sa présentation actualisée le 1er décembre, l’OTAN rappelle les initiatives militaires lancées en 2026 et les enjeux stratégiques du changement climatique. La date de mise à jour de cette présentation ne constitue pas celle d’une nouvelle opération militaire. Les deux sources documentent des dimensions distinctes : poursuite de la coopération civile et évolution des préoccupations de sécurité.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Conseil de l’Arctique — compte rendu du 20 novembre",
+          "url": "https://arctic-council.org/news/arctic-council-chairship-leads-workshop-for-sustainable-economic-development/"
+        },
+        {
+          "label": "OTAN — présentation institutionnelle actualisée le 1er décembre",
+          "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/arctic-security"
+        }
+      ]
     }
   ]
 }
