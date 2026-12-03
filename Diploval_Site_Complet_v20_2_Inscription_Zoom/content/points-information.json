@@ -2,11 +2,51 @@
   "points": [
     {
       "show_home": true,
-      "level": "2",
-      "summary": "Synthèse éditoriale du 3 décembre 2026. Les frappes rapportées les 1er et 3 décembre à Kyiv et les dommages aux infrastructures civiles maintiennent les préoccupations humanitaires et énergétiques. Les consultations sur les garanties de sécurité signalées le 30 novembre et les efforts de médiation nucléaire évoqués le 26 novembre demeurent des éléments de suivi. Aucun cessez-le-feu général n’est établi dans les informations enregistrées. Diploval conserve le Code 2, sans nouvelle attribution de niveau.",
+      "level": "1",
+      "summary": "Actualisation exceptionnelle du 3 décembre 2026 au soir. Après les incidents transfrontaliers de novembre, la Pologne a demandé que soit examinée la possibilité d’intercepter au-dessus de l’Ukraine les missiles et drones menaçant le territoire allié. Les ministres de l’OTAN en ont débattu le 2 décembre sans consensus. Le 3 décembre, le Kremlin a averti qu’une telle décision entraînerait une réponse russe. Diploval élève sa vigilance au Code One (seuil critique) pour le risque d’élargissement du conflit aux États de l’OTAN. Aucune autorisation collective d’interception ni confrontation militaire directe n’est établie par les sources consultées. Les voies de désescalade restent ouvertes.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Russie–Ukraine–OTAN — Passage au Code One : risque d’élargissement du conflit",
+          "body": "Les ministres des Affaires étrangères de l’OTAN ont débattu le 2 décembre de la demande polonaise concernant l’interception de menaces aériennes au-dessus de l’Ukraine. Le secrétaire général a indiqué qu’il n’existait pas de consensus. Le secrétaire d’État américain a rappelé le droit des pays à se défendre et alerté sur le risque de propagation de la guerre. Le 3 décembre, le porte-parole du Kremlin a annoncé une réponse conditionnelle à une telle décision. Diploval valide à titre préventif le passage du Code 2 au Code One pour le risque d’élargissement du conflit, sans assimiler une proposition à une décision opérationnelle ni annoncer une guerre imminente. Les possibilités de désescalade restent à suivre. L’évaluation complète des douze critères demeure à consolider.",
+          "event_date": "2026-12-03",
+          "event_label": "3 décembre 2026",
+          "datetime": "2026-12-03T21:08",
+          "correction": false,
+          "sources": [
+            {
+              "label": "OTAN — conférence de presse du 1er décembre 2026",
+              "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-secretary-general?selectedLocale=",
+              "note": "Transcription officielle ; demande polonaise évoquée lors des échanges.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "OTAN — réunion ministérielle du 2 décembre 2026",
+              "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+              "note": "Compte rendu institutionnel de la réunion.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "Associated Press — débat allié du 2 décembre 2026",
+              "url": "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
+              "note": "Article consulté : demande polonaise, absence de consensus, positions divergentes et avertissement américain.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "AFP via NAMPA — avertissement du Kremlin du 3 décembre 2026",
+              "url": "https://www.nampa.org/text/23081253",
+              "note": "Dépêche consultée sous forme d’extrait ; accès au texte intégral indisponible.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "UNN — déclaration russe du 3 décembre 2026",
+              "url": "https://unn.ua/en/news/the-kremlin-threatened-poland-with-retaliatory-measures-if-russian-missiles-over-ukraine-are-shot-down",
+              "note": "Recoupement sous forme d’extrait ; menace conditionnelle de rétorsion.",
+              "type": "Presse"
+            }
+          ]
+        },
         {
           "title": "Ukraine — Nouvelles frappes sur Kyiv et infrastructures civiles",
           "body": "Reuters et Associated Press rapportent le 3 décembre de nouvelles frappes russes, dont une sur un centre commercial à Kyiv. Des victimes civiles sont signalées par les autorités ukrainiennes ; les bilans restent évolutifs. Des infrastructures de transport et d’énergie ont également été endommagées, selon les autorités. Berlin annonce la convocation de l’ambassadeur russe après les dommages causés à son ambassade la veille. Le Code 2 demeure inchangé.",
@@ -813,10 +853,11 @@
         "Multiplication coordonnée d’incidents graves dans plusieurs États alliés.",
         "Changement majeur et vérifiable de posture nucléaire ou stratégique.",
         "Rupture brutale des canaux de désescalade accompagnée d’une préparation militaire observable.",
-        "Décisions formelles et vérifiées de mise en garde, de mobilisation ou d’activation exceptionnelle de dispositifs civils liées à une menace militaire immédiate, à apprécier dans leur contexte."
+        "Décisions formelles et vérifiées de mise en garde, de mobilisation ou d’activation exceptionnelle de dispositifs civils liées à une menace militaire immédiate, à apprécier dans leur contexte.",
+        "Décision formelle d’un État allié autorisant des interceptions au-dessus de l’Ukraine, mise en œuvre confirmée ou réponse militaire russe effective ; ces éléments imposeraient une réévaluation immédiate de la situation critique."
       ],
       "related_publication_label": "Pour aller plus loin — Diploval a publié une proposition indépendante d’accord-cadre de paix.",
-      "why_level": "Le Code 2 existant est maintenu. Les informations enregistrées associent risques de débordement géographique, incidents et tensions diplomatiques en Europe, frappes sur les infrastructures civiles et vulnérabilité énergétique et nucléaire. Les consultations sur les garanties de sécurité et les démarches de médiation constituent des facteurs modérateurs, sans établir de désescalade effective. Les attributions contestées et les bilans évolutifs restent distingués des faits établis. Ce maintien ne constitue pas une nouvelle évaluation complète du niveau ; les éléments antérieurs sont conservés dans les archives.",
+      "why_level": "Passage préventif du Code 2 au Code One, validé par le responsable de Diploval le 3 décembre 2026, sur la base des incidents transfrontaliers documentés, du débat sur des interceptions hors du territoire allié et de la menace conditionnelle de rétorsion russe. Les risques pour les populations, les infrastructures civiles et la sécurité régionale sont pris en compte. L’absence de consensus au sein de l’OTAN et la persistance des voies diplomatiques constituent des facteurs modérateurs. Cette décision éditoriale exceptionnelle est réversible et ne constitue ni une prévision de guerre imminente, ni une alerte officielle des autorités publiques, ni un audit exhaustif des douze critères de la méthode Diploval. Réévaluation à la lumière des décisions opérationnelles et des initiatives de désescalade vérifiées.",
       "visible": true,
       "watch_down": [
         "Entrée en vigueur d’un cessez-le-feu général vérifiable.",
@@ -824,9 +865,10 @@
         "Mise en place effective d’un mécanisme commun de surveillance.",
         "Accord sur des mesures de désescalade militaire ou énergétique.",
         "Clarification ou réduction de l’exposition des personnels militaires français présents en Ukraine.",
-        "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels."
+        "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
+        "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-03T18:47",
+      "last_update": "2026-12-03T21:08",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1226,10 +1268,41 @@
           "url": "https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
           "note": "Publication spécialisée du 27 novembre.",
           "type": "Agence de presse"
+        },
+        {
+          "label": "OTAN — conférence de presse du 1er décembre 2026",
+          "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-secretary-general?selectedLocale=",
+          "note": "Transcription officielle ; demande polonaise évoquée lors des échanges.",
+          "type": "Source officielle"
+        },
+        {
+          "label": "OTAN — réunion ministérielle du 2 décembre 2026",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+          "note": "Compte rendu institutionnel de la réunion.",
+          "type": "Source officielle"
+        },
+        {
+          "label": "Associated Press — débat allié du 2 décembre 2026",
+          "url": "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
+          "note": "Article consulté : demande polonaise, absence de consensus, positions divergentes et avertissement américain.",
+          "type": "Agence de presse"
+        },
+        {
+          "label": "AFP via NAMPA — avertissement du Kremlin du 3 décembre 2026",
+          "url": "https://www.nampa.org/text/23081253",
+          "note": "Dépêche consultée sous forme d’extrait ; accès au texte intégral indisponible.",
+          "type": "Agence de presse"
+        },
+        {
+          "label": "UNN — déclaration russe du 3 décembre 2026",
+          "url": "https://unn.ua/en/news/the-kremlin-threatened-poland-with-retaliatory-measures-if-russian-missiles-over-ukraine-are-shot-down",
+          "note": "Recoupement sous forme d’extrait ; menace conditionnelle de rétorsion.",
+          "type": "Presse"
         }
       ],
       "category": "Géopolitique · Europe",
-      "seo_description": "Suivi Russie–Ukraine : synthèse éditoriale du 3 décembre 2026, chronologie, sources et Code 2 de Diploval."
+      "seo_description": "Suivi Russie–Ukraine : Code One, seuil critique de vigilance Diploval pour le risque d’élargissement à l’OTAN, actualisé le 3 décembre 2026.",
+      "level_validated_on": "2026-12-03"
     },
     {
       "show_home": true,
