@@ -16,8 +16,12 @@ export function createEditorialRepository({store,authorize}={}){
  const clean=events.map(e=>{if(!e||typeof e.id!=='string'||typeof e.title!=='string'||typeof e.summary!=='string'||!Array.isArray(e.sources)||!Array.isArray(e.dossier_ids))throw Error('Brouillon invalide');return {id:str(e.id,100,true),title:str(e.title,500,true),summary:str(e.summary,50000,true),event_date:date(e.event_date),sources:urls(e.sources),dossier_ids:ids(e.dossier_ids),regional_scope:str(e.regional_scope||'',200),contradiction:str(e.contradiction||'',20000),status:'draft'}});
  if(new Set(clean.map(e=>e.id)).size!==clean.length)throw Error('Identifiants dupliqués');
  const next={revision:expectedRevision+1,events:clean,proposals:proposals.map(p=>{if(!p||typeof p.scope!=='string'||!['1','2','3'].includes(p.proposed)||typeof p.justification!=='string'||!Array.isArray(p.sources)||!p.sources.length)throw Error('Proposition invalide');return {scope:str(p.scope,100,true),proposed:p.proposed,justification:str(p.justification,20000,true),sources:urls(p.sources),status:'pending_review'}})};
- const payload=JSON.stringify(next);if(encodeURIComponent(payload).replace(/%[0-9A-F]{2}/g,'x').length>1024*1024)throw Error('Espace trop volumineux');
  const old=await read();if((old?.data.revision||0)!==expectedRevision)throw Error('Conflit de version');
+ const previous=new Map((old?.data.events||[]).map(e=>[e.id,e]));
+ for(const e of next.events){const prior=previous.get(e.id);if(!prior)continue;const fields=['id','title','summary','event_date','sources','dossier_ids','regional_scope','contradiction'];if(fields.every(k=>JSON.stringify(prior[k])===JSON.stringify(e[k]))){Object.assign(e,clone(prior))}else if(prior.status!=='draft'){throw Error('Réouverture éditoriale requise avant modification')}}
+ for(const prior of previous.values())if(prior.status!=='draft'&&!next.events.some(e=>e.id===prior.id))throw Error('Suppression d’un événement non brouillon interdite');
+ const payload=JSON.stringify(next);if(encodeURIComponent(payload).replace(/%[0-9A-F]{2}/g,'x').length>1024*1024)throw Error('Espace trop volumineux');
+
  const result=await store.set(key,payload,old?{onlyIfMatch:old.etag}:{onlyIfNew:true});
  if(!result?.modified||!result.etag)throw Error('Écriture non confirmée');
  const confirmed=await read();if(confirmed?.etag!==result.etag||JSON.stringify(confirmed.data)!==payload)throw Error('Écriture non confirmée');
