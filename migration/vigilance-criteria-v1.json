@@ -1,0 +1,58 @@
+{
+  "reference": "V0.1.2",
+  "reference_date": "2026-11-27",
+  "status": "draft_transcription",
+  "publication_enabled": false,
+  "automatic_scoring": false,
+  "dimensions_pending": true,
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "Dynamique militaire"
+    },
+    {
+      "id": "C02",
+      "label": "Relations diplomatiques"
+    },
+    {
+      "id": "C03",
+      "label": "Extension territoriale"
+    },
+    {
+      "id": "C04",
+      "label": "Internationalisation"
+    },
+    {
+      "id": "C05",
+      "label": "Risque stratégique"
+    },
+    {
+      "id": "C06",
+      "label": "Protection des populations"
+    },
+    {
+      "id": "C07",
+      "label": "Conditions du vivant"
+    },
+    {
+      "id": "C08",
+      "label": "Droit international"
+    },
+    {
+      "id": "C09",
+      "label": "Stabilité institutionnelle"
+    },
+    {
+      "id": "C10",
+      "label": "Interdépendances économiques"
+    },
+    {
+      "id": "C11",
+      "label": "Processus de paix"
+    },
+    {
+      "id": "C12",
+      "label": "Évolution temporelle"
+    }
+  ]
+}
