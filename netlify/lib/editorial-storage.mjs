@@ -20,6 +20,9 @@ export function createEditorialRepository({store,authorize}={}){
  const previous=new Map((old?.data.events||[]).map(e=>[e.id,e]));
  for(const e of next.events){const prior=previous.get(e.id);if(!prior)continue;const fields=['id','title','summary','event_date','sources','dossier_ids','regional_scope','contradiction'];if(fields.every(k=>JSON.stringify(prior[k])===JSON.stringify(e[k]))){Object.assign(e,clone(prior))}else if(prior.status!=='draft'){throw Error('Réouverture éditoriale requise avant modification')}}
  for(const prior of previous.values())if(prior.status!=='draft'&&!next.events.some(e=>e.id===prior.id))throw Error('Suppression d’un événement non brouillon interdite');
+ return persist(next,old)
+ }
+ async function persist(next,old){
  const payload=JSON.stringify(next);if(encodeURIComponent(payload).replace(/%[0-9A-F]{2}/g,'x').length>1024*1024)throw Error('Espace trop volumineux');
 
  const result=await store.set(key,payload,old?{onlyIfMatch:old.etag}:{onlyIfNew:true});
@@ -27,5 +30,15 @@ export function createEditorialRepository({store,authorize}={}){
  const confirmed=await read();if(confirmed?.etag!==result.etag||JSON.stringify(confirmed.data)!==payload)throw Error('Écriture non confirmée');
  return clone(next)
  }
- return Object.freeze({load,save})
+ async function transition(p,{expectedRevision,id,to,reason}={}){
+ const rules={draft:{review:'write'},review:{validated:'approve',draft:'review'},validated:{draft:'approve'}};
+ if(!Number.isSafeInteger(expectedRevision)||expectedRevision<1)throw Error('Version invalide');
+ await access(p,'read');const old=await read();if(old?.data.revision!==expectedRevision)throw Error('Conflit de version');
+ const next=clone(old.data),e=next.events.find(x=>x.id===id);if(!e||!Object.hasOwn(rules,e.status)||!Object.hasOwn(rules[e.status],to))throw Error('Transition interdite');
+ await access(p,rules[e.status][to]);const justification=str(reason,20000,true);
+ if(to==='review'&&!e.sources.length)throw Error('Sources requises');
+ if(to==='validated'&&(!e.sources.length||!e.contradiction.trim()))throw Error('Vérification contradictoire requise');
+ e.history=[...(e.history||[]),{from:e.status,to,reason:justification,at:new Date().toISOString()}];e.status=to;next.revision++;return persist(next,old)
+ }
+ return Object.freeze({load,save,transition})
 }
