@@ -47,5 +47,16 @@ export function createEditorialRepository({store,authorize,actor}={}){
  const staffId=typeof actor==='function'?await actor(p):null;if(typeof staffId!=='string'||!staffId.trim())throw Error('Auteur non authentifié');await access(p,rules[e.status][to]);
  e.history=[...(e.history||[]),{from:e.status,to,reason:justification,staffId,at:new Date().toISOString()}];e.status=to;next.revision++;return persist(next,old,p,rules[e.history.at(-1).from][to])
  }
- return Object.freeze({load,save,transition})
+ async function decideProposal(p,{expectedRevision,index,decision,reason}={}){
+ await access(p,'approve');
+ if(!Number.isSafeInteger(expectedRevision)||expectedRevision<1||!Number.isSafeInteger(index)||index<0||!['validated','rejected'].includes(decision))throw Error('Décision invalide');
+ const old=await read();if(old?.data.revision!==expectedRevision)throw Error('Conflit de version');
+ const next=clone(old.data),proposal=next.proposals[index];
+ if(!proposal||proposal.status!=='pending_review')throw Error('Proposition non disponible');
+ const justification=str(reason,20000,true);
+ const staffId=typeof actor==='function'?await actor(p):null;if(typeof staffId!=='string'||!staffId.trim())throw Error('Auteur non authentifié');
+ proposal.history=[...(proposal.history||[]),{from:proposal.status,to:decision,reason:justification,staffId,at:new Date().toISOString()}];
+ proposal.status=decision;next.revision++;return persist(next,old,p,'approve')
+ }
+ return Object.freeze({load,save,transition,decideProposal})
 }
