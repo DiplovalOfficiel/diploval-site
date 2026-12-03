@@ -8,6 +8,7 @@ export function createEditorialWorkspace({store,editorialEncryptionKey,verifySes
  const repository=createEditorialRepository({store:createEncryptedStore({store,key}),authorize:access.authorize});
  return Object.freeze({
   async load(request){const p=await access.authenticate(request);if(!p)throw Error('Accès interdit');return repository.load(p)},
-  async save(request,data){const p=await access.authenticate(request);if(!p)throw Error('Accès interdit');return repository.save(p,data)}
+  async save(request,data){const p=await access.authenticate(request);if(!p)throw Error('Accès interdit');return repository.save(p,data)},
+  async transition(request,data){const p=await access.authenticate(request);if(!p)throw Error('Accès interdit');return repository.transition(p,data)}
  });
 }
