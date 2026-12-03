@@ -606,6 +606,216 @@
       "published_at": "2026-12-03T19:00:00+01:00",
       "validated_on": "2026-12-03",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame02-peace-anniversary-20261124",
+      "dossier_id": "AME-02",
+      "event_date": "2026-11-24",
+      "title": "Colombie — Dix ans après l’accord de paix, appel à poursuivre sa mise en œuvre",
+      "summary": "Le 24 novembre, à l’occasion du dixième anniversaire de l’accord de paix de 2016, le secrétaire général de l’ONU salue les progrès réalisés et appelle à renforcer la réinsertion, la présence institutionnelle dans les territoires marginalisés et les droits des victimes par la justice transitionnelle. Il reste préoccupé par la violence dans les régions touchées par le conflit. Cet anniversaire ne signifie pas que la mise en œuvre de l’accord soit achevée.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "ONU en Colombie — déclaration du 24 novembre",
+          "url": "https://colombia.un.org/es/326583-declaraci%C3%B3n-atribuible-al-portavoz-del-secretario-general-d%C3%A9cimo-aniversario-del-acuerdo-de"
+        },
+        {
+          "label": "ONU — point de presse du 24 novembre",
+          "url": "https://transcripts.un.org/en/briefing/sg/2026-11-24"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi09-maritime-conciliation-20261127",
+      "dossier_id": "ASI-09",
+      "event_date": "2026-11-27",
+      "title": "Thaïlande–Cambodge — Progrès de la conciliation maritime",
+      "summary": "La Cour permanente d’arbitrage publie le 27 novembre un communiqué concernant la troisième réunion de conciliation maritime tenue du 24 au 27 novembre à Kuala Lumpur, dans le cadre de la Convention des Nations unies sur le droit de la mer. La poursuite de ce processus est un repère diplomatique distinct du différend frontalier terrestre ; elle ne constitue pas un règlement définitif.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Cour permanente d’arbitrage — communiqué du 27 novembre",
+          "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-6/"
+        },
+        {
+          "label": "Cour permanente d’arbitrage — annonce du 18 novembre",
+          "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-5/"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr13-minurso-end-20261101",
+      "dossier_id": "AFR-13",
+      "event_date": "2026-11-01",
+      "title": "Sahara occidental — Fin du mandat de la MINURSO et poursuite des bons offices de l’ONU",
+      "summary": "La MINURSO cesse ses opérations le 1er novembre après le non-renouvellement de son mandat. L’ONU réaffirme son engagement pour une solution politique durable et mutuellement acceptable permettant l’autodétermination du peuple du Sahara occidental. La liquidation de la mission ne tranche pas le statut du territoire.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "MINURSO — déclaration du 31 octobre",
+          "url": "https://minurso.unmissions.org/en/node/137236"
+        },
+        {
+          "label": "ONU — opérations de paix, 1er novembre",
+          "url": "https://peacekeeping.un.org/en/news/western-sahara-un-stands-ready-to-keep-supporting-peace-efforts-as-minurso"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi02-code-conduct-negotiations-20261118",
+      "dossier_id": "ASI-02",
+      "event_date": "2026-11-18",
+      "title": "Mer de Chine méridionale — Poursuite des négociations sur le code de conduite",
+      "summary": "Le 17 novembre, le président philippin fait état de progrès dans les négociations sur le code de conduite en mer de Chine méridionale, sans annoncer leur achèvement. Le 18 novembre, le secrétaire général de l’ASEAN indique espérer conclure les négociations en 2027, sous présidence singapourienne. Le caractère juridiquement contraignant du texte demeure notamment en discussion. Il s’agit d’une perspective diplomatique, non d’un accord signé.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — compte rendu du 18 novembre, reprise MarketScreener",
+          "url": "https://www.marketscreener.com/news/asean-expects-south-china-sea-code-of-conduct-negotiations-to-conclude-next-year-ce785edcde8ef520"
+        },
+        {
+          "label": "Philippine News Agency — 17 novembre",
+          "url": "https://www.pna.gov.ph/article/marcos-south-china-sea-code-of-conduct-talks-85-90-complete"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr07-border-tensions-20261129",
+      "dossier_id": "AFR-07",
+      "event_date": "2026-11-29",
+      "title": "Éthiopie–Érythrée — Intensification des tensions à proximité de la frontière",
+      "summary": "Selon RFI, repris par l’Agence gabonaise de presse le 30 novembre, les combats entre forces fédérales éthiopiennes et forces tigréennes se sont intensifiés les 28 et 29 novembre près de la frontière érythréenne. Des renforcements militaires sont signalés. Les affrontements directs entre armées éthiopienne et érythréenne restent difficiles à confirmer. Ces éléments ne suffisent pas à établir une nouvelle guerre interétatique.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 18 novembre, contexte antérieur",
+          "url": "https://www.reuters.com/world/africa/ethiopia-eritrea-amass-forces-along-border-heightening-war-fears-sources-say-2026-11-18/"
+        },
+        {
+          "label": "Agence gabonaise de presse — 30 novembre, reprise RFI",
+          "url": "https://agpgabon.ga/ethiopie-larmee-federale-se-rapproche-toujours-plus-de-la-frontiere-avec-lerythree/"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str03-civilian-protection-20261203",
+      "dossier_id": "STR-03",
+      "event_date": "2026-12-03",
+      "title": "Papouasie occidentale — Violences et protection des populations",
+      "summary": "Reuters et Associated Press rapportent des violences meurtrières dans plusieurs territoires papous après les commémorations du 1er décembre. Les bilans publiés divergent et leur périmètre n’est pas suffisamment harmonisé pour établir un total fiable ; aucun cumul n’est retenu. Associated Press signale des dommages aux logements et commerces. Les responsabilités restent à établir ; la protection des civils doit s’appliquer indépendamment de leur origine.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — 3 décembre, bilan et déclarations",
+          "url": "https://www.reuters.com/world/asia-pacific/death-toll-papua-riots-rises-10-officials-say-2026-12-03/"
+        },
+        {
+          "label": "Associated Press — 2 décembre, bilan de périmètre distinct ou incertain",
+          "url": "https://apnews.com/article/8db42b956da9c91183cb512b4b4fabbe"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi07-afghan-returns-20261128",
+      "dossier_id": "ASI-07",
+      "event_date": "2026-11-28",
+      "title": "Afghanistan–Pakistan — Retours et besoins de réintégration",
+      "summary": "Les données conjointes du HCR et de l’OIM arrêtées au 28 novembre recensent 736 200 retours depuis le Pakistan en 2026. Ce total ne doit pas être assimilé à un décompte d’expulsions. Le bilan trimestriel de l’ONU publié le 10 novembre documente les besoins d’assistance et de réintégration. Ces données ne permettent pas de conclure à une nouvelle évolution militaire ou diplomatique frontalière.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "HCR/OIM — tableau de bord, données du 28 novembre",
+          "url": "https://data.unhcr.org/en/situations/afghanistan?gsid=093cd030-a8e6-478f-8d6a-7798d14af48b"
+        },
+        {
+          "label": "ONU en Afghanistan — bilan trimestriel, notice du 10 novembre",
+          "url": "https://afghanistan.un.org/en/326345-afghanistan-returnees-overview-1-july-30-september-2026"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str01-cooperation-security-20261201",
+      "dossier_id": "STR-01",
+      "event_date": "2026-12-01",
+      "title": "Arctique — Coopération civile et enjeux de sécurité",
+      "summary": "Le Conseil de l’Arctique a publié le 20 novembre un compte rendu de l’atelier des 10 au 13 novembre à Ilulissat, associant des représentants étatiques et autochtones autour du développement durable. Dans sa présentation actualisée le 1er décembre, l’OTAN rappelle les initiatives militaires lancées en 2026 et les enjeux stratégiques du changement climatique. La date de mise à jour de cette présentation ne constitue pas celle d’une nouvelle opération militaire. Les deux sources documentent des dimensions distinctes : poursuite de la coopération civile et évolution des préoccupations de sécurité.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Conseil de l’Arctique — compte rendu du 20 novembre",
+          "url": "https://arctic-council.org/news/arctic-council-chairship-leads-workshop-for-sustainable-economic-development/"
+        },
+        {
+          "label": "OTAN — présentation institutionnelle actualisée le 1er décembre",
+          "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/arctic-security"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur07-cyprus-preparations-20261202",
+      "dossier_id": "EUR-07",
+      "event_date": "2026-12-02",
+      "title": "Chypre — Préparation de la rencontre tripartite du 10 décembre",
+      "summary": "La mission de bons offices de l’ONU a réuni le 2 décembre les représentants des dirigeants chypriotes grec et turc. Les discussions ont porté sur la préparation de la rencontre du 10 décembre avec le secrétaire général de l’ONU et l’application des mesures de confiance déjà convenues. Il s’agit d’une démarche de dialogue, non d’un règlement du conflit.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "ONU — mission de bons offices, 2 décembre",
+          "url": "https://uncyprustalks.unmissions.org/en/news/representatives-of-the-two-cypriot-leaders-meet-ahead-of-10-december-trilateral"
+        },
+        {
+          "label": "Politis — compte rendu du 2 décembre",
+          "url": "https://en.politis.com.cy/news/1078085/leaders-representatives-meet-at-ledra-palace-ahead-of-10-december-trilateral"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-nato-ministerial-20261202",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-02",
+      "title": "OTAN — Réunion ministérielle et Conseil OTAN–Ukraine",
+      "summary": "Le 2 décembre à Bruxelles, les ministres des affaires étrangères de l’Alliance ont discuté du soutien à l’Ukraine, de la sécurité euro-atlantique et de la dissuasion. Le Conseil OTAN–Ukraine a examiné les besoins urgents de Kyiv. Le secrétaire général a réaffirmé le soutien de l’Alliance. Ce compte rendu officiel ne constitue pas une confirmation indépendante de toutes ses appréciations ni un accord de paix.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "OTAN — compte rendu du 2 décembre",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine"
+        },
+        {
+          "label": "OTAN — conférence de presse du 2 décembre",
+          "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/press-conference-by-nato-secretary-general-following-the-meeting-of-nato-ministers-of-foreign-affairs"
+        }
+      ],
+      "published_at": "2026-12-03T19:11:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []

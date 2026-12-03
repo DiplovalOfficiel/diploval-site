@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-03",
+  "meetings": [
+    {
+      "id": "tpnw-review-2026",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "title": "Première conférence d’examen du traité sur l’interdiction des armes nucléaires",
+      "where": "New York, États-Unis",
+      "status": "en_cours",
+      "focus": "Désarmement, risques nucléaires et conséquences humanitaires. Conclusions finales à suivre.",
+      "source": {
+        "label": "ONU — conférence",
+        "url": "https://webtv.un.org/en/asset/k17/k17579bohe"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "nato-ministers-2026-12",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "title": "Ministres des affaires étrangères de l’OTAN",
+      "where": "Bruxelles, Belgique",
+      "status": "tenue",
+      "focus": "Soutien à l’Ukraine et sécurité euro-atlantique ; compte rendu publié.",
+      "source": {
+        "label": "OTAN — compte rendu du 2 décembre",
+        "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine"
+      },
+      "dossiers": [
+        "EUR-02",
+        "EUR-01"
+      ],
+      "event_uid": "ww-eur02-nato-ministerial-20261202"
+    },
+    {
+      "id": "cyprus-preparation-2026-12",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "title": "Chypre — réunion préparatoire sous l’égide de l’ONU",
+      "where": "Nicosie, Chypre",
+      "status": "tenue",
+      "focus": "Mesures de confiance et préparation du 10 décembre.",
+      "source": {
+        "label": "ONU — mission de bons offices, 2 décembre",
+        "url": "https://uncyprustalks.unmissions.org/en/news/representatives-of-the-two-cypriot-leaders-meet-ahead-of-10-december-trilateral"
+      },
+      "dossiers": [
+        "EUR-07"
+      ],
+      "event_uid": "ww-eur07-cyprus-preparations-20261202"
+    },
+    {
+      "id": "osce-lugano-2026",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "title": "Conseil ministériel de l’OSCE",
+      "where": "Lugano, Suisse",
+      "status": "en_cours",
+      "focus": "Dialogue multilatéral, sécurité européenne et capacité d’action.",
+      "source": {
+        "label": "OSCE — programme officiel",
+        "url": "https://www.osce.org/event/mc_2026"
+      },
+      "dossiers": [
+        "EUR-02"
+      ],
+      "event_uid": "ww-eur02-osce-lugano-20261203"
+    },
+    {
+      "id": "pap-eu-forum-2026",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "title": "Forum interparlementaire Afrique–Europe",
+      "where": "Midrand, Afrique du Sud",
+      "status": "annoncee",
+      "focus": "Prévention des conflits et coopération parlementaire.",
+      "source": {
+        "label": "Parlement panafricain — avis officiel",
+        "url": "https://pap.au.int/en/news/press-releases/2026-11-18/public-notice-second-ordinary-session-seventh-legislature-pan-af"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "doha-forum-2026",
+      "start": "2026-12-05",
+      "end": "2026-12-07",
+      "title": "Doha Forum",
+      "where": "Doha, Qatar",
+      "status": "annoncee",
+      "focus": "Confiance mondiale, dialogue et médiation. Programme principal les 5–6 ; événements partenaires le 7.",
+      "source": {
+        "label": "Doha Forum — informations officielles",
+        "url": "https://dohaforum.org/about-us/faq"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "pap-session-2026",
+      "start": "2026-12-01",
+      "end": "2026-12-15",
+      "title": "Session du Parlement panafricain",
+      "where": "Midrand, Afrique du Sud",
+      "status": "programme",
+      "focus": "Prévention des crises et diplomatie parlementaire. Ouverture officielle annoncée le 7 ; dates de clôture variables selon les annonces.",
+      "source": {
+        "label": "Parlement panafricain — avis officiel",
+        "url": "https://pap.au.int/en/news/press-releases/2026-11-18/public-notice-second-ordinary-session-seventh-legislature-pan-af"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "africa-turkiye-2026",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "title": "Sommet Afrique–Türkiye",
+      "where": "Tripoli, Libye",
+      "status": "annoncee",
+      "focus": "Coopération et partenariats stratégiques.",
+      "source": {
+        "label": "Union africaine — annonce officielle",
+        "url": "https://au.int/en/newsevents/20261208/fourth-africa-turkiye-partnership-summit"
+      },
+      "dossiers": [
+        "AFR-12"
+      ]
+    },
+    {
+      "id": "un-water-2026",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "title": "Conférence des Nations unies sur l’eau",
+      "where": "Abou Dhabi, Émirats arabes unis",
+      "status": "annoncee",
+      "focus": "Sécurité hydrique, accès à l’eau et coopération internationale ; ODD 6.",
+      "source": {
+        "label": "ONU — dates révisées",
+        "url": "https://sdgs.un.org/conferences/water2026/documentation"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "cyprus-trilateral-2026",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "Chypre — rencontre tripartite avec le secrétaire général de l’ONU",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Poursuite du dialogue et examen des mesures de confiance.",
+      "source": {
+        "label": "ONU — mission de bons offices, 2 décembre",
+        "url": "https://uncyprustalks.unmissions.org/en/news/representatives-of-the-two-cypriot-leaders-meet-ahead-of-10-december-trilateral"
+      },
+      "dossiers": [
+        "EUR-07"
+      ]
+    },
+    {
+      "id": "eu-fac-2026-12",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "title": "Conseil des affaires étrangères de l’Union européenne",
+      "where": "Bruxelles, Belgique",
+      "status": "annoncee",
+      "focus": "Orientations de politique extérieure ; ordre du jour et résultats à suivre.",
+      "source": {
+        "label": "Conseil de l’UE — calendrier",
+        "url": "https://www.consilium.europa.eu/en/meetings/calendar/?filters=-3&p=1"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "g20-2026",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "title": "Sommet du G20",
+      "where": "Miami, États-Unis",
+      "status": "annoncee",
+      "focus": "Gouvernance mondiale, relations économiques et rencontres bilatérales.",
+      "source": {
+        "label": "Conseil de l’UE — sommet du G20",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "eu-council-2026-12",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "title": "Conseil européen",
+      "where": "Bruxelles, Belgique",
+      "status": "annoncee",
+      "focus": "Orientations stratégiques ; conclusions officielles à suivre.",
+      "source": {
+        "label": "Conseil de l’UE — calendrier",
+        "url": "https://www.consilium.europa.eu/en/meetings/calendar/?filters=-3&p=1"
+      },
+      "dossiers": []
+    }
+  ]
+}
