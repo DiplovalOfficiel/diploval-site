@@ -8,6 +8,28 @@
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "Ukraine — Nouvelles frappes sur Kyiv et infrastructures civiles",
+          "body": "Reuters et Associated Press rapportent le 3 décembre de nouvelles frappes russes, dont une sur un centre commercial à Kyiv. Des victimes civiles sont signalées par les autorités ukrainiennes ; les bilans restent évolutifs. Des infrastructures de transport et d’énergie ont également été endommagées, selon les autorités. Berlin annonce la convocation de l’ambassadeur russe après les dommages causés à son ambassade la veille. Le Code 2 demeure inchangé.",
+          "event_date": "2026-12-03",
+          "event_label": "3 décembre 2026",
+          "datetime": "2026-12-03T18:47",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 3 décembre",
+              "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/",
+              "note": "Article consulté ; déclarations attribuées aux autorités.",
+              "type": "Presse"
+            },
+            {
+              "label": "Associated Press — 3 décembre",
+              "url": "https://apnews.com/article/c46876006df0b3579938a48d934652c6",
+              "note": "Compte rendu consulté sous forme d’extrait ; bilans révisables.",
+              "type": "Presse"
+            }
+          ]
+        },
+        {
           "title": "Ukraine — Nouvelles frappes et vulnérabilité des infrastructures civiles",
           "body": "Reuters rapporte le 1er décembre de nouvelles frappes russes en Ukraine et des dommages à des infrastructures civiles, dont un établissement préscolaire à Kyiv. Le président ukrainien dénonce une stratégie de pression sur la population. Les conséquences sur les services essentiels et la protection des civils restent à suivre.",
           "event_date": "2026-12-01",
@@ -804,7 +826,7 @@
         "Clarification ou réduction de l’exposition des personnels militaires français présents en Ukraine.",
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels."
       ],
-      "last_update": "2026-12-02T17:00",
+      "last_update": "2026-12-03T18:47",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",

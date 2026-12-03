@@ -380,6 +380,98 @@
       "type": "diplomatie",
       "published_at": "2026-12-02T17:00:00+01:00",
       "validated_on": "2026-12-02"
+    },
+    {
+      "uid": "ww-asi08-civilian-protection-20261203",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-12-03",
+      "title": "Myanmar — Protection des établissements médicaux et scolaires",
+      "summary": "Une enquête Reuters publiée le 3 décembre documente l’intensification des attaques aériennes contre des établissements de santé et des écoles. Le 2 décembre, l’UNICEF a rappelé la nécessité de protéger les enfants face à la recrudescence des violences. Les autorités du Myanmar invoquent la lutte contre des groupes qu’elles qualifient de terroristes. Les responsabilités juridiques doivent être appréciées sur la base des faits établis ; aucun nouveau niveau de vigilance n’est attribué.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — enquête du 3 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-ruler-is-courted-abroad-his-air-force-is-leveling-hospitals-home-2026-12-03/"
+        },
+        {
+          "label": "ONU Genève — notice UNICEF du 2 décembre",
+          "url": "https://www.ungeneva.org/en/news-media/news-list?destination=&page=0"
+        }
+      ],
+      "published_at": "2026-12-03T18:47:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-negotiations-20261202",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-02",
+      "title": "Yémen — Avertissement de l’ONU et maintien des efforts de négociation",
+      "summary": "Le 2 décembre, l’envoyé spécial de l’ONU Hans Grundberg a alerté le Conseil de sécurité sur l’aggravation des hostilités et leurs conséquences civiles. Il estime néanmoins que la négociation reste possible et rappelle la disponibilité de l’ONU pour faciliter le dialogue. Le compte rendu de Security Council Report du 1er décembre décrit également l’intensification des combats en novembre. Aucun nouvel accord de paix n’est établi par ces sources.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "ONU — point de presse du 2 décembre, compte rendu officiel",
+          "url": "https://www.youtube.com/watch?v=6exM5mayVNg"
+        },
+        {
+          "label": "Security Council Report — perspectives de décembre (extrait)",
+          "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php"
+        },
+        {
+          "label": "Envoyé spécial de l’ONU — intervention du 2 décembre (extrait)",
+          "url": "https://osesgy.unmissions.org/en/news/briefing-by-the-un-special-envoy-for-yemen-hans-grundberg-to-the-security-council-4"
+        }
+      ],
+      "published_at": "2026-12-03T18:47:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-aid-protection-20261203",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-02",
+      "title": "Soudan — Protection du personnel humanitaire à Nyala",
+      "summary": "Dans une déclaration du 3 décembre, la coordinatrice humanitaire de l’ONU Denise Brown indique qu’un hébergement humanitaire à Nyala semble avoir été directement touché la veille, alors que des personnels de l’ONU et d’ONG étaient présents. L’ONU rappelle l’obligation de protéger les civils et les travailleurs humanitaires. Les sources consultées ne permettent pas d’établir indépendamment l’auteur de l’attaque ni son bilan.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU Genève — notice du 3 décembre",
+          "url": "https://www.ungeneva.org/en/news-media/news-list?destination=&page=0"
+        },
+        {
+          "label": "OCHA — déclaration reproduite par Humara (extrait)",
+          "url": "https://humara.org/report/876089d9-e58b-4eff-b9de-25cfb12b05b7"
+        },
+        {
+          "label": "Anadolu — déclaration relayée le 3 décembre",
+          "url": "https://www.usmuslims.com/service/amp/un-says-drone-attack-targeted-humanitarian-guest-house-in-south-darfur-385148h.htm"
+        }
+      ],
+      "published_at": "2026-12-03T18:47:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr08-regional-food-warning-20261202",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-12-02",
+      "title": "Corne de l’Afrique — Appel humanitaire concernant la Somalie et les deux Soudans",
+      "summary": "Le 2 décembre, le secrétaire général des Nations unies a alerté sur les risques de famine en Somalie, au Soudan du Sud et au Soudan. Il cite les conflits, les chocs climatiques et l’augmentation des prix alimentaires, ainsi qu’un manque de financement de 2,8 milliards de dollars pour les appels humanitaires des trois pays. Il appelle à financer les secours et à garantir leur accès. Il s’agit d’un avertissement régional et non d’une déclaration de famine généralisée.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU — point de presse officiel du 2 décembre",
+          "url": "https://www.youtube.com/watch?v=6exM5mayVNg"
+        },
+        {
+          "label": "Associated Press — 3 décembre (extrait)",
+          "url": "https://apnews.com/article/b4951d7afe8d666942bc696c9612f9d3"
+        }
+      ],
+      "published_at": "2026-12-03T18:47:00+01:00",
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
