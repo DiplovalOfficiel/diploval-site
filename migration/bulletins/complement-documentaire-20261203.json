@@ -1,0 +1,92 @@
+{
+  "schema_version": "draft-1",
+  "prepared_on": "2026-12-03",
+  "status": "proposition_documentaire_non_publiee",
+  "notes": "Compléments rétrospectifs : conserver les dates des faits ; renseigner la date réelle d’ajout lors de l’intégration publique. Pas de modification des niveaux ni de validation humaine présumée. Sources consultées sous forme de résultats indexés ou extraits ; contrôler les liens lors de l’intégration.",
+  "events": [
+    {
+      "uid": "ww-ame02-peace-anniversary-20261124",
+      "dossier_id": "AME-02",
+      "event_date": "2026-11-24",
+      "title": "Colombie — Dix ans après l’accord de paix, appel à poursuivre sa mise en œuvre",
+      "summary": "À l’occasion du dixième anniversaire de l’accord de paix du 24 novembre 2016, le secrétaire général des Nations unies salue les progrès réalisés et appelle à renforcer la réinsertion des anciens combattants, la présence institutionnelle dans les territoires marginalisés et les droits des victimes. Il demeure préoccupé par les violences dans les régions affectées par le conflit. Le Conseil de sécurité avait renouvelé le mandat de la mission de vérification le 30 octobre 2026 jusqu’au 31 octobre 2027. Ce renouvellement ne signifie pas que la paix soit pleinement réalisée.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Mission de vérification de l’ONU — déclaration du 24 novembre",
+          "url": "https://colombia.unmissions.org/en/news/declaracion-atribuible-al-portavoz-del-secretario-general-decimo-aniversario-del"
+        },
+        {
+          "label": "ONU — registre des mandats, résolution 2833 (2026)",
+          "url": "https://mandates.un.org/mandate/S/RES/2833%20%282026%29"
+        }
+      ]
+    },
+    {
+      "uid": "ww-asi09-maritime-conciliation-20261127",
+      "dossier_id": "ASI-09",
+      "event_date": "2026-11-27",
+      "title": "Thaïlande–Cambodge — Progrès de la conciliation maritime",
+      "summary": "La troisième réunion de conciliation tenue à Kuala Lumpur du 24 au 27 novembre, dans le cadre de la Convention des Nations unies sur le droit de la mer, a permis des avancées techniques et un accord sur une visite de terrain de la commission. Les ministères des deux pays confirment la poursuite du processus. Cet accord procédural ne règle pas encore le différend maritime et ne doit pas être confondu avec la résolution des différends frontaliers terrestres.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Cour permanente d’arbitrage — communiqué du 27 novembre",
+          "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-6/"
+        },
+        {
+          "label": "Ministère thaïlandais des affaires étrangères — 27 novembre",
+          "url": "https://mfa.go.th/en/content/3rd-meeting-conciliation-commission-nov-2026-en?cate=5d5bcb4e15e39c306000683e"
+        },
+        {
+          "label": "Ministère cambodgien de l’information — 27 novembre",
+          "url": "https://www.information.gov.kh/articles/207837"
+        }
+      ]
+    },
+    {
+      "uid": "ww-afr13-minurso-end-20261101",
+      "dossier_id": "AFR-13",
+      "event_date": "2026-11-01",
+      "title": "Sahara occidental — Fin du mandat de la MINURSO et poursuite des bons offices de l’ONU",
+      "summary": "Le 1er novembre, l’ONU annonce la fin des opérations de la MINURSO après l’expiration de son mandat le 31 octobre. Le Conseil de sécurité n’a pas adopté les projets de renouvellement présentés le 30 octobre. L’Organisation réaffirme son engagement pour une solution politique et la poursuite des bons offices de l’envoyé personnel du secrétaire général. La fin de la mission ne tranche pas le statut du territoire et ne constitue pas un règlement du conflit.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "ONU — opérations de paix, 1er novembre (notice consultée)",
+          "url": "https://peacekeeping.un.org/en/news/western-sahara-un-stands-ready-to-keep-supporting-peace-efforts-as-minurso"
+        },
+        {
+          "label": "Reuters — vote du Conseil de sécurité, 30 octobre (extrait)",
+          "url": "https://www.reuters.com/world/russia-vetos-us-drafted-resolution-western-sahara-2026-10-30/"
+        },
+        {
+          "label": "Security Council Report — compte rendu du vote",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/10/western-sahara-vote-on-a-draft-resolution-renewing-minursos-mandate-4.php?print=true"
+        }
+      ]
+    },
+    {
+      "uid": "ww-asi02-code-conduct-negotiations-20261118",
+      "dossier_id": "ASI-02",
+      "event_date": "2026-11-18",
+      "title": "Mer de Chine méridionale — Poursuite des négociations sur le code de conduite",
+      "summary": "À l’issue du sommet de l’ASEAN à Manille, le président philippin indique le 17 novembre que les parties entendent continuer à respecter la déclaration de conduite existante jusqu’à la conclusion du futur code. Le 18 novembre, le secrétaire général de l’ASEAN indique espérer achever les négociations en 2027, sous présidence singapourienne. Des divergences restent à résoudre, dont le caractère juridiquement contraignant du texte. Il s’agit d’une perspective diplomatique, non d’un accord signé.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — déclaration du 17 novembre (extrait)",
+          "url": "https://www.reuters.com/world/china/asean-china-committed-follow-south-china-sea-declaration-until-code-conduct-is-2026-11-17/"
+        },
+        {
+          "label": "Reuters — compte rendu du 18 novembre, reprise MarketScreener",
+          "url": "https://www.marketscreener.com/news/asean-expects-south-china-sea-code-of-conduct-negotiations-to-conclude-next-year-ce785edcde8ef520"
+        },
+        {
+          "label": "Philippine News Agency — 17 novembre",
+          "url": "https://www.pna.gov.ph/article/marcos-south-china-sea-code-of-conduct-talks-85-90-complete"
+        }
+      ]
+    }
+  ]
+}
