@@ -5,7 +5,7 @@ import {createEncryptedStore,decodeEncryptionKey} from './dialogue-encrypted-sto
 export function createEditorialWorkspace({store,editorialEncryptionKey,verifySession,loadGrants}={}){
  const key=decodeEncryptionKey(editorialEncryptionKey);
  const access=createEditorialAccess({verifySession,loadGrants});
- const repository=createEditorialRepository({store:createEncryptedStore({store,key}),authorize:access.authorize});
+ const repository=createEditorialRepository({store:createEncryptedStore({store,key}),authorize:access.authorize,actor:access.actor});
  return Object.freeze({
   async load(request){const p=await access.authenticate(request);if(!p)throw Error('Accès interdit');return repository.load(p)},
   async save(request,data){const p=await access.authenticate(request);if(!p)throw Error('Accès interdit');return repository.save(p,data)},
