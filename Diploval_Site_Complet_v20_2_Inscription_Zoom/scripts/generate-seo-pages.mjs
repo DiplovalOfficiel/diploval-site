@@ -65,14 +65,19 @@ const pointChronology=entries=>(entries||[]).slice().sort((a,b)=>
   String(b.event_date||b.datetime||'').slice(0,10).localeCompare(String(a.event_date||a.datetime||'').slice(0,10))
   ||String(b.datetime||'').localeCompare(String(a.datetime||'')));
 const pointEntryDate=u=>u.event_label||u.event_date||String(u.datetime||'').replace('T',' ');
+const pointEntrySources=u=>{
+  const refs=(Array.isArray(u.sources)?u.sources:[]).filter(s=>{try{const url=new URL(s.url);return typeof s.label==='string'&&s.label.trim()&&url.protocol==='https:'&&!url.username&&!url.password}catch{return false}});
+  return refs.length?'<p><strong>Sources associées à cette entrée :</strong></p><ul>'+refs.map(s=>'<li><a href="'+esc(s.url)+'">'+esc(s.label)+'</a>'+(s.note?' — '+esc(s.note):'')+'</li>').join('')+'</ul>':'<p><small>Aucune source directement associée à cette entrée historique ; consulter les références générales du suivi.</small></p>';
+};
+const pointDisplayDate=v=>{const m=String(v||'').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/);return m?m[3]+'/'+m[2]+'/'+m[1]+' à '+m[4]+' h '+m[5]:String(v||'')};
 const pointEntriesHtml=entries=>{
   const ups=pointChronology(entries);
   if(!ups.length)return'<p>Aucune étape enregistrée dans cette édition.</p>';
   return '<div class="seo-timeline">'+ups.map(u=>
     '<article><time>Faits : '+esc(pointEntryDate(u))+'</time>'
-    +(u.datetime?'<p><small>Ajouté au suivi : '+esc(String(u.datetime).replace('T',' à '))+'</small></p>':'')
+    +(u.datetime?'<p><small>Ajouté au suivi : '+esc(pointDisplayDate(u.datetime))+'</small></p>':'')
     +'<h3>'+esc(u.title||'Mise à jour')+'</h3>'+paras(u.body||'')
-    +(u.correction?'<p><strong>Correction substantielle signalée.</strong></p>':'')
+    +(u.correction?'<p><strong>Correction substantielle signalée.</strong></p>':'')+pointEntrySources(u)
     +'</article>').join('')+'</div>';
 };
 function pointHistoryHtml(id){
@@ -129,12 +134,12 @@ for(const p of points.filter(x=>x.visible!==false)){
     +timeline;
   const sources=(p.sources||[]).filter(s=>s.label&&s.url);
   const side=relatedPublicationCard(p)
-    +'<div class="seo-detail-card"><h3>Statut</h3><p>'+esc([p.status,p.level&&p.level!=='aucun'?'Niveau '+p.level:'',p.last_update?'Mis à jour '+p.last_update:''].filter(Boolean).join(' · '))+'</p></div>'
+    +'<div class="seo-detail-card"><h3>Statut</h3><p>'+esc([p.status,p.level&&p.level!=='aucun'?'Niveau '+p.level:'',p.last_update?'Dernière actualité enregistrée : '+pointDisplayDate(p.last_update):''].filter(Boolean).join(' · '))+'</p></div>'
     +(sources.length?'<div class="seo-detail-card"><h3>Sources principales</h3><ul class="seo-source-list">'+sources.map(s=>'<li><a href="'+esc(s.url)+'" rel="noopener noreferrer">'+esc(s.label)+'</a></li>').join('')+'</ul></div>':'');
   const html=head({title:p.title+' — Point d’information Diploval',desc,url,image:img,type:'article',jsonld:graph,articleDate:dp})
     .replace('</head>','<link rel="stylesheet" href="/points-history.css?v=1"></head>')
     +layout({back:['Tous les points d’information','/points-information'],eyebrow:p.category||'Point d’information',
-      title:p.title,lead:p.summary||'',meta:[p.status,p.level&&p.level!=='aucun'?'Niveau '+p.level:'',p.last_update?'Mis à jour '+p.last_update:''],
+      title:p.title,lead:p.summary||'',meta:[p.status,p.level&&p.level!=='aucun'?'Niveau '+p.level:'',p.last_update?'Dernière actualité enregistrée : '+pointDisplayDate(p.last_update):''],
       body,side,after:pointHistoryHtml(id)+shareBlock(p.title,url)});
   write('points-information/'+id+'/index.html',html);
   addMap(url,dm);

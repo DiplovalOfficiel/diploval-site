@@ -3,7 +3,7 @@
     {
       "show_home": true,
       "level": "2",
-      "summary": "Au 27 novembre 2026, aucun cessez-le-feu général n’est établi. La sûreté nucléaire à Zaporijjia appelle une vigilance particulière : l’AIEA recherche une suspension locale des hostilités pour rétablir l’alimentation électrique externe. Les tensions européennes et maritimes persistent. Le sommet européen n’a pas abouti à un accord sur le financement supplémentaire de 2027. Diploval maintient le Code 2.",
+      "summary": "Synthèse éditoriale du 3 décembre 2026. Les frappes rapportées les 1er et 3 décembre à Kyiv et les dommages aux infrastructures civiles maintiennent les préoccupations humanitaires et énergétiques. Les consultations sur les garanties de sécurité signalées le 30 novembre et les efforts de médiation nucléaire évoqués le 26 novembre demeurent des éléments de suivi. Aucun cessez-le-feu général n’est établi dans les informations enregistrées. Diploval conserve le Code 2, sans nouvelle attribution de niveau.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
@@ -81,22 +81,6 @@
         },
         {
           "datetime": "2026-11-28T10:44",
-          "event_date": "2026-11-27",
-          "event_label": "27 novembre 2026",
-          "title": "Mer Noire — Proposition ukrainienne de trêve maritime",
-          "body": "Le ministre ukrainien des affaires étrangères annonce avoir transmis une proposition visant à sécuriser les exportations alimentaires. Kyiv attend une réponse de Moscou. Aucun accord conclu n’est établi.",
-          "sources": [
-            {
-              "label": "RFE/RL — déclaration du ministre ukrainien",
-              "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
-              "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
-              "type": "Presse"
-            }
-          ],
-          "correction": false
-        },
-        {
-          "datetime": "2026-11-28T10:44",
           "event_date": "2026-11-28",
           "event_label": "28 novembre 2026",
           "title": "Russie–Ukraine — Attaques aériennes réciproques signalées",
@@ -105,6 +89,22 @@
             {
               "label": "The Guardian — bulletin du 28 novembre",
               "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+              "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+              "type": "Presse"
+            }
+          ],
+          "correction": false
+        },
+        {
+          "datetime": "2026-11-28T10:44",
+          "event_date": "2026-11-27",
+          "event_label": "27 novembre 2026",
+          "title": "Mer Noire — Proposition ukrainienne de trêve maritime",
+          "body": "Le ministre ukrainien des affaires étrangères annonce avoir transmis une proposition visant à sécuriser les exportations alimentaires. Kyiv attend une réponse de Moscou. Aucun accord conclu n’est établi.",
+          "sources": [
+            {
+              "label": "RFE/RL — déclaration du ministre ukrainien",
+              "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
               "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
               "type": "Presse"
             }
@@ -618,6 +618,44 @@
           ]
         },
         {
+          "datetime": "2026-11-24T10:39",
+          "event_date": "2026-11-20",
+          "event_label": "20 novembre 2026 — attribution publique d’un projet déjoué le 25 septembre",
+          "title": "Danemark — Projet d’assassinat déjoué, attribué aux services russes",
+          "body": "Le 20 novembre, le service danois de renseignement intérieur PET a rendu publique son évaluation selon laquelle les services russes auraient organisé un projet d’assassinat visant un ressortissant américano-ukrainien lors d’un concert au Danemark le 25 septembre 2026. Le PET et la police déclarent avoir empêché le passage à l’acte ; deux personnes sont mises en cause pénalement. L’existence de l’enquête et de l’attribution par le PET est documentée ; le rôle des suspects et leur responsabilité pénale sont examinés par la justice. Le PET précise que cet épisode ne démontre pas l’existence d’une menace générale d’assassinat contre la population danoise. C’est un facteur de risque hybride visant un État allié, et non une attaque militaire ouverte.",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Renseignement danois PET — communiqué du 20 novembre",
+              "url": "https://pet.dk/en/about-pet/news-list/russia-uses-danish-criminal-networks-in-assassination-attempt-on-danish-soil/2026/11/20",
+              "type": "Source officielle",
+              "note": "Évaluation des services, fait déjoué en septembre et procédure judiciaire en cours."
+            },
+            {
+              "label": "Associated Press — accusation danoise, 20 novembre",
+              "url": "https://apnews.com/article/03494b78067c9572120deac038addd23",
+              "type": "Agence de presse",
+              "note": "Corroboration de l’annonce gouvernementale."
+            }
+          ]
+        },
+        {
+          "datetime": "2026-11-24T10:39",
+          "event_date": "2026-11-16",
+          "event_label": "14–16 novembre 2026 — tentative et attribution officielle",
+          "title": "Estonie — Tentative d’incendie d’une entreprise de défense, attribuée au GRU",
+          "body": "Le ministère estonien des Affaires étrangères a annoncé avoir convoqué le représentant russe le 16 novembre après une tentative d’incendie contre Threod Systems, entreprise de défense, dans la nuit du 14 novembre. Le service estonien de sécurité intérieure attribue la préparation de l’opération au renseignement militaire russe (GRU). Plusieurs suspects ont été interpellés, mais l’attribution émane des autorités estoniennes et les responsabilités pénales devront être établies judiciairement. L’Estonie a également annoncé son intention de fermer ses passages frontaliers routiers avec la Russie à partir du 1er décembre. Ce fait ancien est ajouté comme contexte documenté des menaces hybrides, pas comme nouvelle attaque du 24 novembre.",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Ministère estonien des Affaires étrangères — 16 novembre",
+              "url": "https://www.vm.ee/en/news/ministry-foreign-affairs-summons-russian-charge-daffaires-over-attempted-act-sabotage",
+              "type": "Source officielle",
+              "note": "Convocation diplomatique, attribution au GRU et décision de fermeture frontalière annoncée."
+            }
+          ]
+        },
+        {
           "datetime": "2026-11-23T19:46",
           "event_date": "2026-11-23",
           "event_label": "23 novembre 2026",
@@ -654,20 +692,20 @@
           "sources": []
         },
         {
-          "datetime": "2026-11-23T12:37",
-          "event_date": "2026-11-23",
-          "event_label": "23 novembre 2026",
-          "title": "Réaction du Kremlin et consultations annoncées à l’OTAN",
-          "body": "Le Kremlin a accusé l’Ukraine d’« activité terroriste » en mer Baltique à la suite de l’attaque du cargo russe Sparta II, selon Reuters. Il s’agit de la qualification employée par Moscou, non d’une conclusion juridique indépendante. Après l’entrée de missiles russes en Pologne le 20 novembre, une réunion du Conseil de l’Atlantique Nord est annoncée à Bruxelles le 23 novembre. Aucun résultat de cette réunion, aucune décision opérationnelle nouvelle ni aucun affrontement direct Russie–OTAN ne sont confirmés par les sources disponibles au moment de cette actualisation.",
-          "correction": false,
-          "sources": []
-        },
-        {
           "datetime": "2026-11-23T19:46",
           "event_date": "2026-11-22",
           "event_label": "22 novembre 2026 — revendication officielle le 23",
           "title": "Libye : attaques ukrainiennes revendiquées contre deux navires russes à Benghazi",
           "body": "Le 23 novembre, le président ukrainien Volodymyr Zelensky a revendiqué une opération menée la veille par des drones navals ukrainiens près de Benghazi, en Libye, contre la corvette russe Merkury et le cargo MV Angara. Reuters a vérifié des images montrant les frappes et des incendies ; Zelensky affirme que la corvette a coulé, tandis que le gouvernement de l’est libyen a signalé une attaque et demandé une enquête. Les autorités libyennes ont dénoncé l’opération. L’état final des navires, le bilan humain et les responsabilités territoriales éventuelles restent à documenter ; cette extension géographique ne constitue pas, en elle-même, un affrontement avec l’OTAN.",
+          "correction": false,
+          "sources": []
+        },
+        {
+          "datetime": "2026-11-23T12:37",
+          "event_date": "2026-11-23",
+          "event_label": "23 novembre 2026",
+          "title": "Réaction du Kremlin et consultations annoncées à l’OTAN",
+          "body": "Le Kremlin a accusé l’Ukraine d’« activité terroriste » en mer Baltique à la suite de l’attaque du cargo russe Sparta II, selon Reuters. Il s’agit de la qualification employée par Moscou, non d’une conclusion juridique indépendante. Après l’entrée de missiles russes en Pologne le 20 novembre, une réunion du Conseil de l’Atlantique Nord est annoncée à Bruxelles le 23 novembre. Aucun résultat de cette réunion, aucune décision opérationnelle nouvelle ni aucun affrontement direct Russie–OTAN ne sont confirmés par les sources disponibles au moment de cette actualisation.",
           "correction": false,
           "sources": []
         },
@@ -679,46 +717,6 @@
           "body": "Le 21 novembre, les forces finlandaises ont détecté une attaque de drones contre le cargo russe Sparta II, en eaux internationales à l’ouest de l’île de Suursaari/Gogland. Le navire, exploité par une entreprise liée à la logistique militaire russe, a pris feu avant de dériver dans les eaux territoriales finlandaises. Ses 16 membres d’équipage ont été évacués et un blessé léger a été signalé ; un remorqueur russe a commencé à l’évacuer le 22 novembre, avec l’aide des secours finlandais, russes et estoniens. Les autorités finlandaises jugent probable une responsabilité ukrainienne, non encore confirmée par Kyiv au moment des rapports cités. Elles enquêtent aussi sur une possible intrusion d’un hélicoptère russe jusqu’à 4,1 kilomètres dans leur espace aérien, potentiellement liée aux opérations de secours. Aucune confrontation armée avec les forces de l’OTAN ni pollution pétrolière confirmée n’a été signalée. La nature exacte du chargement du cargo reste inconnue.",
           "correction": false,
           "sources": []
-        },
-        {
-          "correction": false,
-          "datetime": "2026-11-22T13:45",
-          "title": "Sécurité européenne : Washington propose d’élargir les discussions",
-          "body": "Les émissaires américains ont proposé de discuter de la sécurité européenne après la guerre. Moscou soutient cette piste et réaffirme ses exigences antérieures. Le 21 novembre, Volodymyr Zelensky a dit douter que Vladimir Poutine soit prêt à faire des compromis. Il a demandé que soient fixés la date et l’ordre du jour du prochain cycle de pourparlers. Diploval maintient le niveau 2 — Vigilance renforcée.",
-          "sources": [
-            {
-              "label": "Associated Press — proposition américaine sur la sécurité européenne, 20 novembre",
-              "url": "https://apnews.com/article/60752c921b031be80b1f7a9e83455a0e"
-            },
-            {
-              "label": "Reuters — déclarations de Volodymyr Zelensky, 21 novembre",
-              "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/"
-            }
-          ],
-          "event_date": "2026-11-21",
-          "event_label": "20–21 novembre 2026"
-        },
-        {
-          "datetime": "2026-11-24T10:39",
-          "event_date": "2026-11-20",
-          "event_label": "20 novembre 2026 — attribution publique d’un projet déjoué le 25 septembre",
-          "title": "Danemark — Projet d’assassinat déjoué, attribué aux services russes",
-          "body": "Le 20 novembre, le service danois de renseignement intérieur PET a rendu publique son évaluation selon laquelle les services russes auraient organisé un projet d’assassinat visant un ressortissant américano-ukrainien lors d’un concert au Danemark le 25 septembre 2026. Le PET et la police déclarent avoir empêché le passage à l’acte ; deux personnes sont mises en cause pénalement. L’existence de l’enquête et de l’attribution par le PET est documentée ; le rôle des suspects et leur responsabilité pénale sont examinés par la justice. Le PET précise que cet épisode ne démontre pas l’existence d’une menace générale d’assassinat contre la population danoise. C’est un facteur de risque hybride visant un État allié, et non une attaque militaire ouverte.",
-          "correction": false,
-          "sources": [
-            {
-              "label": "Renseignement danois PET — communiqué du 20 novembre",
-              "url": "https://pet.dk/en/about-pet/news-list/russia-uses-danish-criminal-networks-in-assassination-attempt-on-danish-soil/2026/11/20",
-              "type": "Source officielle",
-              "note": "Évaluation des services, fait déjoué en septembre et procédure judiciaire en cours."
-            },
-            {
-              "label": "Associated Press — accusation danoise, 20 novembre",
-              "url": "https://apnews.com/article/03494b78067c9572120deac038addd23",
-              "type": "Agence de presse",
-              "note": "Corroboration de l’annonce gouvernementale."
-            }
-          ]
         },
         {
           "datetime": "2026-11-23T12:37",
@@ -739,6 +737,33 @@
           "event_label": "19 novembre 2026 — annonce d’invitation"
         },
         {
+          "datetime": "2026-11-23T11:35",
+          "title": "Abu Dhabi : bilan des négociations et annonce d’échange de prisonniers",
+          "body": "Les délégations ukrainienne et russe se sont retrouvées les 10 et 11 novembre à Abu Dhabi sous médiation américaine, après neuf mois d’interruption des négociations directes. Les parties sont parvenues à un accord de principe sur un important échange de prisonniers, dont les modalités et la réalisation restent à vérifier séparément. Aucune avancée décisive n’a été annoncée concernant le territoire ou les garanties de sécurité.",
+          "correction": false,
+          "sources": [],
+          "event_date": "2026-11-11",
+          "event_label": "10–11 novembre 2026 — pourparlers"
+        },
+        {
+          "correction": false,
+          "datetime": "2026-11-22T13:45",
+          "title": "Sécurité européenne : Washington propose d’élargir les discussions",
+          "body": "Les émissaires américains ont proposé de discuter de la sécurité européenne après la guerre. Moscou soutient cette piste et réaffirme ses exigences antérieures. Le 21 novembre, Volodymyr Zelensky a dit douter que Vladimir Poutine soit prêt à faire des compromis. Il a demandé que soient fixés la date et l’ordre du jour du prochain cycle de pourparlers. Diploval maintient le niveau 2 — Vigilance renforcée.",
+          "sources": [
+            {
+              "label": "Associated Press — proposition américaine sur la sécurité européenne, 20 novembre",
+              "url": "https://apnews.com/article/60752c921b031be80b1f7a9e83455a0e"
+            },
+            {
+              "label": "Reuters — déclarations de Volodymyr Zelensky, 21 novembre",
+              "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/"
+            }
+          ],
+          "event_date": "2026-11-21",
+          "event_label": "20–21 novembre 2026"
+        },
+        {
           "correction": false,
           "datetime": "2026-11-19T21:50",
           "title": "Berlin : projets de garanties de sécurité",
@@ -751,15 +776,6 @@
           ],
           "event_date": "2026-11-19",
           "event_label": "19 novembre 2026"
-        },
-        {
-          "correction": false,
-          "datetime": "2026-11-19T11:51",
-          "title": "Niveau 2 maintenu — bilan initial des négociations et des risques",
-          "body": "Les échanges diplomatiques restent ouverts et plusieurs propositions de cessez-le-feu, de garanties de sécurité et de désescalade continuent d’être examinées. Aucun accord général n’est toutefois conclu à ce jour. L’activité militaire demeure élevée, mais aucun élément suffisamment établi ne justifie un passage au Code One. Diploval maintient donc le niveau 2 — Vigilance renforcée et poursuit le suivi des négociations et du risque d’escalade régionale.",
-          "sources": [],
-          "event_date": "2026-11-19",
-          "event_label": "19 novembre 2026 — point de situation initial"
         },
         {
           "correction": false,
@@ -780,29 +796,13 @@
           "event_label": "17 novembre 2026 — déclarations"
         },
         {
-          "datetime": "2026-11-24T10:39",
-          "event_date": "2026-11-16",
-          "event_label": "14–16 novembre 2026 — tentative et attribution officielle",
-          "title": "Estonie — Tentative d’incendie d’une entreprise de défense, attribuée au GRU",
-          "body": "Le ministère estonien des Affaires étrangères a annoncé avoir convoqué le représentant russe le 16 novembre après une tentative d’incendie contre Threod Systems, entreprise de défense, dans la nuit du 14 novembre. Le service estonien de sécurité intérieure attribue la préparation de l’opération au renseignement militaire russe (GRU). Plusieurs suspects ont été interpellés, mais l’attribution émane des autorités estoniennes et les responsabilités pénales devront être établies judiciairement. L’Estonie a également annoncé son intention de fermer ses passages frontaliers routiers avec la Russie à partir du 1er décembre. Ce fait ancien est ajouté comme contexte documenté des menaces hybrides, pas comme nouvelle attaque du 24 novembre.",
           "correction": false,
-          "sources": [
-            {
-              "label": "Ministère estonien des Affaires étrangères — 16 novembre",
-              "url": "https://www.vm.ee/en/news/ministry-foreign-affairs-summons-russian-charge-daffaires-over-attempted-act-sabotage",
-              "type": "Source officielle",
-              "note": "Convocation diplomatique, attribution au GRU et décision de fermeture frontalière annoncée."
-            }
-          ]
-        },
-        {
-          "datetime": "2026-11-23T11:35",
-          "title": "Abu Dhabi : bilan des négociations et annonce d’échange de prisonniers",
-          "body": "Les délégations ukrainienne et russe se sont retrouvées les 10 et 11 novembre à Abu Dhabi sous médiation américaine, après neuf mois d’interruption des négociations directes. Les parties sont parvenues à un accord de principe sur un important échange de prisonniers, dont les modalités et la réalisation restent à vérifier séparément. Aucune avancée décisive n’a été annoncée concernant le territoire ou les garanties de sécurité.",
-          "correction": false,
+          "datetime": "2026-11-19T11:51",
+          "title": "Niveau 2 maintenu — bilan initial des négociations et des risques",
+          "body": "Les échanges diplomatiques restent ouverts et plusieurs propositions de cessez-le-feu, de garanties de sécurité et de désescalade continuent d’être examinées. Aucun accord général n’est toutefois conclu à ce jour. L’activité militaire demeure élevée, mais aucun élément suffisamment établi ne justifie un passage au Code One. Diploval maintient donc le niveau 2 — Vigilance renforcée et poursuit le suivi des négociations et du risque d’escalade régionale.",
           "sources": [],
-          "event_date": "2026-11-11",
-          "event_label": "10–11 novembre 2026 — pourparlers"
+          "event_date": "2026-11-19",
+          "event_label": "19 novembre 2026 — point de situation initial"
         }
       ],
       "watch_up": [
@@ -816,7 +816,7 @@
         "Décisions formelles et vérifiées de mise en garde, de mobilisation ou d’activation exceptionnelle de dispositifs civils liées à une menace militaire immédiate, à apprécier dans leur contexte."
       ],
       "related_publication_label": "Pour aller plus loin — Diploval a publié une proposition indépendante d’accord-cadre de paix.",
-      "why_level": "Niveau 2 maintenu au 25 novembre. La combinaison des intrusions russes rapportées en Pologne, des avertissements visant des militaires français en Ukraine, des opérations hybrides attribuées par les États européens et des mesures défensives de l'OTAN constitue un risque significatif d'escalade. La reconnaissance ukrainienne de la frappe contre le Sparta II dans le golfe de Finlande et les opérations revendiquées près de Benghazi démontrent aussi que le débordement géographique peut résulter d'opérations ukrainiennes ; la Norvège et l'Italie ont exprimé des préoccupations officielles. Aucune confrontation armée directe Russie–OTAN n'est établie à cette heure ; le statut et la légalité de chaque opération doivent être appréciés séparément et ne sont pas déterminés par la seule déclaration d'une partie. Le projet allégué de satellite nucléaire russe n'est pas confirmé publiquement. La convocation diplomatique de l'ambassadeur russe ne constitue pas un affrontement armé, et des canaux de dialogue restent actifs. Le Code One doit pouvoir répondre à une convergence préventive de risques critiques, mais son élévation reste soumise à une validation éditoriale documentée ; il n'est pas déclenché par les informations actuelles. Les décès annoncés en Libye et les nouvelles menaces de représailles renforcent la vigilance, sans établir de confrontation directe Russie–OTAN ni de rupture définitive du dialogue. Les développements énergétiques et les déclarations allemandes du 25 novembre renforcent la vigilance sans établir une confrontation directe Russie–OTAN. La déclaration conjointe rapportée le 26 novembre constitue un signal diplomatique modérateur, sans désescalade effective établie. Les constatations chimiques rapportées et l’appel international renforcent les préoccupations juridiques sans établir une extension directe du conflit à l’OTAN. Cette avancée humanitaire ciblée ne constitue pas une désescalade militaire générale. Le discours de Berlin et les textes de résilience renforcent la pertinence du suivi de la préparation civile, mais ne constituent pas une décision de mobilisation générale ni une preuve d’imminence d’un affrontement direct. Le 27 novembre, les discussions financières et les avertissements énergétiques ne démontrent pas un franchissement du seuil vers une confrontation directe Russie–OTAN. La médiation nucléaire exige un suivi prioritaire, sans accident radiologique établi.",
+      "why_level": "Le Code 2 existant est maintenu. Les informations enregistrées associent risques de débordement géographique, incidents et tensions diplomatiques en Europe, frappes sur les infrastructures civiles et vulnérabilité énergétique et nucléaire. Les consultations sur les garanties de sécurité et les démarches de médiation constituent des facteurs modérateurs, sans établir de désescalade effective. Les attributions contestées et les bilans évolutifs restent distingués des faits établis. Ce maintien ne constitue pas une nouvelle évaluation complète du niveau ; les éléments antérieurs sont conservés dans les archives.",
       "visible": true,
       "watch_down": [
         "Entrée en vigueur d’un cessez-le-feu général vérifiable.",
@@ -1228,12 +1228,13 @@
           "type": "Agence de presse"
         }
       ],
-      "category": "Géopolitique · Europe"
+      "category": "Géopolitique · Europe",
+      "seo_description": "Suivi Russie–Ukraine : synthèse éditoriale du 3 décembre 2026, chronologie, sources et Code 2 de Diploval."
     },
     {
       "show_home": true,
       "level": "1",
-      "summary": "Au 27 novembre 2026, les tensions régionales demeurent critiques. Washington annonce une nouvelle immobilisation de navire marchand dans le golfe d’Oman. La Turquie achève la ratification du pacte de défense avec l’Arabie saoudite et le Pakistan. Les violences à Gaza et les signalements de victimes au Yémen persistent. L’attribution de l’incident au Koweït reste contestée, et la sécurité des infrastructures vitales et de la navigation demeure préoccupante. Aucun accord durable de désescalade n’est établi. Diploval maintient le Code One.",
+      "summary": "Synthèse éditoriale du 3 décembre 2026, fondée sur le suivi régional actualisé le 2 décembre. À Gaza, les intempéries et les dommages aux infrastructures aggravent les difficultés d’accès aux abris et aux soins. L’autorisation d’un déploiement pilote de la force internationale de stabilisation ne constitue pas un déploiement effectif. Les incidents maritimes et les tensions régionales précédemment signalés demeurent des points de suivi. Diploval conserve le Code One régional, distinct des niveaux individuels des dossiers.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
@@ -1289,22 +1290,6 @@
         },
         {
           "datetime": "2026-11-28T10:44",
-          "event_date": "2026-11-27",
-          "event_label": "27 novembre 2026",
-          "title": "Gaza — Décès de deux collaborateurs de MSF",
-          "body": "MSF dénonce la mort de deux gardiens de sa clinique dans une frappe israélienne le 27 novembre. L’armée israélienne affirme qu’ils appartenaient au Hamas, sans preuve présentée dans le compte rendu consulté. Cette qualification demeure contestée.",
-          "sources": [
-            {
-              "label": "Associated Press — déclarations de MSF et de l’armée israélienne",
-              "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
-              "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
-              "type": "Presse"
-            }
-          ],
-          "correction": false
-        },
-        {
-          "datetime": "2026-11-28T10:44",
           "event_date": "2026-11-28",
           "event_label": "28 novembre 2026",
           "title": "Yémen et Arabie saoudite — Nouvelles tensions",
@@ -1328,6 +1313,22 @@
           "sources": [
             {
               "label": "Associated Press — UKMTO",
+              "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+              "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+              "type": "Presse"
+            }
+          ],
+          "correction": false
+        },
+        {
+          "datetime": "2026-11-28T10:44",
+          "event_date": "2026-11-27",
+          "event_label": "27 novembre 2026",
+          "title": "Gaza — Décès de deux collaborateurs de MSF",
+          "body": "MSF dénonce la mort de deux gardiens de sa clinique dans une frappe israélienne le 27 novembre. L’armée israélienne affirme qu’ils appartenaient au Hamas, sans preuve présentée dans le compte rendu consulté. Cette qualification demeure contestée.",
+          "sources": [
+            {
+              "label": "Associated Press — déclarations de MSF et de l’armée israélienne",
               "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
               "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
               "type": "Presse"
@@ -1407,6 +1408,22 @@
         },
         {
           "datetime": "2026-11-27T14:59",
+          "event_date": "2026-11-27",
+          "event_label": "27 novembre 2026",
+          "title": "Gaza et Yémen — Alerte alimentaire des agences des Nations unies",
+          "body": "Associated Press rapporte une alerte conjointe FAO-PAM sur l’aggravation de l’insécurité alimentaire, liée aux conflits, aux coûts énergétiques et au recul de l’aide. Le Yémen figure parmi les situations les plus préoccupantes et les progrès à Gaza restent fragiles. Le rapport original et sa période exacte restent à contrôler.",
+          "sources": [
+            {
+              "label": "Associated Press — alerte alimentaire ONU",
+              "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762",
+              "note": "Article ouvert; incohérence de millésime dans la période rapportée, chiffres non repris.",
+              "type": "Agence de presse"
+            }
+          ],
+          "correction": false
+        },
+        {
+          "datetime": "2026-11-27T14:59",
           "event_date": "2026-11-26",
           "event_label": "26 novembre — complément du 27 novembre",
           "title": "Koweït — Décès de techniciens italiens et attribution contestée",
@@ -1454,22 +1471,6 @@
               "label": "Associated Press — synthèse actualisée du 26 novembre",
               "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
               "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
-              "type": "Agence de presse"
-            }
-          ],
-          "correction": false
-        },
-        {
-          "datetime": "2026-11-27T14:59",
-          "event_date": "2026-11-27",
-          "event_label": "27 novembre 2026",
-          "title": "Gaza et Yémen — Alerte alimentaire des agences des Nations unies",
-          "body": "Associated Press rapporte une alerte conjointe FAO-PAM sur l’aggravation de l’insécurité alimentaire, liée aux conflits, aux coûts énergétiques et au recul de l’aide. Le Yémen figure parmi les situations les plus préoccupantes et les progrès à Gaza restent fragiles. Le rapport original et sa période exacte restent à contrôler.",
-          "sources": [
-            {
-              "label": "Associated Press — alerte alimentaire ONU",
-              "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762",
-              "note": "Article ouvert; incohérence de millésime dans la période rapportée, chiffres non repris.",
               "type": "Agence de presse"
             }
           ],
@@ -1822,38 +1823,6 @@
           ]
         },
         {
-          "datetime": "2026-11-24T10:44",
-          "event_date": "2026-11-24",
-          "event_label": "24 novembre 2026",
-          "title": "Gaza — Six personnes tuées lors de deux frappes israéliennes le 24 novembre",
-          "body": "Selon des soignants et des responsables locaux cités par Reuters, deux frappes israéliennes ont tué au moins six Palestiniens à Gaza : trois personnes près d'un poste de police à Khan Younès, dont deux agents selon le ministère de l'Intérieur dirigé par le Hamas, et trois autres près du corridor de Netzarim. Cinq blessés ont été signalés à Khan Younès. L'armée israélienne affirme avoir visé des combattants dans les deux secteurs, sans apporter de précisions supplémentaires. Ces violences surviennent malgré le cessez-le-feu d'octobre 2025, dont Israël et le Hamas s'accusent mutuellement de ne pas respecter les dispositions. Le bilan reste attribué aux sources locales.",
-          "correction": false,
-          "sources": [
-            {
-              "label": "Reuters — Gaza : au moins six morts dans deux frappes du 24 novembre",
-              "type": "Agence de presse",
-              "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-least-three-palestinians-southern-gaza-medics-say-2026-11-24/",
-              "note": "Bilans attribués aux autorités locales ; justification militaire israélienne également rapportée."
-            }
-          ]
-        },
-        {
-          "datetime": "2026-11-24T10:44",
-          "event_date": "2026-11-24",
-          "event_label": "24 novembre 2026 — enquête rapportée, responsabilité non établie",
-          "title": "Sécurité maritime — Enquête américaine sur des cyberattaques présumées contre des pétroliers",
-          "body": "Reuters rapporte une enquête du Wall Street Journal selon laquelle les autorités américaines examinent une possible implication iranienne dans des cyberattaques touchant des dizaines de navires transportant des produits énergétiques, certains ayant également reçu des menaces. L'Iran est cité comme suspect par les sources de l'enquête, mais Reuters n'a pas pu vérifier indépendamment ces informations ; d'autres auteurs potentiels sont également évoqués. Il ne s'agit pas d'une attribution officielle démontrée ni d'une preuve de nouveaux sabotages iraniens. Cette information est conservée comme signal de vigilance, distinct des incidents maritimes physiquement documentés.",
-          "correction": false,
-          "sources": [
-            {
-              "label": "Reuters — informations du WSJ sur des cyberattaques maritimes, 24 novembre",
-              "type": "Agence de presse",
-              "url": "https://www.reuters.com/world/middle-east/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports-2026-11-24/",
-              "note": "Enquête et soupçons rapportés, non attribution vérifiée."
-            }
-          ]
-        },
-        {
           "datetime": "2026-11-24T17:52",
           "event_date": "2026-11-23",
           "event_label": "23 novembre 2026 — avis UKMTO diffusé le 24",
@@ -1882,6 +1851,38 @@
               "type": "Source officielle",
               "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/israelpalestine-attaques-de-colons-israeliens-en-cisjordanie-durant-la-nuit-du-21-au-22-novembre",
               "note": "Position officielle française et rappel du droit international."
+            }
+          ]
+        },
+        {
+          "datetime": "2026-11-24T10:44",
+          "event_date": "2026-11-24",
+          "event_label": "24 novembre 2026",
+          "title": "Gaza — Six personnes tuées lors de deux frappes israéliennes le 24 novembre",
+          "body": "Selon des soignants et des responsables locaux cités par Reuters, deux frappes israéliennes ont tué au moins six Palestiniens à Gaza : trois personnes près d'un poste de police à Khan Younès, dont deux agents selon le ministère de l'Intérieur dirigé par le Hamas, et trois autres près du corridor de Netzarim. Cinq blessés ont été signalés à Khan Younès. L'armée israélienne affirme avoir visé des combattants dans les deux secteurs, sans apporter de précisions supplémentaires. Ces violences surviennent malgré le cessez-le-feu d'octobre 2025, dont Israël et le Hamas s'accusent mutuellement de ne pas respecter les dispositions. Le bilan reste attribué aux sources locales.",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — Gaza : au moins six morts dans deux frappes du 24 novembre",
+              "type": "Agence de presse",
+              "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-least-three-palestinians-southern-gaza-medics-say-2026-11-24/",
+              "note": "Bilans attribués aux autorités locales ; justification militaire israélienne également rapportée."
+            }
+          ]
+        },
+        {
+          "datetime": "2026-11-24T10:44",
+          "event_date": "2026-11-24",
+          "event_label": "24 novembre 2026 — enquête rapportée, responsabilité non établie",
+          "title": "Sécurité maritime — Enquête américaine sur des cyberattaques présumées contre des pétroliers",
+          "body": "Reuters rapporte une enquête du Wall Street Journal selon laquelle les autorités américaines examinent une possible implication iranienne dans des cyberattaques touchant des dizaines de navires transportant des produits énergétiques, certains ayant également reçu des menaces. L'Iran est cité comme suspect par les sources de l'enquête, mais Reuters n'a pas pu vérifier indépendamment ces informations ; d'autres auteurs potentiels sont également évoqués. Il ne s'agit pas d'une attribution officielle démontrée ni d'une preuve de nouveaux sabotages iraniens. Cette information est conservée comme signal de vigilance, distinct des incidents maritimes physiquement documentés.",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — informations du WSJ sur des cyberattaques maritimes, 24 novembre",
+              "type": "Agence de presse",
+              "url": "https://www.reuters.com/world/middle-east/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports-2026-11-24/",
+              "note": "Enquête et soupçons rapportés, non attribution vérifiée."
             }
           ]
         },
@@ -1995,6 +1996,24 @@
           "sources": []
         },
         {
+          "datetime": "2026-11-23T11:35",
+          "title": "Déclaration Allemagne–Qatar et suivi nucléaire iranien",
+          "body": "Lors de la visite de l’émir du Qatar en Allemagne les 20–21 novembre, les deux gouvernements ont publié une déclaration commune favorable à une solution à deux États, à l’accès humanitaire à Gaza, à la liberté de navigation et à une issue négociée au Yémen. Ils ont annoncé une coopération bilatérale en matière de médiation, non un accord de paix entre belligérants. Lors de la réunion du Conseil des gouverneurs de l’AIEA du 18 au 20 novembre, la France, l’Allemagne, le Royaume-Uni et les États-Unis ont demandé à l’Iran de rétablir l’accès des inspecteurs aux sites concernés, citant des lacunes persistantes dans la vérification des matières nucléaires. Ces difficultés ne démontrent pas un recours imminent à l’arme nucléaire. Une rencontre ministérielle UE–pays du Golfe est envisagée en décembre, sans date exacte confirmée.",
+          "correction": false,
+          "sources": [],
+          "event_date": "2026-11-21",
+          "event_label": "18–21 novembre 2026"
+        },
+        {
+          "datetime": "2026-11-23T11:35",
+          "title": "Contacts Washington–Doha–Téhéran et médiation",
+          "body": "Le 19 novembre à Berlin, selon deux sources citées par Axios, les émissaires américains Steve Witkoff et Jared Kushner ont rencontré des responsables qataris afin d’examiner la reprise des négociations avec l’Iran. Selon un responsable iranien cité par Reuters, une délégation qatarie s’est rendue à Téhéran le 20 novembre. Les contacts diplomatiques se poursuivent, mais ni nouveau cessez-le-feu ni date de négociation directe ne sont confirmés.",
+          "correction": false,
+          "sources": [],
+          "event_date": "2026-11-20",
+          "event_label": "19–20 novembre 2026"
+        },
+        {
           "datetime": "2026-11-22T13:31",
           "title": "Sanaa : frappe signalée sur une installation de carburant",
           "correction": false,
@@ -2022,24 +2041,6 @@
           "event_label": "22 novembre 2026 — révision du bilan du 21 novembre"
         },
         {
-          "datetime": "2026-11-23T11:35",
-          "title": "Déclaration Allemagne–Qatar et suivi nucléaire iranien",
-          "body": "Lors de la visite de l’émir du Qatar en Allemagne les 20–21 novembre, les deux gouvernements ont publié une déclaration commune favorable à une solution à deux États, à l’accès humanitaire à Gaza, à la liberté de navigation et à une issue négociée au Yémen. Ils ont annoncé une coopération bilatérale en matière de médiation, non un accord de paix entre belligérants. Lors de la réunion du Conseil des gouverneurs de l’AIEA du 18 au 20 novembre, la France, l’Allemagne, le Royaume-Uni et les États-Unis ont demandé à l’Iran de rétablir l’accès des inspecteurs aux sites concernés, citant des lacunes persistantes dans la vérification des matières nucléaires. Ces difficultés ne démontrent pas un recours imminent à l’arme nucléaire. Une rencontre ministérielle UE–pays du Golfe est envisagée en décembre, sans date exacte confirmée.",
-          "correction": false,
-          "sources": [],
-          "event_date": "2026-11-21",
-          "event_label": "18–21 novembre 2026"
-        },
-        {
-          "datetime": "2026-11-23T11:35",
-          "title": "Contacts Washington–Doha–Téhéran et médiation",
-          "body": "Le 19 novembre à Berlin, selon deux sources citées par Axios, les émissaires américains Steve Witkoff et Jared Kushner ont rencontré des responsables qataris afin d’examiner la reprise des négociations avec l’Iran. Selon un responsable iranien cité par Reuters, une délégation qatarie s’est rendue à Téhéran le 20 novembre. Les contacts diplomatiques se poursuivent, mais ni nouveau cessez-le-feu ni date de négociation directe ne sont confirmés.",
-          "correction": false,
-          "sources": [],
-          "event_date": "2026-11-20",
-          "event_label": "19–20 novembre 2026"
-        },
-        {
           "correction": false,
           "datetime": "2026-11-21T09:18",
           "title": "Hodeïda : frappes sur le port et menaces contre les ports saoudiens",
@@ -2050,21 +2051,21 @@
         },
         {
           "correction": false,
-          "datetime": "2026-11-19T22:08",
-          "title": "Situation initiale — Gaza, Cisjordanie, Iran, Liban et Golfe",
-          "body": "Gaza et Cisjordanie — Dans son rapport du 13 novembre, l’OCHA décrit une situation humanitaire toujours grave à Gaza malgré le cessez-le-feu d’octobre 2025. L’agence signale également des déplacements de population et des violences en Cisjordanie. Le bilan de 1 613 morts depuis l’accord jusqu’au 9 novembre, qu’elle relaie, est attribué au ministère de la Santé de Gaza et ne constitue pas un décompte indépendant de l’OCHA.\nIran et pays du Golfe, 17–18 novembre — Selon Reuters et Associated Press, des forces américaines ont frappé un site militaire sur l’île iranienne de Qeshm. Les autorités iraniennes revendiquent des attaques contre des installations militaires américaines situées à Bahreïn et au Koweït. Ces éléments concernent des installations à l’étranger, non le territoire des États-Unis ; les effets exacts de certaines attaques restent à confirmer.\nLiban et péninsule Arabique, 19 novembre — Associated Press rapporte de nouvelles frappes israéliennes au Liban contre une installation que l’armée israélienne présente comme liée au Hezbollah. L’agence fait aussi état d’attaques au Yémen et de débris de missile tombés à Riyad, selon la coalition dirigée par l’Arabie saoudite.\nVolet diplomatique — Des démarches de médiation régionales sont signalées. Leur portée doit être évaluée à partir d’accords précis, de leur application effective et de leurs conséquences pour les civils.",
-          "sources": [],
-          "event_date": "2026-11-19",
-          "event_label": "19 novembre 2026 — point de situation initial"
-        },
-        {
-          "correction": false,
           "datetime": "2026-11-21T09:18",
           "title": "OCHA : capacités hospitalières et abris endommagés à Gaza",
           "body": "Le rapport humanitaire de l’OCHA publié le 18 novembre précise plusieurs faits antérieurs à l’ouverture de ce suivi. Selon l’OMS citée par l’OCHA, une frappe israélienne du 12 novembre sur le service de chirurgie de l’hôpital Nasser, à Khan Younès, a causé six morts et au moins 27 blessés ; les installations chirurgicales ont subi d’importants dégâts. Le ministère de la Santé de Gaza fait état de 1 650 morts signalés depuis le cessez-le-feu d’octobre 2025 au 16 novembre, contre 1 613 au 9 novembre : ce bilan est attribué à cette autorité et n’est pas un décompte indépendant de l’OCHA. Les évaluations provisoires de l’OCHA indiquent qu’environ 226 000 personnes ont pu être touchées par les pluies des 6 au 8 novembre et que plus de 40 000 abris ont subi des dommages. Il s’agit d’un complément documentaire sur la crise humanitaire, et non d’événements tous survenus le 18 novembre.",
           "sources": [],
           "event_date": "2026-11-18",
           "event_label": "18 novembre 2026 — rapport sur des faits antérieurs"
+        },
+        {
+          "correction": false,
+          "datetime": "2026-11-19T22:08",
+          "title": "Situation initiale — Gaza, Cisjordanie, Iran, Liban et Golfe",
+          "body": "Gaza et Cisjordanie — Dans son rapport du 13 novembre, l’OCHA décrit une situation humanitaire toujours grave à Gaza malgré le cessez-le-feu d’octobre 2025. L’agence signale également des déplacements de population et des violences en Cisjordanie. Le bilan de 1 613 morts depuis l’accord jusqu’au 9 novembre, qu’elle relaie, est attribué au ministère de la Santé de Gaza et ne constitue pas un décompte indépendant de l’OCHA.\nIran et pays du Golfe, 17–18 novembre — Selon Reuters et Associated Press, des forces américaines ont frappé un site militaire sur l’île iranienne de Qeshm. Les autorités iraniennes revendiquent des attaques contre des installations militaires américaines situées à Bahreïn et au Koweït. Ces éléments concernent des installations à l’étranger, non le territoire des États-Unis ; les effets exacts de certaines attaques restent à confirmer.\nLiban et péninsule Arabique, 19 novembre — Associated Press rapporte de nouvelles frappes israéliennes au Liban contre une installation que l’armée israélienne présente comme liée au Hezbollah. L’agence fait aussi état d’attaques au Yémen et de débris de missile tombés à Riyad, selon la coalition dirigée par l’Arabie saoudite.\nVolet diplomatique — Des démarches de médiation régionales sont signalées. Leur portée doit être évaluée à partir d’accords précis, de leur application effective et de leurs conséquences pour les civils.",
+          "sources": [],
+          "event_date": "2026-11-19",
+          "event_label": "19 novembre 2026 — point de situation initial"
         }
       ],
       "watch_up": [
@@ -2074,7 +2075,7 @@
         "Rupture des médiations accompagnée d’une intensification militaire, ou menace nucléaire crédible et documentée."
       ],
       "slug": "proche-orient-israel-palestine-iran-escalade-regionale",
-      "why_level": "Le niveau 1 — Code One demeure motivé par la pluralité des fronts actifs, les risques pour les populations et les infrastructures civiles, ainsi que les incidents maritimes documentés. Les nouvelles informations du 24 novembre sur Riyad, Aden, Ormuz et Gaza ne montrent pas de désescalade durable. Les attributions militaires, déclarations des parties et bilans locaux restent distingués des confirmations indépendantes. Les démarches de médiation restent un facteur modérateur. Le niveau Diploval qualifie le risque de propagation régionale et ne signifie pas qu’une guerre mondiale est imminente. Les développements du 25 novembre renforcent les préoccupations maritimes et humanitaires sans démontrer une désescalade durable. L’ouverture diplomatique conditionnelle concernant Ormuz ne suffit pas à constater une désescalade effective. La pression économique sur les ménages iraniens demeure préoccupante ; aucun nouvel accord sur Ormuz n’est établi. Les nouveaux bilans civils et revendications portuaires ne permettent pas de constater une désescalade durable. La persistance des violences et des incidents maritimes ne permet pas de constater une désescalade durable. Les incidents au Koweït et à Jazan ainsi que l’alerte alimentaire renforcent les facteurs de risque, sans préjuger des responsabilités contestées. Les nouvelles tensions maritimes et les engagements régionaux de défense renforcent la vigilance.",
+      "why_level": "Le Code One régional existant est maintenu en raison de la pluralité des fronts suivis, des risques pour les populations et les infrastructures civiles ainsi que des tensions maritimes documentées dans la chronologie. Les initiatives de stabilisation et de médiation demeurent à suivre ; leur annonce ne suffit pas à démontrer leur application. Les responsabilités et bilans contestés restent attribués aux sources. Ce maintien n’établit ni une extension générale du conflit ni un niveau individuel pour chaque dossier régional ; il ne constitue pas une nouvelle évaluation complète.",
       "visible": true,
       "watch_down": [
         "Arrêt durable et vérifiable des attaques entre États et contre des pays tiers.",
@@ -2381,7 +2382,7 @@
           "type": "Agence de presse"
         }
       ],
-      "seo_description": "Situation du Proche-Orient au 19 novembre 2026 : Gaza, Cisjordanie, Iran, Golfe, Liban. Sources, chronologie et justification du niveau de vigilance Diploval.",
+      "seo_description": "Proche-Orient : synthèse du 3 décembre 2026, suivi régional actualisé le 2 décembre, chronologie, sources et Code One régional de Diploval.",
       "category": "Géopolitique · Proche-Orient"
     }
   ]
