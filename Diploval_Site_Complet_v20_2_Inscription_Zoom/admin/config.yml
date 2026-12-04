@@ -7,7 +7,7 @@ backend:
 locale: fr
 site_url: https://diploval.fr
 display_url: https://diploval.fr
-logo_url: https://diploval.fr/assets/logo-diploval.jpg
+logo_url: https://diploval.fr/assets/diploval-logo-institutionnel-bleu-or.webp
 show_preview_links: true
 
 media_folder: "Diploval_Site_Complet_v20_2_Inscription_Zoom/assets/uploads"
