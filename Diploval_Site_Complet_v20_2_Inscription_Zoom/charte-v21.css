@@ -93,8 +93,20 @@ body.institutional-site{background:var(--dv-ivory);color:var(--text)}
 .institutional-site :is(.button-primary,.button-copper):hover{background:#245270!important;border-color:#b38748!important}
 .institutional-site .button-outline{background:#fff;color:#183953;border:1px solid #a46c42;border-radius:7px}
 .institutional-site .button-outline:hover{background:#f8f4eb;border-color:#814721;color:#183953}
-.institutional-site .site-footer{background:#183953;border-top:4px solid #b38748}
-.institutional-site .site-footer :is(a,button):hover{color:#ebc98e}
+.institutional-site .site-footer{background:#fff;color:#111;border-top:3px solid #b38748}
+.institutional-site .site-footer :is(p,a,button,small,strong,span,.footer-bottom){color:#111}
+.institutional-site .site-footer a.footer-brand{width:min(280px,100%);border:0;border-radius:0;padding:0}
+.institutional-site .site-footer .footer-brand img{display:block;width:100%;height:auto}
+.institutional-site .site-footer .footer-bottom{border-top-color:#d6cec1}
+.institutional-site .site-footer :is(a,button):hover{color:#111;text-decoration:underline}
+.institutional-site .site-footer :is(a,button):focus-visible{outline:2px solid #153955;outline-offset:3px}
+@media(min-width:901px){
+  .institutional-site .site-footer .footer-main{grid-template-columns:minmax(210px,280px) minmax(0,1fr) minmax(260px,.9fr)}
+}
+@media(max-width:900px){
+  .institutional-site .site-footer .footer-main{grid-template-columns:1fr}
+  .institutional-site .site-footer a.footer-brand{width:min(250px,100%)}
+}
 /* Défilement tactile conservé ; contrôles compacts avec état actif. */
 .dv-v2-intro__track.dv-enhanced{scrollbar-width:none}
 .dv-v2-intro__track.dv-enhanced::-webkit-scrollbar{display:none}
