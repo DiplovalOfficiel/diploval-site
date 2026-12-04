@@ -11,7 +11,7 @@
 body.institutional-site{background:var(--dv-ivory);color:var(--text)}
 /* Identité permanente : emblème seul et nom en vrai texte. */
 .institutional-site .site-header{
-  background:#183953;color:#f8f4eb;border-top:0;border-bottom:3px solid #b38748;
+  background:#fff;color:#183953;border-top:0;border-bottom:3px solid #b38748;
   box-shadow:0 4px 16px #18395320;
 }
 .institutional-site .header-inner{gap:12px;align-items:center}
@@ -22,24 +22,24 @@ body.institutional-site{background:var(--dv-ivory);color:var(--text)}
 .institutional-site .brand img{width:66px;height:66px;object-fit:contain;flex:0 0 66px;border-radius:9px}
 .institutional-site .dv-brand-name{
   font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.45rem,2.4vw,2rem);
-  color:#f8f4eb;letter-spacing:.07em;font-weight:500;white-space:nowrap;line-height:1.15;
+  color:#183953;letter-spacing:.07em;font-weight:500;white-space:nowrap;line-height:1.15;
 }
-.institutional-site .institutional-brandline{color:#ebc98e;font-size:.87rem;line-height:1.45}
+.institutional-site .institutional-brandline{color:#775322;font-size:.87rem;line-height:1.45}
 .institutional-site .header-contact{
   background:#ebc98e;color:#183953;border:1px solid #ebc98e;border-radius:7px;
 }
 .institutional-site .header-contact:hover{background:#f8f4eb;color:#183953}
-.institutional-site .menu-toggle span{background:#f8f4eb}
-.institutional-site .mobile-menu-caption{color:#f8f4eb}
-.institutional-site .site-header :focus-visible{outline:3px solid #ebc98e;outline-offset:3px}
+.institutional-site .menu-toggle span{background:#183953}
+.institutional-site .mobile-menu-caption{color:#183953}
+.institutional-site .site-header :focus-visible{outline:3px solid #806027;outline-offset:3px}
 @media(min-width:980px){
-  .institutional-site .main-nav{background:transparent;border-top:1px solid #ffffff28;gap:clamp(.75rem,2vw,1.65rem);flex-wrap:wrap;padding:8px 0}
-  .institutional-site .main-nav a{color:#f8f4eb;font-weight:600;line-height:1.35;min-height:44px;display:flex;align-items:center;border-bottom:2px solid transparent}
-  .institutional-site .main-nav a:hover,.institutional-site .main-nav a[aria-current="page"]{color:#ebc98e;border-bottom-color:#ebc98e;text-decoration:none}
+  .institutional-site .main-nav{background:transparent;border-top:1px solid #e3d8c4;gap:clamp(.75rem,2vw,1.65rem);flex-wrap:wrap;padding:8px 0}
+  .institutional-site .main-nav a{color:#183953;font-weight:600;line-height:1.35;min-height:44px;display:flex;align-items:center;border-bottom:2px solid transparent}
+  .institutional-site .main-nav a:hover,.institutional-site .main-nav a[aria-current="page"]{color:#775322;border-bottom-color:#775322;text-decoration:none}
 }
 @media(min-width:761px) and (max-width:979px){
-  .institutional-site .main-nav:not(.open){background:transparent;border-top-color:#ffffff28}
-  .institutional-site .main-nav:not(.open) a{color:#f8f4eb}
+  .institutional-site .main-nav:not(.open){background:transparent;border-top-color:#e3d8c4}
+  .institutional-site .main-nav:not(.open) a{color:#183953}
 }
 @media(max-width:979px){
   .institutional-site .main-nav.nav-tiles.open{background:#f8f4eb;border-color:#b38748}
