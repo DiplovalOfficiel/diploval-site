@@ -3,10 +3,32 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation exceptionnelle du 3 décembre 2026 au soir. Après les incidents transfrontaliers de novembre, la Pologne a demandé que soit examinée la possibilité d’intercepter au-dessus de l’Ukraine les missiles et drones menaçant le territoire allié. Les ministres de l’OTAN en ont débattu le 2 décembre sans consensus. Le 3 décembre, le Kremlin a averti qu’une telle décision entraînerait une réponse russe. Diploval élève sa vigilance au Code One (seuil critique) pour le risque d’élargissement du conflit aux États de l’OTAN. Aucune autorisation collective d’interception ni confrontation militaire directe n’est établie par les sources consultées. Les voies de désescalade restent ouvertes.",
+      "summary": "Le 4 décembre, Diploval suit le Conseil ministériel de l’OSCE à Lugano et les travaux européens sur l’adhésion de l’Ukraine à Bruxelles. Actualisation exceptionnelle du 3 décembre 2026 au soir. Après les incidents transfrontaliers de novembre, la Pologne a demandé que soit examinée la possibilité d’intercepter au-dessus de l’Ukraine les missiles et drones menaçant le territoire allié. Les ministres de l’OTAN en ont débattu le 2 décembre sans consensus. Le 3 décembre, le Kremlin a averti qu’une telle décision entraînerait une réponse russe. Diploval élève sa vigilance au Code One (seuil critique) pour le risque d’élargissement du conflit aux États de l’OTAN. Aucune autorisation collective d’interception ni confrontation militaire directe n’est établie par les sources consultées. Les voies de désescalade restent ouvertes.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Lugano et Bruxelles — deux rendez-vous diplomatiques les 3 et 4 décembre",
+          "body": "À Lugano, la présidence suisse de l’OSCE a convoqué le 33ᵉ Conseil ministériel les 3 et 4 décembre. À Bruxelles, l’ordre du jour provisoire du groupe du Conseil de l’Union européenne chargé de l’élargissement prévoit le 4 décembre un échange sur deux projets de position commune concernant l’Ukraine. Ils portent sur la transition écologique et la connectivité durable, ainsi que sur les ressources, l’agriculture et la cohésion.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-04T10:00",
+          "correction": false,
+          "sources": [
+            {
+              "label": "OSCE — 33ᵉ Conseil ministériel",
+              "url": "https://resources.osce.org/event/mc_2026",
+              "type": "Source officielle",
+              "note": "Dates, lieu et cadre de la réunion."
+            },
+            {
+              "label": "Conseil de l’Union européenne — convocation CM 5370/26",
+              "url": "https://data.consilium.europa.eu/doc/document/CM-5370-2026-INIT/en/pdf",
+              "type": "Source officielle",
+              "note": "Ordre du jour provisoire du 4 décembre, point 1 sur l’Ukraine."
+            }
+          ]
+        },
         {
           "title": "Russie–Ukraine–OTAN — Passage au Code One : risque d’élargissement du conflit",
           "body": "Les ministres des Affaires étrangères de l’OTAN ont débattu le 2 décembre de la demande polonaise concernant l’interception de menaces aériennes au-dessus de l’Ukraine. Le secrétaire général a indiqué qu’il n’existait pas de consensus. Le secrétaire d’État américain a rappelé le droit des pays à se défendre et alerté sur le risque de propagation de la guerre. Le 3 décembre, le porte-parole du Kremlin a annoncé une réponse conditionnelle à une telle décision. Diploval valide à titre préventif le passage du Code 2 au Code One pour le risque d’élargissement du conflit, sans assimiler une proposition à une décision opérationnelle ni annoncer une guerre imminente. Les possibilités de désescalade restent à suivre. L’évaluation complète des douze critères demeure à consolider.",
@@ -868,7 +890,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-03T21:08",
+      "last_update": "2026-12-04T10:00",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
