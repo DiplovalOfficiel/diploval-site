@@ -816,6 +816,270 @@
       "published_at": "2026-12-03T19:11:00+01:00",
       "validated_on": "2026-12-03",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-cairo-dialogue-20261202",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-02",
+      "title": "Soudan — Coordination diplomatique au Caire",
+      "summary": "Dans un compte rendu du 2 décembre, la délégation de l’Union européenne au Soudan annonce une réunion au Caire réunissant les représentants de plus de vingt pays et institutions. Les échanges portent sur la coordination humanitaire, la poursuite d’un processus politique et la recherche d’un cessez-le-feu humanitaire durable. Des consultations ont également eu lieu avec le ministère égyptien des affaires étrangères et la Ligue arabe. Cette démarche ne constitue pas un cessez-le-feu conclu.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "SEAE — compte rendu officiel du 2 décembre",
+          "url": "https://www.eeas.europa.eu/delegations/sudan/ambassadors-and-heads-mission-sudan-convene-minded-group-meeting-cairo_en"
+        },
+        {
+          "label": "Anadolu — 3 décembre, reprise du compte rendu européen",
+          "url": "https://m.aa.com.tr/en/middle-east/more-than-20-nations-and-institutions-join-cairo-talks-to-push-for-peace-in-sudan/4146054"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr03-sud-kivu-peace-implementation-20261204",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-04",
+      "title": "RDC–Rwanda — Un an après les accords de Washington, les violences persistent",
+      "summary": "Radio Okapi signale une reprise des affrontements au Sud-Kivu le 2 décembre. Le 4 décembre, Associated Press et Le Monde constatent la persistance des violences et des déplacements un an après la signature des accords de Washington. Les mécanismes de paix doivent être appréciés à partir de leur application effective et de la protection des civils, et non de la seule signature de l’accord.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Radio Okapi — 2 décembre",
+          "url": "https://www.radiookapi.net/2026/12/02/actualite/securite/reprise-des-combats-entre-fardc-et-frnm23-dans-la-plaine-de-la-ruzizi"
+        },
+        {
+          "label": "Associated Press — 4 décembre",
+          "url": "https://apnews.com/article/d6ac53bb71868ced931ad175bb0dee82"
+        },
+        {
+          "label": "Le Monde — 4 décembre (extrait)",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/04/est-de-la-rdc-un-an-apres-l-accord-de-washington-la-paix-pietine-alors-que-les-combats-se-rapprochent-de-la-ville-d-uvira_6818220_3212.html"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame05-venezuela-gonzalez-return-20261203",
+      "dossier_id": "AME-05",
+      "event_date": "2026-12-03",
+      "title": "Venezuela — Retour d’exil d’Edmundo González",
+      "summary": "Reuters et Associated Press confirment le retour au Venezuela, le 3 décembre, de l’ancien candidat de l’opposition à l’élection présidentielle contestée de 2024, après plus de deux ans en Espagne. Ce retour constitue un développement politique notable dans le contexte de transition et de relations avec les États-Unis. Il ne démontre ni un transfert de pouvoir ni le rétablissement de garanties démocratiques durables.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — 4 décembre, faits du 3 décembre",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/venezuelan-opposition-leader-gonzalez-returning-home-from-spain"
+        },
+        {
+          "label": "Associated Press — retour d’exil",
+          "url": "https://apnews.com/article/37d39d9db59fbf1b3a1e598006a8eaf6"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi02-philippines-maritime-dispute-20261204",
+      "dossier_id": "ASI-02",
+      "event_date": "2026-12-04",
+      "title": "Mer de Chine méridionale — Tensions autour de recherches maritimes",
+      "summary": "Les garde-côtes philippins signalent le 4 décembre la présence de trois navires chinois dans un secteur au large d’Ilocos Norte qu’ils situent dans la zone économique exclusive philippine. Ils contestent le caractère autorisé des activités de recherche. Les informations reposent sur les déclarations philippines relayées par la presse locale ; la position chinoise sur cet épisode reste à recueillir. Aucun affrontement armé n’est établi par ces sources.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Philippine News Agency — 4 décembre",
+          "url": "https://www.pna.gov.ph/article/another-vessel-joins-research-ship-ccg-off-ilocos-norte-pcg"
+        },
+        {
+          "label": "ABS-CBN — 4 décembre",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/4/doing-research-pcg-says-3-chinese-vessels-spotted-off-ilocos-norte-1425"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur03-unmik-diplomatic-dispute-20261203",
+      "dossier_id": "EUR-03",
+      "event_date": "2026-12-03",
+      "title": "Kosovo — Contestation de la décision visant des membres de la mission de l’ONU",
+      "summary": "Les Nations unies expriment le 3 décembre leur préoccupation après la décision des autorités kosovares de déclarer deux membres de l’UNMIK persona non grata. Pristina invoque des considérations de sécurité et d’ordre constitutionnel. L’ONU conteste l’applicabilité de cette procédure à son personnel. Les allégations de sécurité ne sont pas établies indépendamment par les sources consultées.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "ONU — point de presse du 3 décembre",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        },
+        {
+          "label": "Associated Press — 4 décembre",
+          "url": "https://apnews.com/article/93eea489a785e73888b2c55f64518db4"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi07-dialogue-tehran-20261204",
+      "dossier_id": "ASI-07",
+      "event_date": "2026-12-04",
+      "title": "Afghanistan–Pakistan — Appels au dialogue dans le contexte du sommet de Téhéran",
+      "summary": "Afghanistan International rapporte le 4 décembre que le vice-président turc appelle à régler les différends entre Kaboul et Islamabad par le dialogue. Dans son point de presse du même jour, le ministère pakistanais des affaires étrangères exprime une disponibilité conditionnelle à la coopération, notamment sur les questions de sécurité. Ces prises de position ne constituent pas une reprise confirmée des négociations bilatérales ni un accord.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Afghanistan International — 4 décembre, déclaration turque rapportée",
+          "url": "https://www.afintl.com/en/202612042202"
+        },
+        {
+          "label": "Ministère pakistanais des affaires étrangères — point de presse du 4 décembre",
+          "url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-friday-4th-december-2026"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr04-sahel-services-displacement-20261203",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-12-03",
+      "title": "Sahel central — Services essentiels et prévention des déplacements",
+      "summary": "Le HCR publie le 3 décembre deux analyses sur la protection au Sahel. La notice consacrée au Burkina Faso, au Mali et au Niger repose sur plus de 89 000 entretiens menés entre 2023 et 2026 ; les personnes interrogées décrivent les difficultés d’accès aux services et à l’assistance comme un facteur de nouveaux déplacements. Une analyse régionale complémentaire souligne la nécessité d’une aide prévisible et de services locaux fonctionnels. Ces résultats ne sont pas un nouveau bilan des déplacements.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "HCR — étude sur les services essentiels, notice du 3 décembre",
+          "url": "https://data.unhcr.org/en/documents/details/125097"
+        },
+        {
+          "label": "HCR — analyse régionale de protection, notice du 3 décembre",
+          "url": "https://data.unhcr.org/en/documents/details/125098"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr02-inclusive-elections-20261203",
+      "dossier_id": "AFR-02",
+      "event_date": "2026-12-03",
+      "title": "Soudan du Sud — Accessibilité de l’inscription électorale",
+      "summary": "Radio Tamazuj rapporte le 3 décembre des difficultés d’accès aux centres d’inscription pour les personnes handicapées, signalées par des associations. Eye Radio rapporte des témoignages similaires et les excuses de la porte-parole de la commission électorale, qui annonce un examen des allégations. Les conditions d’une participation électorale inclusive doivent être suivies ; aucune conclusion générale sur la régularité des futures élections n’est tirée.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Radio Tamazuj — 3 décembre",
+          "url": "https://www.radiotamazuj.org/en/news/article/disability-groups-accuse-nec-of-excluding-voters"
+        },
+        {
+          "label": "Eye Radio — réponse de la commission électorale",
+          "url": "https://eyeradio.org/nec-to-investigate-alleged-denial-of-voter-registration-to-persons-with-visual-impairments/"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor02-lebanon-internal-protests-20261204",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-04",
+      "title": "Liban — Manifestations et tensions autour de l’autorité de l’État",
+      "summary": "Reuters et Associated Press rapportent le 4 décembre d’importantes manifestations antigouvernementales à l’appel du Hezbollah, dans le contexte des désaccords portant sur ses armes et sur les décisions du gouvernement. Des tensions avec les forces de sécurité sont signalées. Cette évolution concerne la stabilité institutionnelle intérieure du Liban ; elle ne suffit pas à démontrer une nouvelle extension du conflit régional.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 4 décembre",
+          "url": "https://www.reuters.com/world/middle-east/anti-government-protesters-gather-across-lebanon-in-day-rage-called-by-hezbollah-2026-12-04/"
+        },
+        {
+          "label": "Associated Press — 4 décembre",
+          "url": "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor04-syria-saudi-incident-20261203",
+      "dossier_id": "MOR-04",
+      "event_date": "2026-12-03",
+      "title": "Syrie–Arabie saoudite–Yémen — Décès de militaires syriens, circonstances contestées",
+      "summary": "Le 3 décembre, les autorités syriennes et saoudiennes annoncent la mort de militaires syriens en Arabie saoudite et évoquent un accident lors d’un exercice conjoint. Associated Press cite des responsables affirmant qu’une attaque houthie serait à l’origine des décès. Le Financial Times rapporte également l’incident dans le contexte de la coopération entre Damas et Riyad. L’attribution demeure contestée ; aucune extension militaire à la Syrie n’est établie.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Associated Press — 3 décembre, versions divergentes",
+          "url": "https://apnews.com/article/f7861e3c2e78eb3b8a1dabe79d6b2937"
+        },
+        {
+          "label": "Financial Times — 3 décembre (extrait)",
+          "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor05-baghdad-erbil-dialogue-20261201",
+      "dossier_id": "MOR-05",
+      "event_date": "2026-12-01",
+      "title": "Irak — Accord partiel entre Bagdad et Erbil",
+      "summary": "Le Conseil supérieur de la magistrature irakienne annonce, à l’issue du dialogue national du 1er décembre, un accord portant sur trois des quatre sujets discutés entre le gouvernement fédéral et le gouvernement régional du Kurdistan. Une commission doit suivre les points restant en discussion et l’application des engagements. Reuters confirme cette annonce. La poursuite des désaccords politiques impose de distinguer accord de principe et mise en œuvre.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Conseil supérieur de la magistrature irakienne — communiqué du 1er décembre",
+          "url": "https://www.sjc.iq/view-en.81299/"
+        },
+        {
+          "label": "Reuters — 1er décembre",
+          "url": "https://www.reuters.com/world/middle-east/baghdad-kurdistan-governments-reach-agreement-three-four-issues-2026-12-01/"
+        },
+        {
+          "label": "The National — 3 décembre, tensions persistantes",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/03/iraq-power-struggle-escalates-as-baghdad-and-erbil-exchange-heated-words/"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr05-nigeria-civilian-insecurity-20261202",
+      "dossier_id": "AFR-05",
+      "event_date": "2026-12-02",
+      "title": "Nigeria — Protection des civils dans les États de Niger et de Borno",
+      "summary": "Des violences graves sont signalées par Reuters dans l’État de Niger les 30 novembre et 1er décembre, sur la base de témoignages locaux. Le 2 décembre, un nouvel incident meurtrier dans l’État de Borno est confirmé par la police, citée par Channels Television. Les événements sont distincts et les bilans du premier restent incertains. Ils illustrent les enjeux de protection des populations et de continuité des déplacements civils, sans établir une responsabilité commune.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — 1er décembre, témoignages de l’État de Niger",
+          "url": "https://www.reuters.com/world/africa/suspected-armed-bandits-kill-more-than-40-people-nigeria-villagers-say-2026-12-01/"
+        },
+        {
+          "label": "Channels Television — 3 décembre, confirmation policière dans le Borno",
+          "url": "https://www.channelstv.com/2026/12/03/suspected-eid-kills-nine-passengers-in-borno-as-terrorists-set-three-trucks-ablaze/"
+        },
+        {
+          "label": "Reuters — 3 décembre, incident du Borno",
+          "url": "https://www.streetinsider.com/Reuters/Suspected%2BBoko%2BHaram%2Battack%2Bkills%2Bat%2Bleast%2Bnine%2Btravellers%2Bin%2Bnortheast%2BNigeria%2C%2Bpolice%2Bsay/27431962.html"
+        }
+      ],
+      "published_at": "2026-12-04T19:45:52+01:00",
+      "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []

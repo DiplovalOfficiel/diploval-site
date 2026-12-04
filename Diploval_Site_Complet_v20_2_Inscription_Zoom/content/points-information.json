@@ -1329,10 +1329,54 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Synthèse éditoriale du 3 décembre 2026, fondée sur le suivi régional actualisé le 2 décembre. À Gaza, les intempéries et les dommages aux infrastructures aggravent les difficultés d’accès aux abris et aux soins. L’autorisation d’un déploiement pilote de la force internationale de stabilisation ne constitue pas un déploiement effectif. Les incidents maritimes et les tensions régionales précédemment signalés demeurent des points de suivi. Diploval conserve le Code One régional, distinct des niveaux individuels des dossiers.",
+      "summary": "Synthèse éditoriale du 4 décembre 2026. À Gaza, les pénuries de carburant et les difficultés d’accès aux abris, à l’eau et aux soins menacent les services essentiels. Le commandement de la force internationale de stabilisation précise un objectif de déploiement initial dans les 60 jours, sans déploiement effectif établi. Au Liban, les manifestations du 4 décembre révèlent des tensions internes autour de l’autorité de l’État. Les circonstances des décès de militaires syriens en Arabie saoudite restent contestées. Le Code One régional existant est conservé ; aucun nouveau niveau individuel n’est attribué.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza — Risque d’interruption des soins et des services essentiels",
+          "body": "Le rapport OCHA daté du 3 décembre et publié le 4 décembre documente des pénuries de carburant, d’importants besoins d’abris hivernaux et des difficultés de fonctionnement des services d’eau et de santé. Le groupe sectoriel Santé coordonné par l’OMS indique que les allocations de carburant financées par l’OMS pour 40 établissements ont cessé le 2 décembre, faute de financement. Il s’agit d’un risque d’interruption de services, et non d’une fermeture confirmée de tous ces établissements. L’accès aux fournitures, l’entretien des équipements et le financement de l’aide restent prioritaires.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-04T19:45",
+          "correction": false,
+          "sources": [
+            {
+              "label": "OCHA — rapport humanitaire publié le 4 décembre",
+              "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+              "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+              "type": "Organisation internationale"
+            },
+            {
+              "label": "OMS — groupe sectoriel Santé, 3 décembre",
+              "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+              "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+              "type": "Organisation internationale"
+            }
+          ]
+        },
+        {
+          "title": "Gaza — Perspective de déploiement initial de la force internationale de stabilisation",
+          "body": "Le 3 décembre, le commandant de la force internationale de stabilisation annonce un objectif d’accueil ou de déploiement initial allant jusqu’à 500 personnels dans les 60 jours. Reuters et le Washington Post rapportent cette annonce. Elle précise le calendrier envisagé après l’autorisation du déploiement pilote, sans prouver que les personnels soient déjà déployés ou que le cessez-le-feu soit pleinement appliqué.",
+          "event_date": "2026-12-03",
+          "event_label": "3 décembre 2026",
+          "datetime": "2026-12-04T19:45",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — déclaration du 3 décembre",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says",
+              "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+              "type": "Presse"
+            },
+            {
+              "label": "Washington Post — 4 décembre (extrait)",
+              "url": "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/",
+              "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+              "type": "Presse"
+            }
+          ]
+        },
         {
           "title": "Gaza — Intempéries et dégradation des conditions humanitaires",
           "body": "Reuters rapporte le 2 décembre des inondations touchant des abris de déplacés et des services hospitaliers. Les dégâts aux réseaux d’évacuation des eaux aggravent la vulnérabilité des populations. Les autorités israéliennes indiquent avoir facilité l’entrée de matériel hivernal ; les Nations unies signalent des besoins et des livraisons encore en attente. L’accès aux abris, aux soins et aux équipements de drainage demeure prioritaire.",
@@ -2178,7 +2222,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-02T17:00",
+      "last_update": "2026-12-04T19:45",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [
@@ -2477,7 +2521,7 @@
           "type": "Agence de presse"
         }
       ],
-      "seo_description": "Proche-Orient : synthèse du 3 décembre 2026, suivi régional actualisé le 2 décembre, chronologie, sources et Code One régional de Diploval.",
+      "seo_description": "Proche-Orient : synthèse du 4 décembre 2026, situation humanitaire, initiatives de stabilisation, tensions régionales et Code One de Diploval.",
       "category": "Géopolitique · Proche-Orient"
     }
   ]

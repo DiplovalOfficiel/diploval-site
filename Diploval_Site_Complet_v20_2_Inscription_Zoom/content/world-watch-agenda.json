@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-03",
+  "checked_on": "2026-12-04",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -248,6 +248,54 @@
         "MOR-06"
       ],
       "event_uid": "ww-mor06-negotiations-20261202"
+    },
+    {
+      "id": "baghdad-erbil-dialogue-20261201",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "title": "Irak — Dialogue national Bagdad–Erbil",
+      "where": "Bagdad, Irak",
+      "status": "resultats",
+      "focus": "Accord partiel annoncé ; suivi de son application et des désaccords restant ouverts.",
+      "source": {
+        "label": "Conseil supérieur de la magistrature irakienne — communiqué du 1er décembre",
+        "url": "https://www.sjc.iq/view-en.81299/"
+      },
+      "dossiers": [
+        "MOR-05"
+      ],
+      "event_uid": "ww-mor05-baghdad-erbil-dialogue-20261201"
+    },
+    {
+      "id": "eco-tehran-2026",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "title": "18e sommet de l’Organisation de coopération économique",
+      "where": "Téhéran, Iran",
+      "status": "tenue",
+      "focus": "Coopération économique et régionale. La participation pakistanaise et des échanges bilatéraux sont documentés le 4 décembre ; conclusions collectives à vérifier.",
+      "source": {
+        "label": "Pakistan — ministère des affaires étrangères, 4 décembre",
+        "url": "https://www.mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-friday-4th-december-2026"
+      },
+      "dossiers": [
+        "ASI-07",
+        "MOR-03"
+      ]
+    },
+    {
+      "id": "humanity-in-war-jordan-2026",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "title": "Conférence de haut niveau sur l’humanité dans la guerre",
+      "where": "Mer Morte, Jordanie",
+      "status": "annoncee",
+      "focus": "Renforcer l’engagement politique pour le droit international humanitaire. Protection des civils, des personnels de santé et accès aux secours ; participation du secrétaire général de l’ONU annoncée.",
+      "source": {
+        "label": "ONU — point de presse du 3 décembre",
+        "url": "https://www.un.org/sg/fr/node/401528"
+      },
+      "dossiers": []
     }
   ]
 }
