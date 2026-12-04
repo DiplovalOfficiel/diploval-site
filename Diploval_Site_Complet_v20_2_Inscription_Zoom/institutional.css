@@ -1032,7 +1032,7 @@
 /* V2.0 — logo web, préserver les dimensions et la navigation mobile. */
 .institutional-site .brand{width:156px;max-width:100%;border-radius:4px}
 .institutional-site .brand img{width:100%;height:auto;mix-blend-mode:normal;border-radius:4px}
-.institutional-site .site-footer a.footer-brand{background:#062039;padding:0;border:1px solid #b77b47;border-radius:5px;overflow:hidden}
+.institutional-site .site-footer a.footer-brand{background:#fff;padding:0;border:1px solid #b77b47;border-radius:5px;overflow:hidden}
 @media(max-width:760px){.institutional-site .brand{width:128px;max-width:48%}}
 
 /* Point mondial : accès permanent et alertes consolidées, sans dupliquer les dossiers. */
