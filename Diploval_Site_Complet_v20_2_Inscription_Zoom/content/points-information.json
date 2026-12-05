@@ -3,13 +3,101 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Le 4 décembre, Diploval suit le Conseil ministériel de l’OSCE à Lugano et les travaux européens sur l’adhésion de l’Ukraine à Bruxelles. Actualisation exceptionnelle du 3 décembre 2026 au soir. Après les incidents transfrontaliers de novembre, la Pologne a demandé que soit examinée la possibilité d’intercepter au-dessus de l’Ukraine les missiles et drones menaçant le territoire allié. Les ministres de l’OTAN en ont débattu le 2 décembre sans consensus. Le 3 décembre, le Kremlin a averti qu’une telle décision entraînerait une réponse russe. Diploval élève sa vigilance au Code One (seuil critique) pour le risque d’élargissement du conflit aux États de l’OTAN. Aucune autorisation collective d’interception ni confrontation militaire directe n’est établie par les sources consultées. Les voies de désescalade restent ouvertes.",
+      "summary": "Actualisation du 5 décembre 2026. La consultation du 4 décembre propose des négociations structurées avec Moscou, sans acceptation russe ni cessez-le-feu établis. Paris et Londres annoncent une coordination renforcée des mesures contre la flotte fantôme dans le cadre du droit international. Les convocations diplomatiques réciproques du 4 décembre sont confirmées ; le document contesté ne démontre aucun projet de confrontation nucléaire. La trêve technique proposée à Zaporijjia reste à vérifier. Le Code One validé le 3 décembre pour le risque d’élargissement du conflit est maintenu ; aucune nouvelle autorisation collective d’interception aérienne ni confrontation directe Russie–OTAN n’est établie par les sources consultées.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "Consultations du 4 décembre — Proposition de négociations structurées avec Moscou",
+          "body": "Les conseillers à la sécurité nationale de la France, de l’Allemagne, de l’Italie, de la Pologne et du Royaume-Uni, des négociateurs ukrainiens et des représentants de l’UE, de l’OTAN et des États-Unis ont examiné les conditions d’un règlement et les garanties de sécurité. Leur déclaration commune propose des discussions réunissant des émissaires ukrainiens, russes, américains et européens autour d’un ordre du jour structuré. Moscou est invité à convenir d’une date. La Russie ne participait pas à cette consultation ; son acceptation et un cessez-le-feu effectif ne sont pas établis.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-05T10:44",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Downing Street — déclaration du 4 décembre",
+              "url": "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
+              "type": "Source officielle",
+              "note": "Composition et proposition de négociations."
+            },
+            {
+              "label": "Conseil de l’Union européenne — déclaration conjointe",
+              "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+              "type": "Source officielle",
+              "note": "Publication institutionnelle du 4 décembre à 23 h 05."
+            }
+          ]
+        },
+        {
+          "title": "Sécurité maritime — Conclusions de la conférence de Paris sur la flotte fantôme",
+          "body": "Le 4 décembre, la France et le Royaume-Uni ont coprésidé une conférence ministérielle. La déclaration conjointe prévoit de renforcer les sanctions, la coordination des contrôles et inspections de navires et la responsabilité des États du pavillon. Les participants insistent sur le respect du droit international et des juridictions nationales. Les mesures envisagées contre les importations de produits pétroliers russes depuis des pays tiers restent à élaborer. Il ne s’agit pas d’une autorisation générale de blocus ou d’interception militaire. Les conséquences sur la navigation, la sécurité des équipages et le risque d’incident maritime restent à suivre.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-05T10:44",
+          "correction": false,
+          "sources": [
+            {
+              "label": "France Diplomatie — déclaration ministérielle du 4 décembre",
+              "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement",
+              "type": "Source officielle",
+              "note": "Texte intégral : engagements et limites juridiques."
+            },
+            {
+              "label": "Associated Press — conférence de Paris",
+              "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52",
+              "type": "Agence de presse",
+              "note": "Recoupement de la réunion et des orientations annoncées."
+            }
+          ]
+        },
+        {
+          "title": "Russie–France–Royaume-Uni — Convocations diplomatiques et contestation d’un document",
+          "body": "Le 4 décembre, Paris et Londres ont confirmé la convocation de leurs ambassadeurs à Moscou et démenti formellement l’existence de la conversation qui leur est attribuée. Le Quai d’Orsay confirme avoir convoqué le chargé d’affaires russe le même jour. L’authenticité du document allégué n’est pas établie ; aucune preuve de préparation d’une confrontation nucléaire ne ressort de ces éléments. Il convient de distinguer les actes diplomatiques confirmés des accusations contestées et de suivre leurs conséquences sur les négociations.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-05T10:44",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Élysée — déclaration conjointe du 4 décembre",
+              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee",
+              "type": "Source officielle",
+              "note": "Confirmation des convocations à Moscou et démenti conjoint."
+            },
+            {
+              "label": "France Diplomatie — convocation du chargé d’affaires",
+              "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/convocation-charge-d-affaires",
+              "type": "Source officielle",
+              "note": "Confirmation officielle de la démarche française."
+            }
+          ]
+        },
+        {
+          "title": "Zaporijjia — Échéance proposée pour une trêve technique",
+          "body": "Dans le prolongement de la médiation de l’AIEA déjà recensée le 26 novembre, le directeur général de Rosatom a proposé une suspension locale des hostilités à compter du 5 décembre pour réparer une ligne électrique extérieure. Reuters a relayé la proposition le 30 novembre. Au 5 décembre au matin, les sources consultées ne permettent pas de confirmer l’accord des deux parties, l’entrée en vigueur ou la réalisation des travaux. La sûreté nucléaire et le contrôle indépendant des réparations restent prioritaires ; cette proposition ne vaut pas cessez-le-feu général.",
+          "event_date": "2026-11-30",
+          "event_label": "30 novembre – 1er décembre 2026",
+          "datetime": "2026-12-05T10:44",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters via Investing.com — proposition de trêve",
+              "url": "https://www.investing.com/news/commodities-news/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant-5057057",
+              "type": "Agence de presse",
+              "note": "Dépêche du 30 novembre rapportant la proposition de Rosatom."
+            },
+            {
+              "label": "ISW — analyse du 4 décembre",
+              "url": "https://understandingwar.org/research/russia-ukraine/russian-occupation-update-december-4-2026/",
+              "type": "Analyse",
+              "note": "Analyse complémentaire ; ne confirme pas l’application de la trêve."
+            }
+          ]
+        },
+        {
           "title": "Lugano et Bruxelles — deux rendez-vous diplomatiques les 3 et 4 décembre",
-          "body": "À Lugano, la présidence suisse de l’OSCE a convoqué le 33ᵉ Conseil ministériel les 3 et 4 décembre. À Bruxelles, l’ordre du jour provisoire du groupe du Conseil de l’Union européenne chargé de l’élargissement prévoit le 4 décembre un échange sur deux projets de position commune concernant l’Ukraine. Ils portent sur la transition écologique et la connectivité durable, ainsi que sur les ressources, l’agriculture et la cohésion.",
+          "body": "À Lugano, la présidence suisse de l’OSCE a convoqué le 33ᵉ Conseil ministériel les 3 et 4 décembre. À Bruxelles, l’ordre du jour provisoire du groupe du Conseil de l’Union européenne chargé de l’élargissement prévoit le 4 décembre un échange sur deux projets de position commune concernant l’Ukraine. Ils portent sur la transition écologique et la connectivité durable, ainsi que sur les ressources, l’agriculture et la cohésion. Complément du 5 décembre : l’OSCE confirme la clôture du Conseil ministériel le 4 décembre et la volonté de préserver sa capacité d’action. Aucun accord réciproque de désescalade militaire n’est établi par cette annonce.",
           "event_date": "2026-12-04",
           "event_label": "4 décembre 2026",
           "datetime": "2026-12-04T10:00",
@@ -26,6 +114,12 @@
               "url": "https://data.consilium.europa.eu/doc/document/CM-5370-2026-INIT/en/pdf",
               "type": "Source officielle",
               "note": "Ordre du jour provisoire du 4 décembre, point 1 sur l’Ukraine."
+            },
+            {
+              "label": "OSCE — communiqué de clôture du 4 décembre",
+              "url": "https://www.osce.org/chairpersonship/670179",
+              "type": "Source officielle",
+              "note": "Résultat institutionnel de la réunion."
             }
           ]
         },
@@ -890,7 +984,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-04T10:00",
+      "last_update": "2026-12-05T10:44",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1329,10 +1423,48 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Synthèse éditoriale du 4 décembre 2026. À Gaza, les pénuries de carburant et les difficultés d’accès aux abris, à l’eau et aux soins menacent les services essentiels. Le commandement de la force internationale de stabilisation précise un objectif de déploiement initial dans les 60 jours, sans déploiement effectif établi. Au Liban, les manifestations du 4 décembre révèlent des tensions internes autour de l’autorité de l’État. Les circonstances des décès de militaires syriens en Arabie saoudite restent contestées. Le Code One régional existant est conservé ; aucun nouveau niveau individuel n’est attribué.",
+      "summary": "Actualisation du 5 décembre 2026. À Gaza, l’OMS alerte sur les cas suspects de méningite, les difficultés de diagnostic, de soins et d’approvisionnement dans le contexte des inondations. Le Pakistan renouvelle son offre de médiation entre l’Iran et les États-Unis, sans accord ni calendrier commun confirmés. Les pénuries de carburant et les difficultés d’accès aux abris, à l’eau et aux soins persistent ; le déploiement initial de la force internationale de stabilisation demeure une perspective. Les tensions au Liban et les circonstances contestées des décès de militaires syriens en Arabie saoudite restent suivies. Code One régional inchangé.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza — Alerte de l’OMS sur les infections et l’accès au diagnostic",
+          "body": "Lors du point de presse de l’ONU à Genève le 4 décembre, la représentante de l’OMS dans les territoires palestiniens occupés a signalé plus de 570 cas suspects de méningite depuis la mi-octobre. Les inondations, la promiscuité et les difficultés d’accès aux équipements de laboratoire et aux soins aggravent les risques. Le nombre de cas suspects ne constitue pas un bilan de diagnostics confirmés. L’OMS appelle à faciliter l’accès aux fournitures médicales, au matériel de diagnostic et aux équipements essentiels.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-05T10:44",
+          "correction": false,
+          "sources": [
+            {
+              "label": "ONU Genève — point de presse OMS du 4 décembre",
+              "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
+              "type": "Source officielle",
+              "note": "Section consacrée à la santé à Gaza."
+            }
+          ]
+        },
+        {
+          "title": "Iran–États-Unis — Le Pakistan renouvelle son offre de médiation",
+          "body": "Au sommet de l’Organisation de coopération économique à Téhéran le 4 décembre, le Premier ministre pakistanais Shehbaz Sharif a renouvelé son invitation à l’Iran et aux États-Unis à négocier à Islamabad. Il a également rencontré le président iranien. Cette initiative ouvre une possibilité de dialogue ; l’acceptation des deux parties, le calendrier et la tenue de nouvelles négociations ne sont pas établis.",
+          "event_date": "2026-12-04",
+          "event_label": "4 décembre 2026",
+          "datetime": "2026-12-05T10:44",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Radio Pakistan — intervention au sommet de Téhéran",
+              "url": "https://www.radio.gov.pk/04-12-2026/pm-calls-on-eco-member-states-to-make-collective-efforts-for-regional-prosperity",
+              "type": "Source officielle",
+              "note": "Annonce officielle relayée par le média public."
+            },
+            {
+              "label": "Reuters via Yahoo — 4 décembre",
+              "url": "https://malaysia.news.yahoo.com/pakistan-pm-offers-host-iran-153013720.html",
+              "type": "Agence de presse",
+              "note": "Recoupement de la proposition."
+            }
+          ]
+        },
         {
           "title": "Gaza — Risque d’interruption des soins et des services essentiels",
           "body": "Le rapport OCHA daté du 3 décembre et publié le 4 décembre documente des pénuries de carburant, d’importants besoins d’abris hivernaux et des difficultés de fonctionnement des services d’eau et de santé. Le groupe sectoriel Santé coordonné par l’OMS indique que les allocations de carburant financées par l’OMS pour 40 établissements ont cessé le 2 décembre, faute de financement. Il s’agit d’un risque d’interruption de services, et non d’une fermeture confirmée de tous ces établissements. L’accès aux fournitures, l’entretien des équipements et le financement de l’aide restent prioritaires.",
@@ -2222,7 +2354,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-04T19:45",
+      "last_update": "2026-12-05T10:44",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [
