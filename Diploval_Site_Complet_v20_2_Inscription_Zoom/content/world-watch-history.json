@@ -430,9 +430,9 @@
     {
       "uid": "ww-afr01-aid-protection-20261203",
       "dossier_id": "AFR-01",
-      "event_date": "2026-12-02",
+      "event_date": "2026-12-03",
       "title": "Soudan — Protection du personnel humanitaire à Nyala",
-      "summary": "Dans une déclaration du 3 décembre, la coordinatrice humanitaire de l’ONU Denise Brown indique qu’un hébergement humanitaire à Nyala semble avoir été directement touché la veille, alors que des personnels de l’ONU et d’ONG étaient présents. L’ONU rappelle l’obligation de protéger les civils et les travailleurs humanitaires. Les sources consultées ne permettent pas d’établir indépendamment l’auteur de l’attaque ni son bilan.",
+      "summary": "Complément documentaire du 5 décembre : CARE confirme dans son communiqué du 3 décembre que ses locaux humanitaires à Nyala ont été touchés ce jour-là, alors que des personnels de CARE et de l’ONU étaient présents. Le point de presse de l’ONU du 4 décembre confirme la préoccupation concernant la sécurité des personnels humanitaires. La date de l’attaque est corrigée au 3 décembre d’après le communiqué direct de CARE, qui précise les circonstances. L’auteur de l’attaque n’est pas établi indépendamment. Les parties doivent protéger les civils et le personnel humanitaire.",
       "type": "humanitaire",
       "sources": [
         {
@@ -446,10 +446,18 @@
         {
           "label": "Anadolu — déclaration relayée le 3 décembre",
           "url": "https://www.usmuslims.com/service/amp/un-says-drone-attack-targeted-humanitarian-guest-house-in-south-darfur-385148h.htm"
+        },
+        {
+          "label": "CARE — communiqué direct du 3 décembre",
+          "url": "https://www.care.org/media-and-press/direct-drone-strike-on-care-sudan-office-in-nyala-south-darfur/"
+        },
+        {
+          "label": "ONU Genève — transcription du 4 décembre",
+          "url": "https://www.unognewsroom.org/transcript/en/3351/un-geneva-press-briefing-04-december-2026"
         }
       ],
       "published_at": "2026-12-03T18:47:00+01:00",
-      "validated_on": "2026-12-03",
+      "validated_on": "2026-12-05",
       "verification_mode": "assisted"
     },
     {
@@ -545,7 +553,7 @@
       "dossier_id": "EUR-02",
       "event_date": "2026-12-03",
       "title": "Sécurité européenne — Conseil ministériel de l’OSCE à Lugano",
-      "summary": "Le Conseil ministériel de l’OSCE se tient les 3 et 4 décembre à Lugano. Les échanges du premier jour témoignent de profondes divergences entre États participants concernant la guerre en Ukraine, tandis que les discussions sur les futures présidences se poursuivent. La réunion est encore en cours ; aucun résultat final ni nouvel accord de désescalade ne peut être annoncé à ce stade.",
+      "summary": "Le Conseil ministériel de l’OSCE s’est tenu les 3 et 4 décembre à Lugano. Les échanges ont confirmé les divergences sur la guerre en Ukraine. Dans son communiqué de clôture du 4 décembre, l’organisation souligne l’adoption de son budget 2026 et l’accord sur le budget 2027, tandis que les discussions sur les futures présidences doivent se poursuivre à Vienne. La préservation du cadre de dialogue est un facteur institutionnel favorable, sans accord réciproque de désescalade militaire établi.",
       "type": "diplomatie",
       "sources": [
         {
@@ -555,10 +563,14 @@
         {
           "label": "Reuters — compte rendu du 3 décembre",
           "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/"
+        },
+        {
+          "label": "OSCE — communiqué officiel de clôture du 4 décembre",
+          "url": "https://www.osce.org/chairpersonship/670179"
         }
       ],
       "published_at": "2026-12-03T19:00:00+01:00",
-      "validated_on": "2026-12-03",
+      "validated_on": "2026-12-05",
       "verification_mode": "assisted"
     },
     {
@@ -1079,6 +1091,98 @@
       ],
       "published_at": "2026-12-04T19:45:52+01:00",
       "validated_on": "2026-12-04",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr08-health-outbreaks-20261204",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-12-04",
+      "title": "Somalie — Progression des maladies et fragilisation du système de santé",
+      "summary": "Le 4 décembre, le représentant de l’OMS en Somalie a signalé 2 514 cas de diarrhée aqueuse aiguë et de choléra suspecté au cours de la semaine précédente, avec une hausse de plus de 60 % en trois semaines. Les inondations, les déplacements et les difficultés de financement aggravent les risques. Selon l’OMS, environ un tiers seulement des 1 455 structures sanitaires sont pleinement fonctionnelles. Ces données documentent une urgence sanitaire distincte de l’alerte alimentaire déjà recensée.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU Genève — point de presse OMS du 4 décembre",
+          "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing-0"
+        },
+        {
+          "label": "ONU Genève — transcription intégrale du point de presse",
+          "url": "https://www.unognewsroom.org/transcript/en/3351/un-geneva-press-briefing-04-december-2026"
+        }
+      ],
+      "published_at": "2026-12-05T10:44:41+01:00",
+      "validated_on": "2026-12-05",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame01-carrefour-security-20261203",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-03",
+      "title": "Haïti — Reprise annoncée d’infrastructures essentielles à Carrefour",
+      "summary": "Les 3 et 4 décembre, Reuters et Associated Press rapportent une opération conjointe des forces haïtiennes et salvadoriennes. Le président salvadorien annonce la sécurisation d’installations électriques et de la garde côtière à Carrefour. La police haïtienne confirme la coopération opérationnelle. La consolidation du contrôle territorial, la reprise des services et la protection des civils restent à vérifier ; cette annonce ne démontre pas une stabilisation générale du pays.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters via Investing.com — 3 décembre",
+          "url": "https://www.investing.com/news/world-news/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs-5065326"
+        },
+        {
+          "label": "Associated Press — 3 décembre",
+          "url": "https://apnews.com/article/7d4647ddcf91ad5b21fff99c6585379b"
+        }
+      ],
+      "published_at": "2026-12-05T10:44:41+01:00",
+      "validated_on": "2026-12-05",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi01-dialogue-strait-20261203",
+      "dossier_id": "ASI-01",
+      "event_date": "2026-12-03",
+      "title": "Chine–Taïwan — Appels au dialogue et tensions liées aux patrouilles",
+      "summary": "Le ministère taïwanais des Affaires étrangères publie le 3 décembre une déclaration saluant la position américaine concernant les élections locales et les patrouilles chinoises. Reuters rapporte que Washington appelle Pékin à mettre fin aux pressions et à dialoguer avec les autorités élues à Taïwan. Pékin présente ses patrouilles comme des opérations ordinaires de police maritime, selon VOA. Ces positions ne démontrent ni un engagement réciproque de désescalade ni une confrontation imminente.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Ministère taïwanais des Affaires étrangères — 3 décembre",
+          "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=123567&sms=273"
+        },
+        {
+          "label": "Reuters — déclaration américaine",
+          "url": "https://www.reuters.com/world/china/us-says-taiwan-must-be-able-exercise-its-democracy-free-chinese-intimidation-2026-12-01/"
+        },
+        {
+          "label": "VOA — 2 décembre, positions rapportées",
+          "url": "https://www.voanews.com/a/us-congratulates-taiwan-on-local-elections-rejects-interference-allegations-20261202/8230468.html"
+        }
+      ],
+      "published_at": "2026-12-05T10:44:41+01:00",
+      "validated_on": "2026-12-05",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str02-bougainville-peace-20261204",
+      "dossier_id": "STR-02",
+      "event_date": "2026-12-04",
+      "title": "Pacifique — Bougainville : rejet de la ratification et poursuite proposée du processus de paix",
+      "summary": "Le Parlement de Papouasie-Nouvelle-Guinée a refusé le 2 décembre de ratifier le résultat du référendum d’indépendance de Bougainville de 2019, selon le gouvernement autonome et Reuters. Dans une déclaration publiée le 4 décembre, le Premier ministre propose de poursuivre les négociations sur une période de quinze ans. Le rejet est établi ; la nouvelle trajectoire reste une proposition soumise aux discussions constitutionnelles et à l’accord des parties. Ce suivi relève de la stabilité et des processus de paix dans le Pacifique insulaire.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Gouvernement autonome de Bougainville — déclaration du 2 décembre",
+          "url": "https://abg.gov.pg/index.php?%2Fnews%2Fread%2Fstatement-from-president-on-ratification-by-national-parliament="
+        },
+        {
+          "label": "Reuters — vote du 2 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"
+        },
+        {
+          "label": "Gouvernement de Papouasie-Nouvelle-Guinée — déclaration publiée le 4 décembre",
+          "url": "https://www.pmnec.gov.pg/pm-marape-assures-bougainville-that-peace-process-will-continue-following-historic-parliamentary-vote-proposes-15-year-pathway-towards-enhanced-self-government/"
+        }
+      ],
+      "published_at": "2026-12-05T10:44:41+01:00",
+      "validated_on": "2026-12-05",
       "verification_mode": "assisted"
     }
   ],
