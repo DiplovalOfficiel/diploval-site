@@ -8,11 +8,11 @@
       "end": "2026-12-04",
       "title": "Première conférence d’examen du traité sur l’interdiction des armes nucléaires",
       "where": "New York, États-Unis",
-      "status": "en_cours",
-      "focus": "Désarmement, risques nucléaires et conséquences humanitaires. Conclusions finales à suivre.",
+      "status": "resultats",
+      "focus": "Clôture le 4 décembre : selon la conférence de presse finale, adoption par consensus d’une déclaration politique et de décisions pour la période intersessions. Prochaine réunion des États parties prévue en décembre 2028 ; textes adoptés à examiner.",
       "source": {
-        "label": "ONU — conférence",
-        "url": "https://webtv.un.org/en/asset/k17/k17579bohe"
+        "label": "ONU — conférence de presse de clôture du 4 décembre",
+        "url": "https://transcripts.un.org/en/asset/k1n/k1ngmw9zuc"
       },
       "dossiers": []
     },
@@ -57,11 +57,11 @@
       "end": "2026-12-04",
       "title": "Conseil ministériel de l’OSCE",
       "where": "Lugano, Suisse",
-      "status": "en_cours",
-      "focus": "Dialogue multilatéral, sécurité européenne et capacité d’action.",
+      "status": "resultats",
+      "focus": "Clôture confirmée le 4 décembre. L’OSCE souligne les progrès budgétaires et la poursuite des discussions sur les futures présidences à Vienne. Aucun accord de désescalade militaire établi.",
       "source": {
-        "label": "OSCE — programme officiel",
-        "url": "https://www.osce.org/event/mc_2026"
+        "label": "OSCE — communiqué officiel de clôture",
+        "url": "https://www.osce.org/chairpersonship/670179"
       },
       "dossiers": [
         "EUR-02"
@@ -163,10 +163,10 @@
       "title": "Conseil des affaires étrangères de l’Union européenne",
       "where": "Bruxelles, Belgique",
       "status": "annoncee",
-      "focus": "Orientations de politique extérieure ; ordre du jour et résultats à suivre.",
+      "focus": "Selon le calendrier du 4 décembre, échanges prévus sur la guerre en Ukraine, les besoins hivernaux, le soutien européen et la pression sur la Russie.",
       "source": {
-        "label": "Conseil de l’UE — calendrier",
-        "url": "https://www.consilium.europa.eu/en/meetings/calendar/?filters=-3&p=1"
+        "label": "Conseil de l’UE — calendrier du 7 au 20 décembre",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/"
       },
       "dossiers": []
     },
@@ -177,10 +177,10 @@
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
       "status": "annoncee",
-      "focus": "Gouvernance mondiale, relations économiques et rencontres bilatérales.",
+      "focus": "Sommet prévu les 14 et 15 décembre à Miami. Le Kremlin annonce le 4 décembre que Sergueï Lavrov dirigera la délégation russe, selon l’AFP ; aucun entretien bilatéral de paix n’est confirmé.",
       "source": {
-        "label": "Conseil de l’UE — sommet du G20",
-        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+        "label": "AFP — annonce du Kremlin le 4 décembre",
+        "url": "https://www.afp.com/en/putin-set-skip-trump-hosted-g20-summit-florida"
       },
       "dossiers": []
     },
@@ -273,10 +273,10 @@
       "title": "18e sommet de l’Organisation de coopération économique",
       "where": "Téhéran, Iran",
       "status": "tenue",
-      "focus": "Coopération économique et régionale. La participation pakistanaise et des échanges bilatéraux sont documentés le 4 décembre ; conclusions collectives à vérifier.",
+      "focus": "Le 4 décembre, le Premier ministre pakistanais renouvelle son offre de médiation entre l’Iran et les États-Unis. Cette proposition ne constitue pas un accord de reprise des négociations.",
       "source": {
-        "label": "Pakistan — ministère des affaires étrangères, 4 décembre",
-        "url": "https://www.mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-friday-4th-december-2026"
+        "label": "Radio Pakistan — intervention du 4 décembre",
+        "url": "https://www.radio.gov.pk/04-12-2026/pm-calls-on-eco-member-states-to-make-collective-efforts-for-regional-prosperity"
       },
       "dossiers": [
         "ASI-07",
