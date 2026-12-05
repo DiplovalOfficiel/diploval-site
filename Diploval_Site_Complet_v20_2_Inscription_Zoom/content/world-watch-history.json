@@ -457,8 +457,10 @@
         }
       ],
       "published_at": "2026-12-03T18:47:00+01:00",
-      "validated_on": "2026-12-05",
-      "verification_mode": "assisted"
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-05",
+      "updated_at": "2026-12-05T10:44:41+01:00"
     },
     {
       "uid": "ww-afr08-regional-food-warning-20261202",
@@ -570,8 +572,10 @@
         }
       ],
       "published_at": "2026-12-03T19:00:00+01:00",
-      "validated_on": "2026-12-05",
-      "verification_mode": "assisted"
+      "validated_on": "2026-12-03",
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-05",
+      "updated_at": "2026-12-05T10:44:41+01:00"
     },
     {
       "uid": "ww-mor02-un-rights-report-20261201",

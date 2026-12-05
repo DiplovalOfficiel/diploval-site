@@ -27,7 +27,8 @@
               "type": "Source officielle",
               "note": "Publication institutionnelle du 4 décembre à 23 h 05."
             }
-          ]
+          ],
+          "world_topic": "paix"
         },
         {
           "title": "Sécurité maritime — Conclusions de la conférence de Paris sur la flotte fantôme",
@@ -49,7 +50,8 @@
               "type": "Agence de presse",
               "note": "Recoupement de la réunion et des orientations annoncées."
             }
-          ]
+          ],
+          "world_topic": "securite"
         },
         {
           "title": "Russie–France–Royaume-Uni — Convocations diplomatiques et contestation d’un document",
@@ -71,7 +73,8 @@
               "type": "Source officielle",
               "note": "Confirmation officielle de la démarche française."
             }
-          ]
+          ],
+          "world_topic": "diplomatie"
         },
         {
           "title": "Zaporijjia — Échéance proposée pour une trêve technique",
@@ -93,7 +96,8 @@
               "type": "Analyse",
               "note": "Analyse complémentaire ; ne confirme pas l’application de la trêve."
             }
-          ]
+          ],
+          "world_topic": "paix"
         },
         {
           "title": "Lugano et Bruxelles — deux rendez-vous diplomatiques les 3 et 4 décembre",
@@ -121,7 +125,8 @@
               "type": "Source officielle",
               "note": "Résultat institutionnel de la réunion."
             }
-          ]
+          ],
+          "world_topic": "diplomatie"
         },
         {
           "title": "Russie–Ukraine–OTAN — Passage au Code One : risque d’élargissement du conflit",
@@ -1441,7 +1446,8 @@
               "type": "Source officielle",
               "note": "Section consacrée à la santé à Gaza."
             }
-          ]
+          ],
+          "world_topic": "humanitaire"
         },
         {
           "title": "Iran–États-Unis — Le Pakistan renouvelle son offre de médiation",
@@ -1463,7 +1469,8 @@
               "type": "Agence de presse",
               "note": "Recoupement de la proposition."
             }
-          ]
+          ],
+          "world_topic": "paix"
         },
         {
           "title": "Gaza — Risque d’interruption des soins et des services essentiels",
@@ -1485,7 +1492,8 @@
               "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
               "type": "Organisation internationale"
             }
-          ]
+          ],
+          "world_topic": "humanitaire"
         },
         {
           "title": "Gaza — Perspective de déploiement initial de la force internationale de stabilisation",
@@ -1507,7 +1515,8 @@
               "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
               "type": "Presse"
             }
-          ]
+          ],
+          "world_topic": "paix"
         },
         {
           "title": "Gaza — Intempéries et dégradation des conditions humanitaires",
@@ -1529,7 +1538,8 @@
           ],
           "datetime": "2026-12-02T17:00",
           "event_label": "2 décembre 2026",
-          "correction": false
+          "correction": false,
+          "world_topic": "humanitaire"
         },
         {
           "title": "Gaza — Autorisation d’un déploiement pilote de la force internationale",

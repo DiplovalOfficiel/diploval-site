@@ -478,6 +478,16 @@ collections:
                   - { label: "Date et heure de publication de l’entrée", name: "datetime", widget: "datetime", format: "YYYY-MM-DDTHH:mm", date_format: "DD/MM/YYYY", time_format: "HH:mm", hint: "Date de publication de l’entrée dans Diploval, distincte de la date des faits. Avant de modifier la synthèse ou le niveau, conserver une version dans content/points-information-versions.json : le CMS ne crée pas ce snapshot automatiquement." }
                   - { label: "Titre court", name: "title", widget: "string" , hint: "Titre affiché au public sur la page et dans les listes. Le modifier peut affecter une adresse calculée automatiquement : conserver l’identifiant stable." }
                   - { label: "Texte", name: "body", widget: "text" , hint: "Compte rendu de cette étape de suivi : distinguer les faits confirmés, les déclarations attribuées et les incertitudes." }
+                  - label: "Thème du fil mondial (facultatif)"
+                    name: "world_topic"
+                    widget: "select"
+                    required: false
+                    options:
+                      - { label: "Diplomatie", value: "diplomatie" }
+                      - { label: "Paix", value: "paix" }
+                      - { label: "Le vivant / humanitaire", value: "humanitaire" }
+                      - { label: "Sécurité / droit", value: "securite" }
+                      - { label: "Droit et institutions", value: "droit" }
                   - { label: "Correction substantielle", name: "correction", widget: "boolean", default: false, required: false , hint: "Cochez si cette mise à jour corrige substantiellement une affirmation antérieure ; expliquer ce qui change dans le texte." }
                   - label: "Sources de cette mise à jour"
                     name: "sources"
