@@ -1188,6 +1188,52 @@
       "published_at": "2026-12-05T10:44:41+01:00",
       "validated_on": "2026-12-05",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr03-icg-ceasefire-20261205",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-05",
+      "title": "RDC — Appel du Groupe de contact des Grands Lacs à interrompre les hostilités",
+      "summary": "Dans une déclaration du 5 décembre, le Groupe de contact international présidé par la France condamne l’intensification des affrontements dans l’est de la RDC et demande au FRN de cesser sa progression vers Uvira. Les participants appellent les parties à respecter les engagements de cessez-le-feu et à permettre l’accès humanitaire. Ce texte constitue une démarche diplomatique officielle, non la preuve d’une interruption effective des combats.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "France Diplomatie — déclaration du 5 décembre",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-du-groupe-de-contact-international-pour-la-region-des-grands-lac"
+        },
+        {
+          "label": "Département d’État américain — déclaration relayée par Public",
+          "url": "https://pubt.io/view/ADA29BBC0919BAE120D3F28C6E0F2C832EF1B075"
+        },
+        {
+          "label": "Arab News — compte rendu du 5 décembre",
+          "url": "https://www.arabnews.com/world/western-powers-urge-halt-to-anti-govt-advance-in-east-drc-3015367"
+        }
+      ],
+      "published_at": "2026-12-05T22:21:03+01:00",
+      "validated_on": "2026-12-05",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-doha-egypt-saudi-20261205",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-05",
+      "title": "Soudan — Concertation égypto-saoudienne pour un cessez-le-feu",
+      "summary": "Le 5 décembre, les ministres égyptien et saoudien des Affaires étrangères se sont rencontrés en marge du Doha Forum. Selon le service d’information du gouvernement égyptien, ils soutiennent la recherche d’un cessez-le-feu et d’un processus politique inclusif conduit par les Soudanais, dans le respect de l’unité du pays. Cette concertation ne constitue pas un accord des belligérants et ne démontre pas la reprise du cadre de médiation Quad.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Service d’information du gouvernement égyptien — 5 décembre",
+          "url": "https://sis.gov.eg/en/media-center/news/egypt-reaffirms-full-support-for-saudi-arabias-security-stability/"
+        },
+        {
+          "label": "Ahram Online — compte rendu du 5 décembre",
+          "url": "https://english.ahram.org.eg/NewsContent/1/1234/585157/Egypt/Foreign-Affairs/Egypt-Foreign-Minister-meets-Saudi%2C-Kuwaiti-counte.aspx"
+        }
+      ],
+      "published_at": "2026-12-05T22:21:03+01:00",
+      "validated_on": "2026-12-05",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []

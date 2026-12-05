@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-05",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -88,13 +88,17 @@
       "end": "2026-12-07",
       "title": "Doha Forum",
       "where": "Doha, Qatar",
-      "status": "annoncee",
-      "focus": "Confiance mondiale, dialogue et médiation. Programme principal les 5–6 ; événements partenaires le 7.",
+      "status": "en_cours",
+      "focus": "Ouverture confirmée le 5 décembre. Les participants abordent notamment la médiation Iran–États-Unis, Gaza et la coopération régionale. Les échanges du premier jour ne constituent pas un accord de paix. Programme principal les 5–6 ; événements partenaires le 7.",
       "source": {
-        "label": "Doha Forum — informations officielles",
-        "url": "https://dohaforum.org/about-us/faq"
+        "label": "Euronews — compte rendu de l’ouverture du 5 décembre",
+        "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
       },
-      "dossiers": []
+      "dossiers": [
+        "MOR-01",
+        "MOR-03",
+        "AFR-01"
+      ]
     },
     {
       "id": "pap-session-2026",
@@ -296,6 +300,37 @@
         "url": "https://www.un.org/sg/fr/node/401528"
       },
       "dossiers": []
+    },
+    {
+      "id": "doha-mediation-protection-20261204",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "title": "Doha — Déclaration sur la protection de la médiation dans les conflits armés",
+      "where": "Doha, Qatar",
+      "status": "resultats",
+      "focus": "Réunion de haut niveau organisée par le Qatar, la Finlande et la Türkiye. Adoption d’une déclaration soutenue, selon le ministère qatari, par 72 États et quatre organisations internationales. Elle réaffirme les protections existantes, l’intégrité des médiations, la confidentialité et l’impartialité, sans créer de nouvelles obligations juridiques.",
+      "source": {
+        "label": "Ministère qatari des Affaires étrangères — communiqué du 4 décembre",
+        "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/04/convening-of-a-high-level-meeting-of-members-of-the-group-of-friends-of-mediation-in-doha"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "doha-regional-quartet-20261205",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "title": "Doha — Septième réunion ministérielle du quartet régional",
+      "where": "Doha, Qatar",
+      "status": "resultats",
+      "focus": "Arabie saoudite, Égypte, Pakistan et Türkiye : soutien réaffirmé à la médiation du Pakistan et du Qatar et poursuite des consultations sur les crises régionales.",
+      "source": {
+        "label": "Agence officielle saoudienne SPA — 5 décembre",
+        "url": "https://www.spa.gov.sa/en/N2743837"
+      },
+      "dossiers": [
+        "MOR-03",
+        "MOR-01"
+      ]
     }
   ]
 }

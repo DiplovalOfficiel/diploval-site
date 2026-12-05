@@ -3,10 +3,56 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 5 décembre 2026. La consultation du 4 décembre propose des négociations structurées avec Moscou, sans acceptation russe ni cessez-le-feu établis. Paris et Londres annoncent une coordination renforcée des mesures contre la flotte fantôme dans le cadre du droit international. Les convocations diplomatiques réciproques du 4 décembre sont confirmées ; le document contesté ne démontre aucun projet de confrontation nucléaire. La trêve technique proposée à Zaporijjia reste à vérifier. Le Code One validé le 3 décembre pour le risque d’élargissement du conflit est maintenu ; aucune nouvelle autorisation collective d’interception aérienne ni confrontation directe Russie–OTAN n’est établie par les sources consultées.",
+      "summary": "Actualisation du 5 décembre 2026 au soir. Moscou demande des clarifications sur les positions européennes avant toute modification du format de négociation proposé le 4 décembre, sans exclure tout dialogue. De nouvelles frappes affectent les populations et les infrastructures ukrainiennes. La coordination des mesures contre la flotte fantôme et les convocations diplomatiques réciproques du 4 décembre restent suivies. La trêve technique proposée à Zaporijjia demeure à vérifier. Le Code One validé le 3 décembre pour le risque d’élargissement du conflit est maintenu ; aucune confrontation directe Russie–OTAN ni nouvelle autorisation collective d’interception aérienne n’est établie dans les sources examinées.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Moscou demande des clarifications sur le format des négociations",
+          "body": "Le 5 décembre, le porte-parole du Kremlin indique, selon Reuters citant TASS et RIA, que le dialogue avec les Européens est nécessaire mais que leurs positions doivent être clarifiées avant toute modification du format. Il met en doute l’utilité de la configuration multilatérale proposée le 4 décembre, en invoquant notamment un document dont Paris et Londres contestent l’authenticité. La décision sur une participation européenne relève, selon lui, du président russe. Il ne s’agit ni d’une acceptation du format proposé ni d’une rupture de tout dialogue.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-05",
+          "event_label": "5 décembre 2026",
+          "datetime": "2026-12-05T22:21",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 5 décembre, déclaration de Moscou",
+              "url": "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/",
+              "type": "Agence de presse",
+              "note": "Texte consulté ; déclarations russes relayées par Reuters."
+            },
+            {
+              "label": "Conseil de l’Union européenne — déclaration du 4 décembre",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+              "type": "Source officielle",
+              "note": "Position commune des participants à la consultation."
+            }
+          ]
+        },
+        {
+          "title": "Ukraine — Nouvelles frappes et risques pour les infrastructures vitales",
+          "body": "Reuters rapporte le 5 décembre de nouvelles frappes russes, notamment à Kyiv et dans le secteur de Kaniv. Selon les autorités ukrainiennes, des civils ont été tués et une centrale hydroélectrique figurait parmi les objectifs visés. La circulation sur le barrage a été interrompue. Le bilan et l’étendue des dommages demeurent évolutifs ; les sources consultées ne permettent pas de conclure à une rupture du barrage. La protection des populations et des services essentiels demeure prioritaire.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-05",
+          "event_label": "5 décembre 2026",
+          "datetime": "2026-12-05T22:21",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — dépêche actualisée du 5 décembre, via ThePrint",
+              "url": "https://theprint.in/world/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/3118711/",
+              "type": "Agence de presse",
+              "note": "Déclarations attribuées aux autorités ukrainiennes ; bilan évolutif."
+            },
+            {
+              "label": "New Voice of Ukraine — 5 décembre",
+              "url": "https://english.nv.ua/russian-war/kaniv-in-cherkasy-oblast-hit-by-ballistic-and-cruise-missiles-50665423.html",
+              "type": "Média",
+              "note": "Recoupement de la fermeture à la circulation ; source ukrainienne."
+            }
+          ]
+        },
         {
           "title": "Consultations du 4 décembre — Proposition de négociations structurées avec Moscou",
           "body": "Les conseillers à la sécurité nationale de la France, de l’Allemagne, de l’Italie, de la Pologne et du Royaume-Uni, des négociateurs ukrainiens et des représentants de l’UE, de l’OTAN et des États-Unis ont examiné les conditions d’un règlement et les garanties de sécurité. Leur déclaration commune propose des discussions réunissant des émissaires ukrainiens, russes, américains et européens autour d’un ordre du jour structuré. Moscou est invité à convenir d’une date. La Russie ne participait pas à cette consultation ; son acceptation et un cessez-le-feu effectif ne sont pas établis.",
@@ -989,7 +1035,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-05T10:44",
+      "last_update": "2026-12-05T22:21",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1428,10 +1474,39 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 5 décembre 2026. À Gaza, l’OMS alerte sur les cas suspects de méningite, les difficultés de diagnostic, de soins et d’approvisionnement dans le contexte des inondations. Le Pakistan renouvelle son offre de médiation entre l’Iran et les États-Unis, sans accord ni calendrier commun confirmés. Les pénuries de carburant et les difficultés d’accès aux abris, à l’eau et aux soins persistent ; le déploiement initial de la force internationale de stabilisation demeure une perspective. Les tensions au Liban et les circonstances contestées des décès de militaires syriens en Arabie saoudite restent suivies. Code One régional inchangé.",
+      "summary": "Actualisation du 5 décembre 2026 au soir. Au Doha Forum, quatre États réaffirment leur soutien à la médiation menée par le Pakistan et le Qatar entre l’Iran et les États-Unis, sans accord ni calendrier commun confirmés. À Gaza, les risques sanitaires, les difficultés de diagnostic, de soins et d’approvisionnement restent préoccupants. Le déploiement initial de la force internationale de stabilisation demeure une perspective. Les tensions au Liban et les circonstances contestées des décès de militaires syriens en Arabie saoudite restent suivies. Code One régional inchangé.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Doha — Quatre États réaffirment leur soutien à la médiation Iran–États-Unis",
+          "body": "Le 5 décembre, en marge du Doha Forum, les ministres des Affaires étrangères de l’Arabie saoudite, de l’Égypte, du Pakistan et de la Türkiye ont réaffirmé leur soutien aux efforts de médiation pakistanais et qataris. Associated Press rapporte également des échanges du ministre iranien avec plusieurs homologues de la région. Les déclarations des responsables iranien et qatari témoignent de difficultés persistantes : aucune conclusion d’un accord de paix ni reprise formelle de négociations entre Washington et Téhéran n’est établie.",
+          "world_topic": "paix",
+          "event_date": "2026-12-05",
+          "event_label": "5 décembre 2026",
+          "datetime": "2026-12-05T22:21",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Agence officielle saoudienne SPA — réunion du 5 décembre",
+              "url": "https://www.spa.gov.sa/en/N2743837",
+              "type": "Source officielle",
+              "note": "Communiqué accessible sous forme d’extrait ; soutien à la médiation."
+            },
+            {
+              "label": "Associated Press — compte rendu du Doha Forum",
+              "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
+              "type": "Agence de presse",
+              "note": "Article consulté ; échanges diplomatiques et difficultés signalées."
+            },
+            {
+              "label": "Dawn — 5 décembre",
+              "url": "https://www.dawn.com/news/2049185",
+              "type": "Média",
+              "note": "Compte rendu des déclarations du ministère pakistanais."
+            }
+          ]
+        },
         {
           "title": "Gaza — Alerte de l’OMS sur les infections et l’accès au diagnostic",
           "body": "Lors du point de presse de l’ONU à Genève le 4 décembre, la représentante de l’OMS dans les territoires palestiniens occupés a signalé plus de 570 cas suspects de méningite depuis la mi-octobre. Les inondations, la promiscuité et les difficultés d’accès aux équipements de laboratoire et aux soins aggravent les risques. Le nombre de cas suspects ne constitue pas un bilan de diagnostics confirmés. L’OMS appelle à faciliter l’accès aux fournitures médicales, au matériel de diagnostic et aux équipements essentiels.",
@@ -2364,7 +2439,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-05T10:44",
+      "last_update": "2026-12-05T22:21",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [
