@@ -1,6 +1,42 @@
 {
   "publications": [
     {
+      "id": "le-pouvoir-face-au-droit",
+      "title": "Le pouvoir face au droit",
+      "date_label": "6 décembre 2026",
+      "version": "Version 1.0",
+      "meta": "Livret citoyen · 6 décembre 2026",
+      "type": "Dossier d’analyse",
+      "type_filter": "analyse",
+      "scope": "National",
+      "scope_filter": "national",
+      "status": "Publié",
+      "visible": true,
+      "featured": false,
+      "summary": "Comment comprendre une dépense publique, obtenir une réponse et faire valoir ses droits quand une démarche se bloque ? Diploval ouvre son livret citoyen à vos expériences et à vos propositions.",
+      "short_summary": "Argent public, explication des refus, accès aux services et coût des démarches.",
+      "details": "Le livret illustré présente quatre pistes en langage courant. Les contributions portent sur cette édition de deux pages.",
+      "keywords": "droit argent public transparence dépenses recours frais consultation citoyens institutions",
+      "format": "Livret citoyen · PDF · 2 pages",
+      "cover": "assets/covers/le-pouvoir-face-au-droit-citoyen.jpg",
+      "pdf": "assets/documents/le-pouvoir-face-au-droit-livret-citoyen-v1.pdf",
+      "participation_enabled": true,
+      "participation_status": "Consultation ouverte",
+      "participation_opens": "2026-12-06",
+      "participation_schedule": "La consultation est ouverte sans date de clôture fixée. Sa clôture sera annoncée sur cette page.",
+      "participation_question": "Qu’est-ce qui vous aide ou vous empêche de comprendre une dépense publique, d’obtenir une réponse ou de faire examiner un refus ?",
+      "participation_established": "Le livret présente quatre pistes : expliquer les dépenses, motiver les refus, garder un interlocuteur accessible et examiner les frais laissés à charge.",
+      "participation_uncertain": "Quels obstacles rencontrez-vous ? Quelles pratiques fonctionnent déjà, et quelles propositions seraient difficiles à appliquer pour les services publics ?",
+      "participation_not_presumed": "Une difficulté peut venir des délais, de l’organisation du service ou des règles applicables. Une expérience favorable ou un désaccord éclaire aussi la consultation.",
+      "participation_sections": [
+        "Comprendre les dépenses publiques",
+        "Expliquer et réexaminer les refus",
+        "Accéder à un interlocuteur",
+        "Prendre en compte le coût des démarches"
+      ],
+      "participation_followup": "Diploval examinera les contributions et présentera ici les propositions retenues, les désaccords et les questions encore ouvertes."
+    },
+    {
       "id": "la-guerre-la-paix-et-les-interets-de-pouvoir",
       "title": "La guerre, la paix et les intérêts de pouvoir",
       "type": "Synthèse",
