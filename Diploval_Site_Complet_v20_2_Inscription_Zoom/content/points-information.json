@@ -3,10 +3,27 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 5 décembre 2026 au soir. Moscou demande des clarifications sur les positions européennes avant toute modification du format de négociation proposé le 4 décembre, sans exclure tout dialogue. De nouvelles frappes affectent les populations et les infrastructures ukrainiennes. La coordination des mesures contre la flotte fantôme et les convocations diplomatiques réciproques du 4 décembre restent suivies. La trêve technique proposée à Zaporijjia demeure à vérifier. Le Code One validé le 3 décembre pour le risque d’élargissement du conflit est maintenu ; aucune confrontation directe Russie–OTAN ni nouvelle autorisation collective d’interception aérienne n’est établie dans les sources examinées.",
+      "summary": "Actualisation du 6 décembre 2026. Le directeur de la CIA exprime une appréciation prudente des perspectives de règlement avant le printemps 2027 ; il ne s’agit pas d’une décision de Moscou. Les clarifications demandées par Moscou sur les positions européennes, les risques pesant sur les infrastructures ukrainiennes et la proposition de trêve technique à Zaporijjia restent suivis. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "États-Unis — Évaluation prudente du directeur de la CIA sur les perspectives de négociation",
+          "body": "Le directeur de la CIA John Ratcliffe estime le 5 décembre que la Russie serait peu disposée à envisager un règlement diplomatique avant le printemps 2027, selon Reuters le 6 décembre. Cette appréciation américaine contraste avec les déclarations optimistes antérieures des négociateurs américains. Elle ne constitue ni une décision russe, ni une date de négociation arrêtée.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-05",
+          "event_label": "5 décembre 2026",
+          "datetime": "2026-12-06T11:13",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 6 décembre",
+              "url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/",
+              "note": "Déclaration du 5 décembre relayée le 6.",
+              "type": "Agence de presse"
+            }
+          ]
+        },
         {
           "title": "Moscou demande des clarifications sur le format des négociations",
           "body": "Le 5 décembre, le porte-parole du Kremlin indique, selon Reuters citant TASS et RIA, que le dialogue avec les Européens est nécessaire mais que leurs positions doivent être clarifiées avant toute modification du format. Il met en doute l’utilité de la configuration multilatérale proposée le 4 décembre, en invoquant notamment un document dont Paris et Londres contestent l’authenticité. La décision sur une participation européenne relève, selon lui, du président russe. Il ne s’agit ni d’une acceptation du format proposé ni d’une rupture de tout dialogue.",
@@ -1035,7 +1052,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-05T22:21",
+      "last_update": "2026-12-06T11:13",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1474,13 +1491,36 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 5 décembre 2026 au soir. Au Doha Forum, quatre États réaffirment leur soutien à la médiation menée par le Pakistan et le Qatar entre l’Iran et les États-Unis, sans accord ni calendrier commun confirmés. À Gaza, les risques sanitaires, les difficultés de diagnostic, de soins et d’approvisionnement restent préoccupants. Le déploiement initial de la force internationale de stabilisation demeure une perspective. Les tensions au Liban et les circonstances contestées des décès de militaires syriens en Arabie saoudite restent suivies. Code One régional inchangé.",
+      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
         {
+          "title": "Gaza — Israël annonce la mort d’un responsable militaire du Hamas",
+          "body": "Le 6 décembre, les autorités israéliennes annoncent avoir tué un responsable militaire du Hamas lors d’une frappe à Gaza. Reuters et Associated Press rapportent l’annonce. Des victimes supplémentaires sont signalées par l’hôpital Al-Shifa selon AP ; l’identité des personnes décédées et la qualification des circonstances restent à vérifier. L’annonce israélienne ne constitue pas une confirmation indépendante de l’identité de la personne visée. La protection des civils demeure prioritaire.",
+          "world_topic": "securite",
+          "event_date": "2026-12-06",
+          "event_label": "6 décembre 2026",
+          "datetime": "2026-12-06T11:13",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 6 décembre",
+              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+              "note": "Annonce militaire attribuée.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Associated Press — 6 décembre",
+              "url": "https://apnews.com/article/47441d4acef979e171e5b765d8ea0e25",
+              "note": "Annonce israélienne et bilan hospitalier attribué.",
+              "type": "Agence de presse"
+            }
+          ]
+        },
+        {
           "title": "Doha — Quatre États réaffirment leur soutien à la médiation Iran–États-Unis",
-          "body": "Le 5 décembre, en marge du Doha Forum, les ministres des Affaires étrangères de l’Arabie saoudite, de l’Égypte, du Pakistan et de la Türkiye ont réaffirmé leur soutien aux efforts de médiation pakistanais et qataris. Associated Press rapporte également des échanges du ministre iranien avec plusieurs homologues de la région. Les déclarations des responsables iranien et qatari témoignent de difficultés persistantes : aucune conclusion d’un accord de paix ni reprise formelle de négociations entre Washington et Téhéran n’est établie.",
+          "body": "Le 5 décembre, en marge du Doha Forum, les ministres des Affaires étrangères de l’Arabie saoudite, de l’Égypte, du Pakistan et de la Türkiye ont réaffirmé leur soutien aux efforts de médiation pakistanais et qataris. Associated Press rapporte également des échanges du ministre iranien avec plusieurs homologues de la région. Les déclarations des responsables iranien et qatari témoignent de difficultés persistantes : aucune conclusion d’un accord de paix ni reprise formelle de négociations entre Washington et Téhéran n’est établie. Complément du 6 décembre : le compte rendu d’Associated Press publié le 5 décembre rapporte que le ministre iranien souligne le risque de dégradation de la situation et que le Premier ministre qatari reconnaît les obstacles à la médiation. Ces déclarations nuancent les perspectives sans démontrer l’abandon du dialogue.",
           "world_topic": "paix",
           "event_date": "2026-12-05",
           "event_label": "5 décembre 2026",
@@ -1504,6 +1544,12 @@
               "url": "https://www.dawn.com/news/2049185",
               "type": "Média",
               "note": "Compte rendu des déclarations du ministère pakistanais."
+            },
+            {
+              "label": "Associated Press via Los Angeles Times — 5 décembre",
+              "url": "https://www.latimes.com/world-nation/story/2026-12-05/iran-at-doha-forum-says-war-with-us-remains-volatile",
+              "note": "Positions iranienne et qatarie ; difficultés de la médiation.",
+              "type": "Agence de presse"
             }
           ]
         },
@@ -2439,7 +2485,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-05T22:21",
+      "last_update": "2026-12-06T11:13",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

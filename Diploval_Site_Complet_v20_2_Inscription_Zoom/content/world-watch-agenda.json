@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-06",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -294,10 +294,10 @@
       "title": "Conférence de haut niveau sur l’humanité dans la guerre",
       "where": "Mer Morte, Jordanie",
       "status": "annoncee",
-      "focus": "Renforcer l’engagement politique pour le droit international humanitaire. Protection des civils, des personnels de santé et accès aux secours ; participation du secrétaire général de l’ONU annoncée.",
+      "focus": "Renforcer l’engagement politique pour le droit international humanitaire. Protection des civils, des personnels de santé et accès aux secours ; participation du secrétaire général de l’ONU annoncée. La Commission européenne confirme le 4 décembre la participation de la commissaire Hadja Lahbib, aux côtés de représentants de plus de 100 pays et d’organisations internationales.",
       "source": {
-        "label": "ONU — point de presse du 3 décembre",
-        "url": "https://www.un.org/sg/fr/node/401528"
+        "label": "Commission européenne — annonce du 4 décembre",
+        "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commissioner-lahbib-reaffirm-eu-commitment-international-humanitarian-law-humanity-war-conference-2026-12-04_en"
       },
       "dossiers": []
     },
@@ -330,6 +330,22 @@
       "dossiers": [
         "MOR-03",
         "MOR-01"
+      ]
+    },
+    {
+      "id": "myanmar-hrc-special-20261207",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "title": "ONU — Session extraordinaire sur les droits des Rohingyas et des autres minorités au Myanmar",
+      "where": "Genève, Suisse",
+      "status": "annoncee",
+      "focus": "Session annoncée le 4 décembre pour le 7 décembre à 14 h, à la suite de l’arrêt de la Cour internationale de Justice du 19 novembre. Examen de la situation des droits humains ; conclusions à suivre.",
+      "source": {
+        "label": "ONU Genève — communiqué du 4 décembre",
+        "url": "https://www.ungeneva.org/fr/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims"
+      },
+      "dossiers": [
+        "ASI-08"
       ]
     }
   ]

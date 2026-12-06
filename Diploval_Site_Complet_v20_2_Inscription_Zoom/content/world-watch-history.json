@@ -1010,7 +1010,7 @@
       "dossier_id": "MOR-02",
       "event_date": "2026-12-04",
       "title": "Liban — Manifestations et tensions autour de l’autorité de l’État",
-      "summary": "Reuters et Associated Press rapportent le 4 décembre d’importantes manifestations antigouvernementales à l’appel du Hezbollah, dans le contexte des désaccords portant sur ses armes et sur les décisions du gouvernement. Des tensions avec les forces de sécurité sont signalées. Cette évolution concerne la stabilité institutionnelle intérieure du Liban ; elle ne suffit pas à démontrer une nouvelle extension du conflit régional.",
+      "summary": "Reuters et Associated Press rapportent le 4 décembre d’importantes manifestations antigouvernementales à l’appel du Hezbollah, dans le contexte des désaccords portant sur ses armes et sur les décisions du gouvernement. Des tensions avec les forces de sécurité sont signalées. Cette évolution concerne la stabilité institutionnelle intérieure du Liban ; elle ne suffit pas à démontrer une nouvelle extension du conflit régional. Complément du 6 décembre : le président Joseph Aoun appelle à la désescalade après les manifestations et les blessures signalées parmi les personnels de sécurité. Il s’agit d’un appel à l’apaisement, non d’une fin confirmée de la mobilisation.",
       "type": "securite",
       "sources": [
         {
@@ -1020,11 +1020,21 @@
         {
           "label": "Associated Press — 4 décembre",
           "url": "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045"
+        },
+        {
+          "label": "Reuters via Yahoo — 6 décembre",
+          "url": "https://malaysia.news.yahoo.com/lebanons-aoun-urges-escalation-days-091151195.html"
+        },
+        {
+          "label": "L’Orient-Le Jour — 6 décembre",
+          "url": "https://www.lorientlejour.com/article/1556788/aoun-deplore-que-les-manifestations-du-hezbollah-sont-sorties-de-leur-cadre-pacifique-et-met-en-garde-contre-une-escalade.html"
         }
       ],
       "published_at": "2026-12-04T19:45:52+01:00",
       "validated_on": "2026-12-04",
-      "verification_mode": "assisted"
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-06",
+      "updated_at": "2026-12-06T11:13:00+01:00"
     },
     {
       "uid": "ww-mor04-syria-saudi-incident-20261203",
@@ -1233,6 +1243,77 @@
       ],
       "published_at": "2026-12-05T22:21:03+01:00",
       "validated_on": "2026-12-05",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-saudi-response-20261205",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-05",
+      "title": "Yémen–Arabie saoudite — Riposte annoncée et nouvelles menaces",
+      "summary": "Le 5 décembre, la coalition dirigée par Riyad annonce une riposte après des attaques attribuées aux Houthis sur le territoire saoudien. Les Houthis revendiquent des attaques et les présentent comme une réponse à des opérations saoudiennes. Les comptes rendus font état de dégâts limités au port de Farasan, sans blessés selon la coalition. La sécurité des populations, des installations civiles et de la navigation demeure préoccupante ; les bilans et la portée des opérations restent à vérifier.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 5 décembre, via Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites/"
+        },
+        {
+          "label": "The National — 5 décembre, actualisé le 6",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/"
+        },
+        {
+          "label": "Anadolu — déclaration de la coalition",
+          "url": "https://h.aa.com.tr/en/world/saudi-led-coalition-reports-houthi-missile-drone-attacks-in-farasan-southern-region/4148723"
+        }
+      ],
+      "published_at": "2026-12-06T11:13:00+01:00",
+      "validated_on": "2026-12-06",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-blue-nile-civilian-sites-20261205",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-05",
+      "title": "Soudan — Atteintes signalées à des logements dans le Nil Bleu",
+      "summary": "Le 5 décembre, Sudan Tribune et Anadolu rapportent des dommages à des logements à Wad al-Mahi, sans victime signalée, selon des sources locales et une organisation de la société civile. Cette dernière attribue l’attaque aux Forces de soutien rapide (FSR). Sudan Tribune rapporte également qu’un des logements était utilisé par des forces alliées à l’armée. L’attribution et la qualification juridique restent à établir indépendamment. La protection des populations et des services essentiels demeure prioritaire.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Sudan Tribune — 5 décembre",
+          "url": "https://sudantribune.com/article/322014"
+        },
+        {
+          "label": "Anadolu — 5 décembre",
+          "url": "https://www.aa.com.tr/en/africa/rsf-drone-targets-civilian-sites-in-sudans-blue-nile-state-rights-group-says/4148827"
+        }
+      ],
+      "published_at": "2026-12-06T11:13:00+01:00",
+      "validated_on": "2026-12-06",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi02-china-philippines-water-cannon-20261205",
+      "dossier_id": "ASI-02",
+      "event_date": "2026-12-05",
+      "title": "Mer de Chine méridionale — Usage de canons à eau contre un navire philippin",
+      "summary": "Les garde-côtes chinois reconnaissent avoir utilisé des canons à eau le 5 décembre contre un navire des garde-côtes philippins à proximité d’un navire de recherche chinois. Pékin présente son intervention comme nécessaire ; Manille la dénonce et affirme qu’elle a créé un risque de collision. Cette évolution opérationnelle prolonge le différend sur les recherches maritimes déjà recensé le 4 décembre. Les revendications juridiques des parties restent opposées.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters via Internazionale — 6 décembre",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea"
+        },
+        {
+          "label": "ABS-CBN News — 5 décembre, déclaration philippine",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/5/china-coast-guard-ship-carried-out-dangerous-maneuvers-vs-brp-teresa-magbanua-pcg-says-1819"
+        },
+        {
+          "label": "GMA — 6 décembre, réponse chinoise et réaction américaine",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011818/china-water-cannons-vs-pcg-ship-off-ilocos-norte-was-legitimate-restrained/story/?just_in="
+        }
+      ],
+      "published_at": "2026-12-06T11:13:00+01:00",
+      "validated_on": "2026-12-06",
       "verification_mode": "assisted"
     }
   ],
