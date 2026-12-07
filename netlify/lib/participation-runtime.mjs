@@ -1,5 +1,6 @@
 // Composition Netlify, collecte publique maintenue fermée.
 import {randomUUID} from "node:crypto";
+import {loadApprovedRelease,trustedReleaseEnvironment} from "./participation-release.mjs";
 import {decodeEncryptionKey} from "./dialogue-encrypted-store.mjs";
 import {createModeratorAccess} from "./dialogue-moderator-access.mjs";
 import {createParticipationService} from "../../docs/consultations/v02/participation-service.mjs";
@@ -11,23 +12,25 @@ import candidate from "../../docs/consultations/v04/droit-candidat-v1.json" with
 const fail=()=>{throw Object.assign(Error("Configuration privée modulaire incomplète."),{status:503})};
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 export function createParticipationAdminRuntime({env,getStore,verifySession,now=()=>new Date()}={}){
- if(env?.DIPLOVAL_PARTICIPATION_ADMIN!=="recette")return null;
- // Only the dedicated fictitious space is accessible in this release.
- // Production data and activation are deliberately not reachable.
+ const mode=env?.DIPLOVAL_PARTICIPATION_ADMIN;
+ const isRecipe=mode==="recette",isProduction=mode==="production";
+ if(!isRecipe&&!isProduction)return null;
+ const approved=isProduction&&loadApprovedRelease();
+ if(isProduction&&(!approved||!trustedReleaseEnvironment(env)))return null;
  if(typeof getStore!=="function"||typeof verifySession!=="function"||env.DIPLOVAL_PARTICIPATION_REGION!=="eu-central-1")fail();
  let grants;try{grants=JSON.parse(env.DIPLOVAL_PARTICIPATION_GRANTS)}catch{fail()}
  if(!grants||typeof grants!=="object"||Array.isArray(grants)||!Object.keys(grants).length)fail();
  const loadGrants=async staffId=>own(grants,staffId)?grants[staffId]:null;
- const config=structuredClone(candidate);
+ const config=structuredClone(isRecipe?candidate:approved.config);
  // The only admitted submissions here are server-generated fixtures.
  const policy={enabled:true,status:"open",opens:"2026-12-07",closes:null,dossierId:config.dossierId,questionnaireVersion:config.questionnaireVersion,referenceVersion:config.referenceVersion,noticeVersion:"recette-fictive-v1"};
- const registry=createVersionRegistry({snapshots:[config],activation:[policy]});
+ const registry=createVersionRegistry({snapshots:[config],activation:isRecipe?[policy]:[]});
  const access=createModeratorAccess({verifySession,loadGrants});
  let store,service;
  function ensure(){
   if(!service){
-   const key=decodeEncryptionKey(env.DIPLOVAL_PARTICIPATION_TEST_KEY);
-   try{store=openParticipationStore({getStore,mode:"test",region:env.DIPLOVAL_PARTICIPATION_REGION});
+   const key=decodeEncryptionKey(isRecipe?env.DIPLOVAL_PARTICIPATION_TEST_KEY:env.DIPLOVAL_PARTICIPATION_KEY);
+   try{store=openParticipationStore({getStore,mode:isRecipe?"test":"production",region:env.DIPLOVAL_PARTICIPATION_REGION,productionApproved:isProduction});
     service=createParticipationService({enabled:true,store,key,verifySession,loadGrants,loadConfiguration:registry.loadConfiguration,now});
    }finally{key.fill(0)}
   }
@@ -39,13 +42,13 @@ export function createParticipationAdminRuntime({env,getStore,verifySession,now=
  };
  const bridge=createModularAdminBridge({enabled:true,service:{
   read:args=>ensure().read(args),review:args=>ensure().review(args),analyze:args=>ensure().analyze(args)
- },listVersions:async request=>await canRead(request)?[{dossierId:config.dossierId,version:config.questionnaireVersion,label:"RECETTE FICTIVE — "+config.title}]:[],
+ },listVersions:async request=>await canRead(request)?[{dossierId:config.dossierId,version:config.questionnaireVersion,label:(isRecipe?"RECETTE FICTIVE — ":"")+config.title}]:[],
  listReceiptIds:async args=>{if(!await canRead(args.request)||args.dossierId!==config.dossierId||args.version!==config.questionnaireVersion)throw Object.assign(Error("Accès refusé."),{status:403});ensure();return store.listReceiptIds(args)}});
  return async args=>{
   if(args.action==="modular-versions"){
    const result=await bridge(args);
    const who=await access.authenticate(args.request);
-   const canSubmit=!!who&&await access.authorize(who.principal,"moderate",{consultationId:config.dossierId});
+   const canSubmit=isRecipe&&!!who&&await access.authorize(who.principal,"moderate",{consultationId:config.dossierId});
    return {...result,recipeSubmit:canSubmit};
   }
   if(args.action==="modular-read"){
@@ -57,6 +60,7 @@ export function createParticipationAdminRuntime({env,getStore,verifySession,now=
    return {...result,presentation,pathLabel:path?.label||result.record.contribution.pathId,canReview:!!who&&await access.authorize(who.principal,"moderate",{consultationId:config.dossierId})};
   }
   if(args.action!=="modular-recipe-submit")return bridge(args);
+  if(!isRecipe)throw Object.assign(Error("Recette fictive désactivée."),{status:403});
   if(args.request.method!=="POST")throw Object.assign(Error("Méthode non autorisée."),{status:405});
   const who=await access.authenticate(args.request);
   if(!who||!await access.authorize(who.principal,"moderate",{consultationId:config.dossierId}))throw Object.assign(Error("Accès refusé."),{status:403});
