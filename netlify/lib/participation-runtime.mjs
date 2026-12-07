@@ -1,5 +1,5 @@
 // Composition Netlify, collecte publique maintenue fermée.
-import {randomUUID} from "node:crypto";
+import {createHash,randomUUID} from "node:crypto";
 import {loadApprovedRelease,trustedReleaseEnvironment} from "./participation-release.mjs";
 import {decodeEncryptionKey} from "./dialogue-encrypted-store.mjs";
 import {createModeratorAccess} from "./dialogue-moderator-access.mjs";
@@ -20,18 +20,26 @@ export function createParticipationAdminRuntime({env,getStore,verifySession,now=
  if(typeof getStore!=="function"||typeof verifySession!=="function"||env.DIPLOVAL_PARTICIPATION_REGION!=="eu-central-1")fail();
  let grants;try{grants=JSON.parse(env.DIPLOVAL_PARTICIPATION_GRANTS)}catch{fail()}
  if(!grants||typeof grants!=="object"||Array.isArray(grants)||!Object.keys(grants).length)fail();
- const loadGrants=async staffId=>own(grants,staffId)?grants[staffId]:null;
+ // Internal identifiers are derived from authenticated account names, never client input.
+ // This also supports existing logins containing punctuation such as @.
+ const internalId=user=>"staff-"+createHash("sha256").update(user,"utf8").digest("hex");
+ const internalGrants=new Map(Object.keys(grants).map(user=>[internalId(user),grants[user]]));
+ const verifyMappedSession=async request=>{
+  const session=await verifySession(request);
+  return session&&typeof session.staffId==="string"&&session.staffId.length>0?{...session,staffId:internalId(session.staffId)}:null;
+ };
+ const loadGrants=async staffId=>internalGrants.get(staffId)||null;
  const config=structuredClone(isRecipe?candidate:approved.config);
  // The only admitted submissions here are server-generated fixtures.
  const policy={enabled:true,status:"open",opens:"2026-12-07",closes:null,dossierId:config.dossierId,questionnaireVersion:config.questionnaireVersion,referenceVersion:config.referenceVersion,noticeVersion:"recette-fictive-v1"};
  const registry=createVersionRegistry({snapshots:[config],activation:isRecipe?[policy]:[]});
- const access=createModeratorAccess({verifySession,loadGrants});
+ const access=createModeratorAccess({verifySession:verifyMappedSession,loadGrants});
  let store,service;
  function ensure(){
   if(!service){
    const key=decodeEncryptionKey(isRecipe?env.DIPLOVAL_PARTICIPATION_TEST_KEY:env.DIPLOVAL_PARTICIPATION_KEY);
    try{store=openParticipationStore({getStore,mode:isRecipe?"test":"production",region:env.DIPLOVAL_PARTICIPATION_REGION,productionApproved:isProduction});
-    service=createParticipationService({enabled:true,store,key,verifySession,loadGrants,loadConfiguration:registry.loadConfiguration,now});
+    service=createParticipationService({enabled:true,store,key,verifySession:verifyMappedSession,loadGrants,loadConfiguration:registry.loadConfiguration,now});
    }finally{key.fill(0)}
   }
   return service;
