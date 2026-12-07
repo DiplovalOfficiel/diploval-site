@@ -1,4 +1,5 @@
 // Composition Netlify, collecte publique maintenue fermée.
+import {randomUUID} from "node:crypto";
 import {decodeEncryptionKey} from "./dialogue-encrypted-store.mjs";
 import {createModeratorAccess} from "./dialogue-moderator-access.mjs";
 import {createParticipationService} from "../../docs/consultations/v02/participation-service.mjs";
@@ -18,7 +19,9 @@ export function createParticipationAdminRuntime({env,getStore,verifySession,now=
  if(!grants||typeof grants!=="object"||Array.isArray(grants)||!Object.keys(grants).length)fail();
  const loadGrants=async staffId=>own(grants,staffId)?grants[staffId]:null;
  const config=structuredClone(candidate);
- const registry=createVersionRegistry({snapshots:[config]});
+ // The only admitted submissions here are server-generated fixtures.
+ const policy={enabled:true,status:"open",opens:"2026-12-07",closes:null,dossierId:config.dossierId,questionnaireVersion:config.questionnaireVersion,referenceVersion:config.referenceVersion,noticeVersion:"recette-fictive-v1"};
+ const registry=createVersionRegistry({snapshots:[config],activation:[policy]});
  const access=createModeratorAccess({verifySession,loadGrants});
  let store,service;
  function ensure(){
@@ -38,5 +41,17 @@ export function createParticipationAdminRuntime({env,getStore,verifySession,now=
   read:args=>ensure().read(args),review:args=>ensure().review(args),analyze:args=>ensure().analyze(args)
  },listVersions:async request=>await canRead(request)?[{dossierId:config.dossierId,version:config.questionnaireVersion,label:"RECETTE FICTIVE — "+config.title}]:[],
  listReceiptIds:async args=>{if(!await canRead(args.request)||args.dossierId!==config.dossierId||args.version!==config.questionnaireVersion)throw Object.assign(Error("Accès refusé."),{status:403});ensure();return store.listReceiptIds(args)}});
- return bridge;
+ return async args=>{
+  if(args.action!=="modular-recipe-submit")return bridge(args);
+  if(args.request.method!=="POST")throw Object.assign(Error("Méthode non autorisée."),{status:405});
+  const who=await access.authenticate(args.request);
+  if(!who||!await access.authorize(who.principal,"moderate",{consultationId:config.dossierId}))throw Object.assign(Error("Accès refusé."),{status:403});
+  if(args.query.get("dossier")!==config.dossierId||args.query.get("version")!==config.questionnaireVersion)throw Object.assign(Error("Version de recette incorrecte."),{status:400});
+  const body=await args.readBody();
+  if(!body||typeof body!=="object"||Array.isArray(body)||Object.keys(body).length)throw Object.assign(Error("Seules les réponses fictives prédéfinies sont admises."),{status:400});
+  // No caller-supplied contribution, contact or personal data.
+  const requestId=randomUUID();
+  const result=await ensure().submit({dossierId:config.dossierId,version:config.questionnaireVersion,requestId,payload:{questionnaireVersion:config.questionnaireVersion,pathId:"avis",answers:{"avis-egalite":"rather-insufficient","avis-avis-libre":"RECETTE FICTIVE — contribution générée par le serveur."},noticeVersion:policy.noticeVersion,noticeRead:true}});
+  return {...result,fictional:true};
+ };
 }
