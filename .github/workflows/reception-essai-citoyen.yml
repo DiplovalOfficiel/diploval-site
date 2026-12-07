@@ -1,0 +1,25 @@
+name: Réception essai citoyen sans envoi
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '**/essai-consultation-droit.html'
+      - '**/consultation-essai*.mjs'
+      - '**/scripts/consultations.mjs'
+      - '.github/workflows/reception-essai-citoyen.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test docs/consultations/v02/netlify-runtime.test.mjs docs/consultations/v02/admin-session-integration.test.mjs
+      - run: node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
+      - run: |
+          node --check Diploval_Site_Complet_v20_2_Inscription_Zoom/assets/consultation-essai.mjs
+          node --check Diploval_Site_Complet_v20_2_Inscription_Zoom/assets/consultation-essai-engine.mjs
+          node -e 'const fs=require("fs"),r="Diploval_Site_Complet_v20_2_Inscription_Zoom/";const h=fs.readFileSync(r+"essai-consultation-droit.html","utf8"),d=fs.readFileSync(r+"dossiers/le-pouvoir-face-au-droit/index.html","utf8"),js=fs.readFileSync(r+"assets/consultation-essai.mjs","utf8");if(!h.includes("pas une contribution officielle")||!d.includes("essai-consultation-droit.html")||!d.includes("data-netlify=\"true\"")||/<form\b/i.test(h)||/fetch\(|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|import\(/.test(js))process.exit(1);'
