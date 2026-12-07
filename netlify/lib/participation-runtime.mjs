@@ -42,6 +42,20 @@ export function createParticipationAdminRuntime({env,getStore,verifySession,now=
  },listVersions:async request=>await canRead(request)?[{dossierId:config.dossierId,version:config.questionnaireVersion,label:"RECETTE FICTIVE — "+config.title}]:[],
  listReceiptIds:async args=>{if(!await canRead(args.request)||args.dossierId!==config.dossierId||args.version!==config.questionnaireVersion)throw Object.assign(Error("Accès refusé."),{status:403});ensure();return store.listReceiptIds(args)}});
  return async args=>{
+  if(args.action==="modular-versions"){
+   const result=await bridge(args);
+   const who=await access.authenticate(args.request);
+   const canSubmit=!!who&&await access.authorize(who.principal,"moderate",{consultationId:config.dossierId});
+   return {...result,recipeSubmit:canSubmit};
+  }
+  if(args.action==="modular-read"){
+   const result=await bridge(args);
+   const path=config.paths.find(p=>p.id===result.record.contribution.pathId);
+   const answers=result.record.contribution.answers;
+   const presentation=path?path.modules.flatMap(m=>m.questions).filter(q=>Object.hasOwn(answers,q.id)).map(q=>({question:q.theme?q.theme+" — "+q.label:q.label,answer:q.type==="text"?answers[q.id]:(Array.isArray(answers[q.id])?answers[q.id]:[answers[q.id]]).map(v=>q.options.find(o=>o.id===v)?.label||v).join(" · ")})):[];
+   const who=await access.authenticate(args.request);
+   return {...result,presentation,pathLabel:path?.label||result.record.contribution.pathId,canReview:!!who&&await access.authorize(who.principal,"moderate",{consultationId:config.dossierId})};
+  }
   if(args.action!=="modular-recipe-submit")return bridge(args);
   if(args.request.method!=="POST")throw Object.assign(Error("Méthode non autorisée."),{status:405});
   const who=await access.authenticate(args.request);
