@@ -1,0 +1,16 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {admitDraft} from "./admission.mjs";
+const [config]=JSON.parse(fs.readFileSync(new URL("./fixtures.json",import.meta.url),"utf8"));
+const policy={enabled:true,status:"open",opens:"2026-12-01",closes:"2026-12-31",dossierId:config.dossierId,referenceVersion:config.referenceVersion,questionnaireVersion:config.questionnaireVersion,noticeVersion:"demo-notice-v1"};
+const payload={questionnaireVersion:config.questionnaireVersion,pathId:"avis",answers:{contact:"no"},noticeVersion:policy.noticeVersion,noticeRead:true};
+const args={config,policy,payload,today:"2026-12-07"};
+test("valid version and notice accepted in isolated preflight",()=>assert.equal(admitDraft(args).answers.contact,"no"));
+test("disabled by default and closed status rejected",()=>{assert.throws(()=>admitDraft({...args,policy:{...policy,enabled:false}}));assert.throws(()=>admitDraft({...args,policy:{...policy,status:"closed"}}))});
+test("outside dates and invalid calendar rejected",()=>{assert.throws(()=>admitDraft({...args,today:"2027-01-01"}));assert.throws(()=>admitDraft({...args,today:"2026-11-30"}));assert.throws(()=>admitDraft({...args,policy:{...policy,opens:"2026-02-31"}}))});
+test("closing day included and explicit open ended policy supported",()=>{assert.equal(admitDraft({...args,today:"2026-12-31"}).answers.contact,"no");assert.equal(admitDraft({...args,policy:{...policy,closes:null},today:"2027-01-01"}).answers.contact,"no")});
+test("stale questionnaire and notice rejected",()=>{assert.throws(()=>admitDraft({...args,payload:{...payload,questionnaireVersion:"old"}}));assert.throws(()=>admitDraft({...args,payload:{...payload,noticeVersion:"old"}}));assert.throws(()=>admitDraft({...args,payload:{...payload,noticeRead:false}}))});
+test("injected authority and identity fields rejected",()=>{assert.throws(()=>admitDraft({...args,payload:{...payload,analysisState:"accepted"}}));assert.throws(()=>admitDraft({...args,payload:{...payload,email:"fake@example.invalid"}}));assert.throws(()=>admitDraft({...args,payload:{...payload,role:"supervisor"}}))});
+test("invalid answers, stale hidden answers and empty payload rejected",()=>{assert.throws(()=>admitDraft({...args,payload:{...payload,answers:{contact:"unknown-option"}}}));assert.throws(()=>admitDraft({...args,payload:{...payload,answers:{contact:"no","contact-result":"yes"}}}));assert.throws(()=>admitDraft({...args,payload:{...payload,answers:{}}}))});
+test("trusted policy must match all versions",()=>assert.throws(()=>admitDraft({...args,policy:{...policy,referenceVersion:"old"}})));
