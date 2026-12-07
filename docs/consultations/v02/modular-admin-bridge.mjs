@@ -32,18 +32,18 @@ export function createModularAdminBridge({enabled=false,service,listVersions,lis
    }
    if(action==="modular-read"&&request.method==="GET"){
     const id=query.get("receipt");if(!UUID.test(id||""))fail(400,"Référence invalide.");
-    return service.read({...args,id});
+    return await service.read({...args,id});
    }
    if(action==="modular-review"&&request.method==="PUT"){
     const id=query.get("receipt");if(!UUID.test(id||""))fail(400,"Référence invalide.");
     const b=await readBody();
     if(!b||Object.keys(b).some(k=>!["expectedEtag","state","reason"].includes(k)))fail(400,"Décision invalide.");
-    return service.review({...args,id,expectedEtag:b.expectedEtag,state:b.state,reason:b.reason});
+    return await service.review({...args,id,expectedEtag:b.expectedEtag,state:b.state,reason:b.reason});
    }
    if(action==="modular-analyze"&&request.method==="POST"){
     const b=await readBody();
     if(!b||Object.keys(b).some(k=>k!=="ids")||!Array.isArray(b.ids)||b.ids.length>250||new Set(b.ids).size!==b.ids.length||b.ids.some(id=>!UUID.test(id)))fail(400,"Sélection invalide.");
-    return service.analyze({...args,ids:b.ids});
+    return await service.analyze({...args,ids:b.ids});
    }
    fail(404,"Opération inconnue.");
   }catch(e){if(e.status)throw e;fail(errors[e.code]||503,"Opération modulaire non confirmée.")}
