@@ -1,0 +1,17 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {validateConfig,evaluate,prepareContribution} from "./engine.mjs";
+const configs=JSON.parse(fs.readFileSync(new URL("./fixtures.json",import.meta.url),"utf8"));
+const [law,digital,territory]=configs;
+const clone=x=>JSON.parse(JSON.stringify(x));
+test("all three configurations validate",()=>configs.forEach(validateConfig));
+test("conditional question hidden until yes",()=>{assert.deepEqual(evaluate(law,"avis",{contact:"no","contact-result":"yes"}).visible,["contact","idea"]);assert.equal(evaluate(law,"avis",{contact:"no","contact-result":"yes"}).answers["contact-result"],undefined)});
+test("conditional question shown on yes",()=>assert.ok(evaluate(law,"avis",{contact:"yes"}).visible.includes("contact-result")));
+test("empty, whitespace and unknown answers rejected",()=>{assert.equal(evaluate(territory,"proposal",{}).valid,false);assert.equal(evaluate(territory,"proposal",{"local-idea":"   "}).valid,false);assert.equal(evaluate(law,"avis",{contact:"yes",bogus:"x"}).valid,false)});
+test("proposal-only and specialist paths work independently",()=>{assert.equal(evaluate(territory,"proposal",{"local-idea":"Exemple fictif"}).valid,true);assert.equal(evaluate(law,"argument",{argument:"Exemple fictif"}).valid,true)});
+test("invalid options and oversized text rejected",()=>{assert.equal(evaluate(digital,"avis",{access:"bogus"}).valid,false);assert.equal(evaluate(territory,"proposal",{"local-idea":"x".repeat(1501)}).valid,false)});
+test("unknown and nonapplicable remain distinct",()=>{assert.notEqual(evaluate(digital,"avis",{access:"unknown"}).answers.access,evaluate(digital,"avis",{access:"na"}).answers.access)});
+test("duplicate question and forward condition rejected",()=>{const c=clone(law);c.paths[0].modules[0].questions[1].id="contact";assert.throws(()=>validateConfig(c));const d=clone(law);d.paths[0].modules[0].questions[0].when={question:"contact-result",equals:"yes"};assert.throws(()=>validateConfig(d))});
+test("contribution carries reference and questionnaire versions",()=>{const p=prepareContribution(law,"avis",{contact:"no"});assert.equal(p.dossierId,"le-pouvoir-face-au-droit");assert.equal(p.referenceVersion,"Version 1.0");assert.equal(p.questionnaireVersion,"prototype-v02");assert.equal(p.pathId,"avis");assert.throws(()=>prepareContribution(law,"avis",{}))});
+test("required hidden fields do not block unrelated respondents",()=>{const c=clone(law);c.paths[0].modules[0].questions[1].required=true;assert.equal(evaluate(c,"avis",{contact:"no"}).valid,true);assert.equal(evaluate(c,"avis",{contact:"yes"}).valid,false)});
