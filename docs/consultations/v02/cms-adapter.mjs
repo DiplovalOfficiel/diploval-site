@@ -13,6 +13,7 @@ export function fromPublicationDraft(publication){
   obj(path,"Parcours");return {id:path.id,label:path.label,modules:list(path.modules,"Modules").map(m=>{
    obj(m,"Module");return {id:m.id,label:m.label,kind:m.kind,questions:list(m.questions,"Questions").map(q=>{
     obj(q,"Question");const out={id:q.id,label:q.label,type:q.type,required:q.required??false};
+    for(const field of ["theme","help"]){if(!empty(q[field]))out[field]=q[field];}
     if(q.type==="text"){
      if(!empty(q.options))throw Error("Un texte libre ne peut pas avoir d'options");
      out.maxLength=empty(q.maxLength)?1500:q.maxLength;
