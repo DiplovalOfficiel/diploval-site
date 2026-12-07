@@ -1,0 +1,21 @@
+name: Réception privée participation modulaire
+on:
+  push:
+    branches:
+      - chantier-participation-modulaire-v01
+    paths:
+      - 'docs/consultations/**'
+      - '.github/workflows/participation-modulaire.yml'
+permissions:
+  contents: read
+jobs:
+  logical-and-private-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tester les modules et le stockage chiffré sur données fictives
+        run: node --test docs/consultations/v02/*.test.mjs docs/consultations/v04/assembly.test.mjs tests/dialogue-encrypted-store.test.mjs tests/dialogue-moderator-access.test.mjs
