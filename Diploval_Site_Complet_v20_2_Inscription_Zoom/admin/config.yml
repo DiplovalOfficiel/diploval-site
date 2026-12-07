@@ -81,6 +81,8 @@ collections:
                             fields:
                               - { label: "Identifiant stable de la question", name: "id", widget: "string", hint: "Unique dans la consultation. Ne pas réutiliser pour une autre question." }
                               - { label: "Question ou consigne", name: "label", widget: "text" }
+                              - { label: "Thème affiché", name: "theme", widget: "string", required: false, hint: "Facultatif, repère thématique destiné au public." }
+                              - { label: "Explication pédagogique", name: "help", widget: "text", required: false, hint: "Contexte équilibré, limites ou aide à la compréhension." }
                               - label: "Type de réponse"
                                 name: "type"
                                 widget: "select"
