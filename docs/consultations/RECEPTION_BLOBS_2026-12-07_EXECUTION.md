@@ -14,7 +14,7 @@ Cette sortie est le résultat rapporté de l'exécution réelle du script docs/c
 - Enveloppe AES-256-GCM, restauration distincte, refus de mauvaise clé : réussis.
 - Suppression des objets fictifs et contrôle d'absence : réussis.
 - Région demandée : eu-central-1. Garantie contractuelle, localisation effective et éventuels transferts restent à vérifier.
-- Révocation du jeton temporaire recommandée ; non confirmée.
+- Révocation du jeton temporaire confirmée par le responsable après exécution.
 - Aucun changement de main ou d'activation publique effectué dans cette intervention.
 
 ## Suite
