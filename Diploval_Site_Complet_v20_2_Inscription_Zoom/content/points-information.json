@@ -3,10 +3,62 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 6 décembre 2026. Le directeur de la CIA exprime une appréciation prudente des perspectives de règlement avant le printemps 2027 ; il ne s’agit pas d’une décision de Moscou. Les clarifications demandées par Moscou sur les positions européennes, les risques pesant sur les infrastructures ukrainiennes et la proposition de trêve technique à Zaporijjia restent suivis. Code One inchangé.",
+      "summary": "Actualisation du 7 décembre 2026. La trêve technique du 5 décembre à Zaporijjia, négociée par l’AIEA, a permis de rétablir le raccordement électrique extérieur selon les déclarations relayées de l’agence et de l’opérateur ukrainien. Ce signal favorable reste localisé. La visite du président ukrainien au Royaume-Uni et les consultations diplomatiques se poursuivent, alors que de nouvelles atteintes aux civils sont signalées. Les déclarations franco-baltes et russes relatives à la sécurité européenne sont suivies dans le dossier Russie–OTAN. Aucun nouvel accord général de cessez-le-feu ni confrontation directe Russie–OTAN n’est établi dans les sources examinées. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Ukraine — Nouvelles victimes civiles signalées dans le sud-est",
+          "body": "Le 6 décembre, Associated Press et Euronews rapportent de nouvelles atteintes aux populations dans le sud-est de l’Ukraine, notamment dans la ville de Zaporijjia. Des blessés, dont des enfants, sont signalés par les autorités ukrainiennes. Les bilans restent évolutifs. La situation de la population de cette ville doit être distinguée de la trêve technique limitée au secteur de la centrale nucléaire.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-06",
+          "event_label": "6 décembre 2026",
+          "datetime": "2026-12-07T10:48",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Associated Press — 6 décembre",
+              "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050",
+              "note": "Bilan attribué au président ukrainien.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Euronews — 6 décembre",
+              "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+              "note": "Compte rendu des conséquences civiles.",
+              "type": "Presse"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine–Royaume-Uni — Visite de travail et coopération de défense",
+          "body": "Le président ukrainien est arrivé au Royaume-Uni le 6 décembre. La présidence ukrainienne confirme une rencontre avec le ministre britannique de la Défense et des pilotes ukrainiens en formation. Des échanges avec le Premier ministre et la participation au sommet parlementaire de la Plateforme de Crimée sont annoncés. Il s’agit d’une démarche bilatérale et parlementaire, non de négociations directes avec la Russie ni d’un nouveau traité de sécurité conclu.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-06",
+          "event_label": "6 décembre 2026",
+          "datetime": "2026-12-07T10:48",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Présidence ukrainienne — communiqué du 6 décembre",
+              "url": "https://www.president.gov.ua/en/news/prezident-ukrayini-razom-iz-ministrom-oboroni-velikoyi-brita-107673",
+              "note": "Rencontre confirmée par la présidence.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "Parlement britannique — programme du sommet du 7 décembre",
+              "url": "https://www.parliament.uk/business/commons/the-speaker/speaker-led-diplomacy/fifth-parliamentary-summit-of-the-international-crimea-platform/",
+              "note": "Réunion parlementaire confirmée.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "The Guardian — 7 décembre",
+              "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+              "note": "Arrivée et programme rapportés.",
+              "type": "Presse"
+            }
+          ]
+        },
         {
           "title": "États-Unis — Évaluation prudente du directeur de la CIA sur les perspectives de négociation",
           "body": "Le directeur de la CIA John Ratcliffe estime le 5 décembre que la Russie serait peu disposée à envisager un règlement diplomatique avant le printemps 2027, selon Reuters le 6 décembre. Cette appréciation américaine contraste avec les déclarations optimistes antérieures des négociateurs américains. Elle ne constitue ni une décision russe, ni une date de négociation arrêtée.",
@@ -141,7 +193,7 @@
         },
         {
           "title": "Zaporijjia — Échéance proposée pour une trêve technique",
-          "body": "Dans le prolongement de la médiation de l’AIEA déjà recensée le 26 novembre, le directeur général de Rosatom a proposé une suspension locale des hostilités à compter du 5 décembre pour réparer une ligne électrique extérieure. Reuters a relayé la proposition le 30 novembre. Au 5 décembre au matin, les sources consultées ne permettent pas de confirmer l’accord des deux parties, l’entrée en vigueur ou la réalisation des travaux. La sûreté nucléaire et le contrôle indépendant des réparations restent prioritaires ; cette proposition ne vaut pas cessez-le-feu général.",
+          "body": "Dans le prolongement de la médiation de l’AIEA déjà recensée le 26 novembre, le directeur général de Rosatom a proposé une suspension locale des hostilités à compter du 5 décembre pour réparer une ligne électrique extérieure. Reuters a relayé la proposition le 30 novembre. Au 5 décembre au matin, les sources consultées ne permettent pas de confirmer l’accord des deux parties, l’entrée en vigueur ou la réalisation des travaux. La sûreté nucléaire et le contrôle indépendant des réparations restent prioritaires ; cette proposition ne vaut pas cessez-le-feu général.\n\nComplément du 7 décembre : le 5 décembre, l’AIEA a annoncé l’entrée en vigueur du neuvième cessez-le-feu local négocié pour permettre les réparations. Anadolu rapporte ensuite, en citant l’AIEA, le rétablissement du raccordement électrique extérieur ; Ukrinform relaie la confirmation de l’opérateur ukrainien Energoatom. Cette coopération technique entre les parties constitue une mesure de sûreté effective, sans établir un cessez-le-feu général ni la reprise de la production de la centrale.",
           "event_date": "2026-11-30",
           "event_label": "30 novembre – 1er décembre 2026",
           "datetime": "2026-12-05T10:44",
@@ -158,6 +210,24 @@
               "url": "https://understandingwar.org/research/russia-ukraine/russian-occupation-update-december-4-2026/",
               "type": "Analyse",
               "note": "Analyse complémentaire ; ne confirme pas l’application de la trêve."
+            },
+            {
+              "label": "Anadolu — 5 décembre, annonce de l’AIEA",
+              "url": "https://mobile.aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
+              "note": "Déclaration de l’AIEA consultée sous forme d’extrait indexé.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Ukrainska Pravda — 5 décembre",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/",
+              "note": "Entrée en vigueur de la trêve locale.",
+              "type": "Presse"
+            },
+            {
+              "label": "Ukrinform — 5 décembre, Energoatom",
+              "url": "https://www.ukrinform.net/amp/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html",
+              "note": "Confirmation ukrainienne relayée sous forme d’extrait indexé.",
+              "type": "Agence de presse"
             }
           ],
           "world_topic": "paix"
@@ -1052,7 +1122,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-06T11:13",
+      "last_update": "2026-12-07T10:48",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",

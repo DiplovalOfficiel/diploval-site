@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-07",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -346,6 +346,23 @@
       },
       "dossiers": [
         "ASI-08"
+      ]
+    },
+    {
+      "id": "crimea-platform-london-20261207",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "title": "Londres — Cinquième sommet parlementaire de la Plateforme internationale de Crimée",
+      "where": "Londres, Royaume-Uni",
+      "status": "annoncee",
+      "focus": "Réunion confirmée par le Parlement britannique pour le 7 décembre : conséquences de l’annexion de la Crimée, non-reconnaissance, sanctions, droits humains, sécurité et conséquences économiques et environnementales. Conclusions non encore établies.",
+      "source": {
+        "label": "Parlement britannique — programme officiel",
+        "url": "https://www.parliament.uk/business/commons/the-speaker/speaker-led-diplomacy/fifth-parliamentary-summit-of-the-international-crimea-platform/"
+      },
+      "dossiers": [
+        "EUR-01",
+        "EUR-02"
       ]
     }
   ]

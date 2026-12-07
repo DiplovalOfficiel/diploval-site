@@ -1315,6 +1315,85 @@
       "published_at": "2026-12-06T11:13:00+01:00",
       "validated_on": "2026-12-06",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-france-baltic-cooperation-20261206",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-06",
+      "title": "France–États baltes — Coordination renforcée et clarification sur Kaliningrad",
+      "summary": "La déclaration commune de la France, de l’Estonie, de la Lettonie et de la Lituanie du 6 décembre réaffirme le soutien à l’Ukraine et souligne les risques aériens, maritimes et hybrides. Une déclaration d’intention du 4 décembre prévoit également une coopération accrue contre les ingérences et les cyberattaques. Jean-Noël Barrot annonce une réduction des visas touristiques délivrés aux ressortissants russes en 2027, par rapport à 2025, et dément le 6 décembre toute intention européenne d’isoler Kaliningrad. Ces annonces ne constituent pas une décision de blocus ni une activation de l’article 5 de l’OTAN.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "France Diplomatie — déclaration commune du 6 décembre (extrait indexé)",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-soutien-a-l-ukraine-france-estonie-lettonie-lituanie"
+        },
+        {
+          "label": "France Diplomatie — déclaration d’intention du 4 décembre",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-intention-cooperation-franco-balte-visant-a-detecter-dissuader-et-contrer-les"
+        },
+        {
+          "label": "Euronews — annonce relative aux visas",
+          "url": "https://fr.euronews.com/2026/12/06/la-france-va-diviser-par-deux-les-visas-touristiques-delivres-aux-russes-annonce-jean-noel"
+        },
+        {
+          "label": "Euronews — clarification sur Kaliningrad",
+          "url": "https://fr.euronews.com/2026/12/06/tensions-avec-la-russie-leurope-na-pas-lintention-disoler-kaliningrad-assure-jean-noel-bar"
+        }
+      ],
+      "published_at": "2026-12-07T10:48:40+01:00",
+      "validated_on": "2026-12-07",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-russian-nato-statements-20261206",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-06",
+      "title": "Russie–OTAN — Moscou réitère ses exigences de sécurité européenne",
+      "summary": "Le 6 décembre, Ioulia Jdanova, responsable de la délégation russe aux discussions de Vienne sur la sécurité militaire et le contrôle des armements, renouvelle l’exigence d’un retrait des forces alliées d’Europe centrale et orientale. Elle présente ce retrait comme une ouverture possible vers une nouvelle architecture de sécurité et le contrôle des armements conventionnels. Le même jour, Dmitri Peskov déclare qu’une confrontation avec l’OTAN nécessiterait de concentrer les ressources russes. Il s’agit de positions et de déclarations russes rapportées par la presse, non d’un ordre de mobilisation, d’un accord de retrait ou d’une confrontation militaire effective.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Kommersant — 6 décembre, déclaration de Jdanova",
+          "url": "https://www.kommersant.ru/doc/9164606"
+        },
+        {
+          "label": "Moldova 1 — 6 décembre",
+          "url": "https://www.moldova1.md/p/92023/russia-calls-for-nato-troop-withdrawal-from-central-and-eastern-europe"
+        },
+        {
+          "label": "Kommersant — 6 décembre, déclaration de Peskov",
+          "url": "https://www.kommersant.ru/doc/9164701"
+        },
+        {
+          "label": "RIA Novosti via NAMPA — 6 décembre",
+          "url": "https://www.nampa.org/text/23083586"
+        }
+      ],
+      "published_at": "2026-12-07T10:48:40+01:00",
+      "validated_on": "2026-12-07",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-hybrid-risk-ukraine-uk-20261207",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-07",
+      "title": "Royaume-Uni–Russie — Mises en garde relatives aux risques hybrides",
+      "summary": "Le 5 décembre au Forum de Doha, la directrice du renseignement extérieur britannique Blaise Metreweli a évoqué les risques de sabotage, de cyberattaques, de manipulation et de méprise susceptibles d’alimenter l’escalade. Le 7 décembre, Associated Press rapporte que le président ukrainien, en visite au Royaume-Uni, avertit d’un risque d’intensification des opérations hybrides russes en Europe. Ces évaluations attribuées ne permettent pas, à elles seules, d’établir qu’une nouvelle campagne a commencé. La directrice du SIS souligne également que le conflit n’est pas inévitable et appelle à soutenir les efforts de paix.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Gouvernement britannique — transcription du discours du 5 décembre",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "label": "Associated Press — 7 décembre",
+          "url": "https://apnews.com/article/2f0247d2509be9571da8c6d4e2fa473c"
+        }
+      ],
+      "published_at": "2026-12-07T10:48:40+01:00",
+      "validated_on": "2026-12-07",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
