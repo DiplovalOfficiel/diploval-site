@@ -19,6 +19,7 @@ export function validateConfig(c){
    moduleIds.add(m.id);
    for(const q of m.questions){
     if(!plain(q)||!validId(q.id)||ids.has(q.id)||!TYPES.has(q.type)||!nonempty(q.label)||typeof q.required!=="boolean")fail("Invalid or duplicate question");
+    for(const field of ["theme","help"]){if(own(q,field)&&(!nonempty(q[field])||q[field].length>(field==="theme"?200:2000)))fail("Invalid question presentation metadata");}
     ids.add(q.id);
     if(q.type==="text"){
      if(!Number.isInteger(q.maxLength)||q.maxLength<1||q.maxLength>4000||own(q,"options"))fail("Invalid text limits");
