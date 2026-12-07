@@ -1,0 +1,1007 @@
+{
+  "droit": {
+    "schemaVersion": 1,
+    "dossierId": "le-pouvoir-face-au-droit",
+    "referenceVersion": "Version 1.0",
+    "questionnaireVersion": "prototype-v03",
+    "title": "Le pouvoir face au droit",
+    "objective": "Comment garantir que les pouvoirs publics exercent leurs missions dans le respect du droit, tout en permettant aux citoyens de faire valoir leurs droits ?",
+    "scope": "Projet élargi V0.3 : huit axes issus du rapport, au-delà des quatre pistes du livret initial. Questions provisoires, non publiées.",
+    "paths": [
+      {
+        "id": "avis",
+        "label": "Donner mon avis",
+        "modules": [
+          {
+            "id": "principal",
+            "kind": "questionnaire",
+            "label": "Donner mon avis",
+            "questions": [
+              {
+                "id": "avis-egalite",
+                "label": "Dans quelle mesure estimez-vous suffisantes les garanties dont disposent les citoyens pour faire valoir leurs droits face aux pouvoirs publics ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très suffisantes"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt suffisantes"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni suffisantes ni insuffisantes"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt insuffisantes"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très insuffisantes"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Égalité devant le droit"
+              },
+              {
+                "id": "avis-protections",
+                "label": "Que pensez-vous de l’idée de réexaminer périodiquement ces protections pour vérifier qu’elles restent nécessaires ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Protections et responsabilités",
+                "help": "Certaines fonctions publiques bénéficient de protections destinées à préserver leur indépendance. Les réexaminer peut aussi mobiliser des moyens et affecter leur fonctionnement."
+              },
+              {
+                "id": "avis-transparence",
+                "label": "Quelle modalité d’information sur les dépenses publiques préféreriez-vous examiner en priorité ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Publication régulière d’informations détaillées, hors données protégées"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Publication synthétique, avec accès détaillé sur demande"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Maintien des modalités actuelles"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Autre approche"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Transparence et argent public"
+              },
+              {
+                "id": "avis-controle",
+                "label": "Comment évaluez-vous l’indépendance des mécanismes de contrôle de l’utilisation des fonds publics ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très satisfaisante"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt satisfaisante"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni satisfaisante ni insatisfaisante"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt insatisfaisante"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très insatisfaisante"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Indépendance des contrôles"
+              },
+              {
+                "id": "avis-recours",
+                "label": "Comment évaluez-vous les possibilités offertes aux citoyens de faire réexaminer une décision publique qu’ils contestent ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très satisfaisantes"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt satisfaisantes"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni satisfaisantes ni insatisfaisantes"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt insatisfaisantes"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très insatisfaisantes"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Exercice effectif des droits"
+              },
+              {
+                "id": "avis-cout",
+                "label": "Lorsqu’un manquement a été reconnu juridiquement, quelle approche des frais nécessaires restant à charge souhaiteriez-vous examiner en priorité ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Maintenir les mécanismes actuels"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Adapter les aides existantes"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Étudier un mécanisme complémentaire sous conditions"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Autre approche"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Coût de l’exercice des droits",
+                "help": "Les solutions doivent tenir compte des frais nécessaires, de leur lien avec le manquement et du financement. Aucun remboursement général n’est présumé."
+              },
+              {
+                "id": "avis-vivant",
+                "label": "Que pensez-vous de l’idée d’intégrer les effets durables sur les populations et les milieux naturels aux évaluations des décisions publiques ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Société et vivant"
+              },
+              {
+                "id": "avis-pri",
+                "label": "Que pensez-vous de l’idée d’expérimenter cette démarche auprès d’institutions volontaires ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "Réciprocité institutionnelle",
+                "help": "Le Pacte de réciprocité institutionnelle (PRI) propose des engagements de responsabilité, de justification et d’accessibilité. Il ne conditionne aucun droit à l’adhésion au pacte et ne supprime pas les protections légitimes."
+              },
+              {
+                "id": "avis-avis-libre",
+                "label": "Quel point manque à la consultation ou devrait être corrigé ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experience",
+        "label": "Partager une expérience",
+        "modules": [
+          {
+            "id": "principal",
+            "kind": "experience",
+            "label": "Partager une expérience",
+            "questions": [
+              {
+                "id": "experience-vecu",
+                "label": "Au cours des douze derniers mois, avez-vous envisagé de faire valoir un droit auprès d’une institution publique ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Oui, et j’ai engagé une démarche"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Oui, mais j’y ai renoncé avant de commencer"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Non"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Je ne sais plus"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Je préfère ne pas répondre"
+                  }
+                ]
+              },
+              {
+                "id": "experience-issue",
+                "label": "Quelle a été l’issue de votre démarche ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Résultat obtenu à temps"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Résultat obtenu trop tard"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Résultat partiel"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Refus"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Pas de réponse"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Démarche en cours"
+                  },
+                  {
+                    "id": "opt-7",
+                    "label": "Démarche abandonnée"
+                  },
+                  {
+                    "id": "opt-8",
+                    "label": "Je préfère ne pas répondre"
+                  }
+                ],
+                "when": {
+                  "question": "experience-vecu",
+                  "equals": "opt-1"
+                }
+              },
+              {
+                "id": "experience-abandon",
+                "label": "Quel obstacle vous a conduit à renoncer avant de commencer ? (sans informations personnelles)",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500,
+                "when": {
+                  "question": "experience-vecu",
+                  "equals": "opt-2"
+                }
+              },
+              {
+                "id": "experience-frais",
+                "label": "Les frais engagés ont-ils constitué un obstacle ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Oui, fortement"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Oui, en partie"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Non"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Aucun frais"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Je préfère ne pas répondre"
+                  }
+                ],
+                "when": {
+                  "question": "experience-vecu",
+                  "equals": "opt-1"
+                }
+              },
+              {
+                "id": "experience-experience-libre",
+                "label": "Qu’est-ce qui a facilité ou compliqué la situation ? Décrivez les faits sans identifier les personnes.",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proposals",
+        "label": "Examiner les réformes",
+        "modules": [
+          {
+            "id": "principal",
+            "kind": "assessment",
+            "label": "Examiner les réformes",
+            "questions": [
+              {
+                "id": "proposals-ref-01",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-01 · Transparence dès la conception",
+                "help": "Préparer les documents et systèmes pour faciliter l’accès aux informations communicables. Point de vigilance : Effort initial de conception et protection des informations confidentielles."
+              },
+              {
+                "id": "proposals-ref-02",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-02 · Publication proactive",
+                "help": "Publier sans demande préalable les informations publiques fréquemment recherchées. Point de vigilance : Actualisation, moyens nécessaires et protection de la vie privée."
+              },
+              {
+                "id": "proposals-ref-03",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-03 · Motivation des refus",
+                "help": "Expliquer précisément les raisons d’un refus. Point de vigilance : Charge de travail et adaptation à la diversité des situations."
+              },
+              {
+                "id": "proposals-ref-04",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-04 · Communication partielle",
+                "help": "Masquer les seules informations protégées lorsque le reste peut être communiqué. Point de vigilance : Temps de vérification et risque de réidentification."
+              },
+              {
+                "id": "proposals-ref-05",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-05 · Conservation des documents",
+                "help": "Préserver les documents nécessaires à l’exercice des droits. Point de vigilance : Coût de conservation, sécurité et durée proportionnée."
+              },
+              {
+                "id": "proposals-ref-06",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-06 · Exécution des décisions de justice",
+                "help": "Renforcer le suivi de l’exécution des décisions juridictionnelles. Point de vigilance : Respect des compétences et contraintes d’exécution."
+              },
+              {
+                "id": "proposals-ref-07",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-07 · Accessibilité des droits",
+                "help": "Améliorer l’accès administratif, territorial, numérique et économique aux droits. Point de vigilance : Ressources et diversité des besoins."
+              },
+              {
+                "id": "proposals-ref-08",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-08 · Mutualisation territoriale",
+                "help": "Permettre à des institutions locales de partager certains moyens. Point de vigilance : Coordination et maintien de la proximité."
+              },
+              {
+                "id": "proposals-ref-09",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-09 · Fonctions et ressources publiques",
+                "help": "Distinguer les protections des fonctions constitutionnelles des règles de gestion des ressources publiques. Point de vigilance : Préserver l’indépendance et les compétences constitutionnelles."
+              },
+              {
+                "id": "proposals-ref-10",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-10 · Indépendance des contrôles",
+                "help": "Renforcer l’indépendance des contrôles financiers et déontologiques. Point de vigilance : Articulation avec les contrôles existants et moyens."
+              },
+              {
+                "id": "proposals-ref-11",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-11 · Réexamen des refus",
+                "help": "Étudier un mécanisme de réexamen indépendant et accessible des refus. Point de vigilance : Délais, compétences et risque de procédures supplémentaires."
+              },
+              {
+                "id": "proposals-ref-12",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-12 · Réévaluation des protections particulières",
+                "help": "Réexaminer périodiquement les régimes dérogatoires. Point de vigilance : Stabilité et indépendance institutionnelles."
+              },
+              {
+                "id": "proposals-ref-13",
+                "label": "Quel est votre avis sur cette piste de réforme ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très favorable"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt favorable"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni favorable ni défavorable"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt défavorable"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très défavorable"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  }
+                ],
+                "theme": "REF-13 · Responsabilité économique",
+                "help": "Étudier les frais nécessaires restant à charge lorsque les conditions juridiques de responsabilité sont réunies. Point de vigilance : Causalité, financement et conditions de réparation."
+              },
+              {
+                "id": "proposals-reformes-libre",
+                "label": "Quelle objection, condition ou alternative souhaitez-vous proposer ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "documents",
+        "label": "Contribution approfondie",
+        "modules": [
+          {
+            "id": "principal",
+            "kind": "argument",
+            "label": "Contribution approfondie",
+            "questions": [
+              {
+                "id": "documents-argument",
+                "label": "Votre argument",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "numerique": {
+    "schemaVersion": 1,
+    "dossierId": "numerisation-resilience",
+    "referenceVersion": "Version 1.1",
+    "questionnaireVersion": "prototype-v03",
+    "title": "Numérisation, sécurité et résilience nationale",
+    "objective": "Comment garantir des services numériques accessibles, sûrs et continus ?",
+    "scope": "Exemple partiel : accessibilité et continuité des services ; les autres thèmes seront complétés.",
+    "paths": [
+      {
+        "id": "avis",
+        "label": "Donner mon avis",
+        "modules": [
+          {
+            "id": "principal",
+            "kind": "questionnaire",
+            "label": "Donner mon avis",
+            "questions": [
+              {
+                "id": "avis-access",
+                "label": "Comment évaluez-vous l’accessibilité des démarches numériques que vous utilisez ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "opt-1",
+                    "label": "Très bonne"
+                  },
+                  {
+                    "id": "opt-2",
+                    "label": "Plutôt bonne"
+                  },
+                  {
+                    "id": "opt-3",
+                    "label": "Ni bonne ni mauvaise"
+                  },
+                  {
+                    "id": "opt-4",
+                    "label": "Plutôt mauvaise"
+                  },
+                  {
+                    "id": "opt-5",
+                    "label": "Très mauvaise"
+                  },
+                  {
+                    "id": "opt-6",
+                    "label": "Sans avis"
+                  },
+                  {
+                    "id": "opt-7",
+                    "label": "Non concerné"
+                  }
+                ]
+              },
+              {
+                "id": "avis-idea",
+                "label": "Une amélioration ou une pratique à conserver ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "territoire": {
+    "schemaVersion": 1,
+    "dossierId": "territoire-demo",
+    "referenceVersion": "Référence fictive",
+    "questionnaireVersion": "prototype-v03",
+    "title": "Un territoire du vivant",
+    "objective": "Quelles améliorations souhaitez-vous proposer pour votre territoire ?",
+    "scope": "Exemple fictif, uniquement destiné à illustrer une consultation sans questionnaire.",
+    "paths": [
+      {
+        "id": "avis",
+        "label": "Proposer une idée",
+        "modules": [
+          {
+            "id": "principal",
+            "kind": "proposal",
+            "label": "Proposer une idée",
+            "questions": [
+              {
+                "id": "avis-idea",
+                "label": "Quelle amélioration proposez-vous pour votre territoire ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
