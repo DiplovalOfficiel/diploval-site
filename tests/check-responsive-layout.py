@@ -553,6 +553,57 @@ def check_world_watch(browser, width, failures):
     finally:
         page.close()
 
+
+def check_consultation_navigation(browser, width, failures):
+    """Réception visuelle : aucun envoi, données fictives en mémoire uniquement."""
+    routes = (
+        ("dossiers/le-pouvoir-face-au-droit/", "contribution-le-pouvoir-face-au-droit-version-1-0"),
+        ("dossier-numerisation.html", "contribution-numerisation-v1-1"),
+    )
+    for route, form_name in routes:
+        page = browser.new_page(viewport={"width": width, "height": 850},
+                                has_touch=width <= 430)
+        prefix = f"{browser.browser_type.name} {width}px {route}: "
+        try:
+            page.route("**/*", lambda r: r.continue_() if r.request.method in ("GET", "HEAD") else r.abort())
+            response = page.goto(BASE.rstrip("/") + "/" + route, wait_until="domcontentloaded", timeout=30000)
+            if not response or response.status >= 400:
+                failures.append(prefix + "page indisponible")
+                continue
+            grid = page.locator(".dp-entry-grid")
+            if grid.locator(".dp-entry").count() != 4:
+                failures.append(prefix + "quatre parcours attendus")
+                continue
+            for key in ("comprendre", "lire", "suites", "contribuer"):
+                button = grid.locator(f'[data-jump="{key}"]')
+                if button.locator("svg").count() != 1:
+                    failures.append(prefix + f"pictogramme absent : {key}")
+                button.click()
+                if not page.locator(f"#panel-{key}").is_visible():
+                    failures.append(prefix + f"parcours inaccessible : {key}")
+                if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
+                    failures.append(prefix + f"débordement horizontal : {key}")
+            form = page.locator("#dp-form")
+            if form.count() != 1 or form.get_attribute("name") != form_name:
+                failures.append(prefix + "contrat du formulaire historique modifié")
+                continue
+            if form.get_attribute("action") != "/merci-contribution.html" or form.get_attribute("data-netlify") != "true":
+                failures.append(prefix + "destination historique modifiée")
+            form.locator(".dp-choice").first.click()
+            form.locator('[data-formstep="1"] [data-next]').click()
+            form.locator('[name="contribution"]').fill("Texte de réception fictif — ne pas transmettre.")
+            form.locator('[data-formstep="2"] [data-next]').click()
+            form.locator('[data-formstep="3"] [data-next]').click()
+            if "Texte de réception fictif" not in form.locator("#dp-review").inner_text():
+                failures.append(prefix + "récapitulatif incomplet")
+            page.screenshot(path=f"layout-screenshots/{browser.browser_type.name}-consultation-{form_name}-{width}px.png", animations="disabled")
+            # Ne jamais cliquer sur Envoyer.
+            print(prefix + "parcours historiques et raccourcis vérifiés")
+        except Exception as exc:
+            failures.append(prefix + f"contrôle interrompu : {exc}")
+        finally:
+            page.close()
+
 def main():
     failures=[]
     Path("layout-screenshots").mkdir(exist_ok=True)
@@ -583,6 +634,7 @@ def main():
                     page.close()
                 for width in (344, 1280):
                     check_public_pages(browser,width,failures)
+                    check_consultation_navigation(browser,width,failures)
                     check_world_watch(browser,width,failures)
                     check_opening(browser,width,failures)
                 check_world_watch(browser,320,failures)
