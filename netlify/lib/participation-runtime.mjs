@@ -1,0 +1,42 @@
+// Composition Netlify, collecte publique maintenue fermée.
+import {decodeEncryptionKey} from "./dialogue-encrypted-store.mjs";
+import {createModeratorAccess} from "./dialogue-moderator-access.mjs";
+import {createParticipationService} from "../../docs/consultations/v02/participation-service.mjs";
+import {createModularAdminBridge} from "../../docs/consultations/v02/modular-admin-bridge.mjs";
+import {openParticipationStore} from "../../docs/consultations/v02/netlify-storage-adapter.mjs";
+import {createVersionRegistry} from "../../docs/consultations/v02/version-registry.mjs";
+// Config is bundled via static JSON import; no editorial draft or browser data.
+import candidate from "../../docs/consultations/v04/droit-candidat-v1.json" with {type:"json"};
+const fail=()=>{throw Object.assign(Error("Configuration privée modulaire incomplète."),{status:503})};
+const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+export function createParticipationAdminRuntime({env,getStore,verifySession,now=()=>new Date()}={}){
+ if(env?.DIPLOVAL_PARTICIPATION_ADMIN!=="recette")return null;
+ // Only the dedicated fictitious space is accessible in this release.
+ // Production data and activation are deliberately not reachable.
+ if(typeof getStore!=="function"||typeof verifySession!=="function"||env.DIPLOVAL_PARTICIPATION_REGION!=="eu-central-1")fail();
+ let grants;try{grants=JSON.parse(env.DIPLOVAL_PARTICIPATION_GRANTS)}catch{fail()}
+ if(!grants||typeof grants!=="object"||Array.isArray(grants)||!Object.keys(grants).length)fail();
+ const loadGrants=async staffId=>own(grants,staffId)?grants[staffId]:null;
+ const config=structuredClone(candidate);
+ const registry=createVersionRegistry({snapshots:[config]});
+ const access=createModeratorAccess({verifySession,loadGrants});
+ let store,service;
+ function ensure(){
+  if(!service){
+   const key=decodeEncryptionKey(env.DIPLOVAL_PARTICIPATION_TEST_KEY);
+   try{store=openParticipationStore({getStore,mode:"test",region:env.DIPLOVAL_PARTICIPATION_REGION});
+    service=createParticipationService({enabled:true,store,key,verifySession,loadGrants,loadConfiguration:registry.loadConfiguration,now});
+   }finally{key.fill(0)}
+  }
+  return service;
+ }
+ const canRead=async request=>{
+  const who=await access.authenticate(request);
+  return !!who&&await access.authorize(who.principal,"read_private",{consultationId:config.dossierId});
+ };
+ const bridge=createModularAdminBridge({enabled:true,service:{
+  read:args=>ensure().read(args),review:args=>ensure().review(args),analyze:args=>ensure().analyze(args)
+ },listVersions:async request=>await canRead(request)?[{dossierId:config.dossierId,version:config.questionnaireVersion,label:"RECETTE FICTIVE — "+config.title}]:[],
+ listReceiptIds:async args=>{if(!await canRead(args.request)||args.dossierId!==config.dossierId||args.version!==config.questionnaireVersion)throw Object.assign(Error("Accès refusé."),{status:403});ensure();return store.listReceiptIds(args)}});
+ return bridge;
+}
