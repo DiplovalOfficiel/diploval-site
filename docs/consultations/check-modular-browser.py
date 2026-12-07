@@ -1,6 +1,8 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 import json
+import sys
+import re
 from urllib.parse import urlparse, parse_qs
 
 BASE = "http://127.0.0.1:8765"
@@ -30,6 +32,49 @@ def public(page):
     overflow(page)
     root.get_by_role("button", name="Terminer l’essai",exact=True).click()
     expect(root.get_by_text("Aucune réponse n’a été transmise.",exact=False)).to_be_visible()
+
+def citizen(page):
+    posts=[]
+    def route(r):
+        if r.request.method not in ("GET","HEAD"):
+            posts.append(r.request.url)
+            r.abort()
+        elif r.request.url.startswith(BASE+"/"): r.continue_()
+        else:r.abort()
+    page.route("**/*",route)
+    page.goto(BASE+"/dossiers/le-pouvoir-face-au-droit/",wait_until="domcontentloaded")
+    page.locator(".dp-entry[data-jump='contribuer']").click()
+    root=page.locator("#modular-preview")
+    expect(root.get_by_text("Recette fictive",exact=False)).to_be_visible()
+    root.get_by_role("button",name="Contribution approfondie",exact=True).click()
+    root.locator("#mp-stage textarea").fill("RECETTE FICTIVE")
+    root.get_by_role("button",name="Continuer",exact=True).click()
+    prepare=root.get_by_role("button",name="Préparer mon envoi",exact=True)
+    expect(prepare).to_be_visible()
+    prepare.click()
+    expect(root.get_by_text("Lisez la notice et cochez les deux cases",exact=False)).to_be_visible()
+    boxes=root.locator("#mp-stage input[type=checkbox]")
+    expect(boxes).to_have_count(2)
+    boxes.nth(0).check()
+    boxes.nth(1).check()
+    prepare.click()
+    expect(root.get_by_text("Votre contribution n’a pas encore été envoyée.",exact=True)).to_be_visible()
+    proof=root.locator("#mp-stage dd")
+    receipt=proof.nth(0).inner_text()
+    code=proof.nth(1).inner_text()
+    assert re.fullmatch(r"[a-f0-9-]{36}",receipt)
+    assert re.fullmatch(r"[a-f0-9]{64}",code)
+    root.get_by_role("button",name="Envoyer ma contribution",exact=True).click()
+    expect(root.get_by_role("heading",name="Recette terminée — aucun envoi réel")).to_be_visible()
+    expect(root.get_by_text("RECETTE FICTIVE",exact=True)).to_have_count(0)
+    root.locator("#mp-withdraw summary").click()
+    root.get_by_label("Référence de contribution").fill(receipt)
+    root.get_by_label("Code personnel de retrait").fill(code)
+    page.once("dialog",lambda d:d.accept())
+    root.get_by_role("button",name="Confirmer le retrait").click()
+    expect(root.get_by_text("Retrait fictif confirmé",exact=False)).to_be_visible()
+    assert not posts
+    overflow(page)
 
 def admin(page):
     state = {"value":"pending","calls":[]}
@@ -85,7 +130,7 @@ with sync_playwright() as p:
     for name in ("chromium","firefox"):
         browser=getattr(p,name).launch()
         for width in (390,1280):
-            for mode,fn in (("public",public),("admin",admin)):
+            for mode,fn in ((("citizen",citizen),) if "--citizen" in sys.argv else (("public",public),("admin",admin))):
                 page=browser.new_page(viewport={"width":width,"height":900})
                 try:
                     fn(page)

@@ -45,6 +45,8 @@ jobs:
           python -m http.server 8765 --bind 127.0.0.1 --directory Diploval_Site_Complet_v20_2_Inscription_Zoom &
           sleep 2
           python docs/consultations/check-modular-browser.py
+          node docs/consultations/build-preview-ci.mjs --citizen
+          python docs/consultations/check-modular-browser.py --citizen
       - uses: actions/upload-artifact@v4
         if: always()
         with:

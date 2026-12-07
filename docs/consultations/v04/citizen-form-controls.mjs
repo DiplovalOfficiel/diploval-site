@@ -14,7 +14,8 @@ export function mountSubmission(parent,{config,release,pathId,answers,lock,finis
   if(sending)return;sending=true;prepare.disabled=true;
   try{
    prepared=await prepareCitizenSubmission({config,pathId,answers,noticeVersion:release.noticeVersion,consentVersion:release.consentVersion,noticeRead:read.input.checked,explicitConsent:consent.input.checked});
-   lock();wrap.replaceChildren(node("h3","Conserver mon justificatif"),node("p","Votre contribution n’a pas encore été envoyée."));proof(wrap,prepared);
+   if(!parent.contains(wrap))return;
+   lock(wrap);wrap.replaceChildren(node("h3","Conserver mon justificatif"),node("p","Votre contribution n’a pas encore été envoyée."));proof(wrap,prepared);
    const sendStatus=status();const send=button("Envoyer ma contribution",async()=>{
     if(sending)return;sending=true;send.disabled=true;
     try{
@@ -36,7 +37,7 @@ export function mountWithdrawal(parent,{config,release}){
  ref.required=true;ref.autocomplete="off";ref.maxLength=36;code.required=true;code.type="password";code.autocomplete="off";code.maxLength=64;
  label1.append(ref);label2.append(code);const send=node("button","Confirmer le retrait");send.type="submit";send.className="button button-outline";
  form.append(node("p","Le retrait efface les réponses du stockage actif. Les règles de sauvegarde et de conservation sont précisées dans la notice."),label1,label2,send,msg);
- form.addEventListener("submit",async e=>{e.preventDefault();if(!/^[a-f0-9-]{36}$/.test(ref.value.trim())||!/^\w{64}$/.test(code.value.trim())){msg.textContent="Vérifiez votre référence et votre code.";return}if(!window.confirm("Confirmer le retrait de cette contribution ?"))return;send.disabled=true;
+ form.addEventListener("submit",async e=>{e.preventDefault();if(!/^[a-f0-9-]{36}$/.test(ref.value.trim())||!/^[a-f0-9]{64}$/.test(code.value.trim())){msg.textContent="Vérifiez votre référence et votre code.";return}if(!window.confirm("Confirmer le retrait de cette contribution ?"))return;send.disabled=true;
   try{const receipt=ref.value.trim();if(release.production){const r=await fetch("/api/participation/retrait",{method:"POST",headers:{"Content-Type":"application/json","X-Diploval-Participation":"1"},credentials:"omit",cache:"no-store",body:JSON.stringify({dossierId:config.dossierId,version:config.questionnaireVersion,receipt,withdrawalCode:code.value.trim()})});const data=await r.json();if(r.status!==200||data.withdrawn!==true||data.receipt!==receipt)throw Error("Non confirmé")}
    form.reset();msg.textContent=release.production?"Retrait confirmé.":"Retrait fictif confirmé — aucun envoi réel.";
   }catch{msg.textContent="Retrait non confirmé. Vérifiez le code ou contactez consultations@diploval.fr."}finally{send.disabled=false}
