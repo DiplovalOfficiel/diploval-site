@@ -6,7 +6,7 @@ const fail=(status,message)=>Object.assign(new Error(message),{status});
 const id=v=>{if(!/^[a-zA-Z0-9_-]{1,120}$/.test(v||''))throw fail(400,'Identifiant invalide.');return v;};
 const COOKIE='__Host-diploval-moderation';
 const cookie=(value,age=14400)=>`${COOKIE}=${value}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${age}`;
-export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now()}) {
+export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now(),modularAdmin=null}) {
   const origin=env.DIPLOVAL_MODERATION_ORIGIN||'https://diploval.fr';
   let cachedForms=null,formsAt=0;
   async function api(path) {
@@ -50,6 +50,12 @@ export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now()}) {
       const who=session(req);if(!who)throw fail(401,'Connectez-vous à l’espace privé de modération.');
       if(action==='logout'&&req.method==='POST')return response({ok:true},200,{'Set-Cookie':cookie('',0)});
       if(action==='session'&&req.method==='GET')return response(who);
+      // Même session et mêmes contrôles d'origine que l'administration historique.
+      // Aucun fournisseur modulaire réel n'est injecté par défaut.
+      if(action.startsWith('modular-')){
+        if(!modularAdmin){if(action==='modular-versions'&&req.method==='GET')return response({enabled:false,versions:[]});throw fail(503,'Collecte modulaire non activée.');}
+        return response(await modularAdmin({action,request:req,who,query:url.searchParams,readBody:()=>json(req)}));
+      }
       if(action==='forms'&&req.method==='GET')return response({forms:(await forms()).map(f=>({id:f.id,name:f.name}))});
       const formId=id(url.searchParams.get('form'));
       const form=(await forms()).find(f=>String(f.id)===formId);if(!form)throw fail(403,'Formulaire de consultation non autorisé.');
