@@ -19,6 +19,7 @@ export function createModularReview({enabled=false,privateStore,access,now}={}){
   const key="modular-v1/"+config.dossierId+"/"+config.questionnaireVersion+"/"+id;
   const found=await privateStore.getWithMetadata(key,{type:"json",consistency:"strong"});
   const r=found?.data,c=r?.contribution;
+  if(found?.etag&&r?.schemaVersion===2&&r.id===id&&r.withdrawn===true)fail("withdrawn");
   if(!found?.etag||r?.schemaVersion!==1||r.id!==id||!states.has(r.analysisState)||!c||c.dossierId!==config.dossierId||c.questionnaireVersion!==config.questionnaireVersion||c.referenceVersion!==config.referenceVersion)fail("not-found");
   const clean=prepareContribution(config,c.pathId,c.answers);
   if(!equal(clean.answers,c.answers))fail("invalid-record");
@@ -27,7 +28,8 @@ export function createModularReview({enabled=false,privateStore,access,now}={}){
  }
  async function read(args){
   const found=await load(args,"read_private");
-  return {record:found.record,etag:found.etag};
+  const {privacy,...record}=found.record;
+  return {record:{...record,...(privacy?{consent:{version:privacy.consentVersion,grantedAt:privacy.grantedAt}}:{})},etag:found.etag};
  }
  async function review(args){
   const {principal,config,expectedEtag,state,reason}=args;

@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "dossierId": "le-pouvoir-face-au-droit",
+  "questionnaireVersion": "droit-modulaire-v1",
+  "referenceVersion": "Version 1.0",
+  "noticeVersion": "notice-droit-v1",
+  "consentVersion": "consentement-droit-v1",
+  "questionnaireSha256": null,
+  "opens": null,
+  "closes": null,
+  "notice": [
+    "PROJET NON VALIDÉ — à ne pas publier.",
+    "La contribution sert uniquement à instruire et restituer cette consultation. Aucune identité ni adresse électronique n’est demandée. Évitez les informations personnelles ou sensibles inutiles, notamment celles de tiers.",
+    "Les contributions sont accessibles aux seules personnes habilitées. Les résultats publiés ne sont pas représentatifs et ne doivent pas permettre de vous identifier. Vous pouvez retirer votre contribution avec sa référence et son code personnel. Pour exercer vos autres droits : consultations@diploval.fr."
+  ],
+  "consentLabel": "J’accepte explicitement le traitement de ma contribution, y compris les opinions sensibles que j’y exprime volontairement, pour les finalités expliquées dans la notice. Je peux retirer mon consentement."
+}

@@ -1,0 +1,13 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {createPublicIntakeHandler} from "./public-intake-handler.mjs";
+const origin="https://diploval.fr",id="00000000-0000-4000-8000-000000000001";
+const body={dossierId:"droit",version:"v1",requestId:id,payload:{answers:{q:"test"}}};
+const request=(data=body,headers={},url=origin+"/api/participation")=>new Request(url,{method:"POST",headers:{origin,"content-type":"application/json","x-diploval-participation":"1",...headers},body:JSON.stringify(data)});
+function fixture(opts={}){let calls=0;const service={submit:async b=>{calls++;return {accepted:true,receipt:b.requestId}}};return {calls:()=>calls,handler:createPublicIntakeHandler({enabled:true,origin,service,rateLimit:async()=>true,...opts})}}
+test("disabled by default",async()=>assert.equal((await createPublicIntakeHandler()(request())).status,503));
+test("origin and custom header before submission",async()=>{const f=fixture();assert.equal((await f.handler(request(body,{origin:"https://other.example"}))).status,403);assert.equal((await f.handler(request(body,{"x-diploval-participation":""}))).status,403);assert.equal((await f.handler(request(body,{},"https://preview.example/api"))).status,403);assert.equal(f.calls(),0)});
+test("distributed rate provider required and denial before submission",async()=>{assert.throws(()=>createPublicIntakeHandler({enabled:true,origin,service:{submit:async()=>{}}}));const f=fixture({rateLimit:async()=>false});assert.equal((await f.handler(request())).status,429);assert.equal(f.calls(),0)});
+test("bounded input and unknown fields",async()=>{const f=fixture();assert.equal((await f.handler(request({...body,role:"supervisor"}))).status,400);assert.equal((await f.handler(request({...body,payload:{text:"x".repeat(33000)}}))).status,413);assert.equal((await f.handler(request(body,{"content-length":"33000"}))).status,413);assert.equal(f.calls(),0)});
+test("confirmed receipt only and no extra data",async()=>{const f=fixture();const r=await f.handler(request());assert.equal(r.status,202);assert.deepEqual(await r.json(),{accepted:true,receipt:id});assert.match(r.headers.get("cache-control"),/no-store/);const bad=fixture({service:{submit:async()=>({accepted:true,receipt:"wrong"})}});assert.equal((await bad.handler(request())).status,503)});
+test("storage or calendar errors do not claim success",async()=>{for(const [code,status] of [["closed",409],["storage-unconfirmed",503],["answers",400]]){const f=fixture({service:{submit:async()=>{throw Object.assign(Error("PRIVATE"),{code})}}});const r=await f.handler(request());assert.equal(r.status,status);assert.doesNotMatch(await r.text(),/PRIVATE/)}});
