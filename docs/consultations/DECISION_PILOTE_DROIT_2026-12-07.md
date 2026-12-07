@@ -2,9 +2,13 @@
 7 décembre 2026. Brouillon interne pour instruction. Aucun accord d'ouverture.
 
 ## Ce qui fonctionne aujourd’hui
-Le dossier public propose un formulaire historique et un essai à quatre parcours. Le formulaire Droit affiche zéro soumission en liste Netlify Forms et une date de dernière soumission. Numérisation affiche une soumission. Les compteurs de spam ne sont pas établis séparément. Préserver les deux circuits et toutes les réponses. Refaire le décompte au moment de la bascule.
+Le dossier public propose un formulaire historique et un essai à quatre parcours. Le formulaire Droit affiche zéro soumission en liste Netlify Forms et une date de dernière soumission. Numérisation affiche une soumission. Les vues « Spam submissions » des deux dossiers indiquent zéro soumission restante. Aucun contenu individuel consulté. Préserver les deux circuits et toutes les réponses. Refaire le décompte au moment de la bascule.
 
 La recette Blobs rapportée par l’opérateur a vérifié la création conditionnelle, l’ETag périmé, le chiffrement, la restauration dans un deuxième espace, le refus de mauvaise clé et le nettoyage du lot opérateur. La recette de modération a confirmé création, lecture, recevabilité et analyse d’une autre fixture. Le 7 décembre, Work a supprimé cette seule fixture par la commande Delete blob ; son dossier affichait ensuite No files found. Mode ADMIN vide, trois autres variables de recette conservées en Production, valeurs hors Production retirées. Exception du scanner vérifiée en Production. Le déploiement 6b1723011698e8190ec9cc1b a publié main@b247509 en 17 secondes. L’interface de modération demande sa propre connexion. Le contrôle final du catalogue après connexion reste à constater.
+
+## Contrôles de l’aperçu et du candidat
+Dans Work, le panneau Contribuer du dossier ouvre l’essai et identifie le formulaire officiel. Chromium a parcouru les quatre chemins à 390 et 1280 pixels sur les ressources de diploval.fr, chargées par relais GET. Huit parcours terminés avec récapitulatif, sans débordement horizontal constaté, tentative POST, contenu localStorage/sessionStorage ni accusé de transmission. Il s’agit d’un contrôle ciblé et non d’un audit responsive global. La PR 70 a un déploiement de prévisualisation Netlify échoué au scanner, distinct du main publié.
+Les 26 tests Node ciblés de la branche de réception ont réussi sur données fictives, dont la réutilisation de la même clé sous deux encodages. Les dépendances du stockage dans ces tests sont simulées. La recette opérateur réelle antérieure est consignée séparément.
 
 ## Décisions à consigner avant ouverture
 | Sujet | Proposition | Condition ou décision |
