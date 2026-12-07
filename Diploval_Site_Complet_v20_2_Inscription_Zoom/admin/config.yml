@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: DiplovalOfficiel/diploval-site
-  branch: main
+  branch: chantier-participation-modulaire-v01
   site_domain: diploval.fr
 
 locale: fr
@@ -34,6 +34,79 @@ collections:
               - { label: "Visible sur le site", name: "visible", widget: "boolean", default: false, hint: "À activer pour que cet élément apparaisse publiquement après le déploiement Netlify. Autorise l’affichage public après enregistrement et déploiement. Désactiver pour préparer le contenu hors des pages publiques ; le fichier déposé dans les ressources peut néanmoins rester accessible par lien direct." }
               - { label: "Mettre en avant", name: "featured", widget: "boolean", default: false , hint: "Met le document en avant dans la sélection de l’accueil. Ne change ni son texte ni son statut de publication." }
               - { label: "Ouvrir cette publication à la contribution citoyenne", name: "participation_enabled", widget: "boolean", default: false, required: false, hint: "La page, le formulaire et les liens sont créés automatiquement au déploiement. Renseignez ci-dessous la version, la question et le calendrier ; le PDF doit être disponible. Active la création d’une page et d’un formulaire de consultation au déploiement, si le document est public et les champs requis sont remplis. Ne pas l’activer avant validation éditoriale." }
+              - label: "Future consultation modulaire — préparation uniquement"
+                name: "participation_draft"
+                widget: "object"
+                required: false
+                collapsed: true
+                hint: "Brouillon de configuration. Ne change pas le formulaire public ni son état. Ne renseigner aucune donnée personnelle."
+                fields:
+                  - { label: "Version du questionnaire", name: "questionnaireVersion", widget: "string", required: false, hint: "Identifiant stable : v02, v03… Une modification substantielle impose une nouvelle version." }
+                  - { label: "Objectif — que souhaitons-nous apprendre ?", name: "objective", widget: "text", required: false }
+                  - { label: "Périmètre — ce qui est couvert et ce qui ne l’est pas", name: "scope", widget: "text", required: false }
+                  - label: "Parcours proposés"
+                    name: "paths"
+                    widget: "list"
+                    required: false
+                    collapsed: true
+                    summary: "{{fields.label}}"
+                    fields:
+                      - { label: "Identifiant stable", name: "id", widget: "string", hint: "Ex. avis, proposition, expertise. Minuscules, chiffres et tirets." }
+                      - { label: "Intitulé visible", name: "label", widget: "string" }
+                      - label: "Modules"
+                        name: "modules"
+                        widget: "list"
+                        collapsed: true
+                        summary: "{{fields.label}}"
+                        fields:
+                          - { label: "Identifiant du module", name: "id", widget: "string" }
+                          - { label: "Intitulé visible", name: "label", widget: "string" }
+                          - label: "Nature de la contribution"
+                            name: "kind"
+                            widget: "select"
+                            options:
+                              - { label: "Questionnaire", value: "questionnaire" }
+                              - { label: "Expérience vécue", value: "experience" }
+                              - { label: "Proposition", value: "proposal" }
+                              - { label: "Évaluation", value: "assessment" }
+                              - { label: "Argument contradictoire", value: "argument" }
+                              - { label: "Source ou référence", value: "source" }
+                              - { label: "Observation territoriale", value: "territory" }
+                              - { label: "Contribution spécialisée", value: "specialist" }
+                          - label: "Questions ou champs"
+                            name: "questions"
+                            widget: "list"
+                            collapsed: true
+                            summary: "{{fields.label}}"
+                            fields:
+                              - { label: "Identifiant stable de la question", name: "id", widget: "string", hint: "Unique dans la consultation. Ne pas réutiliser pour une autre question." }
+                              - { label: "Question ou consigne", name: "label", widget: "text" }
+                              - label: "Type de réponse"
+                                name: "type"
+                                widget: "select"
+                                options:
+                                  - { label: "Texte libre", value: "text" }
+                                  - { label: "Un choix", value: "single" }
+                                  - { label: "Plusieurs choix", value: "multiple" }
+                              - { label: "Réponse obligatoire", name: "required", widget: "boolean", default: false }
+                              - { label: "Longueur maximale du texte", name: "maxLength", widget: "number", value_type: "int", min: 1, max: 4000, required: false, hint: "Uniquement pour un texte libre. Valeur de repli : 1500." }
+                              - label: "Options de réponse (choix uniquement)"
+                                name: "options"
+                                widget: "list"
+                                required: false
+                                collapsed: true
+                                fields:
+                                  - { label: "Identifiant stable", name: "id", widget: "string" }
+                                  - { label: "Libellé", name: "label", widget: "string" }
+                              - label: "Condition d’affichage facultative"
+                                name: "when"
+                                widget: "object"
+                                required: false
+                                collapsed: true
+                                hint: "Laisser les deux champs vides ou les remplir tous les deux. La question de référence doit précéder celle-ci dans le même parcours et être à choix unique."
+                                fields:
+                                  - { label: "Identifiant de la question précédente", name: "question", widget: "string", required: false }
+                                  - { label: "Identifiant de la réponse déclenchante", name: "equals", widget: "string", required: false }
               - label: "Statut de la consultation"
                 name: "participation_status"
                 widget: "select"
