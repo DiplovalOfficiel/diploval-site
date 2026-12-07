@@ -1,0 +1,14 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {aggregateInternal} from "./analysis.mjs";
+const [law,digital]=JSON.parse(fs.readFileSync(new URL("./fixtures.json",import.meta.url),"utf8"));
+const row=(c,id,pathId,answers)=>({id,dossierId:c.dossierId,referenceVersion:c.referenceVersion,questionnaireVersion:c.questionnaireVersion,pathId,analysisState:"accepted",answers});
+test("conditional denominators and missing answers separated",()=>{const r=aggregateInternal(law,[row(law,"1","avis",{contact:"yes","contact-result":"partial"}),row(law,"2","avis",{contact:"no"}),row(law,"3","avis",{contact:"yes"})]);const q=r.paths[0].questions.find(q=>q.questionId==="contact-result");assert.equal(q.eligible,2);assert.equal(q.notShown,1);assert.equal(q.answered,1);assert.equal(q.omitted,1);assert.equal(q.options.find(o=>o.id==="partial").count,1)});
+test("record versions cannot be pooled",()=>{const x=row(law,"1","avis",{contact:"yes"});x.questionnaireVersion="old";assert.throws(()=>aggregateInternal(law,[x]))});
+test("duplicate IDs refused",()=>{const x=row(law,"1","avis",{contact:"yes"});assert.throws(()=>aggregateInternal(law,[x,x]))});
+test("unapproved record refused",()=>{const x=row(law,"1","avis",{contact:"yes"});x.analysisState="pending";assert.throws(()=>aggregateInternal(law,[x]))});
+test("hidden stale answers refused",()=>assert.throws(()=>aggregateInternal(law,[row(law,"1","avis",{contact:"no","contact-result":"yes"})])));
+test("raw text and record identifier excluded",()=>{const r=aggregateInternal(law,[row(law,"internal-private-id","argument",{argument:"texte-fictif-non-public"})]);assert.equal(r.total,1);assert.equal(JSON.stringify(r).includes("texte-fictif-non-public"),false);assert.equal(JSON.stringify(r).includes("internal-private-id"),false);assert.equal(r.paths[1].questions[0].answered,1)});
+test("no opinion and not applicable stay separate",()=>{const r=aggregateInternal(digital,[row(digital,"1","avis",{access:"unknown"}),row(digital,"2","avis",{access:"na"})]);const q=r.paths[0].questions[0];assert.equal(q.options.find(o=>o.id==="unknown").count,1);assert.equal(q.options.find(o=>o.id==="na").count,1)});
+test("empty batch is not evidence",()=>{const r=aggregateInternal(law,[]);assert.equal(r.total,0);assert.equal(r.representative,false)});
