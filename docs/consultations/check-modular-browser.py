@@ -46,7 +46,10 @@ def admin(page):
         body=None
         if a=="session":body={"user":"reviewer","label":"Test"}
         elif a=="forms":body={"forms":[]}
-        elif a=="modular-versions":body={"enabled":True,"versions":[{"dossierId":"droit","version":"v1","label":"Dossier fictif"}]}
+        elif a=="modular-versions":body={"enabled":True,"recipeSubmit":True,"versions":[{"dossierId":"droit","version":"v1","label":"Dossier fictif"}]}
+        elif a=="modular-recipe-submit":
+            assert r.request.method=="POST" and r.request.post_data_json=={}
+            body={"accepted":True,"fictional":True,"receipt":RECEIPT}
         elif a=="modular-list":body={"records":[{"id":RECEIPT,"receivedAt":"2026-12-07","state":state["value"],"pathId":"avis"}],"hasMore":False}
         elif a=="modular-read":body={"record":{"receivedAt":"2026-12-07","analysisState":state["value"],"contribution":{"pathId":"avis","answers":{"test":"ESSAI FICTIF"}}},"etag":"test"}
         elif a=="modular-review":
@@ -62,6 +65,8 @@ def admin(page):
     root=page.locator("#modular-dashboard")
     expect(root).to_be_visible()
     root.locator("#modular-version").select_option("0")
+    root.get_by_role("button",name="Créer une contribution fictive").click()
+    expect(root.locator("#modular-status")).to_contain_text("Contribution fictive enregistrée")
     root.locator("#modular-list button").click()
     expect(root.get_by_text("ESSAI FICTIF",exact=True)).to_be_visible()
     root.locator("#modular-detail select").select_option("accepted")
@@ -74,7 +79,7 @@ def admin(page):
     page.locator("#logout").click()
     expect(root).to_be_hidden()
     assert root.locator("#modular-detail").inner_text()==""
-    assert "modular-review" in state["calls"]
+    assert "modular-review" in state["calls"] and "modular-recipe-submit" in state["calls"]
 
 with sync_playwright() as p:
     for name in ("chromium","firefox"):
