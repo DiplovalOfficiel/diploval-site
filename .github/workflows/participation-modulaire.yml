@@ -6,6 +6,9 @@ on:
     paths:
       - 'docs/consultations/**'
       - '.github/workflows/participation-modulaire.yml'
+      - 'netlify/lib/**'
+      - 'Diploval_Site_Complet_v20_2_Inscription_Zoom/admin/contributions/**'
+      - 'Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/**'
 permissions:
   contents: read
 jobs:
@@ -19,3 +22,32 @@ jobs:
           node-version: '22'
       - name: Tester les modules et le stockage chiffré sur données fictives
         run: node --test docs/consultations/v02/*.test.mjs docs/consultations/v04/assembly.test.mjs tests/dialogue-encrypted-store.test.mjs tests/dialogue-moderator-access.test.mjs
+  browser-isolated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Construire puis générer un aperçu local non publiable
+        run: |
+          node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs
+          node docs/consultations/build-preview-ci.mjs
+      - name: Installer et tester les navigateurs
+        run: |
+          python -m pip install 'playwright>=1.55,<2'
+          python -m playwright install chromium firefox
+          python -m http.server 8765 --bind 127.0.0.1 --directory Diploval_Site_Complet_v20_2_Inscription_Zoom &
+          sleep 2
+          python docs/consultations/check-modular-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: captures-modulaires-fictives
+          path: modular-screenshots/
+          retention-days: 5
+          if-no-files-found: ignore
