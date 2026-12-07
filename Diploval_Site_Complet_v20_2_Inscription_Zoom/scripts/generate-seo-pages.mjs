@@ -2,6 +2,7 @@ import {generateWorldWatch} from './generate-world-watch.mjs';
 import {generateArticles} from './articles.mjs';
 import {generateDico} from './generate-dico.mjs';
 import {prepareConsultations,isPublic,publicationId} from './consultations.mjs';
+import {loadApprovedRelease} from '../../netlify/lib/participation-release.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -47,7 +48,9 @@ function relatedPublicationCard(entry) {
   const label = entry.related_publication_label || related.title;
   return `<div class="seo-detail-card seo-related-publication"><a href="${href}">${esc(label)}</a></div>`;
 }
-const consultationEntries=prepareConsultations(root,pubs);
+const modularRelease=process.env.DIPLOVAL_PARTICIPATION_PUBLIC_PAGE==='OUI'?loadApprovedRelease():null;
+if(process.env.DIPLOVAL_PARTICIPATION_PUBLIC_PAGE==='OUI'&&!modularRelease)throw Error('Manifeste citoyen non approuvé.');
+const consultationEntries=prepareConsultations(root,pubs,{modularRelease});
 for(const e of consultationEntries)addMap(SITE+e.url);
 // Remove obsolete generated publication pages when an item is removed or hidden.
 const activeIds=new Set(pubs.filter(isPublic).map(publicationId));
