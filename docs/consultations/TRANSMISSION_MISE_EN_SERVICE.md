@@ -22,3 +22,8 @@ Le générateur peut afficher le questionnaire candidat en aperçu isolé ; il c
 
 ## Accès manquant
 Le connecteur GitHub permet de travailler sur le code et de lire les résultats CI. L'accès direct aux réglages privés Netlify n'est pas disponible dans cette conversation ; une session Work avec navigateur et autorisation de l'administrateur, ou une intervention manuelle sur Netlify, est nécessaire pour confirmer les paramètres réels. Ne pas demander de mot de passe, clé personnelle, jeton ou clé de chiffrement dans le chat.
+
+## Reprise après contrôle Netlify par Work — 7 décembre 2026
+Le compte rendu transmis par le responsable confirme le déploiement de main@8c45b9b (13 secondes) et l'ouverture des deux parcours historiques sans envoi. Blobs n'affichait aucun espace, Database proposait une création. Ne pas en déduire une absence de données historiques Netlify Forms. Région, droits réels et restauration non vérifiés.
+Le fichier droit-candidat-v1.json (blob 5df14afcdbd08e6075a2b965d9ca5a5c07aa0eb7) est retenu comme référence technique pour la recette interne, sur la base de l'accord de poursuite dans la discussion. Son contenu reste inchangé et non publié. Vérification de compréhension par des non-spécialistes et validation éditoriale définitive avant ouverture. Aucun accord d'ouverture de collecte n'est déduit de cette reprise.
+Contrôleur HTTP interne public-intake-handler.mjs et tests déposés : désactivation par défaut, origine, méthode, limite de 32 Kio en lecture, fournisseur distribué de limitation obligatoire, accusé seulement après confirmation. Aucune fonction Netlify exportée ou activée. Le choix du stockage et le registre de traitement restent ouverts.
