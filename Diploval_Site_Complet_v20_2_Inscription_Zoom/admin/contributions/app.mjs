@@ -1,17 +1,19 @@
+import {createModularDashboard} from './modular-dashboard.mjs';
 import {STATUSES,counters,groupExactTextSuggestions} from './model.mjs';
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let records=[],selected=null,dirty=false,busy=false,loaded=false,account=null;
 const endpoint='/.netlify/functions/contributions';
 function message(text){$('message').textContent=text;}
-function reset(){records=[];selected=null;dirty=false;loaded=false;account=null;$('dashboard').hidden=true;$('logout').hidden=true;$('login').hidden=false;$('records').textContent='';$('detail').textContent='';$('dossier').innerHTML='<option value="">Choisir une consultation</option>';for(const x of ['received','arguments','pending'])$(x).textContent='—';}
+function reset(){modular.reset();records=[];selected=null;dirty=false;loaded=false;account=null;$('dashboard').hidden=true;$('logout').hidden=true;$('login').hidden=false;$('records').textContent='';$('detail').textContent='';$('dossier').innerHTML='<option value="">Choisir une consultation</option>';for(const x of ['received','arguments','pending'])$(x).textContent='—';}
 async function api(action,{method='GET',data,...query}={}){
   const r=await fetch(endpoint+'?'+new URLSearchParams({action,...query}),{method,credentials:'same-origin',cache:'no-store',headers:{'X-Diploval-Moderation':'1',...(data?{'Content-Type':'application/json'}:{})},...(data?{body:JSON.stringify(data)}:{})});
   let result;try{result=await r.json();}catch{throw Error('Le service privé ne répond pas. Vérifiez le déploiement Netlify.');}
   if(!r.ok){if(r.status===401)reset();throw Error(result.error||'Opération impossible.');}return result;
 }
+const modular=createModularDashboard({api,root:$('modular-dashboard')});
 function options(values,value){return values.map(x=>`<option${x===value?' selected':''}>${esc(x)}</option>`).join('');}
 function date(s){const d=new Date(s);return Number.isNaN(d.valueOf())?s:d.toLocaleString('fr-FR',{timeZone:'Europe/Paris'});}
-async function openDashboard(who){account=who;$('login').hidden=true;$('dashboard').hidden=false;$('logout').hidden=false;$('secret').value='';const result=await api('forms');$('dossier').innerHTML='<option value="">Choisir une consultation</option>'+result.forms.map(f=>`<option value="${esc(f.id)}">${esc(f.name)}</option>`).join('');if(result.forms.length===1){$('dossier').value=result.forms[0].id;await load();}else if(!result.forms.length)message('Aucun formulaire de consultation détecté dans Netlify.');}
+async function openDashboard(who){account=who;$('login').hidden=true;$('dashboard').hidden=false;$('logout').hidden=false;$('secret').value='';const result=await api('forms');$('dossier').innerHTML='<option value="">Choisir une consultation</option>'+result.forms.map(f=>`<option value="${esc(f.id)}">${esc(f.name)}</option>`).join('');if(result.forms.length===1){$('dossier').value=result.forms[0].id;await load();}else if(!result.forms.length)message('Aucun formulaire de consultation détecté dans Netlify.');await modular.open();}
 function render(){
   const reviews=Object.fromEntries(records.map(r=>[r.id,r.review]));const totals=counters(records,reviews);
   $('received').textContent=loaded?totals.received:'—';$('arguments').textContent=loaded?totals.distinctArguments:'—';$('pending').textContent=loaded?totals.unclassifiedContributions:'—';
@@ -57,7 +59,7 @@ $('status').insertAdjacentHTML('beforeend',options(STATUSES,''));for(const x of 
 let previousForm='';$('dossier').addEventListener('change',async()=>{if(dirty){$('dossier').value=previousForm;message('Enregistrez ou annulez la décision avant de changer de consultation.');return;}previousForm=$('dossier').value;selected=null;records=[];loaded=false;render();$('detail').textContent='Choisissez une réponse pour l’examiner.';await load();});
 $('refresh').addEventListener('click',()=>load());
 $('login-form').addEventListener('submit',async e=>{e.preventDefault();const button=e.currentTarget.querySelector('button');button.disabled=true;try{const who=await api('login',{method:'POST',data:{user:$('username').value.trim(),secret:$('secret').value.trim()}});message('');await openDashboard(who);previousForm=$('dossier').value;}catch(error){message(error.message);}finally{button.disabled=false;}});
-$('logout').addEventListener('click',async()=>{if(dirty){message('Enregistrez ou annulez vos modifications avant de vous déconnecter.');return;}try{await api('logout',{method:'POST',data:{}});reset();message('Session fermée. Les données ne sont plus affichées.');}catch(e){message(e.message);}});
-window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+$('logout').addEventListener('click',async()=>{if(dirty||modular.isDirty()){message('Enregistrez ou annulez vos modifications avant de vous déconnecter.');return;}try{await api('logout',{method:'POST',data:{}});reset();message('Session fermée. Les données ne sont plus affichées.');}catch(e){message(e.message);}});
+window.addEventListener('beforeunload',e=>{if(dirty||modular.isDirty()){e.preventDefault();e.returnValue='';}});
 setInterval(()=>{if(account&&!document.hidden&&!dirty)load({automatic:true});},60000);
 try{const who=await api('session');await openDashboard(who);previousForm=$('dossier').value;}catch(e){reset();message(e.message);}
