@@ -1,0 +1,22 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {validateConfig,evaluate} from "../v02/engine.mjs";
+import {fromPublicationDraft} from "../v02/cms-adapter.mjs";
+import {admitDraft} from "../v02/admission.mjs";
+import {aggregateInternal} from "../v02/analysis.mjs";
+const configs=JSON.parse(fs.readFileSync(new URL("./configurations.json",import.meta.url),"utf8"));
+const {droit:c,territoire}=configs;
+function asDraft(c){return {id:c.dossierId,title:c.title,version:c.referenceVersion,participation_draft:{questionnaireVersion:c.questionnaireVersion,objective:c.objective,scope:c.scope,paths:c.paths}}}
+for(const [k,v] of Object.entries(configs))test("CMS round trip "+k,()=>{assert.deepEqual(fromPublicationDraft(asDraft(v)),v);assert.equal(validateConfig(v),v)});
+test("eight themes plus free opinion",()=>assert.equal(c.paths[0].modules[0].questions.length,9));
+test("13 reforms plus free comment",()=>assert.equal(c.paths.find(p=>p.id==="proposals").modules[0].questions.length,14));
+test("territory text only",()=>{assert.equal(territoire.paths.length,1);assert.ok(territoire.paths[0].modules[0].questions.every(q=>q.type==="text"))});
+const p=c.paths[0],q=p.modules[0].questions[0];
+const policy={enabled:true,status:"open",opens:"2026-12-01",closes:null,dossierId:c.dossierId,referenceVersion:c.referenceVersion,questionnaireVersion:c.questionnaireVersion,noticeVersion:"demo-v1"};
+const payload={questionnaireVersion:c.questionnaireVersion,pathId:p.id,answers:{[q.id]:q.options[0].id},noticeVersion:"demo-v1",noticeRead:true};
+test("synthetic CMS to admission to aggregation",()=>{const x=admitDraft({config:fromPublicationDraft(asDraft(c)),policy,payload,today:"2026-12-07"});const r=aggregateInternal(c,[{...x,id:"fictional-1",analysisState:"accepted"}]);assert.equal(r.total,1);assert.equal(r.paths[0].questions[0].options[0].count,1)});
+test("disabled admission refuses",()=>assert.throws(()=>admitDraft({config:c,policy:{...policy,enabled:false},payload,today:"2026-12-07"})));
+test("conditional experience changes",()=>{const root=c.paths.find(p=>p.id==="experience").modules[0].questions[0];const a=evaluate(c,"experience",{[root.id]:root.options[0].id}),b=evaluate(c,"experience",{[root.id]:root.options[1].id});assert.ok(a.visible.includes("experience-issue")&&!a.visible.includes("experience-abandon")&&b.visible.includes("experience-abandon")&&!b.visible.includes("experience-issue"))});
+test("standalone has no transmission",()=>{const html=fs.readFileSync(new URL("./maquette-integrée.html",import.meta.url),"utf8");assert.ok(!/<form\b|fetch\s*\(|localStorage|sessionStorage|XMLHttpRequest|sendBeacon/i.test(html));new Function(html.match(/<script>([\s\S]+?)<\/script>/)[1])});
+test("invalid presentation metadata rejected",()=>{const bad=JSON.parse(JSON.stringify(c));bad.paths[0].modules[0].questions[0].help="x".repeat(2001);assert.throws(()=>validateConfig(bad))});
