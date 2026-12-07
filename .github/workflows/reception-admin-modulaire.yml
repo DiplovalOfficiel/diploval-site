@@ -1,0 +1,20 @@
+name: Réception déploiement administration modulaire
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'netlify/functions/contributions.mjs'
+      - 'netlify/lib/participation-runtime.mjs'
+      - '.github/workflows/reception-admin-modulaire.yml'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test docs/consultations/v02/netlify-runtime.test.mjs docs/consultations/v02/admin-session-integration.test.mjs
+      - run: node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
