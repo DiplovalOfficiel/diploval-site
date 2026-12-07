@@ -113,6 +113,14 @@ collections:
               - { label: "Image de partage 1200 × 630 (facultative)", name: "social_image", widget: "image", required: false, choose_url: false, allow_multiple: false, hint: "Utilisée pour Google, réseaux sociaux et messageries. À défaut, le site utilise l’image de présentation ou l’image Diploval. Visuel utilisé lors du partage d’un lien sur les réseaux et messageries. Préférer une image horizontale 1200 × 630 ; vérifier lisibilité et droits." }
               - { label: "Image de présentation", name: "cover", widget: "image", required: false, choose_url: false, allow_multiple: false, hint: "Une image horizontale 16:9 ou proche est idéale. Le site l’adapte automatiquement au mobile et au PC. Image de présentation de la carte ou de la page. Ne remplace pas l’image du PDF ; utiliser un visuel autorisé et adapté au sujet." }
               - { label: "PDF", name: "pdf", widget: "file", required: false, choose_url: false, allow_multiple: false, hint: "Pour publier, joindre un PDF réel. Tant qu’il n’est pas prêt, conserver Visible sur le site désactivé. Les consultations utilisent ce même fichier. Fichier PDF attaché au contenu. Le charger dans la médiathèque, vérifier son intégrité et tester les fonctions Lire et Télécharger sur PC et téléphone." }
+              - { label: "Synthèse publique (PDF)", name: "summary_pdf", widget: "file", required: false, choose_url: false, allow_multiple: false }
+              - { label: "Livret citoyen (PDF)", name: "citizen_pdf", widget: "file", required: false, choose_url: false, allow_multiple: false }
+              - { label: "PDF de référence figé de la consultation", name: "participation_pdf", widget: "file", required: false, choose_url: false, allow_multiple: false, hint: "Laisser vide pour utiliser le PDF principal. Conserver la version ayant servi à la consultation." }
+              - { label: "Résumé de la consultation", name: "participation_summary", widget: "text", required: false }
+              - { label: "Format du document de consultation", name: "participation_format", widget: "string", required: false }
+              - { label: "Date du document de référence", name: "participation_date_label", widget: "string", required: false }
+              - { label: "Lien vers le Dico Diplo", name: "participation_dico", widget: "boolean", required: false, default: false }
+              - { label: "Précautions de confidentialité du formulaire", name: "participation_privacy_notice", widget: "text", required: false }
               - { label: "Afficher le lecteur PDF intégré", name: "embed_pdf", widget: "boolean", default: true, required: false, hint: "Activé par défaut : le document pourra être lu directement dans sa page, tout en restant ouvrable dans un nouvel onglet. Lecture intégrée sur PC avec agrandissement ; sur téléphone, Lire ouvre le PDF dans son lecteur. Désactiver uniquement si un document impose un autre mode de consultation." }
 
   - name: "dossiers_admin"
