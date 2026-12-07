@@ -8,7 +8,7 @@ export function createVersionRegistry({snapshots=[],activation=[]}={}){
  for(const input of snapshots){
   const c=validateConfig(clone(input)),id=c.dossierId+"/"+c.questionnaireVersion;
   if(configs.has(id))throw Error("Version déjà enregistrée.");
-  if(c.questionnaireVersion.startsWith("prototype")||c.paths.some(p=>p.modules.some(m=>m.questions.some(q=>q.options?.some(o=>/^opt-\\d+$/.test(o.id))))))throw Error("Identifiants provisoires interdits.");
+  if(c.questionnaireVersion.startsWith("prototype")||c.paths.some(p=>p.modules.some(m=>m.questions.some(q=>q.options?.some(o=>/^opt-\d+$/.test(o.id))))))throw Error("Identifiants provisoires interdits.");
   configs.set(id,freeze(c));
  }
  // Seul le serveur fournit la politique d'activation, jamais le CMS public ni le navigateur.
