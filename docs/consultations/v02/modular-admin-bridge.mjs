@@ -2,7 +2,7 @@
 const ID=/^[a-z][a-z0-9-]{0,63}$/;
 const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const fail=(status,message)=>{throw Object.assign(Error(message),{status})};
-const errors={disabled:503,forbidden:403,"not-found":404,conflict:409,"write-unconfirmed":409,"not-approved":409,configuration:503};
+const errors={disabled:503,forbidden:403,"not-found":404,withdrawn:410,conflict:409,"write-unconfirmed":409,"not-approved":409,configuration:503};
 export function createModularAdminBridge({enabled=false,service,listVersions,listReceiptIds}={}){
  if(enabled!==true)return async({action})=>action==="modular-versions"?{enabled:false,versions:[]}:(()=>{throw Object.assign(Error("Collecte modulaire non activée."),{status:503})})();
  if(!service||!["read","review","analyze"].every(k=>typeof service[k]==="function")||typeof listVersions!=="function"||typeof listReceiptIds!=="function")fail(503,"Configuration modulaire incomplète.");
@@ -25,7 +25,7 @@ export function createModularAdminBridge({enabled=false,service,listVersions,lis
     if(!Array.isArray(result?.ids)||result.ids.length>25||new Set(result.ids).size!==result.ids.length||result.ids.some(id=>!UUID.test(id)))fail(503,"Liste indisponible.");
     const records=[];
     for(const id of result.ids){
-     const x=await service.read({...args,id});
+     let x;try{x=await service.read({...args,id})}catch(e){if(e.code==="withdrawn")continue;throw e}
      records.push({id,receivedAt:x.record.receivedAt,state:x.record.analysisState,pathId:x.record.contribution.pathId});
     }
     return {records,hasMore:result.hasMore===true,page};
