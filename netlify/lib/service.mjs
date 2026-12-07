@@ -6,7 +6,7 @@ const fail=(status,message)=>Object.assign(new Error(message),{status});
 const id=v=>{if(!/^[a-zA-Z0-9_-]{1,120}$/.test(v||''))throw fail(400,'Identifiant invalide.');return v;};
 const COOKIE='__Host-diploval-moderation';
 const cookie=(value,age=14400)=>`${COOKIE}=${value}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${age}`;
-export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now(),modularAdmin=null}) {
+export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now(),modularAdmin=null,createModularAdmin=null}) {
   const origin=env.DIPLOVAL_MODERATION_ORIGIN||'https://diploval.fr';
   let cachedForms=null,formsAt=0;
   async function api(path) {
@@ -26,6 +26,9 @@ export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now(),modu
     if(!token)return null;try{const [body,sig,...extra]=token.split('.');if(extra.length||!equal(sig,createHmac('sha256',env.DIPLOVAL_MODERATION_SESSION_SECRET).update(body).digest('base64url')))return null;
       const p=JSON.parse(Buffer.from(body,'base64url'));const u=users()[p.user];if(!u||p.exp<=clock()||!equal(p.keyVersion,digest(u.sha256)))return null;return {user:p.user,label:u.label||p.user};}catch{return null;}
   }
+  // Share the existing signed session verifier, never a browser-supplied identity.
+  const verifyModularSession=async req=>{const who=session(req);return who?{staffId:who.user,label:who.label}:null};
+  let modularProvider=modularAdmin;
   async function json(req){if(!req.headers.get('content-type')?.startsWith('application/json'))throw fail(415,'Format JSON requis.');const body=await req.text();if(Buffer.byteLength(body)>40000)throw fail(413,'Enregistrement trop volumineux.');try{return JSON.parse(body);}catch{throw fail(400,'Enregistrement invalide.');}}
   const key=(formId,submissionId)=>`reviews/${id(formId)}/${id(submissionId)}`;
   async function readReview(formId,submissionId){return store.getWithMetadata(key(formId,submissionId),{type:'json',consistency:'strong'});}
@@ -53,8 +56,9 @@ export function createHandler({env,fetcher=fetch,store,clock=()=>Date.now(),modu
       // Même session et mêmes contrôles d'origine que l'administration historique.
       // Aucun fournisseur modulaire réel n'est injecté par défaut.
       if(action.startsWith('modular-')){
-        if(!modularAdmin){if(action==='modular-versions'&&req.method==='GET')return response({enabled:false,versions:[]});throw fail(503,'Collecte modulaire non activée.');}
-        return response(await modularAdmin({action,request:req,who,query:url.searchParams,readBody:()=>json(req)}));
+        if(!modularProvider&&createModularAdmin)modularProvider=createModularAdmin({verifySession:verifyModularSession});
+        if(!modularProvider){if(action==='modular-versions'&&req.method==='GET')return response({enabled:false,versions:[]});throw fail(503,'Collecte modulaire non activée.');}
+        return response(await modularProvider({action,request:req,who,query:url.searchParams,readBody:()=>json(req)}));
       }
       if(action==='forms'&&req.method==='GET')return response({forms:(await forms()).map(f=>({id:f.id,name:f.name}))});
       const formId=id(url.searchParams.get('form'));
