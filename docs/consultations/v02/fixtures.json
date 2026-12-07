@@ -1,0 +1,225 @@
+[
+  {
+    "schemaVersion": 1,
+    "dossierId": "le-pouvoir-face-au-droit",
+    "title": "Le pouvoir face au droit",
+    "referenceVersion": "Version 1.0",
+    "questionnaireVersion": "prototype-v02",
+    "objective": "Comprendre les expériences et apprécier les pistes du livret citoyen.",
+    "scope": "Quatre pistes actuelles : dépenses, refus, interlocuteurs et coûts ; ne couvre pas tout le rapport.",
+    "paths": [
+      {
+        "id": "avis",
+        "label": "Donner mon avis",
+        "modules": [
+          {
+            "id": "experience",
+            "kind": "experience",
+            "label": "Votre expérience",
+            "questions": [
+              {
+                "id": "contact",
+                "label": "Au cours des douze derniers mois, avez-vous cherché à joindre un service public pour obtenir une réponse ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "yes",
+                    "label": "Oui"
+                  },
+                  {
+                    "id": "no",
+                    "label": "Non"
+                  },
+                  {
+                    "id": "unknown",
+                    "label": "Je ne sais plus"
+                  },
+                  {
+                    "id": "decline",
+                    "label": "Je préfère ne pas répondre"
+                  }
+                ]
+              },
+              {
+                "id": "contact-result",
+                "label": "Avez-vous pu joindre une personne en mesure de répondre ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "yes",
+                    "label": "Oui"
+                  },
+                  {
+                    "id": "partial",
+                    "label": "En partie"
+                  },
+                  {
+                    "id": "no",
+                    "label": "Non"
+                  },
+                  {
+                    "id": "pending",
+                    "label": "Démarche en cours"
+                  },
+                  {
+                    "id": "unknown",
+                    "label": "Je ne sais plus"
+                  },
+                  {
+                    "id": "decline",
+                    "label": "Je préfère ne pas répondre"
+                  }
+                ],
+                "when": {
+                  "question": "contact",
+                  "equals": "yes"
+                }
+              }
+            ]
+          },
+          {
+            "id": "proposal",
+            "kind": "proposal",
+            "label": "Vos idées",
+            "questions": [
+              {
+                "id": "idea",
+                "label": "Que faudrait-il conserver ou améliorer ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "argument",
+        "label": "Apporter une contribution approfondie",
+        "modules": [
+          {
+            "id": "analysis",
+            "kind": "argument",
+            "label": "Votre argument",
+            "questions": [
+              {
+                "id": "argument",
+                "label": "Votre observation, accord, désaccord ou proposition",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              },
+              {
+                "id": "source",
+                "label": "Référence ou source (facultative)",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "dossierId": "numerisation-resilience",
+    "title": "Numérisation, sécurité et résilience nationale",
+    "referenceVersion": "Version 1.1",
+    "questionnaireVersion": "prototype-v02",
+    "objective": "Examiner les conditions de continuité et d’accessibilité des services numériques.",
+    "scope": "Illustration partielle, à compléter sur la sécurité, les coûts et les responsabilités.",
+    "paths": [
+      {
+        "id": "avis",
+        "label": "Donner mon avis",
+        "modules": [
+          {
+            "id": "assessment",
+            "kind": "assessment",
+            "label": "Accessibilité",
+            "questions": [
+              {
+                "id": "access",
+                "label": "Comment évaluez-vous l’accessibilité des démarches numériques que vous utilisez ?",
+                "type": "single",
+                "required": false,
+                "options": [
+                  {
+                    "id": "very-good",
+                    "label": "Très bonne"
+                  },
+                  {
+                    "id": "good",
+                    "label": "Plutôt bonne"
+                  },
+                  {
+                    "id": "middle",
+                    "label": "Ni bonne ni mauvaise"
+                  },
+                  {
+                    "id": "bad",
+                    "label": "Plutôt mauvaise"
+                  },
+                  {
+                    "id": "very-bad",
+                    "label": "Très mauvaise"
+                  },
+                  {
+                    "id": "unknown",
+                    "label": "Sans avis"
+                  },
+                  {
+                    "id": "na",
+                    "label": "Non concerné"
+                  }
+                ]
+              },
+              {
+                "id": "improvement",
+                "label": "Une amélioration ou une pratique à conserver ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "dossierId": "territoire-demo",
+    "title": "Exemple territorial fictif",
+    "referenceVersion": "Référence fictive",
+    "questionnaireVersion": "prototype-v02",
+    "objective": "Recueillir des propositions locales sans questionnaire.",
+    "scope": "Démonstration, aucun dossier public associé.",
+    "paths": [
+      {
+        "id": "proposal",
+        "label": "Proposer une idée",
+        "modules": [
+          {
+            "id": "local",
+            "kind": "proposal",
+            "label": "Votre proposition",
+            "questions": [
+              {
+                "id": "local-idea",
+                "label": "Quelle amélioration proposez-vous pour votre territoire ?",
+                "type": "text",
+                "required": false,
+                "maxLength": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
