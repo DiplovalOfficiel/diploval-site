@@ -4,7 +4,13 @@ const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 export function aggregateInternal(config,records){
  validateConfig(config);
  if(!Array.isArray(records))throw Error("Records must be an array");
- const paths=new Map(config.paths.map(p=>[p.id,{pathId:p.id,label:p.label,contributions:0,questions:p.modules.flatMap(m=>m.questions.map(q=>({questionId:q.id,label:q.label,moduleKind:m.kind,type:q.type,eligible:0,answered:0,omitted:0,notShown:0,options:q.type==="text"?[]:q.options.map(o=>({id:o.id,label:o.label,count:0}))}))}]));
+ const paths=new Map(config.paths.map(p=>{
+  const questions=p.modules.flatMap(m=>m.questions.map(q=>({
+   questionId:q.id,label:q.label,moduleKind:m.kind,type:q.type,eligible:0,answered:0,omitted:0,notShown:0,
+   options:q.type==="text"?[]:q.options.map(o=>({id:o.id,label:o.label,count:0}))
+  })));
+  return [p.id,{pathId:p.id,label:p.label,contributions:0,questions}];
+ }));
  const seen=new Set();let total=0;
  for(const row of records){
   if(!row||typeof row.id!=="string"||!row.id.trim()||seen.has(row.id))throw Error("Missing or repeated internal record ID");
