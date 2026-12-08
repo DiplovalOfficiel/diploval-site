@@ -104,3 +104,40 @@ export async function preview(request,context,getDeployStore){
   return reply(null,await raw.get(key,{consistency:"strong"})===null?200:503);
  }catch{return reply(null,503);}
 }
+
+// Browser exercise of the real citizen controls. Only one fixed synthetic answer is admitted.
+export async function previewCitizen(request,context,getDeployStore){
+ const url=new URL(request.url);
+ if(url.origin!==origin||context.site?.id!==siteId||context.deploy?.context!=="deploy-preview"||
+    context.deploy.published!==false||!context.deploy.id||url.search)return reply(null,404);
+ const rateLimit=async()=>Boolean(context.ip);
+ const matches=({dossierId,version})=>dossierId===config.dossierId&&version===config.questionnaireVersion;
+ const storage=hash=>{
+  const raw=getDeployStore({name:"pr71-citizen-fixtures",region:"eu-central-1",consistency:"strong"});
+  return {raw,privateStore:createEncryptedStore({store:raw,key:encryptionKey(hash)})};
+ };
+ if(url.pathname==="/api/participation"){
+  const submit=async args=>{
+   const p=args.payload;
+   if(!matches(args)||p.pathId!=="avis"||Object.keys(p.answers||{}).length!==1||
+     p.answers["avis-egalite"]!=="rather-insufficient"||!/^[a-f0-9]{64}$/.test(p.withdrawalHash))throw Object.assign(Error(),{code:"answers"});
+   const {privateStore}=storage(p.withdrawalHash);
+   return createModularIntake({enabled:true,privateStore,now:()=>new Date()})({...args,config,policy});
+  };
+  return createPublicIntakeHandler({enabled:true,origin,rateLimit,service:{submit}})(request);
+ }
+ if(url.pathname!=="/api/participation/retrait")return reply(null,404);
+ const withdraw=async args=>{
+  if(!matches(args))throw Object.assign(Error(),{code:"unverified"});
+  const hash=createHash("sha256").update(args.withdrawalCode).digest("hex");
+  const {raw,privateStore}=storage(hash);
+  const result=await createCitizenWithdrawal({enabled:true,privateStore})(args);
+  const key=recordKey(args.receipt);
+  const saved=await privateStore.getWithMetadata(key);
+  if(saved?.data?.withdrawn!==true||saved.data.contribution)throw Error();
+  await raw.delete(key);
+  if(await raw.get(key,{consistency:"strong"})!==null)throw Error();
+  return result;
+ };
+ return createPublicWithdrawalHandler({enabled:true,origin,rateLimit,withdraw})(request);
+}

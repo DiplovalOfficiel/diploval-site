@@ -12,7 +12,7 @@ export async function prepareCitizenSubmission({config,pathId,answers,noticeVers
  return Object.freeze({receipt:requestId,withdrawalCode,body});
 }
 export async function transmitCitizenSubmission(prepared,{fetcher=globalThis.fetch}={}){
- const r=await fetcher("/api/participation",{method:"POST",headers:{"Content-Type":"application/json","X-Diploval-Participation":"1"},credentials:"omit",cache:"no-store",body:prepared.body});
+ const r=await fetcher("/api/participation",{method:"POST",headers:{"Content-Type":"application/json","X-Diploval-Participation":"1"},credentials:"same-origin",cache:"no-store",body:prepared.body});
  if(r.status!==202)throw Error("Envoi non confirmé. Conservez votre référence et réessayez avec les mêmes réponses.");
  const result=await r.json();if(result.accepted!==true||result.receipt!==prepared.receipt)throw Error("Accusé non confirmé.");
  return {receipt:prepared.receipt,withdrawalCode:prepared.withdrawalCode};
