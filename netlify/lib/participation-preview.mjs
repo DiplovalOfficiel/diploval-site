@@ -23,7 +23,8 @@ function requestFor(body,path) {
 }
 const client = `
 const result=document.querySelector("output");
-const button=document.querySelector("button");
+const button=document.querySelector("#cycle");
+const probe=document.querySelector("#probe");
 let pending;
 button.onclick=async()=>{
  button.disabled=true;
@@ -37,21 +38,27 @@ button.onclick=async()=>{
   if(removed.status!==200)throw Error("Retrait ou nettoyage HTTP "+removed.status);
   pending=null;
   result.textContent="Envoi 202, répétition confirmée, retrait 200, absence de la fixture vérifiée. ";
-  for(let i=0;i<11;i++){
-   const check=await fetch(location.pathname,{method:"HEAD",cache:"no-store"});
-   if(check.status===429){result.textContent+="Limitation HTTP 429 observée.";return;}
-   if(check.status!==204){result.textContent+="Contrôle anti-abus interrompu : HTTP "+check.status;return;}
-  }
-  result.textContent+="Aucun 429 observé sur 11 contrôles sans écriture.";
  }catch(e){result.textContent=e.message;}finally{button.disabled=false;}
+};
+probe.onclick=async()=>{
+ probe.disabled=true;
+ try{
+  for(let i=0;i<11;i++){
+   const check=await fetch(location.pathname+"?sonde",{cache:"no-store"});
+   if(check.status===429){result.textContent="Limitation HTTP 429 observée à la requête "+(i+1)+".";return;}
+   if(check.status!==200||await check.text()!=="sonde-pr71"){result.textContent="Sonde non confirmée : HTTP "+check.status;return;}
+  }
+  result.textContent="Aucun 429 observé sur 11 contrôles sans écriture.";
+ }catch(e){result.textContent=e.message;}finally{probe.disabled=false;}
 };`;
-const page='<!doctype html><html lang="fr"><meta charset="utf-8"><title>Recette privée PR 71</title><h1>Recette privée PR 71</h1><p>Une réponse fictive sera créée, retirée puis supprimée. Le contrôle final effectue au plus onze requêtes sans écriture.</p><button>Exécuter la recette fictive</button> <output aria-live="polite"></output><script src="?script"></script></html>';
+const page='<!doctype html><html lang="fr"><meta charset="utf-8"><title>Recette privée PR 71</title><h1>Recette privée PR 71</h1><p>Une réponse fictive sera créée, retirée puis supprimée. Le contrôle anti-abus est indépendant et effectue au plus onze lectures.</p><button id="cycle">Exécuter la recette fictive</button> <button id="probe">Vérifier la limitation</button> <output aria-live="polite"></output><script src="?script"></script></html>';
 
 export async function preview(request,context,getDeployStore){
  const url=new URL(request.url);
  if(url.origin!==origin||url.pathname!==previewPath||context.site?.id!==siteId||
     context.deploy?.context!=="deploy-preview"||context.deploy.published!==false||!context.deploy.id)return reply(null,404);
  if(request.method==="GET"&&url.search==="?script")return reply(client,200,"application/javascript");
+ if(request.method==="GET"&&url.search==="?sonde")return reply("sonde-pr71");
  if(url.search)return reply(null,404);
  if(request.method==="GET")return reply(page,200,"text/html; charset=utf-8");
  if(request.method==="HEAD")return reply(null,204);
