@@ -1,34 +1,25 @@
-# Notice du pilote « Le pouvoir face au droit »
+# Notice du pilote Droit — texte pour validation finale
 
-Version de travail du 8 décembre 2026 pour décision de Diploval. Publication conditionnée aux validations en fin de document.
+PROJET NON VALIDÉ — coordonnées légales exactes et conditions du compte à confirmer avant publication.
 
-## Pourquoi donner votre avis ?
+Diploval organise la consultation Le pouvoir face au droit. Votre participation est libre. Les questions facultatives peuvent rester sans réponse. Seules les personnes individuellement habilitées pour ce dossier examinent vos réponses afin d’en établir le bilan. Franck Saubin est le référent initial. Vous pouvez écrire à consultations@diploval.fr.
 
-Diploval souhaite comprendre ce que vous approuvez, contestez ou proposez dans ce dossier. Les personnes habilitées à l’instruire examinent les réponses. Diploval prévoit de publier une synthèse collective après avoir vérifié que personne ne peut être reconnu. Votre réponse individuelle ne sera pas publiée automatiquement. Aucune décision individuelle automatisée ne découlera de votre participation.
+Le formulaire traite les choix, textes éventuels, références et dates de réception, version de la notice et preuve du consentement. Aucun nom ni courriel n’est demandé. Évitez les noms de tiers, les accusations identifiantes et les détails personnels inutiles. Votre contribution ne déclenche aucune décision individuelle automatisée.
 
-## Ce que vous transmettez
+Le fondement retenu est votre consentement. Les opinions politiques éventuellement révélées ne pourront être recueillies que dans la mesure nécessaire à cette consultation, avec votre consentement explicite et sous réserve que la loi et le contrat avec l’hébergeur le permettent.
 
-Vous choisissez un parcours et les questions auxquelles vous souhaitez répondre. Le questionnaire recueille vos choix, vos textes éventuels, une référence aléatoire, la date de réception, les versions du questionnaire, de la notice et du consentement, et les éléments permettant de vérifier un retrait. Aucun nom ni courriel n’est demandé. Dans vos exemples, évitez les noms, adresses, détails de santé, accusations visant une personne identifiable ou autres détails permettant de vous reconnaître ou de reconnaître un tiers.
+Conservez votre référence et votre code personnel. Le formulaire de retrait permet de retirer vos réponses à tout moment. Une trace technique limitée permet de respecter le retrait en cas de restauration. Le retrait préserve la licéité du traitement antérieur. En cas de perte du code, écrivez à consultations@diploval.fr avec la référence si vous la possédez, sans envoyer le code. Diploval examinera si la demande peut être rattachée à vos données.
 
-Le fondement proposé est votre consentement. Vous pouvez quitter le questionnaire avant l’envoi. Une confirmation de lecture de la notice et une expression distincte de votre consentement sont prévues avant la transmission. Une réponse sur une réforme peut révéler une opinion politique. Le texte définitif de consentement doit préciser, si ce traitement est retenu, ce à quoi vous consentez expressément.
+Pour demander l’accès, la rectification, l’effacement, la limitation ou, lorsque ses conditions sont réunies, la portabilité des données, écrivez à consultations@diploval.fr. Vous pouvez introduire une réclamation auprès de la CNIL (www.cnil.fr/fr/plaintes).
 
-## Comment retirer votre contribution ou exercer vos droits ?
+Les réponses sont conservées jusqu’au bilan du dossier, puis six mois. Aucune publication individuelle automatique. Les synthèses que Diploval a vérifiées comme véritablement anonymes peuvent être conservées durablement. Une synthèse rendue anonyme ne permet plus d’y retrouver votre réponse.
 
-Après un envoi accepté, conservez votre référence et votre code de retrait. Le parcours de retrait utilisera ces deux éléments pour supprimer vos réponses. Une trace technique limitée permet d’éviter qu’une ancienne sauvegarde les réintroduise. Le retrait du consentement préserve la licéité du traitement antérieur. Une synthèse déjà rendue véritablement anonyme ne permet plus d’y retrouver votre réponse.
+Netlify héberge le service. Le stockage des réponses demande la région de Francfort. Le contrat prévoit des transferts internationaux possibles. Pour connaître les garanties applicables ou en obtenir copie, contactez Diploval. Une sauvegarde chiffrée hors Netlify est prévue avec conservation distincte de la clé de récupération.
 
-Pour demander l’accès, la rectification, l’effacement, la limitation, ou la portabilité lorsque ses conditions sont réunies, écrivez à **consultations@diploval.fr**. En cas de perte du code, indiquez si vous disposez de la référence et décrivez votre demande. Gardez votre code de retrait confidentiel. Diploval devra vérifier qu’il peut rattacher la demande à votre contribution avant de communiquer des données. Vous pouvez adresser une réclamation à la [CNIL](https://www.cnil.fr/fr/plaintes).
+L’objectif de conservation des sauvegardes et journaux est de trente jours, sous réserve de faisabilité vérifiée. Avant publication, préciser les durées effectivement assurées par Diploval et celles applicables chez le prestataire, ainsi que l’échéance de purge des preuves de retrait.
 
-## Hébergement et conservation proposés
+**Case distincte de la lecture de la notice**
 
-Netlify intervient comme hébergeur. La configuration du stockage des réponses demande la région de Francfort. Le contrat public de Netlify prévoit des transferts internationaux possibles. L’étendue de cette localisation pour les journaux, les accès d’assistance, les prestataires ultérieurs et les copies doit être déterminée pour le compte Diploval. Pour toute question sur les garanties ou pour en demander une copie, utilisez l’adresse ci-dessus.
+J’accepte explicitement que Diploval traite mes réponses pour le bilan de cette consultation, y compris les opinions politiques que je choisis d’y exprimer. Je peux retirer mon consentement.
 
-Durées proposées à la décision de Diploval : réponses conservées jusqu’au bilan du dossier puis six mois, avec revue à douze mois si le dossier reste ouvert. Pour les sauvegardes, trente jours glissants à compter de leur création. Pour les journaux techniques, trente jours après l’événement sous réserve des possibilités contractuelles. Conserver la trace minimale d’un retrait jusqu’à l’expiration vérifiée de la dernière copie capable de réintroduire la réponse et jusqu’à la fin du risque de répétition de l’envoi. Documenter sa purge. Une demande par courriel relève également du traitement des demandes de droits.
-
-## Conditions internes de publication
-
-1. Confirmer l’identité légale et les coordonnées du responsable, la personne chargée des droits, la procédure si le code manque et les délais de traitement. Vérifier la réception des demandes à l’adresse indiquée.
-2. Arrêter la base légale, la nécessité éventuelle de traiter des opinions politiques, le texte du consentement explicite et l’examen de la nécessité d’une AIPD. Si ces données ne sont pas nécessaires, adapter la collecte, ses champs et les instructions de tri.
-3. Vérifier le contrat réellement applicable au compte, la liste des sous-traitants, les pays et garanties, les durées applicables aux journaux et au courrier et les accès de l’équipe habilitée. Identifier le dépositaire de la sauvegarde indépendante.
-4. Adopter les durées et dates, éprouver le retrait après clôture, la purge et la restauration, puis intégrer le lien de retrait vérifié et la version adoptée de cette notice au questionnaire. Retirer cette section interne avant publication.
-
-Références : [RGPD, principes et bases du traitement](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2), [droits et information](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3), [accord de traitement public Netlify](https://www.netlify.com/pdf/netlify-dpa.pdf).
+Le formulaire cible reprend ces paragraphes depuis le manifeste. La prévisualisation privée emploie une notice de recette et des données fictives.
