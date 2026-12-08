@@ -1051,3 +1051,8 @@
   .institutional-home .strategic-watch__legend,.institutional-home .strategic-watch__links{justify-content:flex-start}
 }
 @media(max-width:760px){.institutional-home .strategic-watch__world-link{width:100%}.institutional-home .strategic-watch__inner{width:calc(100% - 24px)}.institutional-home .strategic-watch__help{justify-items:start}}
+
+/* Agenda : contraste lisible sur le bandeau bleu, sans modifier les autres titres. */
+.institutional-home #agenda .agenda-next .agenda-next-copy h3{color:#fff!important;font-weight:650!important;line-height:1.35!important;overflow-wrap:break-word}
+.institutional-home #agenda .agenda-next .agenda-next-copy p{color:#e5edf5!important;line-height:1.55!important}
+.institutional-home #agenda .agenda-next .agenda-next-copy small{color:#f3e0bf!important}

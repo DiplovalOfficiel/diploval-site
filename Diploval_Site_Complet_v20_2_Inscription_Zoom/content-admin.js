@@ -82,6 +82,14 @@
     const visible=(data.events||[]).filter(e=>e.visible!==false);
     const upcoming=visible.filter(e=>e.status!=='termine'&&e.status!=='annule'&&dateKey(e.date)>=today).sort((a,b)=>dateKey(a.date).localeCompare(dateKey(b.date)));
     const past=visible.filter(e=>e.status==='termine'||e.status==='annule'||dateKey(e.date)<today).sort((a,b)=>dateKey(b.date).localeCompare(dateKey(a.date))).slice(0,6);
+    // Ouvrir l’agenda tant qu’un rendez-vous est à venir ou date de quatre jours au plus.
+    // Calcul en jours calendaires à Paris, indépendant des changements d’heure.
+    const recentLimit=new Date(`${today}T12:00:00Z`);
+    recentLimit.setUTCDate(recentLimit.getUTCDate()-4);
+    const recentKey=recentLimit.toISOString().slice(0,10);
+    const hasRecent=visible.some(e=>e.status!=='annule'&&dateKey(e.date)>=recentKey&&dateKey(e.date)<=today);
+    const agendaDetails=host.closest('details.home-collapse');
+    if(agendaDetails&&(upcoming.length||hasRecent)) agendaDetails.open=true;
     if(!upcoming.length){host.hidden=true;if(more)more.hidden=true}else{
       const e=upcoming[0],k=dateKey(e.date),d=new Date(`${k}T12:00:00`),day=String(d.getDate()).padStart(2,'0'),month=monthNames[d.getMonth()]||'',year=d.getFullYear(),tl=timeLabel(e.start_time,e.end_time),place=eventPlace(e);
       host.hidden=false;host.setAttribute('aria-label',`Prochain rendez-vous Diploval : ${e.title} le ${formatDate(e.date)}`);host.innerHTML=`<span class="agenda-next-kicker">Prochain rendez-vous</span><div class="agenda-next-date"><strong>${day}</strong><span>${month}<br>${year}</span></div><div class="agenda-next-copy"><small>${esc([formatDate(e.date),tl,place].filter(Boolean).join(' · '))}</small><h3>${esc(e.title)}</h3><p>${esc(e.summary||'')}${e.mode!=='online'&&(e.address||e.city)?`<br><strong>${esc([e.venue,e.address,e.city].filter(Boolean).join(' · '))}</strong>`:''}</p>${registrationButton(e)}</div><span class="agenda-next-status">${esc(e.access||'')}</span>`;
