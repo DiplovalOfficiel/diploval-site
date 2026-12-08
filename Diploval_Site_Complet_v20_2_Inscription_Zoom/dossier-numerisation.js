@@ -53,11 +53,11 @@
   function review(){
     const target=document.getElementById('dp-review');if(!target||!form)return;
     const dl=document.createElement('dl');
-    [['Type de contribution',typeField?.value],['Votre contribution',contribution?.value],['Partie concernée',form.elements.partie_dossier?.value],['Source ou référence',form.elements.source?.value],['Alternative proposée',form.elements.alternative?.value]].forEach(([label,value])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value?.trim()||'Non renseigné';dl.append(dt,dd)});
+    [['Type de contribution',form.querySelector('.dp-choice.selected')?.textContent||typeField?.value],['Votre contribution',contribution?.value],['Partie concernée',form.elements.partie_dossier?.value],['Source ou référence',form.elements.source?.value],['Alternative proposée',form.elements.alternative?.value]].forEach(([label,value])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value?.trim()||'Non renseigné';dl.append(dt,dd)});
     target.replaceChildren(dl);
   }
   function step(n){clearError();document.querySelectorAll('.dp-formstep').forEach(x=>x.classList.toggle('active',x.dataset.formstep==n));document.querySelectorAll('.dp-stepbtn').forEach(x=>{const active=x.dataset.step==n;x.classList.toggle('active',active);if(active)x.setAttribute('aria-current','step');else x.removeAttribute('aria-current')});if(Number(n)===4)review();const heading=document.querySelector('.dp-formstep.active h3');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}}
-  document.querySelectorAll('.dp-choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dp-choice').forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});b.classList.add('selected');b.setAttribute('aria-pressed','true');if(typeField)typeField.value=b.textContent.trim();clearError()}));
+  document.querySelectorAll('.dp-choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dp-choice').forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});b.classList.add('selected');b.setAttribute('aria-pressed','true');if(typeField)typeField.value=b.dataset.type||b.textContent.trim();clearError()}));
   document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{
     const current=b.closest('.dp-formstep')?.dataset.formstep;
     if(current==='1' && !typeField?.value){showError('Choisissez d’abord le type de contribution.',document.querySelector('.dp-choice'));return}
