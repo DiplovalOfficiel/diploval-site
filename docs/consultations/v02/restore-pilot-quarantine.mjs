@@ -6,6 +6,18 @@ const prefix = "modular-v1/le-pouvoir-face-au-droit/droit-modulaire-v1/";
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const digest = data => createHash("sha256").update(data).digest("hex");
 
+// Réserver un espace dédié pendant toute la restauration et la bascule.
+async function verifyInventory(destination, expected) {
+  const remaining = new Set(expected);
+  for await (const page of destination.list({paginate:true})) {
+    if (!Array.isArray(page.blobs)) throw Error("Inventaire de quarantaine illisible.");
+    for (const blob of page.blobs) {
+      if (!remaining.delete(blob.key)) throw Error("Destination déjà occupée ou modifiée.");
+    }
+  }
+  if (remaining.size) throw Error("Inventaire de quarantaine incomplet.");
+}
+
 export async function restorePilotQuarantine({snapshot, withdrawals, key, destination, readCheckpoint}) {
   // Le point de contrôle provient d'une source indépendante, tenue à jour jusqu'à
   // la fin du contrôle. Le calculer depuis les fichiers à restaurer annule la garantie.
@@ -24,6 +36,7 @@ export async function restorePilotQuarantine({snapshot, withdrawals, key, destin
     }
   }
 
+  await verifyInventory(destination, []);
   const restored = createEncryptedStore({store: destination, key});
   for (const [id, {envelope, withdrawn}] of records) {
     const path = prefix + id;
@@ -42,6 +55,7 @@ export async function restorePilotQuarantine({snapshot, withdrawals, key, destin
       throw Error("Contribution hors périmètre.");
     }
   }
+  await verifyInventory(destination, Array.from(records.keys(), id => prefix + id));
   const current = await readCheckpoint();
   if (current?.snapshot !== expected.snapshot || current?.withdrawals !== expected.withdrawals)
     throw Error("Inventaire modifié pendant la restauration.");

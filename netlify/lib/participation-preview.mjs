@@ -43,15 +43,16 @@ button.onclick=async()=>{
 probe.onclick=async()=>{
  probe.disabled=true;
  try{
-  for(let i=0;i<11;i++){
+  for(let i=0;i<18;i++){
+   if(i>=10)await new Promise(resolve=>setTimeout(resolve,2000));
    const check=await fetch(location.pathname+"?sonde",{cache:"no-store"});
    if(check.status===429){result.textContent="Limitation HTTP 429 observée à la requête "+(i+1)+".";return;}
    if(check.status!==200||await check.text()!=="sonde-pr71"){result.textContent="Sonde non confirmée : HTTP "+check.status;return;}
   }
-  result.textContent="Aucun 429 observé sur 11 contrôles sans écriture.";
+  result.textContent="Aucun 429 observé sur 18 contrôles sans écriture.";
  }catch(e){result.textContent=e.message;}finally{probe.disabled=false;}
 };`;
-const page='<!doctype html><html lang="fr"><meta charset="utf-8"><title>Recette privée PR 71</title><h1>Recette privée PR 71</h1><p>Une réponse fictive sera créée, retirée puis supprimée. Le contrôle anti-abus est indépendant et effectue au plus onze lectures.</p><button id="cycle">Exécuter la recette fictive</button> <button id="probe">Vérifier la limitation</button> <output aria-live="polite"></output><script src="?script"></script></html>';
+const page='<!doctype html><html lang="fr"><meta charset="utf-8"><title>Recette privée PR 71</title><h1>Recette privée PR 71</h1><p>Une réponse fictive sera créée, retirée puis supprimée. Le contrôle anti-abus est indépendant et effectue au plus dix-huit lectures.</p><button id="cycle">Exécuter la recette fictive</button> <button id="probe">Vérifier la limitation</button> <output aria-live="polite"></output><script src="?script"></script></html>';
 
 export async function preview(request,context,getDeployStore){
  const url=new URL(request.url);

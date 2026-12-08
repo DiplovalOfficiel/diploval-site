@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {createHash, randomBytes, randomUUID} from "node:crypto";
-import {mkdtemp, mkdir, writeFile, readFile, rm} from "node:fs/promises";
+import {mkdtemp, mkdir, readdir, writeFile, readFile, rm} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {createEncryptedStore} from "../../../netlify/lib/dialogue-encrypted-store.mjs";
@@ -24,7 +24,9 @@ async function fixture(t) {
       try {const raw = await readFile(file(k), "utf8"); return {data: JSON.parse(raw), etag: digest(raw)}}
       catch (error) {if (error.code === "ENOENT") return null; throw error}
     }
-    return {getWithMetadata, async set(k, value, options) {
+    return {getWithMetadata, async *list() {
+      yield {blobs:(await readdir(folder)).map(name=>({key:decodeURIComponent(name)}))};
+    }, async set(k, value, options) {
       if (options.onlyIfMatch && (await getWithMetadata(k))?.etag !== options.onlyIfMatch) return {modified:false};
       try {await writeFile(file(k), value, {flag:options.onlyIfNew ? "wx" : "w",mode:0o600});return {modified:true}}
       catch (error) {if (error.code === "EEXIST") return {modified:false}; throw error}
@@ -66,4 +68,11 @@ test("retrait concurrent : la quarantaine ne reçoit aucun résultat de validati
   const f=await fixture(t), initial=await f.readCheckpoint();
   let reads=0;
   await assert.rejects(restorePilotQuarantine({...f,readCheckpoint:async()=>++reads===1?initial:{...initial,withdrawals:"nouvelle version"}}),/pendant/);
+});
+
+test("objet hors inventaire : arrêt avant la première écriture", async t => {
+  const f = await fixture(t);
+  await f.destination.set("etranger", "{}", {onlyIfNew:true});
+  await assert.rejects(restorePilotQuarantine(f), /occupée/);
+  assert.equal(await f.destination.getWithMetadata(path(f.ids[1])), null);
 });
