@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "id": "transmission-initiative-paix-2026-12-10",
+      "title": "Transmission internationale de l’initiative de paix Ukraine–Russie",
+      "category": "Réunion de travail",
+      "mode": "online",
+      "date": "2026-12-10",
+      "start_time": "",
+      "end_time": "",
+      "platform": "",
+      "online_url": "",
+      "venue": "",
+      "address": "",
+      "city": "",
+      "access": "Rencontre de travail",
+      "registration": false,
+      "summary": "À l’occasion de la Journée internationale des droits de l’homme, Diploval prévoit de transmettre ses propositions indépendantes de désescalade et de paix durable à des interlocuteurs diplomatiques et à des organismes de médiation. Démarche institutionnelle, sans réunion publique ni inscription. Les transmissions seront confirmées après leur réalisation.",
+      "status": "a_venir",
+      "visible": true
+    },
+    {
       "id": "visio-2026-09-25",
       "title": "Première visioconférence Diploval",
       "category": "Visioconférence",
