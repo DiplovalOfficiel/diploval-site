@@ -15,7 +15,7 @@ Le navigateur utilise une API de même origine que le questionnaire. La récepti
 | Services métier existants | Validation, consentement, idempotence, retrait, instruction par dossier et conservation. | Garder les mêmes contrats de requête et de réponse et les tests existants. |
 | Adaptateur de stockage privé | Créer si absent, lire fortement avec version, remplacer si version concordante, lister par dossier avec pagination, purger selon la politique. Chiffrement applicatif et clés propres au contexte. | Refaire uniquement les tests d’intégration de l’adaptateur et les contrôles d’isolation. |
 | Sécurité et exploitation | Vérifier origine et identité, limiter par IP et domaine, gérer les pannes, borner la taille et la durée des traitements. Produire des mesures sans contenu, code de retrait ni courriel. | Recette sur le fournisseur retenu ; aucune transposition automatique du résultat 429 obtenu sur Netlify. |
-| Sauvegarde et retraits | Format d’export indépendant composé d’enveloppes chiffrées ; archive hors hébergeur sur le ThinkCentre M700 Linux avec support externe et clé de récupération conservée séparément. | Avant remise en lecture, recouper toute ancienne copie avec un registre indépendant et à jour des retraits, restaurer en quarantaine et contrôler le témoin actif ainsi que la purge. |
+| Sauvegarde et retraits | Format d’export indépendant composé d’enveloppes chiffrées ; archives automatisées et chiffrées chez Backblaze B2 EU Central, avec clé de récupération conservée séparément. | Avant remise en lecture, recouper toute ancienne copie avec un registre indépendant et à jour des retraits, restaurer en quarantaine et contrôler le témoin actif ainsi que la purge. |
 
 ## Application à Cloudflare, étude sans engagement
 
@@ -27,7 +27,9 @@ Un Worker dédié peut porter l’API ; R2 Standard privé en juridiction UE peu
 
 1. Créer le manifeste du dossier fermé, avec finalité, versions, habilitations, calendrier et règles de purge. Réutiliser le moteur de questionnaire.
 2. En espace isolé, vérifier un envoi fictif et sa répétition, un retrait après clôture, le refus hors dossier, la limitation réelle et la restauration d’une copie antérieure au retrait.
-3. Vérifier la notice, le contrat et le matériel. Franck Saubin assure initialement la garde ; disponibilité et récupération sur le support externe à réceptionner.
+3. Vérifier la notice, les contrats et la récupération indépendante des clés sous la responsabilité initiale de Franck Saubin. Éprouver une reprise hébergée sans ordinateur personnel.
 4. Recueillir l’accord explicite de Diploval, publier l’état et le lien du seul dossier concerné. Prévoir la suspension réversible des admissions à l’entrée du service indépendamment du rendu des pages et des versions déjà distribuées. Préserver les données historiques chez leur dépositaire et l’exercice des droits.
 
 Le choix final du fournisseur, le provisionnement et une éventuelle ouverture font l’objet de décisions distinctes.
+
+Étude de la cible prioritaire : [Workers, R2 et B2 EU Central](ETUDE_PARTICIPATION_AUTONOME_B2.md).
