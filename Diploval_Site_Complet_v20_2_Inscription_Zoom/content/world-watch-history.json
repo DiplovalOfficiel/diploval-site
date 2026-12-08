@@ -1394,6 +1394,48 @@
       "published_at": "2026-12-07T10:48:40+01:00",
       "validated_on": "2026-12-07",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi10-doha-20261207",
+      "dossier_id": "ASI-10",
+      "title": "Afghanistan — Conclusions des consultations de Doha",
+      "summary": "Les 6 et 7 décembre, des représentants de 28 pays et organisations internationales ont examiné la gouvernance, la sécurité, les droits humains et les besoins humanitaires sous la présidence de Rosemary DiCarlo. Les participants soulignent la nécessité de poursuivre le dialogue. Aucun accord politique contraignant n’est annoncé.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "ONU — communiqué du 7 décembre",
+          "url": "https://dppa.un.org/en/press-releases/note-to-correspondents-meeting-of-special-envoys-on-afghanistan-0"
+        },
+        {
+          "label": "QNA — 7 décembre",
+          "url": "https://qna.org.qa/en/news/news-details?date=7%2F12%2F2026&id=foreign-ministers-special-envoy-participates-in-meeting-of-special-envoys-for-afghanistan"
+        }
+      ],
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-08T21:00:00+01:00",
+      "validated_on": "2026-12-08",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi08-un-rohingya-20261207",
+      "dossier_id": "ASI-08",
+      "title": "Myanmar — Mise en œuvre de l’arrêt de la CIJ et protection des civils",
+      "summary": "Le 7 décembre, le Conseil des droits de l’homme adopte sans vote une résolution demandant l’application de l’arrêt de la CIJ du 19 novembre concernant les Rohingyas, notamment les réparations et garanties de non-répétition. Le Conseil de sécurité tient également une réunion publique sur le Myanmar. Les autorités contestent le jugement ; son application reste à vérifier.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "ONU Genève — compte rendu du 7 décembre",
+          "url": "https://www.ungeneva.org/ar/news-media/meeting-summary/2026/12/human-rights-council-calls-myanmar-fully-comply-international"
+        },
+        {
+          "label": "Reuters — 7 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/un-rights-council-calls-myanmar-comply-with-un-court-2026-12-07/"
+        }
+      ],
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-08T21:00:00+01:00",
+      "validated_on": "2026-12-08",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
