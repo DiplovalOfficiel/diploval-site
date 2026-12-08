@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -338,8 +338,8 @@
       "end": "2026-12-07",
       "title": "ONU — Session extraordinaire sur les droits des Rohingyas et des autres minorités au Myanmar",
       "where": "Genève, Suisse",
-      "status": "annoncee",
-      "focus": "Session annoncée le 4 décembre pour le 7 décembre à 14 h, à la suite de l’arrêt de la Cour internationale de Justice du 19 novembre. Examen de la situation des droits humains ; conclusions à suivre.",
+      "status": "resultats",
+      "focus": "Session tenue le 7 décembre : adoption d’une résolution appelant à appliquer l’arrêt de la CIJ concernant les Rohingyas. La mise en œuvre reste à vérifier.",
       "source": {
         "label": "ONU Genève — communiqué du 4 décembre",
         "url": "https://www.ungeneva.org/fr/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims"
@@ -364,6 +364,36 @@
         "EUR-01",
         "EUR-02"
       ]
+    },
+    {
+      "id": "un-medical-protection-20261207",
+      "title": "ONU — Protection des soins médicaux en conflit armé",
+      "focus": "Résolution 2840 adoptée le 7 décembre par 13 voix pour et deux abstentions (États-Unis et Russie). Le texte exige la protection des soins et de l’accès médical, y compris face aux menaces numériques. L’application effective reste à suivre.",
+      "source": {
+        "label": "Associated Press — compte rendu du vote",
+        "url": "https://apnews.com/article/4fdc3eea5783c521bd41319cbd441aab"
+      },
+      "dossiers": [],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "where": "New York, États-Unis",
+      "status": "resultats"
+    },
+    {
+      "id": "un-myanmar-sc-20261207",
+      "title": "Conseil de sécurité — Myanmar",
+      "focus": "Première réunion publique sur le Myanmar depuis 2024. Les intervenants appellent à appliquer l’arrêt de la CIJ et à protéger les civils.",
+      "source": {
+        "label": "ONU — compte rendu SC/16525",
+        "url": "https://press.un.org/en/content/security-council/meetings-coverage"
+      },
+      "dossiers": [
+        "ASI-08"
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "where": "New York, États-Unis",
+      "status": "resultats"
     }
   ]
 }
