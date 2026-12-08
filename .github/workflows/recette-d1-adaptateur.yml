@@ -1,0 +1,15 @@
+name: Recette locale adaptateur D1
+on:
+  push:
+    branches: [recette-d1-adaptateur-ferme]
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test docs/consultations/experience-gratuite/d1-recipe-store.test.mjs docs/consultations/experience-gratuite/pilote.test.mjs
