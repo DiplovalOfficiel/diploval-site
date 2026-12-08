@@ -1436,6 +1436,27 @@
       "published_at": "2026-12-08T21:00:00+01:00",
       "validated_on": "2026-12-08",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor04-returns-20261208",
+      "dossier_id": "MOR-04",
+      "event_date": "2026-12-08",
+      "title": "Syrie — Retours de population et conditions de réintégration",
+      "summary": "Deux ans après la chute du précédent gouvernement, le HCR estime qu’environ 1,8 million de réfugiés et plus de deux millions de déplacés internes sont retournés dans leurs zones d’origine depuis décembre 2024. Les besoins restent considérables : 15,6 millions de personnes nécessitent une assistance selon son appel pour 2027. Les retours ne démontrent pas une sécurité généralisée ; leur caractère volontaire, la protection et l’accès aux services essentiels restent prioritaires.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "HCR — Appel mondial 2027, situation syrienne",
+          "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/global-appeal-2027-syria-situation-summary.pdf"
+        },
+        {
+          "label": "Associated Press — bilan du 8 décembre",
+          "url": "https://apnews.com/article/5dec8c8f03dccd4695ca20cd56a00a42"
+        }
+      ],
+      "published_at": "2026-12-08T22:00:00+01:00",
+      "validated_on": "2026-12-08",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
