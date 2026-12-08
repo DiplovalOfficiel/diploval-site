@@ -54,7 +54,7 @@ export function mountQuestionnaire(root, onRecap){
     finish:()=>{answers=Object.create(null);selected=null}});
    return;
   }
-  const nav=make("div","","dp-actions");nav.append(button("Modifier mes réponses",()=>{index=0;draw()}),button("Terminer l’essai",()=>{answers=Object.create(null);selected=null;index=0;stage.replaceChildren(make("p","Essai terminé. Aucune réponse n’a été transmise ni enregistrée par Diploval. Pour participer réellement, revenez au dossier et utilisez le formulaire actuellement ouvert."));paths.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed","false"))}));stage.append(nav);
+  const nav=make("div","","dp-actions");nav.append(button("Modifier mes réponses",()=>{index=0;draw()}),button("Terminer l’essai",()=>{answers=Object.create(null);selected=null;index=0;stage.replaceChildren(make("p","Essai terminé. Aucune réponse n’a été transmise ni enregistrée par Diploval."));paths.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed","false"))}));stage.append(nav);
  }
  for(const p of config.paths){const b=button(p.label,()=>{if(selected&&selected!==p.id&&!window.confirm("Changer de parcours effacera les réponses de cet essai. Continuer ?"))return;if(selected!==p.id){selected=p.id;answers=Object.create(null);index=0}paths.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));draw()},"dp-entry");b.setAttribute("aria-pressed","false");paths.append(b)}
 }
