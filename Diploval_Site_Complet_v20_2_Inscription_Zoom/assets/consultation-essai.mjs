@@ -14,6 +14,12 @@ if(root){
   stage.replaceChildren();
   const qs=visible();index=Math.max(0,Math.min(index,qs.length-1));const q=qs[index];
   const h=make("h3",q.theme||current().label);stage.append(make("p","Question "+(index+1)+" sur "+qs.length),h);focus(h);
+  for(const [label, text] of [[q.introLabel, q.intro], ["Un exemple", q.example], ["Point de vigilance", q.caution]]){
+   if(!text)continue;
+   const paragraph=make("p");
+   paragraph.append(make("strong",label),make("br"),document.createTextNode(text));
+   stage.append(paragraph);
+  }
   const fields=make("fieldset");fields.style.minWidth="0";fields.style.border="0";fields.style.padding="0";const legend=make("legend",q.label+(q.required?" (obligatoire)":" (facultatif)"));fields.append(legend);
   if(q.help)fields.append(make("p",q.help,"dp-help"));
   const old=answers[q.id];
