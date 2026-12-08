@@ -3,10 +3,108 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 7 décembre 2026. La trêve technique du 5 décembre à Zaporijjia, négociée par l’AIEA, a permis de rétablir le raccordement électrique extérieur selon les déclarations relayées de l’agence et de l’opérateur ukrainien. Ce signal favorable reste localisé. La visite du président ukrainien au Royaume-Uni et les consultations diplomatiques se poursuivent, alors que de nouvelles atteintes aux civils sont signalées. Les déclarations franco-baltes et russes relatives à la sécurité européenne sont suivies dans le dossier Russie–OTAN. Aucun nouvel accord général de cessez-le-feu ni confrontation directe Russie–OTAN n’est établi dans les sources examinées. Code One inchangé.",
+      "summary": "Actualisation du 8 décembre 2026 au soir. Aucun calendrier commun n’est établi pour de nouvelles négociations trilatérales ; l’objet de déplacements d’un avion gouvernemental américain en Russie reste inconnu. Londres a accueilli le sommet parlementaire de la Plateforme de Crimée. À Helsinki, la coalition pour la protection civile annonce de nouveaux engagements financiers pour les abris, tandis que des frappes provoquent des coupures électriques à Dnipro et Tchernihiv. Les divergences Russie–OTAN sur la sécurité européenne et le scénario conditionnel de retrait de forces américaines sont suivis dans le dossier Russie–OTAN. La trêve technique de Zaporijjia du 5 décembre demeure un exemple local de coopération. Aucun nouveau cessez-le-feu général n’est établi dans les sources examinées. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "États-Unis–Russie — Déplacements officiels dont l’objet reste inconnu",
+          "body": "Reuters et Associated Press rapportent le 8 décembre qu’un avion gouvernemental américain s’est rendu en Russie pour la deuxième fois en trois jours. Le Kremlin ne précise pas l’objet de ces déplacements. L’identité des passagers et l’existence éventuelle de négociations ne sont pas établies. Aucun progrès diplomatique ne peut être déduit de ces seuls déplacements.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-08",
+          "event_label": "8 décembre 2026",
+          "datetime": "2026-12-08T21:08",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Associated Press — 8 décembre",
+              "url": "https://apnews.com/article/09c3fe6632439d9496e7b5ee6468b804",
+              "note": "Déplacements rapportés et absence de confirmation de leur objet.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Reuters via StreetInsider — 8 décembre",
+              "url": "https://new.streetinsider.com/Reuters/US%2Bgovernment%2Bplane%2Btravels%2Bto%2BRussia%2Bfor%2Bsecond%2Btime%2Bin%2Bthree%2Bdays/27446861.html",
+              "note": "Recoupement des déplacements ; objet non confirmé.",
+              "type": "Agence de presse"
+            }
+          ]
+        },
+        {
+          "title": "Négociations Russie–Ukraine–États-Unis — Calendrier non arrêté",
+          "body": "Le 7 décembre, Dmitri Peskov indique qu’il est prématuré de parler d’un blocage du processus trilatéral, mais qu’aucune date n’a été convenue pour une nouvelle réunion avant la fin de l’année. Côté ukrainien, le chef de l’administration présidentielle Kyrylo Boudanov aurait indiqué à la presse espérer une rencontre dans la semaine. Ces positions ne constituent pas un calendrier commun. La proposition multilatérale du 4 décembre reste distincte de ce format trilatéral.",
+          "world_topic": "paix",
+          "event_date": "2026-12-07",
+          "event_label": "7 décembre 2026",
+          "datetime": "2026-12-08T21:08",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Interfax — déclaration du Kremlin du 7 décembre",
+              "url": "https://www.interfax.ru/russia/1133841",
+              "note": "Déclaration russe rapportée en langue originale.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Ukrainska Pravda — 7 décembre",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/",
+              "note": "Déclaration russe et position ukrainienne rapportée par Suspilne.",
+              "type": "Presse"
+            }
+          ]
+        },
+        {
+          "title": "Helsinki — Nouveaux engagements pour les abris civils en Ukraine",
+          "body": "Le 8 décembre, la Finlande et l’Ukraine ont réuni la coalition internationale pour les abris de protection civile. Le Premier ministre finlandais Petteri Orpo annonce plus de 100 millions d’euros de financement et des engagements de livraison d’abris mobiles, dont 10 millions d’euros annoncés par la Finlande. Le président ukrainien estime les besoins à 1 200 abris mobiles pour cet hiver. Les engagements annoncés ne constituent pas des installations déjà livrées ou opérationnelles.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-08",
+          "event_label": "8 décembre 2026",
+          "datetime": "2026-12-08T21:08",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Gouvernement estonien — participation au sommet",
+              "url": "https://valitsus.ee/en/news/prime-minister-michal-discuss-protection-ukrainian-civilians-helsinki",
+              "note": "Cadre de la coalition et participation.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "Anadolu — déclaration de Petteri Orpo du 8 décembre",
+              "url": "https://mobil.aa.com.tr/en/europe/ukraine-shelter-coalition-secures-over-108m-in-financing-finnish-premier/4151863",
+              "note": "Annonces de financement après le sommet.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Ukrinform — besoins exprimés par Kyiv",
+              "url": "https://www.ukrinform.net/rubric-society/4192943-zelensky-at-helsinki-summit-communities-need-1200-mobile-shelters-this-winter.html",
+              "note": "Besoins estimés par le président ukrainien.",
+              "type": "Presse"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine — Coupures électriques à Dnipro et Tchernihiv",
+          "body": "Le 8 décembre, Reuters rapporte des coupures d’électricité dans les deux villes après des frappes russes contre les infrastructures énergétiques, sur la foi des autorités municipales. Les autorités ukrainiennes signalent également des victimes civiles dans plusieurs régions. Les bilans et la durée des interruptions restent évolutifs. La continuité du chauffage, de l’eau et des soins pendant l’hiver demeure un enjeu humanitaire majeur.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-08",
+          "event_label": "8 décembre 2026",
+          "datetime": "2026-12-08T21:08",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 8 décembre",
+              "url": "https://www.reuters.com/business/energy/four-more-killed-ukraine-russia-steps-up-energy-strikes-2026-12-08/",
+              "note": "Dépêche et déclarations municipales.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Kyiv Independent — 8 décembre",
+              "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+              "note": "Recoupement des conséquences civiles ; périmètre et période du bilan distincts.",
+              "type": "Presse"
+            }
+          ]
+        },
         {
           "title": "Ukraine — Nouvelles victimes civiles signalées dans le sud-est",
           "body": "Le 6 décembre, Associated Press et Euronews rapportent de nouvelles atteintes aux populations dans le sud-est de l’Ukraine, notamment dans la ville de Zaporijjia. Des blessés, dont des enfants, sont signalés par les autorités ukrainiennes. Les bilans restent évolutifs. La situation de la population de cette ville doit être distinguée de la trêve technique limitée au secteur de la centrale nucléaire.",
@@ -32,7 +130,7 @@
         },
         {
           "title": "Ukraine–Royaume-Uni — Visite de travail et coopération de défense",
-          "body": "Le président ukrainien est arrivé au Royaume-Uni le 6 décembre. La présidence ukrainienne confirme une rencontre avec le ministre britannique de la Défense et des pilotes ukrainiens en formation. Des échanges avec le Premier ministre et la participation au sommet parlementaire de la Plateforme de Crimée sont annoncés. Il s’agit d’une démarche bilatérale et parlementaire, non de négociations directes avec la Russie ni d’un nouveau traité de sécurité conclu.",
+          "body": "Le président ukrainien est arrivé au Royaume-Uni le 6 décembre. La présidence ukrainienne confirme une rencontre avec le ministre britannique de la Défense et des pilotes ukrainiens en formation. Des échanges avec le Premier ministre et la participation au sommet parlementaire de la Plateforme de Crimée sont annoncés. Il s’agit d’une démarche bilatérale et parlementaire, non de négociations directes avec la Russie ni d’un nouveau traité de sécurité conclu.\n\nComplément du 8 décembre : le 7 décembre, le président ukrainien a rencontré le Premier ministre britannique à Downing Street. Le Royaume-Uni a annoncé une nouvelle livraison de missiles à l’Ukraine. Le sommet parlementaire de Londres a adopté une déclaration commune réaffirmant la souveraineté ukrainienne sur la Crimée et appelant au respect des droits humains. Ces annonces ne constituent pas un accord avec Moscou.",
           "world_topic": "diplomatie",
           "event_date": "2026-12-06",
           "event_label": "6 décembre 2026",
@@ -55,6 +153,24 @@
               "label": "The Guardian — 7 décembre",
               "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
               "note": "Arrivée et programme rapportés.",
+              "type": "Presse"
+            },
+            {
+              "label": "Gouvernement britannique — rencontre du 7 décembre",
+              "url": "https://www.gov.uk/government/news/pm-meeting-with-president-zelenskyy-of-ukraine-7-december-2026",
+              "note": "Compte rendu officiel.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "Parlement britannique — résultats du sommet",
+              "url": "https://www.parliament.uk/business/news/2026/december-2026/finance-bill-call-for-evidence/parliamentary-leaders-unite-in-support-of-ukraine-at-fifth-parliamentary-summit-of-the-crimea-platform/",
+              "note": "Déclaration finale adoptée.",
+              "type": "Source officielle"
+            },
+            {
+              "label": "The Guardian — 7 décembre",
+              "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+              "note": "Annonce britannique d’aide militaire.",
               "type": "Presse"
             }
           ]
@@ -1122,7 +1238,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-07T10:48",
+      "last_update": "2026-12-08T21:08",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",

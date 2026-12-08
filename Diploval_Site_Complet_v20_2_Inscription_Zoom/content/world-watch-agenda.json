@@ -354,11 +354,11 @@
       "end": "2026-12-07",
       "title": "Londres — Cinquième sommet parlementaire de la Plateforme internationale de Crimée",
       "where": "Londres, Royaume-Uni",
-      "status": "annoncee",
-      "focus": "Réunion confirmée par le Parlement britannique pour le 7 décembre : conséquences de l’annexion de la Crimée, non-reconnaissance, sanctions, droits humains, sécurité et conséquences économiques et environnementales. Conclusions non encore établies.",
+      "status": "resultats",
+      "focus": "Le 7 décembre, les participants ont adopté une déclaration commune réaffirmant la souveraineté et l’intégrité territoriale de l’Ukraine et condamnant les violations des droits humains dans les territoires occupés. Il ne s’agit pas de négociations avec Moscou.",
       "source": {
-        "label": "Parlement britannique — programme officiel",
-        "url": "https://www.parliament.uk/business/commons/the-speaker/speaker-led-diplomacy/fifth-parliamentary-summit-of-the-international-crimea-platform/"
+        "label": "Parlement britannique — compte rendu du 7 décembre",
+        "url": "https://www.parliament.uk/business/news/2026/december-2026/finance-bill-call-for-evidence/parliamentary-leaders-unite-in-support-of-ukraine-at-fifth-parliamentary-summit-of-the-crimea-platform/"
       },
       "dossiers": [
         "EUR-01",
@@ -394,6 +394,22 @@
       "end": "2026-12-07",
       "where": "New York, États-Unis",
       "status": "resultats"
+    },
+    {
+      "id": "helsinki-civil-shelters-20261208",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "title": "Helsinki — Sommet de la coalition pour les abris de protection civile en Ukraine",
+      "where": "Helsinki, Finlande",
+      "status": "resultats",
+      "focus": "Le Premier ministre finlandais annonce plus de 100 millions d’euros de financement et des engagements de livraison d’abris mobiles. Leur mise en œuvre reste à suivre.",
+      "source": {
+        "label": "Anadolu — déclaration de clôture du 8 décembre",
+        "url": "https://mobil.aa.com.tr/en/europe/ukraine-shelter-coalition-secures-over-108m-in-financing-finnish-premier/4151863"
+      },
+      "dossiers": [
+        "EUR-01"
+      ]
     }
   ]
 }

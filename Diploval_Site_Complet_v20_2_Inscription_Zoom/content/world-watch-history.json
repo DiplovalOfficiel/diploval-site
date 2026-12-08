@@ -1350,7 +1350,7 @@
       "dossier_id": "EUR-02",
       "event_date": "2026-12-06",
       "title": "Russie–OTAN — Moscou réitère ses exigences de sécurité européenne",
-      "summary": "Le 6 décembre, Ioulia Jdanova, responsable de la délégation russe aux discussions de Vienne sur la sécurité militaire et le contrôle des armements, renouvelle l’exigence d’un retrait des forces alliées d’Europe centrale et orientale. Elle présente ce retrait comme une ouverture possible vers une nouvelle architecture de sécurité et le contrôle des armements conventionnels. Le même jour, Dmitri Peskov déclare qu’une confrontation avec l’OTAN nécessiterait de concentrer les ressources russes. Il s’agit de positions et de déclarations russes rapportées par la presse, non d’un ordre de mobilisation, d’un accord de retrait ou d’une confrontation militaire effective.",
+      "summary": "Le 6 décembre, Ioulia Jdanova, responsable de la délégation russe aux discussions de Vienne sur la sécurité militaire et le contrôle des armements, renouvelle l’exigence d’un retrait des forces alliées d’Europe centrale et orientale. Elle présente ce retrait comme une ouverture possible vers une nouvelle architecture de sécurité et le contrôle des armements conventionnels. Le même jour, Dmitri Peskov déclare qu’une confrontation avec l’OTAN nécessiterait de concentrer les ressources russes. Il s’agit de positions et de déclarations russes rapportées par la presse, non d’un ordre de mobilisation, d’un accord de retrait ou d’une confrontation militaire effective. Complément du 8 décembre : le 7 décembre, Mark Rutte exclut de négocier la présence des forces alliées dans les États membres orientaux à l’occasion de pourparlers sur l’Ukraine. Le 8 décembre, Dmitri Peskov estime que ce refus complique les perspectives de règlement. Les deux positions sont incompatibles sur ce point ; aucun retrait ni accord sur l’architecture de sécurité n’est établi.",
       "type": "diplomatie",
       "sources": [
         {
@@ -1368,11 +1368,21 @@
         {
           "label": "RIA Novosti via NAMPA — 6 décembre",
           "url": "https://www.nampa.org/text/23083586"
+        },
+        {
+          "label": "Reuters via Investing.com — déclaration de Mark Rutte du 7 décembre",
+          "url": "https://www.investing.com/news/world-news/natos-eastern-positions-not-up-for-discussion-in-any-peace-talks-rutte-says-5071540"
+        },
+        {
+          "label": "Interfax — réaction du Kremlin du 8 décembre",
+          "url": "https://www.interfax.ru/russia/1134107"
         }
       ],
       "published_at": "2026-12-07T10:48:40+01:00",
       "validated_on": "2026-12-07",
-      "verification_mode": "assisted"
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-08",
+      "updated_at": "2026-12-08T21:08:00+01:00"
     },
     {
       "uid": "ww-eur02-hybrid-risk-ukraine-uk-20261207",
@@ -1455,6 +1465,35 @@
         }
       ],
       "published_at": "2026-12-08T22:00:00+01:00",
+      "validated_on": "2026-12-08",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-us-budget-conditional-withdrawal-20261208",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-08",
+      "title": "États-Unis — Menace conditionnelle sur le soutien à l’Ukraine et la présence militaire en Europe",
+      "summary": "Le 8 décembre, Reuters rapporte avoir consulté un projet de note du Pentagone prévoyant un arrêt du soutien à l’Ukraine et un retrait de forces américaines d’Europe en cas d’absence d’accord budgétaire au Congrès. Associated Press rapporte également cette éventualité. Mark Rutte réaffirme sa confiance dans le président américain lors d’un entretien à Reuters le même jour. Le président ukrainien appelle au maintien de l’unité transatlantique. Il s’agit d’une hypothèse conditionnée au blocage budgétaire, et non d’un retrait effectif ou d’une décision de sortie de l’OTAN.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — projet de note du Pentagone, 8 décembre",
+          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+        },
+        {
+          "label": "Associated Press — suivi du 8 décembre",
+          "url": "https://apnews.com/article/c8614fe35c78ba7f54b6bd28c1cd306c"
+        },
+        {
+          "label": "Reuters — réaction de Mark Rutte, 8 décembre",
+          "url": "https://www.reuters.com/business/aerospace-defense/natos-rutte-retains-every-trust-trump-after-troop-threat-over-budget-deal-2026-12-08/"
+        },
+        {
+          "label": "Time — réaction ukrainienne, 8 décembre",
+          "url": "https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/"
+        }
+      ],
+      "published_at": "2026-12-08T21:08:00+01:00",
       "validated_on": "2026-12-08",
       "verification_mode": "assisted"
     }
