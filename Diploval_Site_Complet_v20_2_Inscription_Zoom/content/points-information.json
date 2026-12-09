@@ -3,10 +3,107 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 8 décembre 2026 au soir. Aucun calendrier commun n’est établi pour de nouvelles négociations trilatérales ; l’objet de déplacements d’un avion gouvernemental américain en Russie reste inconnu. Londres a accueilli le sommet parlementaire de la Plateforme de Crimée. À Helsinki, la coalition pour la protection civile annonce de nouveaux engagements financiers pour les abris, tandis que des frappes provoquent des coupures électriques à Dnipro et Tchernihiv. Les divergences Russie–OTAN sur la sécurité européenne et le scénario conditionnel de retrait de forces américaines sont suivis dans le dossier Russie–OTAN. La trêve technique de Zaporijjia du 5 décembre demeure un exemple local de coopération. Aucun nouveau cessez-le-feu général n’est établi dans les sources examinées. Code One inchangé.",
+      "summary": "Actualisation du 9 décembre 2026. De nouvelles frappes sont rapportées en Ukraine et une frappe ukrainienne contre un dépôt pétrolier russe est revendiquée. Moscou réaffirme ses objectifs territoriaux ; aucune date de reprise des pourparlers n’est convenue. La médiation américaine espère un échange de prisonniers avant Noël, sans mise en œuvre confirmée. L’UNICEF alerte sur les conditions hivernales des enfants. L’alerte aérienne polonaise, levée sans violation observée, la relève suédoise de défense aérienne et les discussions de sécurité sont suivies dans le dossier Russie–OTAN. Aucun cessez-le-feu général ni affrontement direct Russie–OTAN n’est établi dans les sources examinées. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Négociations — Échange de prisonniers envisagé avant Noël",
+          "body": "Le 9 décembre, Associated Press rapporte que le médiateur américain Jared Kushner espère concrétiser l’échange de prisonniers de grande ampleur convenu en principe à Abu Dhabi en novembre avant Noël. Le vice-ministre russe des Affaires étrangères Sergueï Riabkov indique toutefois qu’aucune date de reprise des pourparlers n’est arrêtée. Ce signal humanitaire ne vaut ni échange réalisé ni cessez-le-feu général.",
+          "world_topic": "paix",
+          "event_date": "2026-12-09",
+          "event_label": "9 décembre 2026",
+          "datetime": "2026-12-09T14:10",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Associated Press — 9 décembre",
+              "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197",
+              "note": "Déclarations des médiateurs et du vice-ministre russe, frappes rapportées.",
+              "type": "Agence de presse"
+            }
+          ]
+        },
+        {
+          "title": "Russie — Objectifs territoriaux réaffirmés par Vladimir Poutine",
+          "body": "Le 9 décembre, Vladimir Poutine réaffirme son objectif de contrôler intégralement la région ukrainienne de Zaporijjia et le reste de la région de Donetsk. Reuters rapporte des évaluations territoriales divergentes des parties. Ces déclarations expriment des objectifs russes, non une prise de contrôle déjà accomplie ni un accord sur le statut des territoires.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-09",
+          "event_label": "9 décembre 2026",
+          "datetime": "2026-12-09T14:10",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 9 décembre",
+              "url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+              "note": "Déclarations de Vladimir Poutine et évaluations divergentes.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Al Jazeera — 9 décembre",
+              "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+              "note": "Recoupement des objectifs déclarés.",
+              "type": "Presse"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine — Nouvelles frappes dans les régions de Kyiv et de Zaporijjia",
+          "body": "Associated Press rapporte le 9 décembre de nouvelles frappes russes sur les régions de Kyiv et de Zaporijjia, notamment des dommages à des installations industrielles signalés par les autorités locales. Les conséquences restent à établir. Ces événements sont distincts des coupures électriques signalées le 8 décembre.",
+          "world_topic": "securite",
+          "event_date": "2026-12-09",
+          "event_label": "9 décembre 2026",
+          "datetime": "2026-12-09T14:10",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Associated Press — 9 décembre",
+              "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197",
+              "note": "Déclarations des médiateurs et du vice-ministre russe, frappes rapportées.",
+              "type": "Agence de presse"
+            }
+          ]
+        },
+        {
+          "title": "Russie — Nouvelle frappe revendiquée contre un dépôt pétrolier",
+          "body": "Le 9 décembre, Reuters rapporte que l’Ukraine revendique une frappe contre un dépôt pétrolier russe et annonce un incendie important. L’exploitant Rosneft n’a pas commenté la revendication dans la dépêche consultée. Les dommages et les conséquences sur l’approvisionnement restent à confirmer indépendamment.",
+          "world_topic": "securite",
+          "event_date": "2026-12-09",
+          "event_label": "9 décembre 2026",
+          "datetime": "2026-12-09T14:10",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 9 décembre",
+              "url": "https://www.reuters.com/business/energy/ukraine-says-it-struck-russian-oil-depot-sparking-large-fire-2026-12-09/",
+              "note": "Revendication ukrainienne et absence de commentaire de l’exploitant.",
+              "type": "Agence de presse"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine — UNICEF alerte sur la protection des enfants durant l’hiver",
+          "body": "Le 8 décembre, l’UNICEF alerte sur les effets conjugués des attaques de drones, des atteintes aux infrastructures énergétiques et des interruptions prolongées d’électricité sur les enfants ukrainiens. Cette alerte complète les informations déjà publiées sur les abris et les coupures, sans constituer un nouveau bilan des mêmes frappes.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-08",
+          "event_label": "8 décembre 2026",
+          "datetime": "2026-12-09T14:10",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Nations unies — 8 décembre",
+              "url": "https://www.un.org/en/drone-strikes-force-children-underground-ukraine-enters-%E2%80%98deadliest-winter%E2%80%99",
+              "note": "Alerte de l’UNICEF sur les enfants et les services essentiels.",
+              "type": "Organisation internationale"
+            },
+            {
+              "label": "ONU Genève — briefing du 8 décembre",
+              "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-08",
+              "note": "Transcription institutionnelle du briefing.",
+              "type": "Organisation internationale"
+            }
+          ]
+        },
         {
           "title": "États-Unis–Russie — Déplacements officiels dont l’objet reste inconnu",
           "body": "Reuters et Associated Press rapportent le 8 décembre qu’un avion gouvernemental américain s’est rendu en Russie pour la deuxième fois en trois jours. Le Kremlin ne précise pas l’objet de ces déplacements. L’identité des passagers et l’existence éventuelle de négociations ne sont pas établies. Aucun progrès diplomatique ne peut être déduit de ces seuls déplacements.",
@@ -1238,7 +1335,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-08T21:08",
+      "last_update": "2026-12-09T14:10",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
