@@ -1496,6 +1496,65 @@
       "published_at": "2026-12-08T21:08:00+01:00",
       "validated_on": "2026-12-08",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-poland-air-alert-20261209",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-09",
+      "title": "Pologne — Alerte aérienne levée, aucune violation observée",
+      "summary": "Le 9 décembre, le centre gouvernemental de sécurité polonais a alerté une partie de la région de Lublin en raison de frappes russes contre l’Ukraine. Le commandement opérationnel a activé des mesures préventives de protection de l’espace aérien. L’aéroport de Lublin a suspendu puis repris ses opérations. L’alerte a été levée ; le commandement indique qu’aucune violation de l’espace aérien polonais n’a été observée et poursuit l’analyse des données avec l’Ukraine. Aucune attaque intentionnelle contre la Pologne ni nouvelle mobilisation terrestre massive n’est établie.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Radio publique polonaise — 9 décembre",
+          "url": "https://polskieradio24.pl/polska/alert-rcb-zagrozenie-atakiem-z-powietrza-polska-podrywa-mysliwce"
+        },
+        {
+          "label": "Lublin112 — 9 décembre",
+          "url": "https://www.lublin112.pl/zakonczono-dzialania-zwiazane-z-ochrona-polskiej-przestrzeni-powietrznej-lubelskie-lotnisko-wznowilo-operacje/"
+        }
+      ],
+      "published_at": "2026-12-09T14:10:00+01:00",
+      "validated_on": "2026-12-09",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-swedish-air-defence-20261209",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-08",
+      "title": "Suède–Pologne — Relève de défense aérienne sous commandement OTAN",
+      "summary": "Le 8 décembre, les forces armées suédoises confirment la participation de la Suède à une mission de défense aérienne en Pologne sous commandement de l’OTAN. Cette opération annoncée dès le 6 octobre correspond à une relève de la mission néerlandaise. Elle contribue à la protection du flanc oriental et du soutien à l’Ukraine, mais ne constitue pas à elle seule une mobilisation d’urgence face à une attaque imminente.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Forces armées suédoises — 8 décembre",
+          "url": "https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-patriot-air-defence-system-deployed-to-poland-3486476"
+        },
+        {
+          "label": "Gouvernement suédois — 6 octobre",
+          "url": "https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/"
+        }
+      ],
+      "published_at": "2026-12-09T14:10:00+01:00",
+      "validated_on": "2026-12-09",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-brussels-security-talks-20261209",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-09",
+      "title": "Bruxelles — Concertation militaire internationale envisagée",
+      "summary": "Associated Press rapporte le 9 décembre que Jared Kushner annonce pour cette semaine une rencontre de responsables militaires américains, européens, ukrainiens et de l’OTAN à Bruxelles, portant sur le soutien à l’Ukraine et les arrangements de sécurité d’après-guerre. La date précise, la tenue effective et les conclusions restent à confirmer. Cette concertation ne signifie pas une décision d’intervention militaire en Ukraine.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Associated Press — 9 décembre",
+          "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197"
+        }
+      ],
+      "published_at": "2026-12-09T14:10:00+01:00",
+      "validated_on": "2026-12-09",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
