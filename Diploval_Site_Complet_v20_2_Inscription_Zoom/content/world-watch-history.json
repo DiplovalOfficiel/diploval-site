@@ -1560,6 +1560,65 @@
       "validated_on": "2026-12-09",
       "verification_mode": "assisted",
       "revalidated_on": "2026-12-10"
+    },
+    {
+      "uid": "ww-afr03-who-truce-20261209",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-09",
+      "title": "RDC — L’OMS demande des trêves sanitaires de six mois",
+      "summary": "Devant le Conseil de sécurité le 9 décembre, le directeur général de l’OMS a demandé des trêves d’au moins six mois dans les provinces touchées par Ebola, afin de garantir un accès durable aux équipes sanitaires. La demande ne constitue pas un accord de cessez-le-feu.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "OMS",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+        },
+        {
+          "label": "ONU",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        }
+      ],
+      "published_at": "2026-12-10",
+      "validated_on": "2026-12-10",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr10-displacement-20261209",
+      "dossier_id": "AFR-10",
+      "event_date": "2026-12-09",
+      "title": "Mozambique — Aggravation des déplacements au Cabo Delgado",
+      "summary": "L’OCHA signale 54 880 personnes déplacées entre le 28 novembre et le 7 décembre à la suite d’attaques de groupes armés. Plus de la moitié sont des enfants. Les besoins de protection et d’assistance augmentent.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        },
+        {
+          "label": "Associated Press",
+          "url": "https://apnews.com/article/7319a2536522ea5575498dd250193882"
+        }
+      ],
+      "published_at": "2026-12-10",
+      "validated_on": "2026-12-10",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-un-dialogue-20261209",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-09",
+      "title": "Yémen — Nouvelle séquence de médiation de l’ONU",
+      "summary": "L’envoyé spécial Hans Grundberg a achevé le 9 décembre une série de consultations régionales, notamment à Riyad et Doha, pour rechercher une reprise du dialogue politique et inverser la dynamique d’escalade. Aucun accord nouveau n’est annoncé.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "ONU",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        }
+      ],
+      "published_at": "2026-12-10",
+      "validated_on": "2026-12-10",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
