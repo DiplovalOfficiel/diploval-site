@@ -1550,11 +1550,16 @@
         {
           "label": "Associated Press — 9 décembre",
           "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197"
+        },
+        {
+          "label": "AFP — South China Morning Post, 9 décembre 2026",
+          "url": "https://www.scmp.com/news/world/europe/article/3377354/kushner-says-us-and-europe-hold-military-talks-ukraine-coming-days"
         }
       ],
       "published_at": "2026-12-09T14:10:00+01:00",
       "validated_on": "2026-12-09",
-      "verification_mode": "assisted"
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-10"
     }
   ],
   "reviews": []
