@@ -3,10 +3,56 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 9 décembre 2026. De nouvelles frappes sont rapportées en Ukraine et une frappe ukrainienne contre un dépôt pétrolier russe est revendiquée. Moscou réaffirme ses objectifs territoriaux ; aucune date de reprise des pourparlers n’est convenue. La médiation américaine espère un échange de prisonniers avant Noël, sans mise en œuvre confirmée. L’UNICEF alerte sur les conditions hivernales des enfants. L’alerte aérienne polonaise, levée sans violation observée, la relève suédoise de défense aérienne et les discussions de sécurité sont suivies dans le dossier Russie–OTAN. Aucun cessez-le-feu général ni affrontement direct Russie–OTAN n’est établi dans les sources examinées. Code One inchangé.",
+      "summary": "Actualisation du 10 décembre 2026. Les consultations sur les garanties de sécurité se poursuivent sans accord commun établi avec Moscou. L’échange de prisonniers envisagé avant Noël demeure à confirmer. Le rapport du HCDH du 9 décembre documente l’aggravation des atteintes aux civils et des violations concernant les personnes détenues. Une nouvelle interruption électrique à Zaporijjia est signalée par Energoatom. Les déclarations sur Kaliningrad, la coordination sino-russe et le financement américain sont suivies dans le dossier Russie–OTAN. Aucun cessez-le-feu général n’est établi par les sources examinées. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Zaporijjia — Nouvelle interruption de l’alimentation électrique extérieure",
+          "body": "Le 9 décembre, l’opérateur ukrainien Energoatom signale une perte temporaire de l’alimentation électrique extérieure de la centrale, rétablie après environ deux heures. Plusieurs médias ukrainiens relaient cette même déclaration. Ce nouvel incident, distinct des réparations du 5 décembre, illustre la fragilité de l’alimentation électrique nécessaire à la sûreté nucléaire. La cause exacte et l’appréciation indépendante de l’AIEA restent à vérifier.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-09",
+          "event_label": "9 décembre 2026",
+          "datetime": "2026-12-10T13:19",
+          "correction": false,
+          "sources": [
+            {
+              "label": "LB.ua — 9 décembre, déclaration Energoatom",
+              "url": "https://en.lb.ua/news/2026/12/09/53684_energoatom_zaporizhzhia_nuclear.html",
+              "note": "Déclaration de l’opérateur ukrainien.",
+              "type": "Presse"
+            },
+            {
+              "label": "United24 Media — 9 décembre",
+              "url": "https://united24media.com/war-in-ukraine/zaporizhzhia-nuclear-plant-in-temporarily-russian-occupied-territory-loses-external-power-for-over-two-hours-25102",
+              "note": "Même source primaire ; pas de confirmation indépendante de l’AIEA.",
+              "type": "Presse"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine — Rapport semestriel de l’ONU sur les droits humains",
+          "body": "Le Haut-Commissariat des Nations unies aux droits de l’homme publie le 9 décembre un rapport couvrant le 1er juin au 30 novembre 2026. Il constate une aggravation des atteintes aux civils et aux infrastructures énergétiques. Il documente la torture et les mauvais traitements généralisés et systématiques des prisonniers ukrainiens en captivité russe, ainsi que des mauvais traitements et tortures de prisonniers détenus par l’Ukraine, principalement au début de la captivité. Il relève aussi des confiscations de biens en territoire occupé et des restrictions ukrainiennes à l’objection de conscience. Ces constatations documentaires ne constituent pas des jugements pénaux définitifs.",
+          "world_topic": "droit",
+          "event_date": "2026-12-09",
+          "event_label": "9 décembre 2026",
+          "datetime": "2026-12-10T13:19",
+          "correction": false,
+          "sources": [
+            {
+              "label": "HCDH — rapport du 9 décembre",
+              "url": "https://ukraine.ohchr.org/en/Report-on-the-human-rights-situation-in-Ukraine-1-June-2026-to-30-November-2026",
+              "note": "Résumé exécutif consulté.",
+              "type": "Organisation internationale"
+            },
+            {
+              "label": "ONU en Ukraine — communiqué du 9 décembre",
+              "url": "https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds",
+              "note": "Communiqué institutionnel accompagnant le même rapport ; pas une enquête indépendante.",
+              "type": "Organisation internationale"
+            }
+          ]
+        },
         {
           "title": "Négociations — Échange de prisonniers envisagé avant Noël",
           "body": "Le 9 décembre, Associated Press rapporte que le médiateur américain Jared Kushner espère concrétiser l’échange de prisonniers de grande ampleur convenu en principe à Abu Dhabi en novembre avant Noël. Le vice-ministre russe des Affaires étrangères Sergueï Riabkov indique toutefois qu’aucune date de reprise des pourparlers n’est arrêtée. Ce signal humanitaire ne vaut ni échange réalisé ni cessez-le-feu général.",
@@ -383,7 +429,7 @@
         },
         {
           "title": "Russie–France–Royaume-Uni — Convocations diplomatiques et contestation d’un document",
-          "body": "Le 4 décembre, Paris et Londres ont confirmé la convocation de leurs ambassadeurs à Moscou et démenti formellement l’existence de la conversation qui leur est attribuée. Le Quai d’Orsay confirme avoir convoqué le chargé d’affaires russe le même jour. L’authenticité du document allégué n’est pas établie ; aucune preuve de préparation d’une confrontation nucléaire ne ressort de ces éléments. Il convient de distinguer les actes diplomatiques confirmés des accusations contestées et de suivre leurs conséquences sur les négociations.",
+          "body": "Le 4 décembre, Paris et Londres ont confirmé la convocation de leurs ambassadeurs à Moscou et démenti formellement l’existence de la conversation qui leur est attribuée. Le Quai d’Orsay confirme avoir convoqué le chargé d’affaires russe le même jour. L’authenticité du document allégué n’est pas établie ; aucune preuve de préparation d’une confrontation nucléaire ne ressort de ces éléments. Il convient de distinguer les actes diplomatiques confirmés des accusations contestées et de suivre leurs conséquences sur les négociations.\n\nComplément du 10 décembre : Vladimir Poutine revient sur le document allégué lors de sa conférence de presse. Reuters et The Guardian rapportent ses demandes de clarification et les démentis antérieurs. Cette nouvelle prise de parole constitue une évolution diplomatique, mais n’apporte pas de preuve indépendante de l’authenticité du document.",
           "event_date": "2026-12-04",
           "event_label": "4 décembre 2026",
           "datetime": "2026-12-05T10:44",
@@ -400,6 +446,18 @@
               "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/convocation-charge-d-affaires",
               "type": "Source officielle",
               "note": "Confirmation officielle de la démarche française."
+            },
+            {
+              "label": "Reuters — conférence du 10 décembre",
+              "url": "https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/",
+              "note": "Déclaration attribuée.",
+              "type": "Presse"
+            },
+            {
+              "label": "The Guardian — suivi du 10 décembre",
+              "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+              "note": "Contexte des démentis.",
+              "type": "Presse"
             }
           ],
           "world_topic": "diplomatie"
@@ -1335,7 +1393,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-09T14:10",
+      "last_update": "2026-12-10T13:19",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",

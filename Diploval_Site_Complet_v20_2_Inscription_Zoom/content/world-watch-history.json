@@ -1473,7 +1473,7 @@
       "dossier_id": "EUR-02",
       "event_date": "2026-12-08",
       "title": "États-Unis — Menace conditionnelle sur le soutien à l’Ukraine et la présence militaire en Europe",
-      "summary": "Le 8 décembre, Reuters rapporte avoir consulté un projet de note du Pentagone prévoyant un arrêt du soutien à l’Ukraine et un retrait de forces américaines d’Europe en cas d’absence d’accord budgétaire au Congrès. Associated Press rapporte également cette éventualité. Mark Rutte réaffirme sa confiance dans le président américain lors d’un entretien à Reuters le même jour. Le président ukrainien appelle au maintien de l’unité transatlantique. Il s’agit d’une hypothèse conditionnée au blocage budgétaire, et non d’un retrait effectif ou d’une décision de sortie de l’OTAN.",
+      "summary": "Le 8 décembre, Reuters rapporte avoir consulté un projet de note du Pentagone prévoyant un arrêt du soutien à l’Ukraine et un retrait de forces américaines d’Europe en cas d’absence d’accord budgétaire au Congrès. Associated Press rapporte également cette éventualité. Mark Rutte réaffirme sa confiance dans le président américain lors d’un entretien à Reuters le même jour. Le président ukrainien appelle au maintien de l’unité transatlantique. Il s’agit d’une hypothèse conditionnée au blocage budgétaire, et non d’un retrait effectif ou d’une décision de sortie de l’OTAN. Complément du 10 décembre : la Chambre des représentants a adopté le 9 décembre une mesure provisoire de financement fédéral. Selon Reuters, elle prévoit une prolongation jusqu’au 19 mars 2027. Le vote de la Chambre ne suffit pas à établir l’entrée en vigueur du texte. Le scénario de retrait reste conditionnel ; aucun retrait effectif n’est établi par ces sources.",
       "type": "securite",
       "sources": [
         {
@@ -1491,11 +1491,21 @@
         {
           "label": "Time — réaction ukrainienne, 8 décembre",
           "url": "https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/"
+        },
+        {
+          "label": "Associated Press — vote du 9 décembre",
+          "url": "https://apnews.com/article/5d2a74b96dc631f635f292c504b1c45b"
+        },
+        {
+          "label": "Reuters via MarketScreener — 9 décembre",
+          "url": "https://au.marketscreener.com/news/us-house-passes-spending-bill-as-shutdown-looms-ce7850dbdd8ef62d"
         }
       ],
       "published_at": "2026-12-08T21:08:00+01:00",
       "validated_on": "2026-12-08",
-      "verification_mode": "assisted"
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-10",
+      "updated_at": "2026-12-10T13:19:01+01:00"
     },
     {
       "uid": "ww-eur02-poland-air-alert-20261209",
@@ -1544,7 +1554,7 @@
       "dossier_id": "EUR-02",
       "event_date": "2026-12-09",
       "title": "Bruxelles — Concertation militaire internationale envisagée",
-      "summary": "Associated Press rapporte le 9 décembre que Jared Kushner annonce pour cette semaine une rencontre de responsables militaires américains, européens, ukrainiens et de l’OTAN à Bruxelles, portant sur le soutien à l’Ukraine et les arrangements de sécurité d’après-guerre. La date précise, la tenue effective et les conclusions restent à confirmer. Cette concertation ne signifie pas une décision d’intervention militaire en Ukraine.",
+      "summary": "Associated Press rapporte le 9 décembre que Jared Kushner annonce pour cette semaine une rencontre de responsables militaires américains, européens, ukrainiens et de l’OTAN à Bruxelles, portant sur le soutien à l’Ukraine et les arrangements de sécurité d’après-guerre. La date précise, la tenue effective et les conclusions restent à confirmer. Cette concertation ne signifie pas une décision d’intervention militaire en Ukraine. Complément du 10 décembre : le négociateur ukrainien Roustem Oumerov indique le 9 décembre que les représentants ukrainiens, américains et européens se sont concertés sur les garanties de sécurité, la reconstruction et les prochaines étapes des négociations. Il annonce des travaux techniques à Bruxelles dans les prochains jours. La convergence annoncée ne vaut pas accord avec Moscou ni confirmation des résultats de la réunion militaire.",
       "type": "diplomatie",
       "sources": [
         {
@@ -1554,12 +1564,21 @@
         {
           "label": "AFP — South China Morning Post, 9 décembre 2026",
           "url": "https://www.scmp.com/news/world/europe/article/3377354/kushner-says-us-and-europe-hold-military-talks-ukraine-coming-days"
+        },
+        {
+          "label": "Reuters — 9 décembre",
+          "url": "https://www.reuters.com/world/europe/ukraine-us-european-negotiators-discuss-further-peace-talks-security-guarantees-2026-12-09/"
+        },
+        {
+          "label": "Anadolu — 9 décembre",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/ukraine-us-european-partners-discuss-security-guarantees-postwar-recovery-plan/4153615"
         }
       ],
       "published_at": "2026-12-09T14:10:00+01:00",
       "validated_on": "2026-12-09",
       "verification_mode": "assisted",
-      "revalidated_on": "2026-12-10"
+      "revalidated_on": "2026-12-10",
+      "updated_at": "2026-12-10T13:19:01+01:00"
     },
     {
       "uid": "ww-afr03-who-truce-20261209",
@@ -1621,6 +1640,69 @@
         }
       ],
       "published_at": "2026-12-10T13:08:00+01:00",
+      "validated_on": "2026-12-10",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-kaliningrad-defence-announcement-20261210",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-10",
+      "title": "Russie — Renforcement annoncé de la défense de Kaliningrad",
+      "summary": "Lors de sa conférence de presse du 10 décembre, Vladimir Poutine annonce un renforcement de la défense de Kaliningrad en réponse à des menaces qu’il attribue aux pays occidentaux. Reuters et le Financial Times rapportent ces déclarations. La France avait démenti le 6 décembre une intention européenne d’isoler Kaliningrad. L’annonce ne prouve ni un changement opérationnel déjà réalisé ni une attaque imminente.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — conférence de presse du 10 décembre",
+          "url": "https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/"
+        },
+        {
+          "label": "Financial Times — 10 décembre",
+          "url": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c"
+        }
+      ],
+      "published_at": "2026-12-10T13:19:01+01:00",
+      "validated_on": "2026-12-10",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-china-russia-security-consultation-20261208",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-08",
+      "title": "Chine–Russie — Consultation stratégique à Pékin",
+      "summary": "Le 8 décembre, Wang Yi et Sergueï Choïgou coprésident la 21e consultation bilatérale sur la sécurité stratégique. Le ministère chinois des Affaires étrangères et Reuters rapportent une volonté de renforcer la coordination. Cette concertation ne démontre ni une nouvelle intervention militaire chinoise en Ukraine ni une médiation acceptée par les parties au conflit.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Ministère chinois des Affaires étrangères — consultation du 8 décembre",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/wjb/wjbz/hd/202612/t20261209_12075691.html"
+        },
+        {
+          "label": "Reuters — 8 décembre",
+          "url": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/"
+        }
+      ],
+      "published_at": "2026-12-10T13:19:01+01:00",
+      "validated_on": "2026-12-10",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-poland-drone-debris-20261209",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-09",
+      "title": "Pologne — Débris de drone : origine polonaise probable",
+      "summary": "Le 9 décembre, après la découverte de débris sur le littoral polonais, le vice-ministre de la Défense Cezary Tomczyk estime qu’ils proviennent probablement d’un drone polonais utilisé lors d’exercices militaires. Reuters et la radio publique polonaise relaient cette déclaration. L’origine définitive reste à confirmer ; ces débris ne constituent pas la preuve d’une incursion russe. Cet incident est distinct de l’alerte aérienne du même jour.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters via StreetInsider — 9 décembre",
+          "url": "https://new.streetinsider.com/Reuters/Drone%2Bfragment%2Bfound%2Bin%2Bnorthern%2BPoland%2Blikely%2BPolish%2C%2Bdeputy%2Bminister%2Bsays/27455515.html"
+        },
+        {
+          "label": "Radio polonaise — mise à jour du 9 décembre",
+          "url": "https://www.polskieradio.pl/395/7784/Artykul/3762176%2Cupdate-beach-debris-probably-from-polish-drone-shot-down-during-military-drills-official-says"
+        }
+      ],
+      "published_at": "2026-12-10T13:19:01+01:00",
       "validated_on": "2026-12-10",
       "verification_mode": "assisted"
     }

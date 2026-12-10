@@ -13905,6 +13905,1783 @@
         "seo_description": "Suivi Russie–Ukraine : Code One, seuil critique de vigilance Diploval pour le risque d’élargissement à l’OTAN, actualisé le 3 décembre 2026.",
         "level_validated_on": "2026-12-03"
       }
+    },
+    {
+      "point_slug": "russie-ukraine-negociations-cessez-le-feu-et-risque-d-escalade",
+      "recorded_at": "2026-12-10T12:16:54Z",
+      "label": "État enregistré avant l’actualisation du 10 décembre",
+      "commit_sha": "2436d814866df24e64bad710119ffe8dd502102a",
+      "point": {
+        "show_home": true,
+        "level": "1",
+        "summary": "Actualisation du 9 décembre 2026. De nouvelles frappes sont rapportées en Ukraine et une frappe ukrainienne contre un dépôt pétrolier russe est revendiquée. Moscou réaffirme ses objectifs territoriaux ; aucune date de reprise des pourparlers n’est convenue. La médiation américaine espère un échange de prisonniers avant Noël, sans mise en œuvre confirmée. L’UNICEF alerte sur les conditions hivernales des enfants. L’alerte aérienne polonaise, levée sans violation observée, la relève suédoise de défense aérienne et les discussions de sécurité sont suivies dans le dossier Russie–OTAN. Aucun cessez-le-feu général ni affrontement direct Russie–OTAN n’est établi dans les sources examinées. Code One inchangé.",
+        "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
+        "opened_at": "2026-11-19T11:50",
+        "updates": [
+          {
+            "title": "Négociations — Échange de prisonniers envisagé avant Noël",
+            "body": "Le 9 décembre, Associated Press rapporte que le médiateur américain Jared Kushner espère concrétiser l’échange de prisonniers de grande ampleur convenu en principe à Abu Dhabi en novembre avant Noël. Le vice-ministre russe des Affaires étrangères Sergueï Riabkov indique toutefois qu’aucune date de reprise des pourparlers n’est arrêtée. Ce signal humanitaire ne vaut ni échange réalisé ni cessez-le-feu général.",
+            "world_topic": "paix",
+            "event_date": "2026-12-09",
+            "event_label": "9 décembre 2026",
+            "datetime": "2026-12-09T14:10",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — 9 décembre",
+                "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197",
+                "note": "Déclarations des médiateurs et du vice-ministre russe, frappes rapportées.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Russie — Objectifs territoriaux réaffirmés par Vladimir Poutine",
+            "body": "Le 9 décembre, Vladimir Poutine réaffirme son objectif de contrôler intégralement la région ukrainienne de Zaporijjia et le reste de la région de Donetsk. Reuters rapporte des évaluations territoriales divergentes des parties. Ces déclarations expriment des objectifs russes, non une prise de contrôle déjà accomplie ni un accord sur le statut des territoires.",
+            "world_topic": "diplomatie",
+            "event_date": "2026-12-09",
+            "event_label": "9 décembre 2026",
+            "datetime": "2026-12-09T14:10",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 9 décembre",
+                "url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+                "note": "Déclarations de Vladimir Poutine et évaluations divergentes.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Al Jazeera — 9 décembre",
+                "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+                "note": "Recoupement des objectifs déclarés.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — Nouvelles frappes dans les régions de Kyiv et de Zaporijjia",
+            "body": "Associated Press rapporte le 9 décembre de nouvelles frappes russes sur les régions de Kyiv et de Zaporijjia, notamment des dommages à des installations industrielles signalés par les autorités locales. Les conséquences restent à établir. Ces événements sont distincts des coupures électriques signalées le 8 décembre.",
+            "world_topic": "securite",
+            "event_date": "2026-12-09",
+            "event_label": "9 décembre 2026",
+            "datetime": "2026-12-09T14:10",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — 9 décembre",
+                "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197",
+                "note": "Déclarations des médiateurs et du vice-ministre russe, frappes rapportées.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Russie — Nouvelle frappe revendiquée contre un dépôt pétrolier",
+            "body": "Le 9 décembre, Reuters rapporte que l’Ukraine revendique une frappe contre un dépôt pétrolier russe et annonce un incendie important. L’exploitant Rosneft n’a pas commenté la revendication dans la dépêche consultée. Les dommages et les conséquences sur l’approvisionnement restent à confirmer indépendamment.",
+            "world_topic": "securite",
+            "event_date": "2026-12-09",
+            "event_label": "9 décembre 2026",
+            "datetime": "2026-12-09T14:10",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 9 décembre",
+                "url": "https://www.reuters.com/business/energy/ukraine-says-it-struck-russian-oil-depot-sparking-large-fire-2026-12-09/",
+                "note": "Revendication ukrainienne et absence de commentaire de l’exploitant.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — UNICEF alerte sur la protection des enfants durant l’hiver",
+            "body": "Le 8 décembre, l’UNICEF alerte sur les effets conjugués des attaques de drones, des atteintes aux infrastructures énergétiques et des interruptions prolongées d’électricité sur les enfants ukrainiens. Cette alerte complète les informations déjà publiées sur les abris et les coupures, sans constituer un nouveau bilan des mêmes frappes.",
+            "world_topic": "humanitaire",
+            "event_date": "2026-12-08",
+            "event_label": "8 décembre 2026",
+            "datetime": "2026-12-09T14:10",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Nations unies — 8 décembre",
+                "url": "https://www.un.org/en/drone-strikes-force-children-underground-ukraine-enters-%E2%80%98deadliest-winter%E2%80%99",
+                "note": "Alerte de l’UNICEF sur les enfants et les services essentiels.",
+                "type": "Organisation internationale"
+              },
+              {
+                "label": "ONU Genève — briefing du 8 décembre",
+                "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-08",
+                "note": "Transcription institutionnelle du briefing.",
+                "type": "Organisation internationale"
+              }
+            ]
+          },
+          {
+            "title": "États-Unis–Russie — Déplacements officiels dont l’objet reste inconnu",
+            "body": "Reuters et Associated Press rapportent le 8 décembre qu’un avion gouvernemental américain s’est rendu en Russie pour la deuxième fois en trois jours. Le Kremlin ne précise pas l’objet de ces déplacements. L’identité des passagers et l’existence éventuelle de négociations ne sont pas établies. Aucun progrès diplomatique ne peut être déduit de ces seuls déplacements.",
+            "world_topic": "diplomatie",
+            "event_date": "2026-12-08",
+            "event_label": "8 décembre 2026",
+            "datetime": "2026-12-08T21:08",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — 8 décembre",
+                "url": "https://apnews.com/article/09c3fe6632439d9496e7b5ee6468b804",
+                "note": "Déplacements rapportés et absence de confirmation de leur objet.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Reuters via StreetInsider — 8 décembre",
+                "url": "https://new.streetinsider.com/Reuters/US%2Bgovernment%2Bplane%2Btravels%2Bto%2BRussia%2Bfor%2Bsecond%2Btime%2Bin%2Bthree%2Bdays/27446861.html",
+                "note": "Recoupement des déplacements ; objet non confirmé.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Négociations Russie–Ukraine–États-Unis — Calendrier non arrêté",
+            "body": "Le 7 décembre, Dmitri Peskov indique qu’il est prématuré de parler d’un blocage du processus trilatéral, mais qu’aucune date n’a été convenue pour une nouvelle réunion avant la fin de l’année. Côté ukrainien, le chef de l’administration présidentielle Kyrylo Boudanov aurait indiqué à la presse espérer une rencontre dans la semaine. Ces positions ne constituent pas un calendrier commun. La proposition multilatérale du 4 décembre reste distincte de ce format trilatéral.",
+            "world_topic": "paix",
+            "event_date": "2026-12-07",
+            "event_label": "7 décembre 2026",
+            "datetime": "2026-12-08T21:08",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Interfax — déclaration du Kremlin du 7 décembre",
+                "url": "https://www.interfax.ru/russia/1133841",
+                "note": "Déclaration russe rapportée en langue originale.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Ukrainska Pravda — 7 décembre",
+                "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/",
+                "note": "Déclaration russe et position ukrainienne rapportée par Suspilne.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Helsinki — Nouveaux engagements pour les abris civils en Ukraine",
+            "body": "Le 8 décembre, la Finlande et l’Ukraine ont réuni la coalition internationale pour les abris de protection civile. Le Premier ministre finlandais Petteri Orpo annonce plus de 100 millions d’euros de financement et des engagements de livraison d’abris mobiles, dont 10 millions d’euros annoncés par la Finlande. Le président ukrainien estime les besoins à 1 200 abris mobiles pour cet hiver. Les engagements annoncés ne constituent pas des installations déjà livrées ou opérationnelles.",
+            "world_topic": "humanitaire",
+            "event_date": "2026-12-08",
+            "event_label": "8 décembre 2026",
+            "datetime": "2026-12-08T21:08",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Gouvernement estonien — participation au sommet",
+                "url": "https://valitsus.ee/en/news/prime-minister-michal-discuss-protection-ukrainian-civilians-helsinki",
+                "note": "Cadre de la coalition et participation.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Anadolu — déclaration de Petteri Orpo du 8 décembre",
+                "url": "https://mobil.aa.com.tr/en/europe/ukraine-shelter-coalition-secures-over-108m-in-financing-finnish-premier/4151863",
+                "note": "Annonces de financement après le sommet.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Ukrinform — besoins exprimés par Kyiv",
+                "url": "https://www.ukrinform.net/rubric-society/4192943-zelensky-at-helsinki-summit-communities-need-1200-mobile-shelters-this-winter.html",
+                "note": "Besoins estimés par le président ukrainien.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — Coupures électriques à Dnipro et Tchernihiv",
+            "body": "Le 8 décembre, Reuters rapporte des coupures d’électricité dans les deux villes après des frappes russes contre les infrastructures énergétiques, sur la foi des autorités municipales. Les autorités ukrainiennes signalent également des victimes civiles dans plusieurs régions. Les bilans et la durée des interruptions restent évolutifs. La continuité du chauffage, de l’eau et des soins pendant l’hiver demeure un enjeu humanitaire majeur.",
+            "world_topic": "humanitaire",
+            "event_date": "2026-12-08",
+            "event_label": "8 décembre 2026",
+            "datetime": "2026-12-08T21:08",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 8 décembre",
+                "url": "https://www.reuters.com/business/energy/four-more-killed-ukraine-russia-steps-up-energy-strikes-2026-12-08/",
+                "note": "Dépêche et déclarations municipales.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Kyiv Independent — 8 décembre",
+                "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+                "note": "Recoupement des conséquences civiles ; périmètre et période du bilan distincts.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — Nouvelles victimes civiles signalées dans le sud-est",
+            "body": "Le 6 décembre, Associated Press et Euronews rapportent de nouvelles atteintes aux populations dans le sud-est de l’Ukraine, notamment dans la ville de Zaporijjia. Des blessés, dont des enfants, sont signalés par les autorités ukrainiennes. Les bilans restent évolutifs. La situation de la population de cette ville doit être distinguée de la trêve technique limitée au secteur de la centrale nucléaire.",
+            "world_topic": "humanitaire",
+            "event_date": "2026-12-06",
+            "event_label": "6 décembre 2026",
+            "datetime": "2026-12-07T10:48",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — 6 décembre",
+                "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050",
+                "note": "Bilan attribué au président ukrainien.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Euronews — 6 décembre",
+                "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+                "note": "Compte rendu des conséquences civiles.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine–Royaume-Uni — Visite de travail et coopération de défense",
+            "body": "Le président ukrainien est arrivé au Royaume-Uni le 6 décembre. La présidence ukrainienne confirme une rencontre avec le ministre britannique de la Défense et des pilotes ukrainiens en formation. Des échanges avec le Premier ministre et la participation au sommet parlementaire de la Plateforme de Crimée sont annoncés. Il s’agit d’une démarche bilatérale et parlementaire, non de négociations directes avec la Russie ni d’un nouveau traité de sécurité conclu.\n\nComplément du 8 décembre : le 7 décembre, le président ukrainien a rencontré le Premier ministre britannique à Downing Street. Le Royaume-Uni a annoncé une nouvelle livraison de missiles à l’Ukraine. Le sommet parlementaire de Londres a adopté une déclaration commune réaffirmant la souveraineté ukrainienne sur la Crimée et appelant au respect des droits humains. Ces annonces ne constituent pas un accord avec Moscou.",
+            "world_topic": "diplomatie",
+            "event_date": "2026-12-06",
+            "event_label": "6 décembre 2026",
+            "datetime": "2026-12-07T10:48",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Présidence ukrainienne — communiqué du 6 décembre",
+                "url": "https://www.president.gov.ua/en/news/prezident-ukrayini-razom-iz-ministrom-oboroni-velikoyi-brita-107673",
+                "note": "Rencontre confirmée par la présidence.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Parlement britannique — programme du sommet du 7 décembre",
+                "url": "https://www.parliament.uk/business/commons/the-speaker/speaker-led-diplomacy/fifth-parliamentary-summit-of-the-international-crimea-platform/",
+                "note": "Réunion parlementaire confirmée.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "The Guardian — 7 décembre",
+                "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+                "note": "Arrivée et programme rapportés.",
+                "type": "Presse"
+              },
+              {
+                "label": "Gouvernement britannique — rencontre du 7 décembre",
+                "url": "https://www.gov.uk/government/news/pm-meeting-with-president-zelenskyy-of-ukraine-7-december-2026",
+                "note": "Compte rendu officiel.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Parlement britannique — résultats du sommet",
+                "url": "https://www.parliament.uk/business/news/2026/december-2026/finance-bill-call-for-evidence/parliamentary-leaders-unite-in-support-of-ukraine-at-fifth-parliamentary-summit-of-the-crimea-platform/",
+                "note": "Déclaration finale adoptée.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "The Guardian — 7 décembre",
+                "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+                "note": "Annonce britannique d’aide militaire.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "États-Unis — Évaluation prudente du directeur de la CIA sur les perspectives de négociation",
+            "body": "Le directeur de la CIA John Ratcliffe estime le 5 décembre que la Russie serait peu disposée à envisager un règlement diplomatique avant le printemps 2027, selon Reuters le 6 décembre. Cette appréciation américaine contraste avec les déclarations optimistes antérieures des négociateurs américains. Elle ne constitue ni une décision russe, ni une date de négociation arrêtée.",
+            "world_topic": "diplomatie",
+            "event_date": "2026-12-05",
+            "event_label": "5 décembre 2026",
+            "datetime": "2026-12-06T11:13",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 6 décembre",
+                "url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/",
+                "note": "Déclaration du 5 décembre relayée le 6.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Moscou demande des clarifications sur le format des négociations",
+            "body": "Le 5 décembre, le porte-parole du Kremlin indique, selon Reuters citant TASS et RIA, que le dialogue avec les Européens est nécessaire mais que leurs positions doivent être clarifiées avant toute modification du format. Il met en doute l’utilité de la configuration multilatérale proposée le 4 décembre, en invoquant notamment un document dont Paris et Londres contestent l’authenticité. La décision sur une participation européenne relève, selon lui, du président russe. Il ne s’agit ni d’une acceptation du format proposé ni d’une rupture de tout dialogue.",
+            "world_topic": "diplomatie",
+            "event_date": "2026-12-05",
+            "event_label": "5 décembre 2026",
+            "datetime": "2026-12-05T22:21",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 5 décembre, déclaration de Moscou",
+                "url": "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/",
+                "type": "Agence de presse",
+                "note": "Texte consulté ; déclarations russes relayées par Reuters."
+              },
+              {
+                "label": "Conseil de l’Union européenne — déclaration du 4 décembre",
+                "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+                "type": "Source officielle",
+                "note": "Position commune des participants à la consultation."
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — Nouvelles frappes et risques pour les infrastructures vitales",
+            "body": "Reuters rapporte le 5 décembre de nouvelles frappes russes, notamment à Kyiv et dans le secteur de Kaniv. Selon les autorités ukrainiennes, des civils ont été tués et une centrale hydroélectrique figurait parmi les objectifs visés. La circulation sur le barrage a été interrompue. Le bilan et l’étendue des dommages demeurent évolutifs ; les sources consultées ne permettent pas de conclure à une rupture du barrage. La protection des populations et des services essentiels demeure prioritaire.",
+            "world_topic": "humanitaire",
+            "event_date": "2026-12-05",
+            "event_label": "5 décembre 2026",
+            "datetime": "2026-12-05T22:21",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — dépêche actualisée du 5 décembre, via ThePrint",
+                "url": "https://theprint.in/world/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/3118711/",
+                "type": "Agence de presse",
+                "note": "Déclarations attribuées aux autorités ukrainiennes ; bilan évolutif."
+              },
+              {
+                "label": "New Voice of Ukraine — 5 décembre",
+                "url": "https://english.nv.ua/russian-war/kaniv-in-cherkasy-oblast-hit-by-ballistic-and-cruise-missiles-50665423.html",
+                "type": "Média",
+                "note": "Recoupement de la fermeture à la circulation ; source ukrainienne."
+              }
+            ]
+          },
+          {
+            "title": "Consultations du 4 décembre — Proposition de négociations structurées avec Moscou",
+            "body": "Les conseillers à la sécurité nationale de la France, de l’Allemagne, de l’Italie, de la Pologne et du Royaume-Uni, des négociateurs ukrainiens et des représentants de l’UE, de l’OTAN et des États-Unis ont examiné les conditions d’un règlement et les garanties de sécurité. Leur déclaration commune propose des discussions réunissant des émissaires ukrainiens, russes, américains et européens autour d’un ordre du jour structuré. Moscou est invité à convenir d’une date. La Russie ne participait pas à cette consultation ; son acceptation et un cessez-le-feu effectif ne sont pas établis.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-05T10:44",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Downing Street — déclaration du 4 décembre",
+                "url": "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
+                "type": "Source officielle",
+                "note": "Composition et proposition de négociations."
+              },
+              {
+                "label": "Conseil de l’Union européenne — déclaration conjointe",
+                "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+                "type": "Source officielle",
+                "note": "Publication institutionnelle du 4 décembre à 23 h 05."
+              }
+            ],
+            "world_topic": "paix"
+          },
+          {
+            "title": "Sécurité maritime — Conclusions de la conférence de Paris sur la flotte fantôme",
+            "body": "Le 4 décembre, la France et le Royaume-Uni ont coprésidé une conférence ministérielle. La déclaration conjointe prévoit de renforcer les sanctions, la coordination des contrôles et inspections de navires et la responsabilité des États du pavillon. Les participants insistent sur le respect du droit international et des juridictions nationales. Les mesures envisagées contre les importations de produits pétroliers russes depuis des pays tiers restent à élaborer. Il ne s’agit pas d’une autorisation générale de blocus ou d’interception militaire. Les conséquences sur la navigation, la sécurité des équipages et le risque d’incident maritime restent à suivre.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-05T10:44",
+            "correction": false,
+            "sources": [
+              {
+                "label": "France Diplomatie — déclaration ministérielle du 4 décembre",
+                "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement",
+                "type": "Source officielle",
+                "note": "Texte intégral : engagements et limites juridiques."
+              },
+              {
+                "label": "Associated Press — conférence de Paris",
+                "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52",
+                "type": "Agence de presse",
+                "note": "Recoupement de la réunion et des orientations annoncées."
+              }
+            ],
+            "world_topic": "securite"
+          },
+          {
+            "title": "Russie–France–Royaume-Uni — Convocations diplomatiques et contestation d’un document",
+            "body": "Le 4 décembre, Paris et Londres ont confirmé la convocation de leurs ambassadeurs à Moscou et démenti formellement l’existence de la conversation qui leur est attribuée. Le Quai d’Orsay confirme avoir convoqué le chargé d’affaires russe le même jour. L’authenticité du document allégué n’est pas établie ; aucune preuve de préparation d’une confrontation nucléaire ne ressort de ces éléments. Il convient de distinguer les actes diplomatiques confirmés des accusations contestées et de suivre leurs conséquences sur les négociations.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-05T10:44",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Élysée — déclaration conjointe du 4 décembre",
+                "url": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee",
+                "type": "Source officielle",
+                "note": "Confirmation des convocations à Moscou et démenti conjoint."
+              },
+              {
+                "label": "France Diplomatie — convocation du chargé d’affaires",
+                "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/convocation-charge-d-affaires",
+                "type": "Source officielle",
+                "note": "Confirmation officielle de la démarche française."
+              }
+            ],
+            "world_topic": "diplomatie"
+          },
+          {
+            "title": "Zaporijjia — Échéance proposée pour une trêve technique",
+            "body": "Dans le prolongement de la médiation de l’AIEA déjà recensée le 26 novembre, le directeur général de Rosatom a proposé une suspension locale des hostilités à compter du 5 décembre pour réparer une ligne électrique extérieure. Reuters a relayé la proposition le 30 novembre. Au 5 décembre au matin, les sources consultées ne permettent pas de confirmer l’accord des deux parties, l’entrée en vigueur ou la réalisation des travaux. La sûreté nucléaire et le contrôle indépendant des réparations restent prioritaires ; cette proposition ne vaut pas cessez-le-feu général.\n\nComplément du 7 décembre : le 5 décembre, l’AIEA a annoncé l’entrée en vigueur du neuvième cessez-le-feu local négocié pour permettre les réparations. Anadolu rapporte ensuite, en citant l’AIEA, le rétablissement du raccordement électrique extérieur ; Ukrinform relaie la confirmation de l’opérateur ukrainien Energoatom. Cette coopération technique entre les parties constitue une mesure de sûreté effective, sans établir un cessez-le-feu général ni la reprise de la production de la centrale.",
+            "event_date": "2026-11-30",
+            "event_label": "30 novembre – 1er décembre 2026",
+            "datetime": "2026-12-05T10:44",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters via Investing.com — proposition de trêve",
+                "url": "https://www.investing.com/news/commodities-news/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant-5057057",
+                "type": "Agence de presse",
+                "note": "Dépêche du 30 novembre rapportant la proposition de Rosatom."
+              },
+              {
+                "label": "ISW — analyse du 4 décembre",
+                "url": "https://understandingwar.org/research/russia-ukraine/russian-occupation-update-december-4-2026/",
+                "type": "Analyse",
+                "note": "Analyse complémentaire ; ne confirme pas l’application de la trêve."
+              },
+              {
+                "label": "Anadolu — 5 décembre, annonce de l’AIEA",
+                "url": "https://mobile.aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
+                "note": "Déclaration de l’AIEA consultée sous forme d’extrait indexé.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Ukrainska Pravda — 5 décembre",
+                "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/",
+                "note": "Entrée en vigueur de la trêve locale.",
+                "type": "Presse"
+              },
+              {
+                "label": "Ukrinform — 5 décembre, Energoatom",
+                "url": "https://www.ukrinform.net/amp/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html",
+                "note": "Confirmation ukrainienne relayée sous forme d’extrait indexé.",
+                "type": "Agence de presse"
+              }
+            ],
+            "world_topic": "paix"
+          },
+          {
+            "title": "Lugano et Bruxelles — deux rendez-vous diplomatiques les 3 et 4 décembre",
+            "body": "À Lugano, la présidence suisse de l’OSCE a convoqué le 33ᵉ Conseil ministériel les 3 et 4 décembre. À Bruxelles, l’ordre du jour provisoire du groupe du Conseil de l’Union européenne chargé de l’élargissement prévoit le 4 décembre un échange sur deux projets de position commune concernant l’Ukraine. Ils portent sur la transition écologique et la connectivité durable, ainsi que sur les ressources, l’agriculture et la cohésion. Complément du 5 décembre : l’OSCE confirme la clôture du Conseil ministériel le 4 décembre et la volonté de préserver sa capacité d’action. Aucun accord réciproque de désescalade militaire n’est établi par cette annonce.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-04T10:00",
+            "correction": false,
+            "sources": [
+              {
+                "label": "OSCE — 33ᵉ Conseil ministériel",
+                "url": "https://resources.osce.org/event/mc_2026",
+                "type": "Source officielle",
+                "note": "Dates, lieu et cadre de la réunion."
+              },
+              {
+                "label": "Conseil de l’Union européenne — convocation CM 5370/26",
+                "url": "https://data.consilium.europa.eu/doc/document/CM-5370-2026-INIT/en/pdf",
+                "type": "Source officielle",
+                "note": "Ordre du jour provisoire du 4 décembre, point 1 sur l’Ukraine."
+              },
+              {
+                "label": "OSCE — communiqué de clôture du 4 décembre",
+                "url": "https://www.osce.org/chairpersonship/670179",
+                "type": "Source officielle",
+                "note": "Résultat institutionnel de la réunion."
+              }
+            ],
+            "world_topic": "diplomatie"
+          },
+          {
+            "title": "Russie–Ukraine–OTAN — Passage au Code One : risque d’élargissement du conflit",
+            "body": "Les ministres des Affaires étrangères de l’OTAN ont débattu le 2 décembre de la demande polonaise concernant l’interception de menaces aériennes au-dessus de l’Ukraine. Le secrétaire général a indiqué qu’il n’existait pas de consensus. Le secrétaire d’État américain a rappelé le droit des pays à se défendre et alerté sur le risque de propagation de la guerre. Le 3 décembre, le porte-parole du Kremlin a annoncé une réponse conditionnelle à une telle décision. Diploval valide à titre préventif le passage du Code 2 au Code One pour le risque d’élargissement du conflit, sans assimiler une proposition à une décision opérationnelle ni annoncer une guerre imminente. Les possibilités de désescalade restent à suivre. L’évaluation complète des douze critères demeure à consolider.",
+            "event_date": "2026-12-03",
+            "event_label": "3 décembre 2026",
+            "datetime": "2026-12-03T21:08",
+            "correction": false,
+            "sources": [
+              {
+                "label": "OTAN — conférence de presse du 1er décembre 2026",
+                "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-secretary-general?selectedLocale=",
+                "note": "Transcription officielle ; demande polonaise évoquée lors des échanges.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "OTAN — réunion ministérielle du 2 décembre 2026",
+                "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+                "note": "Compte rendu institutionnel de la réunion.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Associated Press — débat allié du 2 décembre 2026",
+                "url": "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
+                "note": "Article consulté : demande polonaise, absence de consensus, positions divergentes et avertissement américain.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "AFP via NAMPA — avertissement du Kremlin du 3 décembre 2026",
+                "url": "https://www.nampa.org/text/23081253",
+                "note": "Dépêche consultée sous forme d’extrait ; accès au texte intégral indisponible.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "UNN — déclaration russe du 3 décembre 2026",
+                "url": "https://unn.ua/en/news/the-kremlin-threatened-poland-with-retaliatory-measures-if-russian-missiles-over-ukraine-are-shot-down",
+                "note": "Recoupement sous forme d’extrait ; menace conditionnelle de rétorsion.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — Nouvelles frappes sur Kyiv et infrastructures civiles",
+            "body": "Reuters et Associated Press rapportent le 3 décembre de nouvelles frappes russes, dont une sur un centre commercial à Kyiv. Des victimes civiles sont signalées par les autorités ukrainiennes ; les bilans restent évolutifs. Des infrastructures de transport et d’énergie ont également été endommagées, selon les autorités. Berlin annonce la convocation de l’ambassadeur russe après les dommages causés à son ambassade la veille. Le Code 2 demeure inchangé.",
+            "event_date": "2026-12-03",
+            "event_label": "3 décembre 2026",
+            "datetime": "2026-12-03T18:47",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 3 décembre",
+                "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/",
+                "note": "Article consulté ; déclarations attribuées aux autorités.",
+                "type": "Presse"
+              },
+              {
+                "label": "Associated Press — 3 décembre",
+                "url": "https://apnews.com/article/c46876006df0b3579938a48d934652c6",
+                "note": "Compte rendu consulté sous forme d’extrait ; bilans révisables.",
+                "type": "Presse"
+              }
+            ]
+          },
+          {
+            "title": "Ukraine — Nouvelles frappes et vulnérabilité des infrastructures civiles",
+            "body": "Reuters rapporte le 1er décembre de nouvelles frappes russes en Ukraine et des dommages à des infrastructures civiles, dont un établissement préscolaire à Kyiv. Le président ukrainien dénonce une stratégie de pression sur la population. Les conséquences sur les services essentiels et la protection des civils restent à suivre.",
+            "event_date": "2026-12-01",
+            "sources": [
+              {
+                "label": "Reuters — 1er décembre",
+                "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+                "note": "Compte rendu et déclarations ukrainiennes",
+                "type": "Presse"
+              },
+              {
+                "label": "The Guardian — 1er décembre",
+                "url": "https://www.theguardian.com/world/2026/dec/01/ukraine-war-briefing-russia-seizing-displaced-ukrainians-homes-in-mass-confiscation-un-warns",
+                "note": "Contexte des atteintes aux infrastructures",
+                "type": "Presse"
+              }
+            ],
+            "datetime": "2026-12-02T17:00",
+            "event_label": "1er décembre 2026",
+            "correction": false
+          },
+          {
+            "title": "Ukraine — Consultations sur les garanties de sécurité",
+            "body": "Le 30 novembre, des représentants de l’Union européenne et le commandant suprême des forces alliées en Europe ont rencontré les autorités ukrainiennes à Kyiv. Les échanges concernent les modalités des garanties de sécurité et la reconstruction. Reuters et Associated Press rapportent ces consultations ; aucun accord définitif avec la Russie n’est annoncé. La déclaration conjointe du 19 novembre précisait déjà les garanties envisagées.",
+            "sources": [
+              {
+                "label": "Reuters — 30 novembre",
+                "url": "https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/",
+                "note": "Déclarations ukrainiennes",
+                "type": "Presse"
+              },
+              {
+                "label": "Associated Press — 30 novembre",
+                "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+                "note": "Compte rendu distinct",
+                "type": "Presse"
+              },
+              {
+                "label": "Déclaration conjointe — 19 novembre",
+                "url": "https://www.president.gov.ua/en/news/spilna-zayava-lideriv-nimechchini-franciyi-velikoyi-britaniy-107409",
+                "note": "Cadre antérieur des discussions",
+                "type": "Institution"
+              }
+            ],
+            "datetime": "2026-11-30T22:00",
+            "event_date": "2026-11-30",
+            "event_label": "30 novembre 2026",
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-28T10:44",
+            "event_date": "2026-11-28",
+            "event_label": "28 novembre 2026",
+            "title": "Russie–Ukraine — Attaques aériennes réciproques signalées",
+            "body": "Les deux parties rapportent de nouvelles attaques de drones. Les bilans et responsabilités détaillés restent à corroborer indépendamment.",
+            "sources": [
+              {
+                "label": "The Guardian — bulletin du 28 novembre",
+                "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+                "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+                "type": "Presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-28T10:44",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Mer Noire — Proposition ukrainienne de trêve maritime",
+            "body": "Le ministre ukrainien des affaires étrangères annonce avoir transmis une proposition visant à sécuriser les exportations alimentaires. Kyiv attend une réponse de Moscou. Aucun accord conclu n’est établi.",
+            "sources": [
+              {
+                "label": "RFE/RL — déclaration du ministre ukrainien",
+                "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
+                "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+                "type": "Presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T19:30",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Union européenne — Absence d’accord sur le nouveau prêt ukrainien",
+            "body": "Les négociations du sommet extraordinaire n’ont pas abouti à un accord sur le prêt supplémentaire envisagé de 45 milliards d’euros. Selon António Costa, 24 États sur 27 le soutiennent. Les discussions doivent reprendre les 17 et 18 décembre. Il ne s’agit pas d’une annulation des aides déjà adoptées.",
+            "sources": [
+              {
+                "label": "AP — conclusions du sommet",
+                "url": "https://apnews.com/article/fd025046850b824b2e62def18408c6b6",
+                "note": "Compte rendu des déclarations de Costa.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T19:30",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Zaporijjia — Médiation de l’AIEA pour rétablir l’alimentation externe",
+            "body": "L’AIEA cherche à obtenir une suspension locale des hostilités pour permettre les réparations électriques après la coupure déjà recensée le 25 novembre. La centrale dépend des générateurs de secours. Aucun accident radiologique ni accord local effectivement appliqué n’est établi dans les sources consultées.",
+            "sources": [
+              {
+                "label": "Reuters — médiation nucléaire",
+                "url": "https://www.reuters.com/business/energy/iaea-working-with-russia-ukraine-ceasefire-repair-power-link-zaporizhzhia-2026-11-27/",
+                "note": "Dépêche du 26 novembre relayant l’AIEA.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "World Nuclear News — sûreté nucléaire",
+                "url": "https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
+                "note": "Publication spécialisée du 27 novembre.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Union européenne — Discussions sur le financement ukrainien pour 2027",
+            "body": "Le sommet extraordinaire de Bruxelles examine un nouveau prêt en faveur de l’Ukraine et le cadre budgétaire européen. Al Jazeera rapporte des divergences entre dirigeants. Aucun financement supplémentaire définitivement adopté n’est établi par cette source.",
+            "sources": [
+              {
+                "label": "Al Jazeera — sommet européen",
+                "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+                "note": "Compte rendu du sommet, non décision juridique.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Ukraine — Avertissement de Zelensky sur les risques énergétiques",
+            "body": "Le président ukrainien avertit de nouvelles attaques russes possibles contre le réseau énergétique et demande davantage de moyens de défense aérienne, selon Time. Cette alerte ne confirme pas que ces frappes ont eu lieu.",
+            "sources": [
+              {
+                "label": "Time — déclarations et tensions européennes",
+                "url": "https://time.com/article/2026/11/26/trump-warns-putin-russia-to-pull-back-military-aggression-europe-ukraine-war/",
+                "note": "Déclaration ukrainienne rapportée.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T13:05",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre — discours de Berlin, complément documentaire du 26 novembre",
+            "title": "OTAN — Préparation civile et résilience de l’ensemble de la société",
+            "body": "Devant l’Assemblée parlementaire de l’OTAN à Berlin, le 23 novembre, Mark Rutte demande d’accroître les investissements de défense, les capacités industrielles, le soutien à l’Ukraine et la résilience civile. Il appelle à associer entreprises, institutions, collectivités et citoyens à la préparation des crises, y compris à l’hypothèse d’une guerre. Cette orientation s’inscrit dans le cadre de résilience de l’Alliance, actualisé le 15 septembre 2026, et dans un contexte européen et français de préparation multirisque. Elle n’équivaut ni à une décision de mobilisation générale en France ni à la preuve d’une guerre directe imminente. Diploval maintient le niveau 2 et ouvre un chantier d’étude sur les implications juridiques, démocratiques, économiques et territoriales de cette préparation, ainsi que sur les moyens de prévention et de désescalade. Les mesures concrètes et leur statut juridique seront suivis séparément des déclarations politiques.",
+            "sources": [
+              {
+                "label": "OTAN — discours de Berlin du 23 novembre 2026",
+                "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/address-by-the-secretary-general-to-the-npa",
+                "note": "Transcription officielle : quatrième orientation, résilience civile et participation de la société.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "OTAN — exigences de résilience du 15 septembre 2026",
+                "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/09/15/2026-resilience-baseline-requirements",
+                "note": "Cadre institutionnel antérieur au discours.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Commission européenne — Union de la préparation",
+                "url": "https://commission.europa.eu/topics/preparedness_fr",
+                "note": "Stratégie multirisque publiée le 26 mars 2025.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "SGDSN — Comité interministériel pour la résilience nationale",
+                "url": "https://www.sgdsn.gouv.fr/publications/renforcer-la-resilience-du-pays-face-lamplification-des-risques-et-des-menaces",
+                "note": "Réunion du 8 juillet 2026.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Légifrance — Code de la défense, article L2141-2",
+                "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006539796",
+                "note": "En France, la mobilisation générale est décidée par décret en conseil des ministres.",
+                "type": "Source juridique officielle"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T10:10",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre — complément documentaire du 26 novembre",
+            "title": "Diplomatie humanitaire — Neuf nouvelles réunifications familiales annoncées",
+            "body": "La Maison-Blanche annonce que neuf enfants ont retrouvé leurs familles le 25 novembre grâce à la médiation de Melania Trump, portant à 43 le total annoncé dans le cadre de cette initiative. Washington affirme avoir bénéficié de la coopération des dirigeants russe et ukrainien. Cette avancée humanitaire ciblée ne constitue pas un accord général de paix ; une confirmation ukrainienne distincte reste à recueillir.",
+            "sources": [
+              {
+                "label": "Maison-Blanche — communiqué du 25 novembre",
+                "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+                "note": "Annonce officielle américaine.",
+                "type": "Source officielle"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T08:20",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre — complément du 26 novembre 2026",
+            "title": "OIAC — Appel international contre l’emploi d’agents antiémeute en Ukraine",
+            "body": "Reuters rapporte que 34 États et l’Union européenne ont demandé la cessation de l’emploi d’agents antiémeute comme méthode de guerre. Des laboratoires désignés par l’OIAC ont confirmé la présence d’un agent antiémeute dans des prélèvements ukrainiens. Kyiv attribue l’incident à la Russie, qui nie employer des munitions interdites. La constatation chimique ne suffit pas à établir l’auteur ; les signataires demandent une attribution par les mécanismes de l’OIAC. La Convention sur les armes chimiques interdit cet emploi comme méthode de guerre.",
+            "sources": [
+              {
+                "label": "Reuters — déclaration internationale du 25 novembre",
+                "url": "https://www.reuters.com/world/dozens-countries-call-russia-halt-alleged-use-riot-agent-ukraine-war-2026-11-25/",
+                "note": "Compte rendu des constatations de l’OIAC et des positions des États ; rapport original non consulté.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T06:32",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre — complément du 26 novembre 2026",
+            "title": "OTAN–États-Unis — Trump et Rutte appellent à éviter l’élargissement de la guerre",
+            "body": "Après leur rencontre du 25 novembre en Floride, Donald Trump et Mark Rutte appellent Moscou à éviter toute extension volontaire ou involontaire du conflit et souhaitent un règlement pacifique rapide, selon leur déclaration conjointe rapportée par Reuters le 26 novembre. Ils ont également discuté des investissements de défense. Aucun accord de cessez-le-feu ni dispositif nouveau de négociation n’est annoncé dans ce compte rendu.",
+            "sources": [
+              {
+                "label": "Reuters — déclaration conjointe Trump–Rutte, 26 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/",
+                "note": "Compte rendu de la rencontre du 25 novembre, publié le 26 à 04 h 20 UTC."
+              },
+              {
+                "label": "OTAN — annonce officielle de la visite",
+                "type": "Source officielle",
+                "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+                "note": "Confirme le programme, non les conclusions."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T18:50",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Ukraine — Réseaux énergétiques endommagés et alimentation externe de la centrale de Zaporijjia interrompue",
+            "body": "Reuters rapporte des dommages aux réseaux électriques et gaziers et des coupures dans cinq régions. Des exploitants signalent des interruptions de production. La centrale nucléaire de Zaporijjia a également subi une interruption de son alimentation externe. Ces éléments aggravent les préoccupations relatives aux services essentiels et à la sûreté nucléaire ; ils ne démontrent pas un accident radiologique.",
+            "sources": [
+              {
+                "label": "Reuters — dommages énergétiques et coupures",
+                "url": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/",
+                "note": "Informations rapportées par Reuters, notamment auprès des autorités et exploitants.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T18:50",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Allemagne — Merz alerte le Bundestag sur la sécurité européenne",
+            "body": "Lors du débat budgétaire, Friedrich Merz estime que les ambitions russes dépassent l’Ukraine et évoque les tensions en Baltique, en Pologne, en mer Noire, dans l’espace et en Allemagne. Il défend la poursuite du soutien à Kyiv et le renforcement de la défense allemande. Cette appréciation politique ne démontre pas une décision russe d’attaquer un État allié.",
+            "sources": [
+              {
+                "label": "Reuters via MarketScreener — discours au Bundestag",
+                "url": "https://www.marketscreener.com/news/germany-s-merz-defends-aid-for-ukraine-says-russia-poses-growing-threat-to-europe-ce7851dbd08df722",
+                "note": "Déclarations du chancelier le 25 novembre.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Gouvernement fédéral allemand — rencontre Merz–Rutte du 23 novembre",
+                "url": "https://www.bundesregierung.de/breg-en/news/chancellor-welcomes-rutte-2462370",
+                "note": "Contexte institutionnel antérieur.",
+                "type": "Source officielle"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre — bilan annoncé, dépêches des 24 et 25",
+            "title": "Libye — Décès de deux militaires libyens et menace de représailles",
+            "body": "L’Armée nationale libyenne annonce la mort de deux militaires blessés lors de l’opération ukrainienne du 22 novembre à Benghazi, déjà documentée dans notre chronologie. Elle menace de répondre, sans action de représailles confirmée. Le gouvernement de Tripoli condamne cette opération ; Kyiv invoque l’article 51 de la Charte des Nations unies. Cet argument ne tranche pas la question du respect de la souveraineté libyenne. La mission de l’ONU en Libye appelle au respect de celle-ci. Le bilan reste attribué aux autorités libyennes.",
+            "sources": [
+              {
+                "label": "Reuters — position ukrainienne et bilan libyen",
+                "url": "https://www.reuters.com/world/europe/ukraine-insists-attack-russian-ships-libya-was-self-defence-2026-11-24/",
+                "note": "Déclarations des parties.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Associated Press — décès de deux officiers",
+                "url": "https://apnews.com/article/5719d6750c0619695c7f23a373cecd7b",
+                "note": "Bilan attribué à l’armée libyenne.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre au soir — bilans relayés le 25",
+            "title": "Odessa et Kyiv — Nouvelles victimes signalées",
+            "body": "Le gouverneur d’Odessa annonce deux morts et trois blessés, dont un enfant, après une frappe russe. À Kyiv, le maire signale deux blessés et un incendie dans un immeuble résidentiel. Reuters rapporte ces bilans sans avoir pu les vérifier indépendamment.",
+            "sources": [
+              {
+                "label": "Reuters — Odessa et Kyiv",
+                "url": "https://www.reuters.com/world/russian-strike-kills-two-people-ukraines-odesa-region-governor-says-2026-11-25/",
+                "note": "Bilans locaux provisoires.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre — déclaration présidentielle",
+            "title": "Russie — Poutine annonce des représailles après les frappes sur les raffineries",
+            "body": "Vladimir Poutine annonce une réponse russe aux attaques ukrainiennes contre les installations de raffinage. Kyiv conditionne l’arrêt de ses frappes énergétiques à une cessation réciproque. La déclaration ne confirme ni la nature ni la réalisation de nouvelles représailles.",
+            "sources": [
+              {
+                "label": "Reuters — déclaration de Poutine",
+                "url": "https://www.reuters.com/business/energy/putin-says-ukraine-hits-russian-oil-plants-despite-trumps-requests-promises-2026-11-24/",
+                "note": "Menace déclarée, non opération confirmée.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre — réaffirmation diplomatique",
+            "title": "Négociations — Participation européenne toujours indéterminée",
+            "body": "Dmitri Peskov réaffirme les réserves russes quant à la contribution européenne aux pourparlers. Aucun calendrier pour le prochain cycle n’est arrêté selon le porte-parole. Cette position prolonge les réserves antérieures de Moscou et ne constitue pas une rupture nouvelle des négociations.",
+            "sources": [
+              {
+                "label": "Anadolu — déclaration du Kremlin",
+                "url": "https://mobil.aa.com.tr/en/world/russia-so-far-sees-no-added-value-in-europe-s-participation-in-ukraine-peace-talks-kremlin/4135797",
+                "note": "Position attribuée au Kremlin.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre — complément institutionnel",
+            "title": "ONU — Alerte sur les infrastructures essentielles et la navigation",
+            "body": "Rosemary DiCarlo avertit le Conseil de sécurité que les attaques contre les réseaux énergétiques aggravent les besoins humanitaires, notamment par les perturbations de l’électricité, du chauffage et de l’eau. Elle souligne également les risques pour la navigation civile et les exportations alimentaires en mer Noire. Ce complément institutionnel porte sur des faits accumulés, et non sur un incident nouveau du 25 novembre.",
+            "sources": [
+              {
+                "label": "Nations unies — synthèse officielle du 23 novembre",
+                "url": "https://dppa.un.org/en/news/todays-top-news-ukraine-libya-central-africa",
+                "note": "Synthèse institutionnelle accessible ; discours intégral non rouvert.",
+                "type": "Source officielle"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — confirmation d'une opération du 21 novembre",
+            "title": "Baltique — Zelensky confirme l'attaque ukrainienne du Sparta II ; mise en garde norvégienne",
+            "body": "Le président ukrainien Volodymyr Zelensky a reconnu le 24 novembre la responsabilité ukrainienne dans la frappe de drone du 21 novembre contre le cargo russe Sparta II, dans le golfe de Finlande. Kyiv présente l'opération comme visant un navire participant aux activités logistiques militaires russes, qualification ukrainienne qui ne suffit pas à trancher à elle seule la légalité de la frappe. Le ministre norvégien de la Défense Tore Sandvik a confirmé des échanges avec Kyiv sur la nécessité de préserver la stabilité des zones maritimes voisines. Cette confirmation d'attribution et la réaction d'un État allié sont nouvelles ; les faits de l'attaque et l'intervention finlandaise demeurent documentés dans la chronologie du 21 novembre.",
+            "sources": [
+              {
+                "label": "Kyiv Independent — Zelensky confirme la frappe du Sparta II, 24 novembre",
+                "type": "Média",
+                "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+                "note": "Confirmation présidentielle rapportée dans l'entretien avec Bloomberg."
+              },
+              {
+                "label": "Reuters — déclaration du ministre norvégien de la Défense, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/24/norway-says-there-is-dialogue-with-ukraine-regarding-need-for-stability-in-our-near-areas",
+                "note": "Inquiétude norvégienne sur la stabilité maritime."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — alerte gouvernementale officielle",
+            "title": "Royaume-Uni — Alerte contre les risques de sabotage visant les fournisseurs de l'Ukraine",
+            "body": "Le gouvernement britannique, le ministère de la Défense et la National Protective Security Authority, service relevant du MI5, ont rendu publique une alerte destinée aux entreprises soutenant matériellement les forces ukrainiennes. Les autorités britanniques attribuent à l'État russe et à ses intermédiaires une hausse des tentatives de sabotage contre les infrastructures européennes liées à la défense. Des séances d'information de sécurité sont organisées les 24 et 25 novembre avec des dirigeants d'entreprises de défense et d'infrastructures essentielles. L'alerte officielle confirme la préoccupation des autorités britanniques ; elle n'annonce pas qu'une nouvelle attaque aurait été menée aujourd'hui sur le sol britannique.",
+            "sources": [
+              {
+                "label": "Gouvernement britannique — alerte et séances d'information, 24 novembre",
+                "type": "Source officielle",
+                "url": "https://www.gov.uk/government/news/ceos-from-sensitive-sectors-receive-briefings-on-russia-threats",
+                "note": "Alerte NPSA et échanges avec les entreprises critiques."
+              },
+              {
+                "label": "Reuters — avertissement MI5 et ministère britannique de la Défense",
+                "type": "Agence de presse",
+                "url": "https://www.lse.co.uk/news/uk-warns-of-russian-sabotage-threat-to-companies-that-supply-ukraine-y2vp5gi1mw5ef53.html",
+                "note": "Recoupement de la communication gouvernementale."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — entretien téléphonique ministériel",
+            "title": "Italie–Ukraine — Rome s'inquiète des frappes ukrainiennes en Libye",
+            "body": "Le ministère italien des Affaires étrangères confirme qu'Antonio Tajani s'est entretenu avec Andrii Sybiha pour exprimer la préoccupation de Rome après des opérations militaires ukrainiennes revendiquées dans l'est de la Libye, près de Benghazi. Tajani demande de prévenir une extension du conflit à la Méditerranée et rappelle l'importance du respect de la souveraineté libyenne. Le ministère italien confirme en même temps son soutien à la défense de l'Ukraine et à une paix durable. Le ministère ukrainien souligne de son côté les enjeux de sécurité maritime et le droit de l'Ukraine à se défendre. Cette divergence d'appréciation ne représente pas une rupture de l'alliance politique entre Rome et Kyiv.",
+            "sources": [
+              {
+                "label": "Italie — ministère des Affaires étrangères, communiqué du 24 novembre",
+                "type": "Source officielle",
+                "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/11/tajani-parla-con-sybiha-espressa-preoccupazione-per-azioni-militari-in-libia/",
+                "note": "Entretien Tajani–Sybiha, souveraineté de la Libye et risque méditerranéen."
+              },
+              {
+                "label": "Ukrinform — compte rendu de l'entretien Sybiha–Tajani",
+                "type": "Agence de presse",
+                "url": "https://www.ukrinform.net/amp/rubric-polytics/4188092-sybiha-tajani-discuss-security-in-black-and-mediterranean-seas-following-strikes-on-russian-vessels-off-libya.html",
+                "note": "Éléments communiqués par la partie ukrainienne."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — démarche diplomatique de Varsovie",
+            "title": "Pologne — Ambassadeur russe convoqué après les violations de l'espace aérien",
+            "body": "Le ministère polonais des Affaires étrangères a convoqué l'ambassadeur russe à Varsovie le 24 novembre, après les trois missiles russes tombés en Pologne le 20 novembre et la nouvelle intrusion de drone dans la nuit du 23 au 24. Selon le porte-parole ministériel cité par Reuters, une note de protestation particulièrement ferme lui a été remise. Cette démarche constitue une réaction diplomatique nouvelle à des incidents déjà documentés dans le suivi. La qualification d'incursion intentionnelle avancée par des responsables polonais demeure leur appréciation, distincte d'une conclusion indépendante sur les intentions russes. Aucun échange de tirs Russie–Pologne n'est établi par cette convocation.",
+            "sources": [
+              {
+                "label": "Reuters — intrusion du drone et convocation du diplomate russe, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+                "note": "Annonce confirmée par un porte-parole polonais dans la dépêche actualisée."
+              },
+              {
+                "label": "The Guardian — suivi diplomatique européen du 24 novembre",
+                "type": "Média",
+                "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
+                "note": "Compte rendu de la protestation polonaise."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — annonce officielle d'une réunion prévue le 25",
+            "title": "OTAN–États-Unis — Rencontre Rutte–Trump annoncée pour le 25 novembre",
+            "body": "L'OTAN a annoncé officiellement que son secrétaire général Mark Rutte se rend les 24 et 25 novembre en Floride et doit rencontrer le président américain Donald Trump le mercredi 25 novembre à Mar-a-Lago, ainsi que d'autres responsables américains. Il s'agit d'un rendez-vous annoncé, et non d'un résultat diplomatique déjà obtenu. Le communiqué ne précise pas une décision d'engagement militaire contre la Russie ; il ne permet pas non plus d'affirmer que le dossier ukrainien sera l'unique objet de l'entretien.",
+            "sources": [
+              {
+                "label": "OTAN — avis officiel aux médias, 24 novembre",
+                "type": "Source officielle",
+                "url": "https://www.nato.int/fr/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+                "note": "Réunion annoncée pour le 25 novembre, ordre du jour non détaillé."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — estimation et engagements annoncés",
+            "title": "Ukraine — Zelensky chiffre à 115 milliards d'euros les besoins extérieurs pour 2027",
+            "body": "Le président ukrainien Volodymyr Zelensky indique que son pays aura besoin de 115 milliards d'euros de soutien extérieur en 2027. Selon les chiffres qu'il présente, environ 90 milliards d'euros font l'objet d'engagements européens ou sont considérés comme acquis, et 25 milliards restent à identifier. Reuters rapporte cette annonce et précise que ces sommes s'inscrivent dans les efforts de financement de la guerre et de l'économie ukrainienne. Les engagements cités ne doivent pas être assimilés à des fonds déjà intégralement versés. Ce point éclaire la soutenabilité économique et la dimension européenne du conflit sans constituer, en soi, un motif d'élévation du niveau d'alerte.",
+            "sources": [
+              {
+                "label": "Reuters — besoins ukrainiens de 115 milliards d'euros pour 2027, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/business/finance/ukraine-needs-125-billion-external-support-2027-zelenskiy-says-2026-11-24/",
+                "note": "Montants déclarés par Zelensky ; distinction engagements et versements."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:39",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — bilan plus récent communiqué dans la journée",
+            "title": "Zaporijjia — Bilan de blessés revu à 48, contre 40 dans l'édition du matin",
+            "body": "Actualisation du bilan de la frappe russe nocturne à Zaporijjia déjà décrite dans le suivi du 24 novembre : Associated Press rapporte deux civils tués et 48 blessés, dont quatre enfants, selon les autorités ukrainiennes. Le chiffre de 40 blessés figurant dans notre entrée du matin correspondait à un bilan antérieur et n'était pas une erreur de transcription ; il est conservé dans la chronologie et complété par cette mise à jour datée. Les chiffres restent provisoires et attribués aux autorités locales.",
+            "sources": [
+              {
+                "label": "Associated Press — 2 morts et 48 blessés à Zaporijjia, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750",
+                "note": "Bilan plus récent cité par les autorités ukrainiennes et rapporté par AP."
+              }
+            ],
+            "correction": true
+          },
+          {
+            "datetime": "2026-11-24T10:39",
+            "event_date": "2026-11-24",
+            "event_label": "Nuit du 23 au 24 novembre 2026",
+            "title": "Pologne — Nouvelle intrusion de drone dans l’espace aérien polonais",
+            "body": "L’armée polonaise a annoncé qu’un drone russe a brièvement pénétré son espace aérien pendant les frappes contre l’Ukraine. Une autorisation d’abattage a été donnée, mais le tir n’a pas été effectué lorsque l’appareil a changé de trajectoire vers l’est : les militaires ont pris en compte le risque pour les civils au sol. Le vice-ministre Paweł Zalewski estime l’incursion probablement intentionnelle ; cette appréciation ne constitue pas une preuve indépendante de l’intention russe. Après les trois missiles Kh-101 tombés en Pologne le 20 novembre, il s’agit d’un nouvel incident aérien sur le territoire d’un État de l’OTAN, sans affrontement armé direct confirmé. Les autorités polonaises avaient diffusé une alerte préventive à la population le 23 novembre.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — intrusion et décision de ne pas tirer, 24 novembre",
+                "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+                "type": "Agence de presse",
+                "note": "Informations attribuées à l’armée et au vice-ministre polonais."
+              },
+              {
+                "label": "Centre gouvernemental de sécurité polonais — alerte du 23 novembre",
+                "url": "https://www.gov.pl/web/rcb/alert-rcb---atak-z-powietrza-2311",
+                "type": "Source officielle",
+                "note": "Alerte préventive liée aux frappes contre l’Ukraine ; absence de menace déclarée sur le sol polonais au moment de l’alerte."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:39",
+            "event_date": "2026-11-24",
+            "event_label": "Nuit du 23 au 24 novembre 2026",
+            "title": "Zaporijjia — Deux morts et 40 blessés annoncés après les frappes russes",
+            "body": "Selon le gouverneur régional ukrainien Mykhailo Semikin, une attaque russe nocturne contre Zaporijjia a fait deux morts et 40 blessés, dont quatre enfants, au bilan communiqué le 24 novembre. Des immeubles, des habitations, des voitures et des infrastructures de transport ont subi des dégâts. Il s’agit d’un bilan ukrainien repris par Reuters, susceptible d’être révisé, et distinct des décès signalés lors d’une frappe sur une clinique le 23 novembre. Les accusations et bilans des parties ne remplacent pas une enquête indépendante.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — bilan de Zaporijjia actualisé le 24 novembre",
+                "url": "https://www.reuters.com/world/russian-attack-kills-2-people-wounds-22-ukraines-zaporizhzhia-official-says-2026-11-24/",
+                "type": "Agence de presse",
+                "note": "Deux morts, quarante blessés dont quatre enfants, selon le gouverneur régional ukrainien."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:39",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — enquête journalistique, pas lancement confirmé",
+            "title": "Espace — Renseignement rapporté sur un possible satellite russe à capacité nucléaire",
+            "body": "Une enquête conjointe de NDR, WDR et Süddeutsche Zeitung publiée le 23 novembre rapporte que des services occidentaux et militaires allemands ont partagé une évaluation selon laquelle la Russie pourrait lancer avant la fin de 2026 un satellite présenté comme capable d’emporter un dispositif nucléaire (désigné Sputnik-S dans l’enquête). Le gouvernement russe rejette ces accusations ; la Bundeswehr n’a pas confirmé publiquement les détails du programme. Interrogé le 23 novembre, le secrétaire général de l’OTAN a indiqué que l’Alliance suivait et adaptait continuellement ses capacités de défense, y compris spatiales, sans confirmer publiquement ce scénario. Aucune mise en orbite ni présence d’une arme nucléaire russe dans l’espace n’est établie. Ce renseignement demeure une alerte stratégique non vérifiée indépendamment, distincte d’un changement de posture nucléaire constaté.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "NDR/WDR — enquête sur le projet allégué, 23 novembre",
+                "url": "https://www.tagesschau.de/investigativ/ndr-wdr/satellit-russland-100.html",
+                "type": "Enquête journalistique",
+                "note": "Évaluations de renseignement rapportées, non preuve de lancement."
+              },
+              {
+                "label": "OTAN — conférence de presse du 23 novembre",
+                "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/joint-press-conference-by-the-secretary-general-with-the-federal-chancellor-of-germany",
+                "type": "Déclaration officielle",
+                "note": "Réponse du secrétaire général sur la défense dans l’espace et les incidents."
+              },
+              {
+                "label": "Reuters — réponse de l’OTAN, 23 novembre",
+                "url": "https://www.reuters.com/business/aerospace-defense/asked-about-russian-satellite-reports-nato-says-it-constantly-assesses-situation-2026-11-23/",
+                "type": "Agence de presse",
+                "note": "L’OTAN ne confirme pas publiquement le scénario de lancement."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:39",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — déclaration de l’UE sur des faits accumulés",
+            "title": "Mer Noire — L’Union européenne alerte sur les attaques contre les navires commerciaux",
+            "body": "Dans une déclaration prononcée au Conseil de sécurité des Nations unies le 23 novembre, l’Union européenne indique que les attaques contre les navires et infrastructures portuaires en mer Noire se sont intensifiées. Selon les chiffres présentés par l’UE, 40 marins seraient morts ou portés disparus depuis l’été ; neuf navires auraient été attaqués en octobre dans les eaux d’un État membre de l’UE, dont quatre auraient coulé. Ces chiffres et l’attribution de certaines attaques à la Russie constituent des déclarations diplomatiques officielles, non un inventaire indépendamment établi ici. Il faut individualiser les attaques et leurs responsables ; l’alerte concerne notamment la sécurité maritime autour de la Roumanie et de la Bulgarie.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Union européenne — déclaration au Conseil de sécurité de l’ONU, 23 novembre",
+                "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-security-council-maintenance-peace-and-security-ukraine-7_en",
+                "type": "Déclaration officielle",
+                "note": "Bilan maritime présenté par l’Union européenne, à attribuer explicitement."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:39",
+            "event_date": "2026-11-20",
+            "event_label": "20 novembre 2026 — attribution publique d’un projet déjoué le 25 septembre",
+            "title": "Danemark — Projet d’assassinat déjoué, attribué aux services russes",
+            "body": "Le 20 novembre, le service danois de renseignement intérieur PET a rendu publique son évaluation selon laquelle les services russes auraient organisé un projet d’assassinat visant un ressortissant américano-ukrainien lors d’un concert au Danemark le 25 septembre 2026. Le PET et la police déclarent avoir empêché le passage à l’acte ; deux personnes sont mises en cause pénalement. L’existence de l’enquête et de l’attribution par le PET est documentée ; le rôle des suspects et leur responsabilité pénale sont examinés par la justice. Le PET précise que cet épisode ne démontre pas l’existence d’une menace générale d’assassinat contre la population danoise. C’est un facteur de risque hybride visant un État allié, et non une attaque militaire ouverte.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Renseignement danois PET — communiqué du 20 novembre",
+                "url": "https://pet.dk/en/about-pet/news-list/russia-uses-danish-criminal-networks-in-assassination-attempt-on-danish-soil/2026/11/20",
+                "type": "Source officielle",
+                "note": "Évaluation des services, fait déjoué en septembre et procédure judiciaire en cours."
+              },
+              {
+                "label": "Associated Press — accusation danoise, 20 novembre",
+                "url": "https://apnews.com/article/03494b78067c9572120deac038addd23",
+                "type": "Agence de presse",
+                "note": "Corroboration de l’annonce gouvernementale."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:39",
+            "event_date": "2026-11-16",
+            "event_label": "14–16 novembre 2026 — tentative et attribution officielle",
+            "title": "Estonie — Tentative d’incendie d’une entreprise de défense, attribuée au GRU",
+            "body": "Le ministère estonien des Affaires étrangères a annoncé avoir convoqué le représentant russe le 16 novembre après une tentative d’incendie contre Threod Systems, entreprise de défense, dans la nuit du 14 novembre. Le service estonien de sécurité intérieure attribue la préparation de l’opération au renseignement militaire russe (GRU). Plusieurs suspects ont été interpellés, mais l’attribution émane des autorités estoniennes et les responsabilités pénales devront être établies judiciairement. L’Estonie a également annoncé son intention de fermer ses passages frontaliers routiers avec la Russie à partir du 1er décembre. Ce fait ancien est ajouté comme contexte documenté des menaces hybrides, pas comme nouvelle attaque du 24 novembre.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Ministère estonien des Affaires étrangères — 16 novembre",
+                "url": "https://www.vm.ee/en/news/ministry-foreign-affairs-summons-russian-charge-daffaires-over-attempted-act-sabotage",
+                "type": "Source officielle",
+                "note": "Convocation diplomatique, attribution au GRU et décision de fermeture frontalière annoncée."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026",
+            "title": "Pologne–OTAN : AWACS annoncé après la réunion de Bruxelles",
+            "body": "Après les consultations du Conseil de l’Atlantique Nord du 23 novembre sur les trois missiles russes Kh-101 tombés en Pologne le 20 novembre, le vice-ministre polonais de la Défense Paweł Zalewski a annoncé qu’un avion AWACS de surveillance et d’alerte avancée de l’OTAN serait mis à disposition de la Pologne. Il s’agit d’une réponse défensive concrète annoncée, sans engagement militaire direct contre la Russie. Le calendrier précis et la mise en œuvre opérationnelle restent à confirmer ; Varsovie n’a pas annoncé d’invocation de l’article 4 dans les sources consultées.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026",
+            "title": "Russie–Estonie : accusations et tensions autour de la fermeture de frontière",
+            "body": "Le ministère russe des Affaires étrangères accuse l’Estonie d’actions « à la limite du déclenchement d’une guerre ouverte », et affirme que son territoire permettrait le passage de drones ukrainiens. Ces accusations sont celles de Moscou et ne sont pas établies indépendamment ; Tallinn les rejette. Le gouvernement estonien a décidé le 20 novembre de suspendre les passages routiers frontaliers avec la Russie à compter du 1er décembre, invoquant des préoccupations de sécurité. Il s’agit d’une escalade rhétorique et diplomatique, non d’un affrontement militaire direct confirmé.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026",
+            "title": "Commission européenne : proposition d’un 22e paquet de sanctions",
+            "body": "La présidente de la Commission européenne a présenté le 23 novembre un projet de 22e paquet de sanctions contre la Russie, visant notamment des institutions financières, des plateformes de cryptomonnaies et les possibilités de contournement des restrictions, ainsi que des mesures concernant des compétitions sportives. Il s’agit d’une proposition européenne, qui n’équivaut pas à l’entrée en vigueur de l’ensemble des mesures ; elle dépend encore de la procédure d’adoption.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-23",
+            "event_label": "22–23 novembre 2026 — bilans communiqués les 23",
+            "title": "Ukraine : nouvelles victimes civiles près de Kyiv et à Zaporijjia",
+            "body": "Le bilan d’une attaque russe du 22 novembre ayant touché un immeuble résidentiel à Dymer, près de Kyiv, est monté à onze morts le 23 novembre, selon les autorités ukrainiennes citées par Reuters ; des survivants ont été extraits des décombres. Associated Press rapporte également trois morts après une frappe sur un hôpital à Zaporijjia le 23 novembre, selon l’administration militaire régionale. Ces bilans sont attribués aux autorités locales et doivent rester susceptibles d’être révisés. Les conséquences pour les civils et les établissements de santé justifient une mise à jour humanitaire distincte.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-22",
+            "event_label": "22 novembre 2026 — revendication officielle le 23",
+            "title": "Libye : attaques ukrainiennes revendiquées contre deux navires russes à Benghazi",
+            "body": "Le 23 novembre, le président ukrainien Volodymyr Zelensky a revendiqué une opération menée la veille par des drones navals ukrainiens près de Benghazi, en Libye, contre la corvette russe Merkury et le cargo MV Angara. Reuters a vérifié des images montrant les frappes et des incendies ; Zelensky affirme que la corvette a coulé, tandis que le gouvernement de l’est libyen a signalé une attaque et demandé une enquête. Les autorités libyennes ont dénoncé l’opération. L’état final des navires, le bilan humain et les responsabilités territoriales éventuelles restent à documenter ; cette extension géographique ne constitue pas, en elle-même, un affrontement avec l’OTAN.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T12:37",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026",
+            "title": "Réaction du Kremlin et consultations annoncées à l’OTAN",
+            "body": "Le Kremlin a accusé l’Ukraine d’« activité terroriste » en mer Baltique à la suite de l’attaque du cargo russe Sparta II, selon Reuters. Il s’agit de la qualification employée par Moscou, non d’une conclusion juridique indépendante. Après l’entrée de missiles russes en Pologne le 20 novembre, une réunion du Conseil de l’Atlantique Nord est annoncée à Bruxelles le 23 novembre. Aucun résultat de cette réunion, aucune décision opérationnelle nouvelle ni aucun affrontement direct Russie–OTAN ne sont confirmés par les sources disponibles au moment de cette actualisation.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T12:37",
+            "event_date": "2026-11-21",
+            "event_label": "21–22 novembre 2026",
+            "title": "Golfe de Finlande : le Sparta II touché et un survol russe suspecté",
+            "body": "Le 21 novembre, les forces finlandaises ont détecté une attaque de drones contre le cargo russe Sparta II, en eaux internationales à l’ouest de l’île de Suursaari/Gogland. Le navire, exploité par une entreprise liée à la logistique militaire russe, a pris feu avant de dériver dans les eaux territoriales finlandaises. Ses 16 membres d’équipage ont été évacués et un blessé léger a été signalé ; un remorqueur russe a commencé à l’évacuer le 22 novembre, avec l’aide des secours finlandais, russes et estoniens. Les autorités finlandaises jugent probable une responsabilité ukrainienne, non encore confirmée par Kyiv au moment des rapports cités. Elles enquêtent aussi sur une possible intrusion d’un hélicoptère russe jusqu’à 4,1 kilomètres dans leur espace aérien, potentiellement liée aux opérations de secours. Aucune confrontation armée avec les forces de l’OTAN ni pollution pétrolière confirmée n’a été signalée. La nature exacte du chargement du cargo reste inconnue.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T12:37",
+            "event_date": "2026-11-20",
+            "event_label": "20 novembre 2026 — identification judiciaire annoncée le 22",
+            "title": "Pologne : trois missiles de croisière russes Kh-101 tombés sur le territoire",
+            "body": "Le 20 novembre, trois engins russes ont pénétré l’espace aérien polonais et sont tombés près de Nowy Lipowiec, Rudnik nad Sanem et Mołodycz. Le 22 novembre, les procureurs polonais ont indiqué que l’examen préliminaire des débris avait identifié les trois engins comme des missiles de croisière russes Kh-101, et non deux missiles et un drone comme envisagé initialement. Les autorités polonaises n’ont signalé ni victime ni dommage à une infrastructure critique. Le gouvernement polonais soupçonne une provocation, notamment à proximité d’exercices militaires alliés, mais l’intentionnalité de la trajectoire n’est pas établie à ce stade. L’OTAN a dénoncé cette violation et annoncé des consultations. Cet épisode rapproche concrètement le risque militaire d’un territoire allié, sans constituer en soi une confrontation armée directe OTAN–Russie.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T11:35",
+            "title": "Moscou propose des contacts exploratoires avec les Européens",
+            "body": "Le 19 novembre, Vladimir Poutine a déclaré avoir invité des représentants européens à Moscou pour clarifier leur position avant d’arrêter le format de futures négociations sur l’Ukraine. Il ne s’agit pas d’une rencontre déjà tenue : à la date de cette mise à jour, aucune date ou participation définitive n’est confirmée. Le sommet Trump–Poutine–Xi du même jour à Shenzhen a abouti à une déclaration générale sur les risques nucléaires et la coopération internationale, sans accord spécifique sur l’Ukraine ni sur l’Iran.",
+            "correction": false,
+            "sources": [],
+            "event_date": "2026-11-19",
+            "event_label": "19 novembre 2026 — annonce d’invitation"
+          },
+          {
+            "datetime": "2026-11-23T11:35",
+            "title": "Abu Dhabi : bilan des négociations et annonce d’échange de prisonniers",
+            "body": "Les délégations ukrainienne et russe se sont retrouvées les 10 et 11 novembre à Abu Dhabi sous médiation américaine, après neuf mois d’interruption des négociations directes. Les parties sont parvenues à un accord de principe sur un important échange de prisonniers, dont les modalités et la réalisation restent à vérifier séparément. Aucune avancée décisive n’a été annoncée concernant le territoire ou les garanties de sécurité.",
+            "correction": false,
+            "sources": [],
+            "event_date": "2026-11-11",
+            "event_label": "10–11 novembre 2026 — pourparlers"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-22T13:45",
+            "title": "Sécurité européenne : Washington propose d’élargir les discussions",
+            "body": "Les émissaires américains ont proposé de discuter de la sécurité européenne après la guerre. Moscou soutient cette piste et réaffirme ses exigences antérieures. Le 21 novembre, Volodymyr Zelensky a dit douter que Vladimir Poutine soit prêt à faire des compromis. Il a demandé que soient fixés la date et l’ordre du jour du prochain cycle de pourparlers. Diploval maintient le niveau 2 — Vigilance renforcée.",
+            "sources": [
+              {
+                "label": "Associated Press — proposition américaine sur la sécurité européenne, 20 novembre",
+                "url": "https://apnews.com/article/60752c921b031be80b1f7a9e83455a0e"
+              },
+              {
+                "label": "Reuters — déclarations de Volodymyr Zelensky, 21 novembre",
+                "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/"
+              }
+            ],
+            "event_date": "2026-11-21",
+            "event_label": "20–21 novembre 2026"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-19T21:50",
+            "title": "Berlin : projets de garanties de sécurité",
+            "body": "À Berlin, la Coalition des volontaires, l’Ukraine et les États-Unis ont confirmé leur intention de coordonner le soutien militaire, financier et diplomatique à Kyiv. La déclaration publiée par l’Élysée expose plusieurs garanties envisagées une fois un cessez-le-feu entré en vigueur : mécanisme de surveillance conduit par les États-Unis, force multinationale européenne soutenue par Washington et engagements juridiquement contraignants soumis aux procédures nationales. Ces dispositifs restent des propositions conditionnelles. L’équipe européenne désignée le 13 novembre associe les institutions de l’UE à la France, l’Allemagne, l’Italie, la Pologne et le Royaume-Uni.",
+            "sources": [
+              {
+                "label": "Élysée — déclaration conjointe du 19 novembre",
+                "url": "https://www.elysee.fr/emmanuel-macron/2026/11/19/declaration-conjointe-des-chefs-detat-et-de-gouvernement-de-lallemagne-de-la-france-du-royaume-uni-et-de-lukraine"
+              }
+            ],
+            "event_date": "2026-11-19",
+            "event_label": "19 novembre 2026"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-19T12:15",
+            "title": "Avertissement russe concernant les personnels français en Ukraine",
+            "body": "À la suite des révélations sur la mission française « Volia », Sergueï Lavrov a qualifié la présence de personnels militaires français en Ukraine de « participation directe » au conflit. Paris conteste cette qualification et présente ces missions comme limitées à la formation et à la maintenance, sans participation aux combats. Cet épisode accroît le risque qu’une frappe russe implique directement des personnels français et provoque une crise bilatérale France–Russie. À ce stade, il ne constitue ni une attaque contre le territoire français ni un affrontement militaire direct France–Russie ; le niveau 2 — Vigilance renforcée est donc maintenu.",
+            "sources": [
+              {
+                "label": "Associated Press",
+                "url": "https://apnews.com/article/france-russia-ukraine-lavrov-military-afc33d7b112ceb781932a7d00396373f"
+              },
+              {
+                "label": "Euronews — 17 novembre 2026",
+                "url": "https://www.euronews.com/2026/11/17/french-foreign-minister-slams-lavrov-accusations-about-direct-participation-in-ukraine-war"
+              }
+            ],
+            "event_date": "2026-11-17",
+            "event_label": "17 novembre 2026 — déclarations"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-19T11:51",
+            "title": "Niveau 2 maintenu — bilan initial des négociations et des risques",
+            "body": "Les échanges diplomatiques restent ouverts et plusieurs propositions de cessez-le-feu, de garanties de sécurité et de désescalade continuent d’être examinées. Aucun accord général n’est toutefois conclu à ce jour. L’activité militaire demeure élevée, mais aucun élément suffisamment établi ne justifie un passage au Code One. Diploval maintient donc le niveau 2 — Vigilance renforcée et poursuit le suivi des négociations et du risque d’escalade régionale.",
+            "sources": [],
+            "event_date": "2026-11-19",
+            "event_label": "19 novembre 2026 — point de situation initial"
+          }
+        ],
+        "watch_up": [
+          "Frappe russe entraînant des morts ou blessés parmi les personnels militaires français présents en Ukraine, notamment si le caractère intentionnel ou ciblé est établi.",
+          "Menace russe explicitement étendue des personnels français présents en Ukraine à des objectifs militaires ou civils situés sur le territoire français ou celui d’un État de l’OTAN.",
+          "Attaque attribuée contre le territoire d’un État de l’OTAN avec victimes ou dommages significatifs.",
+          "Affrontement militaire direct entre forces russes et forces françaises ou de l’OTAN.",
+          "Multiplication coordonnée d’incidents graves dans plusieurs États alliés.",
+          "Changement majeur et vérifiable de posture nucléaire ou stratégique.",
+          "Rupture brutale des canaux de désescalade accompagnée d’une préparation militaire observable.",
+          "Décisions formelles et vérifiées de mise en garde, de mobilisation ou d’activation exceptionnelle de dispositifs civils liées à une menace militaire immédiate, à apprécier dans leur contexte.",
+          "Décision formelle d’un État allié autorisant des interceptions au-dessus de l’Ukraine, mise en œuvre confirmée ou réponse militaire russe effective ; ces éléments imposeraient une réévaluation immédiate de la situation critique."
+        ],
+        "related_publication_label": "Pour aller plus loin — Diploval a publié une proposition indépendante d’accord-cadre de paix.",
+        "why_level": "Passage préventif du Code 2 au Code One, validé par le responsable de Diploval le 3 décembre 2026, sur la base des incidents transfrontaliers documentés, du débat sur des interceptions hors du territoire allié et de la menace conditionnelle de rétorsion russe. Les risques pour les populations, les infrastructures civiles et la sécurité régionale sont pris en compte. L’absence de consensus au sein de l’OTAN et la persistance des voies diplomatiques constituent des facteurs modérateurs. Cette décision éditoriale exceptionnelle est réversible et ne constitue ni une prévision de guerre imminente, ni une alerte officielle des autorités publiques, ni un audit exhaustif des douze critères de la méthode Diploval. Réévaluation à la lumière des décisions opérationnelles et des initiatives de désescalade vérifiées.",
+        "visible": true,
+        "watch_down": [
+          "Entrée en vigueur d’un cessez-le-feu général vérifiable.",
+          "Réduction durable des frappes et des incidents transfrontaliers.",
+          "Mise en place effective d’un mécanisme commun de surveillance.",
+          "Accord sur des mesures de désescalade militaire ou énergétique.",
+          "Clarification ou réduction de l’exposition des personnels militaires français présents en Ukraine.",
+          "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
+          "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
+        ],
+        "last_update": "2026-12-09T14:10",
+        "status": "suivi",
+        "related_publication": "accord-cadre-ukraine-russie-v01",
+        "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
+        "sources": [
+          {
+            "label": "Conseil de l’Union européenne — prolongation de l’EUMAM Ukraine",
+            "type": "Source officielle",
+            "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/09/ukraine-council-extends-eu-military-assistance-mission-mandate-for-two-years/",
+            "note": "Cadre officiel européen de l’assistance et de la formation militaires à l’Ukraine."
+          },
+          {
+            "label": "Associated Press — présence française en Ukraine et réaction russe",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/france-russia-ukraine-lavrov-military-afc33d7b112ceb781932a7d00396373f",
+            "note": "Synthèse factuelle sur la mission française, les déclarations russes et la réponse de Paris."
+          },
+          {
+            "label": "Euronews — réponse française aux déclarations de Sergueï Lavrov",
+            "type": "Média",
+            "url": "https://www.euronews.com/2026/11/17/french-foreign-minister-slams-lavrov-accusations-about-direct-participation-in-ukraine-war",
+            "note": "Déclarations de Jean-Noël Barrot et rappel des propos russes du 17 novembre 2026."
+          },
+          {
+            "label": "Reuters — Poutine propose la venue de représentants européens à Moscou, 19 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/china/putin-says-russia-invited-europeans-moscow-clarify-position-ukraine-talks-2026-11-19/",
+            "note": "Invitation déclarée, pas rencontre confirmée."
+          },
+          {
+            "label": "Élysée — déclaration conjointe de Berlin, 19 novembre",
+            "type": "Source officielle",
+            "url": "https://www.elysee.fr/emmanuel-macron/2026/11/19/declaration-conjointe-des-chefs-detat-et-de-gouvernement-de-lallemagne-de-la-france-du-royaume-uni-et-de-lukraine",
+            "note": "Projets de garanties de sécurité conditionnels."
+          },
+          {
+            "label": "Gouvernement allemand — Coalition des volontaires et composition E5",
+            "type": "Source officielle",
+            "url": "https://www.bundesregierung.de/breg-fr/service/coalition-volontaires-berlin-2461998",
+            "note": "Réunion du 19 novembre et représentation européenne décidée le 13."
+          },
+          {
+            "label": "Reuters — pourparlers et accord de principe d’échange de prisonniers à Abu Dhabi, 11 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/europe/us-russia-ukraine-start-second-day-abu-dhabi-peace-talks-2026-11-11/",
+            "note": "Accord annoncé, mise en œuvre à confirmer."
+          },
+          {
+            "label": "Reuters — sommet Trump–Poutine–Xi et déclaration de Shenzhen, 19 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/china/trumps-historic-meeting-with-xi-putin-headlines-asia-trip-2026-11-18/",
+            "note": "Déclaration sans accord propre au conflit ukrainien."
+          },
+          {
+            "label": "Parquet polonais — enquête sur les trois engins tombés en Pologne, 21 novembre",
+            "type": "Source officielle",
+            "url": "https://www.gov.pl/web/po-lublin/aktualny-stan-czynnosci-procesowych-w-sprawie-ujawnienia-obiektow-latajacych-na-terenie-wojewodztwa-lubelskiego-i-podkarpackiego",
+            "note": "Enquête et lieux de chute ; conclusions préliminaires ensuite précisées par Reuters."
+          },
+          {
+            "label": "Ministère polonais de la Défense — bilan du 20 novembre 2026",
+            "type": "Source officielle",
+            "url": "https://www.gov.pl/web/obrona-narodowa/wicepremier-w-kosiniak-kamysz-o-naruszeniu-polskiej-przestrzeni-powietrznej",
+            "note": "Absence de victimes et de dommages signalés aux infrastructures critiques."
+          },
+          {
+            "label": "Reuters — identification des trois missiles russes Kh-101, 22 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/three-russian-missiles-flew-into-poland-friday-prosecutors-say-2026-11-22/",
+            "note": "Information attribuée aux procureurs polonais ; réunion OTAN annoncée."
+          },
+          {
+            "label": "Reuters — Sparta II, golfe de Finlande et survol suspecté, 21 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/russia-says-cargo-vessel-struck-by-drones-finland-says-it-is-fire-its-waters-2026-11-21/",
+            "note": "Constats finlandais, responsabilités présumées et incertitudes sur la cargaison."
+          },
+          {
+            "label": "Reuters — remorquage du Sparta II, 22 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/",
+            "note": "Secours multinationaux, évacuation et remorquage."
+          },
+          {
+            "label": "AFP — Finlande : hélicoptère russe soupçonné de survol, 21 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.afp.com/en/russian-cargo-ship-catches-fire-after-ukrainian-strike-baltic",
+            "note": "Déclaration du ministre finlandais et estimation de 4,1 kilomètres."
+          },
+          {
+            "label": "Reuters — déclaration du Kremlin sur la mer Baltique, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/europe/kremlin-accuses-ukraine-terrorist-activity-baltic-after-cargo-ship-drone-strike-2026-11-23/",
+            "note": "Qualification de Moscou attribuée, pas établie juridiquement."
+          },
+          {
+            "label": "Reuters — position de l’OTAN après les incidents en Pologne, 21 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/nato-will-defend-every-inch-polish-territory-rutte-says-2026-11-21/",
+            "note": "Déclaration du secrétaire général et consultations annoncées."
+          },
+          {
+            "label": "Reuters — AWACS annoncé pour la Pologne après la réunion OTAN, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/business/aerospace-defense/nato-send-early-warning-system-aircraft-poland-after-missiles-incident-2026-11-23/",
+            "note": "Annonce du vice-ministre polonais de la Défense, mise en œuvre à suivre."
+          },
+          {
+            "label": "Ministère estonien des Affaires étrangères — fermeture de la frontière, 20 novembre",
+            "type": "Source officielle",
+            "url": "https://www.vm.ee/en/news/foreign-minister-tsahkna-border-closure-russias-hostile-activities-against-estonia-and-europe",
+            "note": "Décision de Tallinn ; fermeture prévue à partir du 1er décembre."
+          },
+          {
+            "label": "Reuters/AFP via RTÉ — accusations russes contre l’Estonie, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.rte.ie/news/world/2026/1123/1600353-russia-estonia-finland/",
+            "note": "Propos russes attribués et position estonienne."
+          },
+          {
+            "label": "Commission européenne — proposition de 22e paquet de sanctions, 23 novembre",
+            "type": "Source officielle",
+            "url": "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en",
+            "note": "Présentation par Ursula von der Leyen : proposition, non adoption."
+          },
+          {
+            "label": "Reuters — deux bâtiments russes attaqués en Libye, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-ukraine-sank-russian-corvette-near-libyas-coast-hit-cargo-ship-2026-11-23/",
+            "note": "Vidéos vérifiées ; naufrage revendiqué et enquête demandée."
+          },
+          {
+            "label": "Reuters — Dymer, bilan des victimes civiles révisé, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/russian-attack-ukraines-dymer-kyiv-region-kills-11-official-says-2026-11-23/",
+            "note": "Onze morts selon les autorités ukrainiennes."
+          },
+          {
+            "label": "Associated Press — frappe sur un hôpital à Zaporijjia, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/c382f8eb06dca7d87e89bc6c18ba7d61",
+            "note": "Trois morts selon l’administration ukrainienne."
+          },
+          {
+            "label": "Reuters — intrusion et décision de ne pas tirer, 24 novembre",
+            "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+            "type": "Agence de presse",
+            "note": "Informations attribuées à l’armée et au vice-ministre polonais."
+          },
+          {
+            "label": "Centre gouvernemental de sécurité polonais — alerte du 23 novembre",
+            "url": "https://www.gov.pl/web/rcb/alert-rcb---atak-z-powietrza-2311",
+            "type": "Source officielle",
+            "note": "Alerte préventive liée aux frappes contre l’Ukraine ; absence de menace déclarée sur le sol polonais au moment de l’alerte."
+          },
+          {
+            "label": "Reuters — bilan de Zaporijjia actualisé le 24 novembre",
+            "url": "https://www.reuters.com/world/russian-attack-kills-2-people-wounds-22-ukraines-zaporizhzhia-official-says-2026-11-24/",
+            "type": "Agence de presse",
+            "note": "Deux morts, quarante blessés dont quatre enfants, selon le gouverneur régional ukrainien."
+          },
+          {
+            "label": "NDR/WDR — enquête sur le projet allégué, 23 novembre",
+            "url": "https://www.tagesschau.de/investigativ/ndr-wdr/satellit-russland-100.html",
+            "type": "Enquête journalistique",
+            "note": "Évaluations de renseignement rapportées, non preuve de lancement."
+          },
+          {
+            "label": "OTAN — conférence de presse du 23 novembre",
+            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/joint-press-conference-by-the-secretary-general-with-the-federal-chancellor-of-germany",
+            "type": "Déclaration officielle",
+            "note": "Réponse du secrétaire général sur la défense dans l’espace et les incidents."
+          },
+          {
+            "label": "Reuters — réponse de l’OTAN, 23 novembre",
+            "url": "https://www.reuters.com/business/aerospace-defense/asked-about-russian-satellite-reports-nato-says-it-constantly-assesses-situation-2026-11-23/",
+            "type": "Agence de presse",
+            "note": "L’OTAN ne confirme pas publiquement le scénario de lancement."
+          },
+          {
+            "label": "Union européenne — déclaration au Conseil de sécurité de l’ONU, 23 novembre",
+            "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-security-council-maintenance-peace-and-security-ukraine-7_en",
+            "type": "Déclaration officielle",
+            "note": "Bilan maritime présenté par l’Union européenne, à attribuer explicitement."
+          },
+          {
+            "label": "Renseignement danois PET — communiqué du 20 novembre",
+            "url": "https://pet.dk/en/about-pet/news-list/russia-uses-danish-criminal-networks-in-assassination-attempt-on-danish-soil/2026/11/20",
+            "type": "Source officielle",
+            "note": "Évaluation des services, fait déjoué en septembre et procédure judiciaire en cours."
+          },
+          {
+            "label": "Associated Press — accusation danoise, 20 novembre",
+            "url": "https://apnews.com/article/03494b78067c9572120deac038addd23",
+            "type": "Agence de presse",
+            "note": "Corroboration de l’annonce gouvernementale."
+          },
+          {
+            "label": "Ministère estonien des Affaires étrangères — 16 novembre",
+            "url": "https://www.vm.ee/en/news/ministry-foreign-affairs-summons-russian-charge-daffaires-over-attempted-act-sabotage",
+            "type": "Source officielle",
+            "note": "Convocation diplomatique, attribution au GRU et décision de fermeture frontalière annoncée."
+          },
+          {
+            "label": "Kyiv Independent — Zelensky confirme la frappe du Sparta II, 24 novembre",
+            "type": "Média",
+            "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+            "note": "Confirmation présidentielle rapportée dans l'entretien avec Bloomberg."
+          },
+          {
+            "label": "Reuters — déclaration du ministre norvégien de la Défense, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/24/norway-says-there-is-dialogue-with-ukraine-regarding-need-for-stability-in-our-near-areas",
+            "note": "Inquiétude norvégienne sur la stabilité maritime."
+          },
+          {
+            "label": "Gouvernement britannique — alerte et séances d'information, 24 novembre",
+            "type": "Source officielle",
+            "url": "https://www.gov.uk/government/news/ceos-from-sensitive-sectors-receive-briefings-on-russia-threats",
+            "note": "Alerte NPSA et échanges avec les entreprises critiques."
+          },
+          {
+            "label": "Reuters — avertissement MI5 et ministère britannique de la Défense",
+            "type": "Agence de presse",
+            "url": "https://www.lse.co.uk/news/uk-warns-of-russian-sabotage-threat-to-companies-that-supply-ukraine-y2vp5gi1mw5ef53.html",
+            "note": "Recoupement de la communication gouvernementale."
+          },
+          {
+            "label": "Italie — ministère des Affaires étrangères, communiqué du 24 novembre",
+            "type": "Source officielle",
+            "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/11/tajani-parla-con-sybiha-espressa-preoccupazione-per-azioni-militari-in-libia/",
+            "note": "Entretien Tajani–Sybiha, souveraineté de la Libye et risque méditerranéen."
+          },
+          {
+            "label": "Ukrinform — compte rendu de l'entretien Sybiha–Tajani",
+            "type": "Agence de presse",
+            "url": "https://www.ukrinform.net/amp/rubric-polytics/4188092-sybiha-tajani-discuss-security-in-black-and-mediterranean-seas-following-strikes-on-russian-vessels-off-libya.html",
+            "note": "Éléments communiqués par la partie ukrainienne."
+          },
+          {
+            "label": "The Guardian — suivi diplomatique européen du 24 novembre",
+            "type": "Média",
+            "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
+            "note": "Compte rendu de la protestation polonaise."
+          },
+          {
+            "label": "OTAN — avis officiel aux médias, 24 novembre",
+            "type": "Source officielle",
+            "url": "https://www.nato.int/fr/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+            "note": "Réunion annoncée pour le 25 novembre, ordre du jour non détaillé."
+          },
+          {
+            "label": "Reuters — besoins ukrainiens de 115 milliards d'euros pour 2027, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/business/finance/ukraine-needs-125-billion-external-support-2027-zelenskiy-says-2026-11-24/",
+            "note": "Montants déclarés par Zelensky ; distinction engagements et versements."
+          },
+          {
+            "label": "Associated Press — 2 morts et 48 blessés à Zaporijjia, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750",
+            "note": "Bilan plus récent cité par les autorités ukrainiennes et rapporté par AP."
+          },
+          {
+            "label": "Reuters — position ukrainienne et bilan libyen",
+            "url": "https://www.reuters.com/world/europe/ukraine-insists-attack-russian-ships-libya-was-self-defence-2026-11-24/",
+            "note": "Déclarations des parties.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Associated Press — décès de deux officiers",
+            "url": "https://apnews.com/article/5719d6750c0619695c7f23a373cecd7b",
+            "note": "Bilan attribué à l’armée libyenne.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — Odessa et Kyiv",
+            "url": "https://www.reuters.com/world/russian-strike-kills-two-people-ukraines-odesa-region-governor-says-2026-11-25/",
+            "note": "Bilans locaux provisoires.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — déclaration de Poutine",
+            "url": "https://www.reuters.com/business/energy/putin-says-ukraine-hits-russian-oil-plants-despite-trumps-requests-promises-2026-11-24/",
+            "note": "Menace déclarée, non opération confirmée.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Anadolu — déclaration du Kremlin",
+            "url": "https://mobil.aa.com.tr/en/world/russia-so-far-sees-no-added-value-in-europe-s-participation-in-ukraine-peace-talks-kremlin/4135797",
+            "note": "Position attribuée au Kremlin.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Nations unies — synthèse officielle du 23 novembre",
+            "url": "https://dppa.un.org/en/news/todays-top-news-ukraine-libya-central-africa",
+            "note": "Synthèse institutionnelle accessible ; discours intégral non rouvert.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Reuters — dommages énergétiques et coupures",
+            "url": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/",
+            "note": "Informations rapportées par Reuters, notamment auprès des autorités et exploitants.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters via MarketScreener — discours au Bundestag",
+            "url": "https://www.marketscreener.com/news/germany-s-merz-defends-aid-for-ukraine-says-russia-poses-growing-threat-to-europe-ce7851dbd08df722",
+            "note": "Déclarations du chancelier le 25 novembre.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Gouvernement fédéral allemand — rencontre Merz–Rutte du 23 novembre",
+            "url": "https://www.bundesregierung.de/breg-en/news/chancellor-welcomes-rutte-2462370",
+            "note": "Contexte institutionnel antérieur.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Reuters — déclaration conjointe Trump–Rutte, 26 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/",
+            "note": "Compte rendu de la rencontre du 25 novembre, publié le 26 à 04 h 20 UTC."
+          },
+          {
+            "label": "OTAN — annonce officielle de la visite",
+            "type": "Source officielle",
+            "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/24/nato-secretary-general-to-visit-the-united-states-of-america",
+            "note": "Confirme le programme, non les conclusions."
+          },
+          {
+            "label": "Reuters — déclaration internationale du 25 novembre",
+            "url": "https://www.reuters.com/world/dozens-countries-call-russia-halt-alleged-use-riot-agent-ukraine-war-2026-11-25/",
+            "note": "Compte rendu des constatations de l’OIAC et des positions des États ; rapport original non consulté.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Maison-Blanche — communiqué du 25 novembre",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+            "note": "Annonce officielle américaine.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "OTAN — discours de Berlin du 23 novembre 2026",
+            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/address-by-the-secretary-general-to-the-npa",
+            "note": "Transcription officielle : quatrième orientation, résilience civile et participation de la société.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "OTAN — exigences de résilience du 15 septembre 2026",
+            "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/09/15/2026-resilience-baseline-requirements",
+            "note": "Cadre institutionnel antérieur au discours.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Commission européenne — Union de la préparation",
+            "url": "https://commission.europa.eu/topics/preparedness_fr",
+            "note": "Stratégie multirisque publiée le 26 mars 2025.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "SGDSN — Comité interministériel pour la résilience nationale",
+            "url": "https://www.sgdsn.gouv.fr/publications/renforcer-la-resilience-du-pays-face-lamplification-des-risques-et-des-menaces",
+            "note": "Réunion du 8 juillet 2026.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Légifrance — Code de la défense, article L2141-2",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006539796",
+            "note": "En France, la mobilisation générale est décidée par décret en conseil des ministres.",
+            "type": "Source juridique officielle"
+          },
+          {
+            "label": "Al Jazeera — sommet européen",
+            "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+            "note": "Compte rendu du sommet, non décision juridique.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Time — déclarations et tensions européennes",
+            "url": "https://time.com/article/2026/11/26/trump-warns-putin-russia-to-pull-back-military-aggression-europe-ukraine-war/",
+            "note": "Déclaration ukrainienne rapportée.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "AP — conclusions du sommet",
+            "url": "https://apnews.com/article/fd025046850b824b2e62def18408c6b6",
+            "note": "Compte rendu des déclarations de Costa.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — médiation nucléaire",
+            "url": "https://www.reuters.com/business/energy/iaea-working-with-russia-ukraine-ceasefire-repair-power-link-zaporizhzhia-2026-11-27/",
+            "note": "Dépêche du 26 novembre relayant l’AIEA.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "World Nuclear News — sûreté nucléaire",
+            "url": "https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
+            "note": "Publication spécialisée du 27 novembre.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "OTAN — conférence de presse du 1er décembre 2026",
+            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-secretary-general?selectedLocale=",
+            "note": "Transcription officielle ; demande polonaise évoquée lors des échanges.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "OTAN — réunion ministérielle du 2 décembre 2026",
+            "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+            "note": "Compte rendu institutionnel de la réunion.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Associated Press — débat allié du 2 décembre 2026",
+            "url": "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
+            "note": "Article consulté : demande polonaise, absence de consensus, positions divergentes et avertissement américain.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "AFP via NAMPA — avertissement du Kremlin du 3 décembre 2026",
+            "url": "https://www.nampa.org/text/23081253",
+            "note": "Dépêche consultée sous forme d’extrait ; accès au texte intégral indisponible.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "UNN — déclaration russe du 3 décembre 2026",
+            "url": "https://unn.ua/en/news/the-kremlin-threatened-poland-with-retaliatory-measures-if-russian-missiles-over-ukraine-are-shot-down",
+            "note": "Recoupement sous forme d’extrait ; menace conditionnelle de rétorsion.",
+            "type": "Presse"
+          }
+        ],
+        "category": "Géopolitique · Europe",
+        "seo_description": "Suivi Russie–Ukraine : Code One, seuil critique de vigilance Diploval pour le risque d’élargissement à l’OTAN, actualisé le 3 décembre 2026.",
+        "level_validated_on": "2026-12-03"
+      }
     }
   ]
 }
