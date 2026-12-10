@@ -1612,8 +1612,12 @@
       "type": "diplomatie",
       "sources": [
         {
-          "label": "ONU",
-          "url": "https://www.un.org/sg/fr/node/401528"
+          "label": "ONU — point de presse du 9 décembre",
+          "url": "https://www.youtube.com/watch?v=MeSfBFnXb0k"
+        },
+        {
+          "label": "Conseil de coopération du Golfe — rencontre de Doha",
+          "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/news2026-12-6-2.aspx"
         }
       ],
       "published_at": "2026-12-10T13:08:00+01:00",
