@@ -6,7 +6,14 @@
   const textParagraphs = value => String(value || '').split(/\n\s*\n/).filter(Boolean).map(p => `<p>${esc(p).replace(/\n/g,'<br>')}</p>`).join('');
   const normalizePath = value => value ? (String(value).startsWith('/') ? String(value) : String(value)) : '';
   const monthNames = ['JAN.','FÉV.','MARS','AVR.','MAI','JUIN','JUIL.','AOÛT','SEP.','OCT.','NOV.','DÉC.'];
-  const dateKey = d => String(d || '').slice(0,10);
+  const dateKey = (d)=>{
+  const raw=String(d??'').trim();
+  const fr=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(raw);
+  const iso=fr?`${fr[3]}-${fr[2]}-${fr[1]}`:raw.slice(0,10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(iso))return '';
+  const parsed=new Date(`${iso}T12:00:00Z`);
+  return Number.isNaN(parsed.getTime())||parsed.toISOString().slice(0,10)!==iso?'':iso;
+};
   const formatDate = d => { if(!d) return ''; const k=dateKey(d); const x=new Date(`${k}T12:00:00`); return Number.isNaN(x.getTime()) ? String(d) : new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(x); };
   const formatDateTime = d => { if(!d) return ''; const x=new Date(d); if(Number.isNaN(x.getTime())) return String(d); return new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'}).format(x); };
   const parisToday = () => { const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).reduce((a,x)=>{if(x.type!=='literal')a[x.type]=x.value;return a},{}); return `${parts.year}-${parts.month}-${parts.day}`; };
@@ -193,7 +200,7 @@
   function renderCommuniquesHome(data){
     const section=document.querySelector('#communiques-home'),host=document.querySelector('#admin-communiques-home');
     if(!section||!host)return;
-    const list=(data.communiques||[]).filter(c=>c.visible!==false&&c.show_home!==false&&c.status!=='Brouillon').sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,3);
+    const list=(data.communiques||[]).filter(c=>c.visible!==false&&c.show_home!==false&&c.status!=='Brouillon').sort((a,b)=>dateKey(b.date).localeCompare(dateKey(a.date))).slice(0,3);
     section.hidden=!list.length;
     if(!list.length){host.innerHTML='';return}
     host.innerHTML=list.map(c=>{const id=communiqueId(c),kind=c.type==='presidence'?'presidence':'institutionnel';return `<a class="communique-mini" data-kind="${kind}" href="/communiques/${encodeURIComponent(id)}/"><small>${esc(communiqueTypeLabel(c.type))}</small><strong>${esc(c.title)}</strong><span>${esc(formatDate(c.date))}${c.scope?' · '+esc(c.scope):''}</span></a>`}).join('');

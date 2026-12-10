@@ -4,7 +4,14 @@ const esc = v => String(v ?? '').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;',
 const attr = v => esc(v).replace(/`/g,'&#96;');
 const slugify = v => String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,100);
 const textParagraphs = v => String(v||'').split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p).replace(/\n/g,'<br>')}</p>`).join('');
-const dateKey = d => String(d||'').slice(0,10);
+const dateKey = (d)=>{
+  const raw=String(d??'').trim();
+  const fr=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(raw);
+  const iso=fr?`${fr[3]}-${fr[2]}-${fr[1]}`:raw.slice(0,10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(iso))return '';
+  const parsed=new Date(`${iso}T12:00:00Z`);
+  return Number.isNaN(parsed.getTime())||parsed.toISOString().slice(0,10)!==iso?'':iso;
+};
 const formatDate = d => {if(!d)return ''; const x=new Date(`${dateKey(d)}T12:00:00`); return Number.isNaN(x.getTime())?String(d):new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'long',year:'numeric'}).format(x)};
 const typeLabel = t => t==='presidence' ? 'Communication du fondateur' : 'Communiqué de Diploval';
 const signature = c => c.signature || (c.type==='presidence' ? 'Souix Nathorod\nFondateur de Diploval\nFranck Saubin à l’état civil' : 'Diploval\nCommunication de Diploval');
@@ -12,7 +19,7 @@ let data=[]; let filter='all';
 
 async function getData(){try{const r=await fetch('/content/communiques.json',{cache:'no-store'});if(!r.ok)throw new Error(r.status);return await r.json()}catch(e){console.warn(e);return null}}
 function idOf(c){return c.id||slugify(c.title)}
-function publicList(){return data.filter(c=>c.visible!==false && c.status!=='Brouillon').sort((a,b)=>String(b.date).localeCompare(String(a.date)))}
+function publicList(){return data.filter(c=>c.visible!==false && c.status!=='Brouillon').sort((a,b)=>dateKey(b.date).localeCompare(dateKey(a.date)))}
 function card(c){
  const id=idOf(c), type=c.type==='presidence'?'presidence':'institutionnel';
  return `<article class="communique-card communique-${type}">
