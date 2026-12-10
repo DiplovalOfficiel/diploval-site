@@ -190,7 +190,7 @@ collections:
                   - { label: "En ligne", value: "online" }
                   - { label: "Sur place", value: "physical" }
                   - { label: "Hybride", value: "hybrid" }
-              - { label: "Date", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false , hint: "Date du rendez-vous, distincte de sa date de création dans l’administration." }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false , hint: "Date du rendez-vous, distincte de sa date de création dans l’administration." }
               - { label: "Heure de début", name: "start_time", widget: "string", required: false, hint: "Ex. 19:00 Heure de début au format HH:MM, heure locale du rendez-vous. Vérifier les informations envoyées aux participants." }
               - { label: "Heure de fin", name: "end_time", widget: "string", required: false, hint: "Ex. 20:30 Heure de fin prévue, au format HH:MM. Une durée estimée peut être précisée dans le résumé." }
               - label: "Accès"
@@ -249,7 +249,7 @@ collections:
                 options: ["Brouillon", "Publié", "Archivé"]
               - { label: "Identifiant interne (facultatif)", name: "id", widget: "string", required: false, hint: "Vous pouvez laisser vide pour un nouveau communiqué. Identifiant unique utilisé dans les liens internes et les adresses des pages. Ne pas le modifier après publication : les anciens liens pourraient cesser de fonctionner." }
               - { label: "Titre", name: "title", widget: "string" , hint: "Titre affiché au public sur la page et dans les listes. Le modifier peut affecter une adresse calculée automatiquement : conserver l’identifiant stable." }
-              - { label: "Date", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
               - label: "Échelle"
                 name: "scope"
                 widget: "select"
@@ -302,7 +302,7 @@ collections:
               - { label: "Ne pas publier avant (facultatif)", name: "publish_at", widget: "datetime", required: false, hint: "Date minimale de parution. Un déploiement Netlify après cette date reste nécessaire : aucune programmation automatique n’est activée. Date minimale de publication prévue ; ne déclenche pas un déploiement automatique. Il faut enregistrer et redéployer le site après cette date." }
               - { label: "Titre", name: "title", widget: "string" , hint: "Titre affiché au public sur la page et dans les listes. Le modifier peut affecter une adresse calculée automatiquement : conserver l’identifiant stable." }
               - { label: "Adresse courte / identifiant stable", name: "id", widget: "string", required: false, hint: "Facultatif pour un article existant : laisser vide conserve son adresse calculée depuis le titre. Pour un nouvel article, choisir un identifiant unique et le conserver. Identifiant unique utilisé dans les liens internes et les adresses des pages. Ne pas le modifier après publication : les anciens liens pourraient cesser de fonctionner." }
-              - { label: "Date", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, default: "{{now}}" , hint: "Date de l’actualité ou date de consultation de la source, selon l’emplacement. Pour les sources, préciser la date réellement connue." }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, default: "{{now}}" , hint: "Date de l’actualité ou date de consultation de la source, selon l’emplacement. Pour les sources, préciser la date réellement connue." }
               - label: "Catégorie"
                 name: "category"
                 widget: "select"
@@ -367,7 +367,7 @@ collections:
               - { label: "Visible sur le site", name: "visible", widget: "boolean", default: false, hint: "À activer pour que cet élément apparaisse publiquement après le déploiement Netlify. Autorise l’affichage public après enregistrement et déploiement. Désactiver pour préparer le contenu hors des pages publiques ; le fichier déposé dans les ressources peut néanmoins rester accessible par lien direct." }
               - { label: "Numéro", name: "number", widget: "number", value_type: "int", min: 1 , hint: "Numéro de l’épisode. Sert à l’ordre d’affichage ; éviter les numéros en double." }
               - { label: "Titre", name: "title", widget: "string" , hint: "Titre affiché au public sur la page et dans les listes. Le modifier peut affecter une adresse calculée automatiquement : conserver l’identifiant stable." }
-              - { label: "Date", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, required: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
               - { label: "Format", name: "format", widget: "select", options: ["La voix de Diploval", "Conversation"] , hint: "Type d’épisode : La voix de Diploval ou Conversation. Cette étiquette informe sur le style de l’émission." }
               - { label: "Durée affichée", name: "duration", widget: "string", required: false, hint: "Ex. 18 min Durée indicative affichée au public, par exemple 18 min. Ne modifie pas le fichier audio." }
               - { label: "Résumé", name: "summary", widget: "text" , hint: "Résumé explicatif public qui permet de comprendre le contenu avant de l’ouvrir. Rester fidèle au document sans ajouter de fait non sourcé." }
@@ -393,8 +393,8 @@ collections:
               - { label: "Afficher le bandeau", name: "enabled", widget: "boolean", default: false , hint: "Active ou désactive le bandeau d’information temporaire. Vérifier le texte et les dates avant activation." }
               - { label: "Libellé", name: "label", widget: "string", default: "Information" , hint: "Petit intitulé visible en tête du bandeau, par exemple Information." }
               - { label: "Message visible dans le bandeau", name: "text", widget: "text", required: false , hint: "Saisissez ici le message à afficher. Sans ce texte, le bandeau reste masqué même si Afficher le bandeau est activé. Utiliser une phrase courte et datée." }
-              - { label: "Date de début", name: "start_date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, required: false , hint: "Premier jour prévu d’affichage du bandeau. La date ne remplace pas l’enregistrement et le déploiement." }
-              - { label: "Date de fin incluse", name: "end_date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, required: false, hint: "Le bandeau disparaît automatiquement après cette date. Dernier jour inclus prévu pour le bandeau, qui doit ensuite disparaître automatiquement de l’affichage." }
+              - { label: "Date de début", name: "start_date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false , hint: "Premier jour prévu d’affichage du bandeau. La date ne remplace pas l’enregistrement et le déploiement." }
+              - { label: "Date de fin incluse", name: "end_date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false, hint: "Le bandeau disparaît automatiquement après cette date. Dernier jour inclus prévu pour le bandeau, qui doit ensuite disparaître automatiquement de l’affichage." }
               - { label: "Lien facultatif", name: "link", widget: "string", required: false , hint: "Adresse d’une page donnant plus d’informations sur le bandeau, si nécessaire." }
               - { label: "Texte du lien", name: "link_label", widget: "string", required: false, default: "En savoir plus" , hint: "Texte du bouton menant au complément d’information." }
 
