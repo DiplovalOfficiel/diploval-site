@@ -1832,7 +1832,7 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé.",
+      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé. Complément du 11 décembre : de nouvelles intempéries aggravent les conditions humanitaires à Gaza ; les Nations unies soulignent également les difficultés de réinstallation des familles au Liban. Les conclusions du Forum de Doha réaffirment l’importance de la médiation sans accord de paix confirmé.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
@@ -1982,7 +1982,7 @@
         },
         {
           "title": "Gaza — Intempéries et dégradation des conditions humanitaires",
-          "body": "Reuters rapporte le 2 décembre des inondations touchant des abris de déplacés et des services hospitaliers. Les dégâts aux réseaux d’évacuation des eaux aggravent la vulnérabilité des populations. Les autorités israéliennes indiquent avoir facilité l’entrée de matériel hivernal ; les Nations unies signalent des besoins et des livraisons encore en attente. L’accès aux abris, aux soins et aux équipements de drainage demeure prioritaire.",
+          "body": "Reuters rapporte le 2 décembre des inondations touchant des abris de déplacés et des services hospitaliers. Les dégâts aux réseaux d’évacuation des eaux aggravent la vulnérabilité des populations. Les autorités israéliennes indiquent avoir facilité l’entrée de matériel hivernal ; les Nations unies signalent des besoins et des livraisons encore en attente. L’accès aux abris, aux soins et aux équipements de drainage demeure prioritaire.\n\nComplément du 11 décembre : Reuters rapporte le 10 décembre de nouvelles victimes liées aux intempéries, dont un nourrisson décédé d’hypothermie selon le ministère de la Santé de Gaza. Associated Press avait documenté le 8 décembre la poursuite des inondations dans les camps. Les bilans locaux restent évolutifs ; les abris, l’accès aux soins, l’eau et l’assainissement nécessitent une protection et une assistance urgentes.",
           "event_date": "2026-12-02",
           "sources": [
             {
@@ -1996,6 +1996,18 @@
               "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
               "note": "Contexte de la trêve et de la stabilisation",
               "type": "Presse"
+            },
+            {
+              "label": "Reuters — 10 décembre",
+              "url": "https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/",
+              "note": "Conséquences des nouvelles intempéries ; bilan attribué.",
+              "type": "Agence de presse"
+            },
+            {
+              "label": "Associated Press — 8 décembre",
+              "url": "https://apnews.com/article/273f4f3e788df478e3ff08848d947cad",
+              "note": "Inondations et précarité des abris.",
+              "type": "Agence de presse"
             }
           ],
           "datetime": "2026-12-02T17:00",
@@ -2826,7 +2838,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-06T11:13",
+      "last_update": "2026-12-11T21:45",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

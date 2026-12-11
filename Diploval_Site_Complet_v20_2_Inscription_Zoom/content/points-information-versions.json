@@ -15682,6 +15682,1311 @@
         "seo_description": "Suivi Russie–Ukraine : Code One, seuil critique de vigilance Diploval pour le risque d’élargissement à l’OTAN, actualisé le 3 décembre 2026.",
         "level_validated_on": "2026-12-03"
       }
+    },
+    {
+      "point_slug": "proche-orient-israel-palestine-iran-escalade-regionale",
+      "recorded_at": "2026-12-10T17:48:22Z",
+      "label": "État enregistré avant l’actualisation mondiale du 11 décembre au soir",
+      "commit_sha": "98bda4171347da7c61d0d6b6729892213c59d9b5",
+      "point": {
+        "show_home": true,
+        "level": "1",
+        "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé.",
+        "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
+        "opened_at": "2026-11-19T22:08",
+        "updates": [
+          {
+            "title": "Gaza — Israël annonce la mort d’un responsable militaire du Hamas",
+            "body": "Le 6 décembre, les autorités israéliennes annoncent avoir tué un responsable militaire du Hamas lors d’une frappe à Gaza. Reuters et Associated Press rapportent l’annonce. Des victimes supplémentaires sont signalées par l’hôpital Al-Shifa selon AP ; l’identité des personnes décédées et la qualification des circonstances restent à vérifier. L’annonce israélienne ne constitue pas une confirmation indépendante de l’identité de la personne visée. La protection des civils demeure prioritaire.",
+            "world_topic": "securite",
+            "event_date": "2026-12-06",
+            "event_label": "6 décembre 2026",
+            "datetime": "2026-12-06T11:13",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — 6 décembre",
+                "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+                "note": "Annonce militaire attribuée.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Associated Press — 6 décembre",
+                "url": "https://apnews.com/article/47441d4acef979e171e5b765d8ea0e25",
+                "note": "Annonce israélienne et bilan hospitalier attribué.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Doha — Quatre États réaffirment leur soutien à la médiation Iran–États-Unis",
+            "body": "Le 5 décembre, en marge du Doha Forum, les ministres des Affaires étrangères de l’Arabie saoudite, de l’Égypte, du Pakistan et de la Türkiye ont réaffirmé leur soutien aux efforts de médiation pakistanais et qataris. Associated Press rapporte également des échanges du ministre iranien avec plusieurs homologues de la région. Les déclarations des responsables iranien et qatari témoignent de difficultés persistantes : aucune conclusion d’un accord de paix ni reprise formelle de négociations entre Washington et Téhéran n’est établie. Complément du 6 décembre : le compte rendu d’Associated Press publié le 5 décembre rapporte que le ministre iranien souligne le risque de dégradation de la situation et que le Premier ministre qatari reconnaît les obstacles à la médiation. Ces déclarations nuancent les perspectives sans démontrer l’abandon du dialogue.",
+            "world_topic": "paix",
+            "event_date": "2026-12-05",
+            "event_label": "5 décembre 2026",
+            "datetime": "2026-12-05T22:21",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Agence officielle saoudienne SPA — réunion du 5 décembre",
+                "url": "https://www.spa.gov.sa/en/N2743837",
+                "type": "Source officielle",
+                "note": "Communiqué accessible sous forme d’extrait ; soutien à la médiation."
+              },
+              {
+                "label": "Associated Press — compte rendu du Doha Forum",
+                "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
+                "type": "Agence de presse",
+                "note": "Article consulté ; échanges diplomatiques et difficultés signalées."
+              },
+              {
+                "label": "Dawn — 5 décembre",
+                "url": "https://www.dawn.com/news/2049185",
+                "type": "Média",
+                "note": "Compte rendu des déclarations du ministère pakistanais."
+              },
+              {
+                "label": "Associated Press via Los Angeles Times — 5 décembre",
+                "url": "https://www.latimes.com/world-nation/story/2026-12-05/iran-at-doha-forum-says-war-with-us-remains-volatile",
+                "note": "Positions iranienne et qatarie ; difficultés de la médiation.",
+                "type": "Agence de presse"
+              }
+            ]
+          },
+          {
+            "title": "Gaza — Alerte de l’OMS sur les infections et l’accès au diagnostic",
+            "body": "Lors du point de presse de l’ONU à Genève le 4 décembre, la représentante de l’OMS dans les territoires palestiniens occupés a signalé plus de 570 cas suspects de méningite depuis la mi-octobre. Les inondations, la promiscuité et les difficultés d’accès aux équipements de laboratoire et aux soins aggravent les risques. Le nombre de cas suspects ne constitue pas un bilan de diagnostics confirmés. L’OMS appelle à faciliter l’accès aux fournitures médicales, au matériel de diagnostic et aux équipements essentiels.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-05T10:44",
+            "correction": false,
+            "sources": [
+              {
+                "label": "ONU Genève — point de presse OMS du 4 décembre",
+                "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
+                "type": "Source officielle",
+                "note": "Section consacrée à la santé à Gaza."
+              }
+            ],
+            "world_topic": "humanitaire"
+          },
+          {
+            "title": "Iran–États-Unis — Le Pakistan renouvelle son offre de médiation",
+            "body": "Au sommet de l’Organisation de coopération économique à Téhéran le 4 décembre, le Premier ministre pakistanais Shehbaz Sharif a renouvelé son invitation à l’Iran et aux États-Unis à négocier à Islamabad. Il a également rencontré le président iranien. Cette initiative ouvre une possibilité de dialogue ; l’acceptation des deux parties, le calendrier et la tenue de nouvelles négociations ne sont pas établis.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-05T10:44",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Radio Pakistan — intervention au sommet de Téhéran",
+                "url": "https://www.radio.gov.pk/04-12-2026/pm-calls-on-eco-member-states-to-make-collective-efforts-for-regional-prosperity",
+                "type": "Source officielle",
+                "note": "Annonce officielle relayée par le média public."
+              },
+              {
+                "label": "Reuters via Yahoo — 4 décembre",
+                "url": "https://malaysia.news.yahoo.com/pakistan-pm-offers-host-iran-153013720.html",
+                "type": "Agence de presse",
+                "note": "Recoupement de la proposition."
+              }
+            ],
+            "world_topic": "paix"
+          },
+          {
+            "title": "Gaza — Risque d’interruption des soins et des services essentiels",
+            "body": "Le rapport OCHA daté du 3 décembre et publié le 4 décembre documente des pénuries de carburant, d’importants besoins d’abris hivernaux et des difficultés de fonctionnement des services d’eau et de santé. Le groupe sectoriel Santé coordonné par l’OMS indique que les allocations de carburant financées par l’OMS pour 40 établissements ont cessé le 2 décembre, faute de financement. Il s’agit d’un risque d’interruption de services, et non d’une fermeture confirmée de tous ces établissements. L’accès aux fournitures, l’entretien des équipements et le financement de l’aide restent prioritaires.",
+            "event_date": "2026-12-04",
+            "event_label": "4 décembre 2026",
+            "datetime": "2026-12-04T19:45",
+            "correction": false,
+            "sources": [
+              {
+                "label": "OCHA — rapport humanitaire publié le 4 décembre",
+                "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+                "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+                "type": "Organisation internationale"
+              },
+              {
+                "label": "OMS — groupe sectoriel Santé, 3 décembre",
+                "url": "https://healthcluster.who.int/newsroom/news/item/03-12-2026-gaza-without-power-lifesaving-care-cannot-continue",
+                "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+                "type": "Organisation internationale"
+              }
+            ],
+            "world_topic": "humanitaire"
+          },
+          {
+            "title": "Gaza — Perspective de déploiement initial de la force internationale de stabilisation",
+            "body": "Le 3 décembre, le commandant de la force internationale de stabilisation annonce un objectif d’accueil ou de déploiement initial allant jusqu’à 500 personnels dans les 60 jours. Reuters et le Washington Post rapportent cette annonce. Elle précise le calendrier envisagé après l’autorisation du déploiement pilote, sans prouver que les personnels soient déjà déployés ou que le cessez-le-feu soit pleinement appliqué.",
+            "event_date": "2026-12-03",
+            "event_label": "3 décembre 2026",
+            "datetime": "2026-12-04T19:45",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — déclaration du 3 décembre",
+                "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says",
+                "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+                "type": "Presse"
+              },
+              {
+                "label": "Washington Post — 4 décembre (extrait)",
+                "url": "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/",
+                "note": "Vérification documentaire assistée ; informations attribuées aux sources.",
+                "type": "Presse"
+              }
+            ],
+            "world_topic": "paix"
+          },
+          {
+            "title": "Gaza — Intempéries et dégradation des conditions humanitaires",
+            "body": "Reuters rapporte le 2 décembre des inondations touchant des abris de déplacés et des services hospitaliers. Les dégâts aux réseaux d’évacuation des eaux aggravent la vulnérabilité des populations. Les autorités israéliennes indiquent avoir facilité l’entrée de matériel hivernal ; les Nations unies signalent des besoins et des livraisons encore en attente. L’accès aux abris, aux soins et aux équipements de drainage demeure prioritaire.",
+            "event_date": "2026-12-02",
+            "sources": [
+              {
+                "label": "Reuters — 2 décembre",
+                "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+                "note": "Constats humanitaires et positions attribuées",
+                "type": "Presse"
+              },
+              {
+                "label": "Reuters — 1er décembre",
+                "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/",
+                "note": "Contexte de la trêve et de la stabilisation",
+                "type": "Presse"
+              }
+            ],
+            "datetime": "2026-12-02T17:00",
+            "event_label": "2 décembre 2026",
+            "correction": false,
+            "world_topic": "humanitaire"
+          },
+          {
+            "title": "Gaza — Autorisation d’un déploiement pilote de la force internationale",
+            "body": "Israël a approuvé le 29 novembre un déploiement initial limité de la force internationale de stabilisation. Le 30 novembre, Nickolay Mladenov a évoqué devant le Conseil de sécurité les contributions annoncées du Maroc, du Kosovo et de l’Albanie. Le mandat de la résolution 2803 couvre également la protection des civils et de l’aide humanitaire. Reuters évoque janvier comme échéance possible, sans calendrier arrêté. L’autorisation ne constitue pas un déploiement effectif ni une garantie de cessation des violences.",
+            "sources": [
+              {
+                "label": "Reuters — 30 novembre",
+                "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say",
+                "note": "Calendrier conditionnel",
+                "type": "Presse"
+              },
+              {
+                "label": "The National — 30 novembre",
+                "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+                "note": "Compte rendu du Conseil de sécurité",
+                "type": "Presse"
+              },
+              {
+                "label": "ONU — Résolution 2803",
+                "url": "https://digitallibrary.un.org/record/4093207/files/S_RES_2803_%282025%29-EN.pdf",
+                "note": "Mandat juridique",
+                "type": "Institution"
+              }
+            ],
+            "datetime": "2026-11-30T22:00",
+            "event_date": "2026-11-30",
+            "event_label": "30 novembre 2026",
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-28T10:44",
+            "event_date": "2026-11-28",
+            "event_label": "28 novembre 2026",
+            "title": "Yémen et Arabie saoudite — Nouvelles tensions",
+            "body": "Les autorités houthies signalent des frappes à Sanaa et des dommages à Mokha. Riyad annonce avoir intercepté un missile visant la capitale. Les responsabilités et bilans restent à vérifier.",
+            "sources": [
+              {
+                "label": "Associated Press — déclarations des parties",
+                "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+                "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+                "type": "Presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-28T10:44",
+            "event_date": "2026-11-28",
+            "event_label": "28 novembre 2026",
+            "title": "Golfe d’Aden — Saisie d’un navire marchand",
+            "body": "Selon le service britannique UKMTO cité par AP, des hommes armés ont saisi un navire marchand. Aucun groupe n’a revendiqué l’action dans le compte rendu consulté.",
+            "sources": [
+              {
+                "label": "Associated Press — UKMTO",
+                "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+                "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+                "type": "Presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-28T10:44",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Gaza — Décès de deux collaborateurs de MSF",
+            "body": "MSF dénonce la mort de deux gardiens de sa clinique dans une frappe israélienne le 27 novembre. L’armée israélienne affirme qu’ils appartenaient au Hamas, sans preuve présentée dans le compte rendu consulté. Cette qualification demeure contestée.",
+            "sources": [
+              {
+                "label": "Associated Press — déclarations de MSF et de l’armée israélienne",
+                "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4",
+                "note": "Informations attribuées aux déclarants cités ; vérification indépendante limitée.",
+                "type": "Presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T19:30",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Turquie–Arabie saoudite–Pakistan — Ratification turque du pacte de défense",
+            "body": "Reuters rapporte l’achèvement de la ratification turque du pacte de La Mecque et des consultations à Islamabad. Le pacte prévoit une solidarité en cas d’attaque contre un membre, selon les agences. Ceci ne démontre ni un déploiement effectif ni une entrée en guerre de la Turquie ou du Pakistan. Les textes originaux restent à examiner.",
+            "sources": [
+              {
+                "label": "Reuters — ratification turque",
+                "url": "https://www.reuters.com/world/asia-pacific/erdogan-completes-turkeys-ratification-mecca-defence-pact-2026-11-27/",
+                "note": "Article ouvert, citant le journal officiel turc.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "AP — actualités régionales du 27 novembre",
+                "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+                "note": "Article ouvert, déclarations et bilans attribués.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T19:30",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Gaza — Nouvelles frappes et victimes signalées",
+            "body": "AP rapporte de nouveaux décès selon les hôpitaux et des blessés lors d’une frappe sur un logement. Israël affirme avoir visé des combattants lors de certaines opérations. Le Hamas affirme qu’un proche de son négociateur a survécu à une frappe. Le statut des victimes et les circonstances restent à établir.",
+            "sources": [
+              {
+                "label": "AP — actualités régionales du 27 novembre",
+                "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+                "note": "Article ouvert, déclarations et bilans attribués.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T19:30",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Yémen — Frappe meurtrière signalée dans la province de Taëz",
+            "body": "Les autorités sanitaires houthies signalent des victimes, dont des enfants, lors d’une frappe attribuée à l’Arabie saoudite. AP indique ne pas avoir pu vérifier indépendamment ces affirmations. Aucun cumul avec les bilans antérieurs n’est effectué.",
+            "sources": [
+              {
+                "label": "AP — actualités régionales du 27 novembre",
+                "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+                "note": "Article ouvert, déclarations et bilans attribués.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T19:30",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Golfe d’Oman — Immobilisation d’un navire marchand annoncée par Washington",
+            "body": "Le commandement américain annonce avoir immobilisé un navire marchand au motif d’une tentative de franchissement du blocus des ports iraniens. L’équipage est déclaré indemne par Washington. Les circonstances indépendantes et la qualification juridique de l’opération restent à établir.",
+            "sources": [
+              {
+                "label": "AP — intervention maritime américaine",
+                "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
+                "note": "Déclaration du commandement américain relayée le 27 novembre.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-27",
+            "event_label": "27 novembre 2026",
+            "title": "Gaza et Yémen — Alerte alimentaire des agences des Nations unies",
+            "body": "Associated Press rapporte une alerte conjointe FAO-PAM sur l’aggravation de l’insécurité alimentaire, liée aux conflits, aux coûts énergétiques et au recul de l’aide. Le Yémen figure parmi les situations les plus préoccupantes et les progrès à Gaza restent fragiles. Le rapport original et sa période exacte restent à contrôler.",
+            "sources": [
+              {
+                "label": "Associated Press — alerte alimentaire ONU",
+                "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762",
+                "note": "Article ouvert; incohérence de millésime dans la période rapportée, chiffres non repris.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Koweït — Décès de techniciens italiens et attribution contestée",
+            "body": "Le Koweït annonce une interception de drones attribués à l’Iran et des décès de ressortissants italiens dus à des débris. Le ministère italien confirme leur activité civile de maintenance pour une entreprise de défense. Le ministre iranien des Affaires étrangères dément la responsabilité de son pays. L’attribution indépendante reste à établir.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse actualisée du 26 novembre",
+                "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+                "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Arabie saoudite — Attaque contre la raffinerie de Jazan",
+            "body": "Les autorités saoudiennes annoncent la mort d’un travailleur népalais lors d’une attaque contre la raffinerie. Reuters rapporte une interruption temporaire de certaines activités. Les dommages définitifs restent à établir.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse actualisée du 26 novembre",
+                "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+                "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Reuters — marchés et infrastructures, 27 novembre",
+                "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
+                "note": "Dépêche ouverte, conséquences énergétiques.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Yémen — Nouvelles frappes et victimes signalées à Taëz",
+            "body": "Les autorités sanitaires houthies signalent des victimes, dont un enfant, lors de frappes attribuées à l’Arabie saoudite. AP rapporte ces déclarations. Le bilan et l’attribution nécessitent une corroboration indépendante. Événement distinct des signalements du 24 novembre.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse actualisée du 26 novembre",
+                "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+                "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Gaza — Révision du bilan signalé le 26 novembre",
+            "body": "AP actualise le bilan hospitalier précédemment rapporté. Cette révision concerne les mêmes événements que l’entrée du matin et ne doit pas être additionnée à celle-ci. Le statut des victimes reste à établir.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse actualisée du 26 novembre",
+                "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+                "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": true
+          },
+          {
+            "datetime": "2026-11-27T14:59",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre — complément du 27 novembre",
+            "title": "Ormuz — Complément sur les signalements maritimes",
+            "body": "AP cite UKMTO au sujet de deux pétroliers touchés par des projectiles non identifiés. Les équipages sont déclarés indemnes. La version iranienne évoquant des mines n’est pas indépendamment corroborée. Aucun cumul supplémentaire n’est établi, faute d’individualisation des incidents.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse actualisée du 26 novembre",
+                "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+                "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": true
+          },
+          {
+            "datetime": "2026-11-26T10:10",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre 2026",
+            "title": "Gaza — Nouvelles frappes nocturnes et victimes signalées",
+            "body": "Associated Press rapporte huit morts palestiniens selon les responsables hospitaliers, après de nouvelles frappes à Gaza. Les autorités israéliennes annoncent avoir tué un responsable du Hamas, Khaled Abu Nada. Le statut de toutes les victimes et les circonstances des frappes restent à établir. Ces événements sont distincts des frappes du 25 novembre déjà recensées.",
+            "sources": [
+              {
+                "label": "Associated Press — bilan du 26 novembre",
+                "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+                "note": "Dépêche ouverte ; informations attribuées aux hôpitaux, autorités israéliennes et UKMTO.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T10:10",
+            "event_date": "2026-11-26",
+            "event_label": "26 novembre 2026",
+            "title": "Golfe — Explosion signalée à proximité d’un pétrolier au large de Dubaï",
+            "body": "Le service britannique UKMTO, cité par Reuters et Associated Press, indique avoir reçu un signalement d’explosion à proximité d’un pétrolier au large de Dubaï. Aucun dommage au navire ni impact environnemental n’est signalé ; l’équipage est indemne. L’origine de l’incident et son attribution restent inconnues. Il ne s’agit pas d’un impact confirmé sur le navire.",
+            "sources": [
+              {
+                "label": "Reuters via Arab News — 26 novembre",
+                "url": "https://www.arabnews.com/middle-east/ukmto-reports-explosion-near-tanker-west-of-dubai-3014072",
+                "note": "Dépêche citant l’avis UKMTO ; avis original non consulté.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Associated Press — bilan du 26 novembre",
+                "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+                "note": "Dépêche ouverte ; informations attribuées aux hôpitaux, autorités israéliennes et UKMTO.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T08:20",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre — complément du 26 novembre 2026",
+            "title": "Gaza — Nouvelle frappe mortelle contre un responsable du Hamas et sa famille",
+            "body": "Reuters et AP rapportent la mort de Mohammad Abuelouf, responsable de la sécurité intérieure du Hamas dans le nord de Gaza, ainsi que de son épouse et de leurs deux enfants, selon les autorités sanitaires locales. L’armée israélienne confirme avoir tué ce responsable et avance des motifs militaires ; le Hamas conteste la justification de ces opérations. Cet événement est distinct de celui du 24 novembre et souligne la persistance des violences malgré le cessez-le-feu. La licéité de la frappe n’est pas établie.",
+            "sources": [
+              {
+                "label": "Reuters — frappe du 25 novembre",
+                "url": "https://www.reuters.com/world/middle-east/israeli-strike-kills-hamas-official-his-wife-children-2026-11-25/",
+                "note": "Confirmation israélienne du décès du responsable et bilan familial attribué aux sources locales.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Associated Press — synthèse du 25 novembre",
+                "url": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e",
+                "note": "Bilans locaux et déclarations des parties.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T08:20",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre — complément du 26 novembre 2026",
+            "title": "Arabie saoudite — Revendications houthies concernant les ports et Riyad",
+            "body": "Les Houthis revendiquent des attaques contre les ports de Djeddah et de Jizan ainsi que contre le quartier financier de Riyad. AP rapporte ces déclarations sans confirmation indépendante des dommages portuaires. La revendication concernant Riyad complète l’entrée du 24 novembre, qui signalait l’absence de revendication immédiate ; elle ne constitue pas un nouvel incident confirmé.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse du 25 novembre",
+                "url": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e",
+                "note": "Bilans locaux et déclarations des parties.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T08:20",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre — complément du 26 novembre 2026",
+            "title": "Yémen — Victimes civiles signalées à Taëz",
+            "body": "Le ministère de l’Intérieur yéménite, lié au gouvernement reconnu internationalement, rapporte des victimes civiles dont des enfants lors de bombardements à Taëz et en attribue la responsabilité aux Houthis. AP relaie cette déclaration ; l’attribution reste à vérifier indépendamment.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse du 24 novembre",
+                "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+                "note": "Déclarations des autorités yéménites et compte rendu américain relayés.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T08:20",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre — complément du 26 novembre 2026",
+            "title": "États-Unis–Arabie saoudite — Entretien sur la sécurité maritime et le Liban",
+            "body": "Selon le compte rendu du département d’État relayé par AP, Marco Rubio et son homologue saoudien ont discuté des attaques contre les infrastructures saoudiennes, de la liberté de navigation à Ormuz et Bab el-Mandeb et du désarmement du Hezbollah. Aucun accord opérationnel nouveau n’est annoncé.",
+            "sources": [
+              {
+                "label": "Associated Press — synthèse du 24 novembre",
+                "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+                "note": "Déclarations des autorités yéménites et compte rendu américain relayés.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-26T06:32",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre — complément du 26 novembre 2026",
+            "title": "Iran — Pression économique et réponse gouvernementale au blocus",
+            "body": "Le premier vice-président Mohammad Reza Aref affirme que les importations par d’autres frontières ont augmenté et que le gouvernement cherche à stabiliser les prix des biens essentiels. Les réserves annoncées ne sont pas chiffrées. Selon les statistiques iraniennes rapportées par Reuters, les prix alimentaires et des boissons ont augmenté de 112,6 % sur un an en octobre. Cette situation souligne les effets du conflit sur les conditions de vie, sans établir l’efficacité des mesures annoncées.",
+            "sources": [
+              {
+                "label": "Reuters — situation économique iranienne, 25 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/",
+                "note": "Déclarations gouvernementales et statistiques iraniennes rapportées."
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T18:50",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Ormuz — Proposition iranienne conditionnelle de réouverture sous 48 heures",
+            "body": "Reuters rapporte une proposition transmise par les médiateurs qataris : Téhéran offrirait de rétablir la navigation sous 48 heures si Washington accepte ses conditions, dont la levée du blocus naval et la cessation des hostilités sur tous les fronts. Aucun accord américain ni réouverture effective n’est établi. Ce signal diplomatique doit être distingué des incidents maritimes déjà recensés.",
+            "sources": [
+              {
+                "label": "Reuters — proposition transmise par les médiateurs qataris",
+                "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+                "note": "Proposition conditionnelle, non accord.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T18:50",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre — complément documentaire du 25 novembre",
+            "title": "Royaume-Uni — Sanctions contre Ansar Allah et quatre responsables",
+            "body": "Le gouvernement britannique a annoncé le 24 novembre des sanctions contre Ansar Allah, organisation houthie, et quatre responsables visés pour des violations graves des droits humains alléguées. Les mesures comprennent un gel des avoirs et, pour les personnes désignées, des interdictions de déplacement. Une exception et une licence humanitaires sont prévues pour limiter les effets sur la population yéménite. Les motifs de désignation sont ceux des autorités britanniques, non des condamnations judiciaires prononcées ici.",
+            "sources": [
+              {
+                "label": "Gouvernement britannique — communiqué du 24 novembre",
+                "url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+                "note": "Décision officielle et exception humanitaire.",
+                "type": "Source officielle"
+              },
+              {
+                "label": "Parlement britannique — déclaration écrite",
+                "url": "https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Lords-2026-11-24.pdf",
+                "note": "Confirmation parlementaire des mesures.",
+                "type": "Source officielle"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Yémen — Avertissement d’évacuation et frappes annoncées à Hodeïda",
+            "body": "La coalition dirigée par Riyad a annoncé des opérations à Hodeïda après un avertissement d’évacuation. Elle présente ses cibles comme militaires. Les effets sur les civils et l’acheminement des biens essentiels par ce port ne sont pas établis. Cette évolution renforce les préoccupations humanitaires.",
+            "sources": [
+              {
+                "label": "Reuters repris par The News — Hodeïda et menaces portuaires, 25 novembre",
+                "url": "https://www.thenews.pk/liveblog/us-israel-strike-iran",
+                "note": "Dépêches attribuant les annonces aux parties.",
+                "type": "Agence de presse"
+              },
+              {
+                "label": "Reuters — avertissement d’évacuation",
+                "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-issues-evacuation-warning-yemens-hodeidah-port-2026-11-24/",
+                "note": "Annonce de la coalition.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Mer Rouge — Menaces houthies renouvelées contre les ports saoudiens",
+            "body": "Les Houthis ont renouvelé leurs menaces de représailles contre les installations portuaires saoudiennes en cas d’attaque à Hodeïda. Cette déclaration ne confirme pas une attaque effective contre ces ports. Elle accroît l’incertitude concernant la navigation commerciale.",
+            "sources": [
+              {
+                "label": "Reuters repris par The News — Hodeïda et menaces portuaires, 25 novembre",
+                "url": "https://www.thenews.pk/liveblog/us-israel-strike-iran",
+                "note": "Dépêches attribuant les annonces aux parties.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Arabie saoudite — Interceptions annoncées et revendication visant Ras Tanura",
+            "body": "La coalition saoudienne rapporte avoir intercepté quatre drones à Ras Tanura, sans victime dans son évaluation initiale. Les Houthis revendiquent une attaque contre la raffinerie ; Reuters rapporte des observations satellitaires de fumée, sans confirmation saoudienne de dommages à la raffinerie. Les revendications et les constatations restent distinctes.",
+            "sources": [
+              {
+                "label": "Reuters — revendication houthie et réponse saoudienne",
+                "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/",
+                "note": "Déclarations contradictoires et observations satellitaires.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-25T11:45",
+            "event_date": "2026-11-25",
+            "event_label": "25 novembre 2026",
+            "title": "Ormuz — Deux pétroliers supplémentaires annoncés touchés par des mines",
+            "body": "La marine des Gardiens de la révolution affirme que deux pétroliers ont heurté des mines le 25 novembre. Reuters rapporte cette déclaration. Les identités des navires, la cause des dommages et le caractère distinct de ces incidents par rapport aux signalements précédents restent à confirmer indépendamment. Aucun cumul définitif n’est établi.",
+            "sources": [
+              {
+                "label": "Reuters — déclaration iranienne sur Ormuz",
+                "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+                "note": "Revendication iranienne non corroborée indépendamment.",
+                "type": "Agence de presse"
+              }
+            ],
+            "correction": false
+          },
+          {
+            "datetime": "2026-11-24T17:52",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026",
+            "title": "Arabie saoudite — Nouvelle attaque contre une tour du quartier financier de Riyad",
+            "body": "La coalition dirigée par l’Arabie saoudite rapporte une nouvelle attaque contre une tour du quartier financier de Riyad. Les secours saoudiens font état de onze blessés. Reuters et le Financial Times identifient le bâtiment comme le siège du fonds souverain saoudien, déjà visé le 19 novembre. L’attaque s’inscrit dans le contexte des hostilités avec les Houthis ; Associated Press précise qu’aucune revendication immédiate n’était connue dans sa dépêche. L’attribution ne doit donc pas être assimilée à une revendication vérifiée.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — nouvelle attaque contre une tour de Riyad, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/",
+                "note": "Attaque et bilan rapportés ; attribution à distinguer d’une revendication."
+              },
+              {
+                "label": "Financial Times — attaque contre le siège du fonds souverain saoudien",
+                "type": "Média",
+                "url": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24",
+                "note": "Identification du bâtiment et contexte."
+              },
+              {
+                "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+                "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T17:52",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — déclaration militaire rapportée",
+            "title": "Yémen — Progression houthie vers Aden",
+            "body": "Associated Press rapporte que les forces houthies progressent vers Aden, siège du gouvernement internationalement reconnu du Yémen, selon un porte-parole militaire yéménite. Les autorités gouvernementales déclarent renforcer la défense de la ville. La progression rapportée constitue un facteur de risque pour les institutions et les populations locales ; son ampleur exacte reste à vérifier indépendamment.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+                "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T17:52",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — déclaration iranienne",
+            "title": "Iran–États-Unis — Conditions posées à la reprise des négociations",
+            "body": "Le président du Parlement iranien Mohammad Bagher Ghalibaf réaffirme, selon la télévision d’État iranienne citée par Associated Press, que Téhéran ne négociera pas avec Washington avant satisfaction de sept conditions. Leur liste complète n’a pas été rendue publique par les autorités ; les médias d’État évoquent notamment la fin du blocus naval, la levée des sanctions et la restitution d’avoirs. Cette déclaration ne démontre pas la fermeture de tous les canaux de médiation.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+                "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T17:52",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — complément au bilan du matin",
+            "title": "Gaza — Décès d’un responsable de la sécurité intérieure du Hamas et nouvelles victimes rapportées",
+            "body": "Reuters rapporte le décès de Naeem Abu Nahel, responsable de la sécurité intérieure du Hamas, dans une frappe israélienne. Associated Press rapporte également de nouvelles victimes dans plusieurs frappes intervenues entre lundi soir et mardi matin, selon les autorités locales. Les périodes et périmètres des bilans diffèrent : ils ne doivent pas être additionnés à ceux de l’édition du matin. Le cessez-le-feu demeure fragile.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — décès d’un responsable de la sécurité intérieure du Hamas, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-senior-hamas-security-official-gaza-hamas-sources-say-2026-11-24/",
+                "note": "Identification attribuée aux sources du Hamas ; complément à l’édition du matin."
+              },
+              {
+                "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+                "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T17:52",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — avis UKMTO diffusé le 24",
+            "title": "Détroit d’Ormuz — Trois navires touchés selon un rapport maritime vérifié",
+            "body": "L’organisme britannique UKMTO indique dans son avis 219-26 avoir reçu un rapport vérifié concernant trois navires touchés par des projectiles de nature indéterminée dans le détroit d’Ormuz. Cette confirmation maritime ne permet pas d’établir l’identité de l’auteur, la nature précise des projectiles ni un lien certain avec la revendication iranienne concernant des mines déjà consignée au registre. Les deux informations restent distinctes.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "UKMTO — avis maritime 219-26, incident du 23 novembre",
+                "type": "Source officielle",
+                "url": "https://www.ukmto.org/recent-incidents?gsid=745e071d-c4fc-42ab-8dca-d38952901465",
+                "note": "Rapport vérifié concernant trois navires, nature des projectiles non établie."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T17:52",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — déclaration sur les faits des 21–22 novembre",
+            "title": "France — Condamnation des violences de colons en Cisjordanie",
+            "body": "Le ministère français de l’Europe et des Affaires étrangères condamne les attaques perpétrées dans plusieurs localités palestiniennes pendant la nuit du 21 au 22 novembre. Il demande aux autorités israéliennes de poursuivre les auteurs et de protéger les civils conformément au droit international. Cette déclaration constitue un complément diplomatique aux violences déjà documentées dans le registre, et non un nouvel incident.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "France Diplomatie — déclaration sur les attaques de colons en Cisjordanie, 23 novembre",
+                "type": "Source officielle",
+                "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/israelpalestine-attaques-de-colons-israeliens-en-cisjordanie-durant-la-nuit-du-21-au-22-novembre",
+                "note": "Position officielle française et rappel du droit international."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:44",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026",
+            "title": "Gaza — Six personnes tuées lors de deux frappes israéliennes le 24 novembre",
+            "body": "Selon des soignants et des responsables locaux cités par Reuters, deux frappes israéliennes ont tué au moins six Palestiniens à Gaza : trois personnes près d'un poste de police à Khan Younès, dont deux agents selon le ministère de l'Intérieur dirigé par le Hamas, et trois autres près du corridor de Netzarim. Cinq blessés ont été signalés à Khan Younès. L'armée israélienne affirme avoir visé des combattants dans les deux secteurs, sans apporter de précisions supplémentaires. Ces violences surviennent malgré le cessez-le-feu d'octobre 2025, dont Israël et le Hamas s'accusent mutuellement de ne pas respecter les dispositions. Le bilan reste attribué aux sources locales.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — Gaza : au moins six morts dans deux frappes du 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-least-three-palestinians-southern-gaza-medics-say-2026-11-24/",
+                "note": "Bilans attribués aux autorités locales ; justification militaire israélienne également rapportée."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:44",
+            "event_date": "2026-11-24",
+            "event_label": "24 novembre 2026 — enquête rapportée, responsabilité non établie",
+            "title": "Sécurité maritime — Enquête américaine sur des cyberattaques présumées contre des pétroliers",
+            "body": "Reuters rapporte une enquête du Wall Street Journal selon laquelle les autorités américaines examinent une possible implication iranienne dans des cyberattaques touchant des dizaines de navires transportant des produits énergétiques, certains ayant également reçu des menaces. L'Iran est cité comme suspect par les sources de l'enquête, mais Reuters n'a pas pu vérifier indépendamment ces informations ; d'autres auteurs potentiels sont également évoqués. Il ne s'agit pas d'une attribution officielle démontrée ni d'une preuve de nouveaux sabotages iraniens. Cette information est conservée comme signal de vigilance, distinct des incidents maritimes physiquement documentés.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — informations du WSJ sur des cyberattaques maritimes, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/world/middle-east/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports-2026-11-24/",
+                "note": "Enquête et soupçons rapportés, non attribution vérifiée."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:44",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — déclarations relayées le 24",
+            "title": "Détroit d'Ormuz — Trois pétroliers annoncés touchés par des mines, sans confirmation indépendante",
+            "body": "Les Gardiens de la révolution iraniens ont déclaré lundi 23 novembre que trois pétroliers ayant emprunté des routes qu'ils qualifient de non autorisées avaient heurté des mines et pris feu dans le détroit d'Ormuz. Reuters et Anadolu ont rapporté cette déclaration iranienne. Aucune liste vérifiée des trois navires ni constat indépendant de leurs dommages n'accompagne cette revendication. L'organisme britannique UKMTO signale par ailleurs des incidents contre des navires dans la région, mais ces avis ne confirment pas à eux seuls l'emploi de mines dans les trois cas revendiqués. La sécurité du transit maritime demeure un facteur critique du Code One.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Reuters — revendication iranienne concernant trois pétroliers, 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://www.reuters.com/business/energy/oil-holds-near-three-month-low-rising-supply-offsets-hormuz-threat-2026-11-24/",
+                "note": "Revendication rapportée au sujet du 23 novembre."
+              },
+              {
+                "label": "Anadolu — déclaration de la marine des Gardiens de la révolution",
+                "type": "Agence de presse",
+                "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-corps-navy-says-mine-blasts-set-3-oil-tankers-ablaze-in-strait-of-hormuz/4135182",
+                "note": "Déclaration iranienne, impacts non vérifiés."
+              },
+              {
+                "label": "UKMTO — signalements officiels d'incidents maritimes",
+                "type": "Source officielle",
+                "url": "https://www.ukmto.org/recent-incidents",
+                "note": "Avis de sécurité maritime distincts des revendications iraniennes."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:44",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — bilan houthi révisé",
+            "title": "Yémen — Frappes signalées sur les télécommunications à Hodeïda",
+            "body": "Des frappes ont été signalées le 23 novembre contre des installations de télécommunications et d'autres sites à Hodeïda, dans l'ouest du Yémen. Les autorités houthies les attribuent à la coalition dirigée par l'Arabie saoudite. Leurs bilans successifs ont varié : Associated Press rapportait initialement onze morts et dix-neuf blessés ; des comptes rendus ultérieurs citant les autorités houthies faisaient état de dix-sept morts et onze blessés. Les Houthis évoquent aussi des attaques contre des véhicules civils dans le gouvernorat de Lahj. Ni le nombre définitif de victimes ni les circonstances de chaque frappe n'ont pu être vérifiés indépendamment, et aucune réaction saoudienne n'était rapportée dans les dépêches consultées.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — frappes alléguées à Hodeïda et Lahj, 23 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/c2cb6de3515f887a5786c1147e918489",
+                "note": "Bilan préliminaire et absence de vérification indépendante."
+              },
+              {
+                "label": "AFP reprise par Dawn — bilan houthi révisé à dix-sept morts",
+                "type": "Agence de presse",
+                "url": "https://www.dawn.com/news/2046665/houthis-say-air-strikes-by-saudi-led-coalition-kill-17-in-yemen",
+                "note": "Bilan plus récent attribué au ministère houthi, sans confirmation indépendante."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:44",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — mesures adoptées par les États-Unis",
+            "title": "Iran — Nouvelles sanctions américaines contre des réseaux financiers",
+            "body": "Le département du Trésor des États-Unis a annoncé le 23 novembre des sanctions visant plus de deux douzaines de maisons de change, de sociétés écrans et de responsables qu'il accuse de participer au système bancaire parallèle utilisé pour contourner les restrictions visant l'Iran. Les sanctions financières sont une décision américaine effective, à distinguer des allégations fondant les inscriptions individuelles et d'une action militaire. Washington renforce ainsi sa pression économique alors que les négociations sur la crise régionale et le blocus naval restent sans accord.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Département du Trésor américain — Operation Economic Outcast, 23 novembre",
+                "type": "Source officielle",
+                "url": "https://home.treasury.gov/news/press-releases/sb0699",
+                "note": "Communiqué officiel sur les désignations et leur motivation."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-24T10:44",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026 — rencontres diplomatiques à Washington",
+            "title": "États-Unis–Qatar — Entretiens de Vance et Rubio sur la médiation avec l'Iran",
+            "body": "Le vice-président américain JD Vance et le secrétaire d'État Marco Rubio se sont entretenus séparément avec le Premier ministre qatari Mohammed ben Abdelrahmane Al-Thani à Washington le 23 novembre. Selon le compte rendu du département d'État rapporté par Associated Press, Rubio a salué les efforts de médiation du Qatar et la coordination pour la stabilité régionale. Ces échanges montrent que des canaux diplomatiques restent ouverts en dépit des tensions américano-iraniennes. Aucun accord de cessez-le-feu ni reprise officielle des négociations directes n'a été annoncé à l'issue de ces rencontres.",
+            "correction": false,
+            "sources": [
+              {
+                "label": "Associated Press — rencontres États-Unis–Qatar, publié le 24 novembre",
+                "type": "Agence de presse",
+                "url": "https://apnews.com/article/16e0c2cb05347cfcac068ec4aebb363f",
+                "note": "Rencontres du 23 novembre ; état des médiations et absence d'accord annoncé."
+              }
+            ]
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026",
+            "title": "Gaza : un employé de l’UNRWA tué près d’une installation d’eau",
+            "body": "Reuters rapporte au moins trois morts lors de deux frappes israéliennes distinctes dans la bande de Gaza, le 23 novembre, selon les autorités sanitaires locales et l’UNRWA. Parmi les victimes figure Adel Al-Helo, employé de l’UNRWA qui participait à des activités près d’un puits à Jabalia ; l’agence des Nations unies a confirmé son décès. Une autre frappe sur un véhicule à Gaza-ville a causé deux morts selon les secours. L’armée israélienne a indiqué examiner les informations relatives au premier incident. Cet épisode touche la sécurité de personnels et de services humanitaires essentiels ; les circonstances militaires exactes restent à établir.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-23",
+            "event_label": "23 novembre 2026",
+            "title": "Iran–États-Unis : nouvelles déclarations sur le blocus naval",
+            "body": "Le porte-parole du ministère iranien des Affaires étrangères Esmaeil Baghaei a déclaré le 23 novembre que Téhéran entendait recourir à tous les moyens disponibles pour s’opposer au blocus naval imposé par les États-Unis, qu’il qualifie d’agression militaire. Reuters rapporte cette position officielle ; elle ne prouve pas, à elle seule, une nouvelle frappe, un incident naval supplémentaire ou la rupture des négociations indirectes. La liberté de navigation et le risque d’interception armée demeurent sous surveillance renforcée.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T19:46",
+            "event_date": "2026-11-22",
+            "event_label": "22 novembre 2026",
+            "title": "Arabie saoudite : attaque revendiquée sur la raffinerie de Rabigh",
+            "body": "Les Houthis ont annoncé le 22 novembre avoir mené une opération visant la raffinerie de Rabigh, sur la côte saoudienne de la mer Rouge, et revendiquent un impact direct. Reuters a confirmé la revendication mais n’a pas établi l’existence de dommages ni leur étendue. Aucune confirmation saoudienne n’était disponible dans la dépêche examinée. Cette entrée constitue donc un signal concernant une infrastructure énergétique vitale, et non la confirmation qu’une raffinerie a été frappée ou endommagée.",
+            "correction": false,
+            "sources": []
+          },
+          {
+            "datetime": "2026-11-23T11:35",
+            "title": "Déclaration Allemagne–Qatar et suivi nucléaire iranien",
+            "body": "Lors de la visite de l’émir du Qatar en Allemagne les 20–21 novembre, les deux gouvernements ont publié une déclaration commune favorable à une solution à deux États, à l’accès humanitaire à Gaza, à la liberté de navigation et à une issue négociée au Yémen. Ils ont annoncé une coopération bilatérale en matière de médiation, non un accord de paix entre belligérants. Lors de la réunion du Conseil des gouverneurs de l’AIEA du 18 au 20 novembre, la France, l’Allemagne, le Royaume-Uni et les États-Unis ont demandé à l’Iran de rétablir l’accès des inspecteurs aux sites concernés, citant des lacunes persistantes dans la vérification des matières nucléaires. Ces difficultés ne démontrent pas un recours imminent à l’arme nucléaire. Une rencontre ministérielle UE–pays du Golfe est envisagée en décembre, sans date exacte confirmée.",
+            "correction": false,
+            "sources": [],
+            "event_date": "2026-11-21",
+            "event_label": "18–21 novembre 2026"
+          },
+          {
+            "datetime": "2026-11-23T11:35",
+            "title": "Contacts Washington–Doha–Téhéran et médiation",
+            "body": "Le 19 novembre à Berlin, selon deux sources citées par Axios, les émissaires américains Steve Witkoff et Jared Kushner ont rencontré des responsables qataris afin d’examiner la reprise des négociations avec l’Iran. Selon un responsable iranien cité par Reuters, une délégation qatarie s’est rendue à Téhéran le 20 novembre. Les contacts diplomatiques se poursuivent, mais ni nouveau cessez-le-feu ni date de négociation directe ne sont confirmés.",
+            "correction": false,
+            "sources": [],
+            "event_date": "2026-11-20",
+            "event_label": "19–20 novembre 2026"
+          },
+          {
+            "datetime": "2026-11-22T13:31",
+            "title": "Sanaa : frappe signalée sur une installation de carburant",
+            "correction": false,
+            "body": "Dans la nuit du 21 au 22 novembre, les autorités sanitaires administrées par les Houthis ont signalé une frappe aérienne sur une installation de carburant exploitée par la compagnie pétrolière publique à Sanaa. Leur porte-parole fait état de six employés blessés et de dommages au bâtiment de l’entreprise. Associated Press rapporte ces déclarations. L’auteur de la frappe, l’étendue exacte des dégâts et le bilan indépendant ne sont pas établis ; une attribution à l’Arabie saoudite ne doit pas être présentée comme un fait confirmé.",
+            "sources": [],
+            "event_date": "2026-11-22",
+            "event_label": "21–22 novembre 2026"
+          },
+          {
+            "datetime": "2026-11-22T13:31",
+            "title": "Cisjordanie : incendies de véhicules et de propriétés palestiniennes",
+            "correction": false,
+            "body": "Dans la nuit du 21 au 22 novembre, plusieurs véhicules et biens appartenant à des Palestiniens ont été incendiés dans des localités de Cisjordanie occupée. Des colons israéliens sont soupçonnés d’avoir participé à ces attaques. La police israélienne a annoncé une enquête sur les incendies et des inscriptions retrouvées sur place. Gadi Eisenkot a condamné ces actes en les qualifiant, dans une déclaration politique, de « terrorisme juif » ; cette qualification ne vaut pas décision judiciaire. Les responsabilités individuelles restent à établir.",
+            "sources": [],
+            "event_date": "2026-11-22",
+            "event_label": "21–22 novembre 2026"
+          },
+          {
+            "datetime": "2026-11-22T13:31",
+            "title": "Bahreïn : bilan corrigé des attaques du 21 novembre",
+            "correction": false,
+            "body": "Le ministère de l’Intérieur de Bahreïn a révisé le bilan des attaques attribuées à l’Iran survenues le 21 novembre : deux personnes sont désormais signalées blessées, un résident pakistanais dans un état critique et un citoyen bahreïni dans un état stable. Cette annonce du 22 novembre corrige le premier bilan public faisant état de dommages matériels sans blessés signalés ; elle ne correspond pas à une nouvelle attaque survenue ce dimanche. Les Gardiens de la révolution iraniens revendiquent des attaques visant des positions militaires américaines sur le territoire bahreïni, sans confirmation indépendante de leurs résultats.",
+            "sources": [],
+            "event_date": "2026-11-22",
+            "event_label": "22 novembre 2026 — révision du bilan du 21 novembre"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-21T09:18",
+            "title": "Hodeïda : frappes sur le port et menaces contre les ports saoudiens",
+            "body": "La coalition dirigée par l’Arabie saoudite a déclaré avoir frappé le port de Hodeïda, au Yémen, le 20 novembre. Elle affirme avoir visé des capacités utilisées pour le transport d’armes et de missiles. Reuters confirme l’annonce de la frappe, mais la finalité militaire exacte et l’étendue des dégâts ne sont pas vérifiées indépendamment. Le ministre yéménite de l’Information a affirmé que le port restait opérationnel. Les Houthis ont menacé de viser des ports saoudiens de la mer Rouge et ont revendiqué des attaques contre une centrale électrique et un port dans le sud de l’Arabie saoudite ; la coalition affirme avoir intercepté deux missiles. Le bilan civil et les conséquences sur l’approvisionnement de la population restent à établir. L’événement accroît la vigilance sur les infrastructures portuaires et la sécurité maritime.",
+            "sources": [],
+            "event_date": "2026-11-20",
+            "event_label": "20 novembre 2026"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-21T09:18",
+            "title": "OCHA : capacités hospitalières et abris endommagés à Gaza",
+            "body": "Le rapport humanitaire de l’OCHA publié le 18 novembre précise plusieurs faits antérieurs à l’ouverture de ce suivi. Selon l’OMS citée par l’OCHA, une frappe israélienne du 12 novembre sur le service de chirurgie de l’hôpital Nasser, à Khan Younès, a causé six morts et au moins 27 blessés ; les installations chirurgicales ont subi d’importants dégâts. Le ministère de la Santé de Gaza fait état de 1 650 morts signalés depuis le cessez-le-feu d’octobre 2025 au 16 novembre, contre 1 613 au 9 novembre : ce bilan est attribué à cette autorité et n’est pas un décompte indépendant de l’OCHA. Les évaluations provisoires de l’OCHA indiquent qu’environ 226 000 personnes ont pu être touchées par les pluies des 6 au 8 novembre et que plus de 40 000 abris ont subi des dommages. Il s’agit d’un complément documentaire sur la crise humanitaire, et non d’événements tous survenus le 18 novembre.",
+            "sources": [],
+            "event_date": "2026-11-18",
+            "event_label": "18 novembre 2026 — rapport sur des faits antérieurs"
+          },
+          {
+            "correction": false,
+            "datetime": "2026-11-19T22:08",
+            "title": "Situation initiale — Gaza, Cisjordanie, Iran, Liban et Golfe",
+            "body": "Gaza et Cisjordanie — Dans son rapport du 13 novembre, l’OCHA décrit une situation humanitaire toujours grave à Gaza malgré le cessez-le-feu d’octobre 2025. L’agence signale également des déplacements de population et des violences en Cisjordanie. Le bilan de 1 613 morts depuis l’accord jusqu’au 9 novembre, qu’elle relaie, est attribué au ministère de la Santé de Gaza et ne constitue pas un décompte indépendant de l’OCHA.\nIran et pays du Golfe, 17–18 novembre — Selon Reuters et Associated Press, des forces américaines ont frappé un site militaire sur l’île iranienne de Qeshm. Les autorités iraniennes revendiquent des attaques contre des installations militaires américaines situées à Bahreïn et au Koweït. Ces éléments concernent des installations à l’étranger, non le territoire des États-Unis ; les effets exacts de certaines attaques restent à confirmer.\nLiban et péninsule Arabique, 19 novembre — Associated Press rapporte de nouvelles frappes israéliennes au Liban contre une installation que l’armée israélienne présente comme liée au Hezbollah. L’agence fait aussi état d’attaques au Yémen et de débris de missile tombés à Riyad, selon la coalition dirigée par l’Arabie saoudite.\nVolet diplomatique — Des démarches de médiation régionales sont signalées. Leur portée doit être évaluée à partir d’accords précis, de leur application effective et de leurs conséquences pour les civils.",
+            "sources": [],
+            "event_date": "2026-11-19",
+            "event_label": "19 novembre 2026 — point de situation initial"
+          }
+        ],
+        "watch_up": [
+          "Extension confirmée des affrontements directs à de nouveaux États ou à des infrastructures civiles vitales.",
+          "Hausse majeure des victimes civiles ou attaques répétées contre les services essentiels.",
+          "Perturbation durable et élargie de la navigation dans le Golfe ou en mer Rouge.",
+          "Rupture des médiations accompagnée d’une intensification militaire, ou menace nucléaire crédible et documentée."
+        ],
+        "slug": "proche-orient-israel-palestine-iran-escalade-regionale",
+        "why_level": "Le Code One régional existant est maintenu en raison de la pluralité des fronts suivis, des risques pour les populations et les infrastructures civiles ainsi que des tensions maritimes documentées dans la chronologie. Les initiatives de stabilisation et de médiation demeurent à suivre ; leur annonce ne suffit pas à démontrer leur application. Les responsabilités et bilans contestés restent attribués aux sources. Ce maintien n’établit ni une extension générale du conflit ni un niveau individuel pour chaque dossier régional ; il ne constitue pas une nouvelle évaluation complète.",
+        "visible": true,
+        "watch_down": [
+          "Arrêt durable et vérifiable des attaques entre États et contre des pays tiers.",
+          "Respect contrôlé des cessez-le-feu et amélioration effective de l’accès humanitaire.",
+          "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
+          "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
+        ],
+        "last_update": "2026-12-06T11:13",
+        "status": "suivi",
+        "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
+        "sources": [
+          {
+            "label": "OCHA — rapport humanitaire, 13 novembre 2026",
+            "type": "Organisation internationale",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026",
+            "note": "Données attribuées, période de référence du 3 au 9 novembre pour Gaza ; volet Cisjordanie."
+          },
+          {
+            "label": "Reuters — frappes entre l’Iran, les États-Unis et dans le Golfe, 17–18 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/bahrain-warns-potential-threat-urges-residents-seek-safety-2026-11-17/",
+            "note": "Échanges de frappes et déclarations des différentes parties."
+          },
+          {
+            "label": "Associated Press — bilan régional du 19 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/saudi-yemen-war-iran-november-19-2026-e72472c557057943cab32010666b29bf",
+            "note": "Liban, Yémen, Arabie saoudite, Irak et détroit d’Ormuz ; distinguer affirmations militaires et faits confirmés."
+          },
+          {
+            "label": "Associated Press via OPB — démarches diplomatiques régionales, 19 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.opb.org/article/2026/11/18/mideast-nations-ramp-up-efforts-to-avert-all-out-war-as-israel-urges-iran-strikes-officials-say/",
+            "note": "Efforts de médiation rapportés avec attribution à des responsables régionaux anonymes."
+          },
+          {
+            "label": "OCHA — rapport humanitaire du 18 novembre 2026",
+            "type": "Organisation internationale",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026",
+            "note": "Hôpital Nasser, bilan rapporté par le ministère de la Santé de Gaza, pluies et abris."
+          },
+          {
+            "label": "Reuters — frappes sur Hodeïda et tensions en mer Rouge, 20 novembre 2026",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-strike-saudi-red-sea-ports-2026-11-20/",
+            "note": "Annonces et revendications attribuées à la coalition, aux Houthis et au ministre yéménite de l’Information."
+          },
+          {
+            "label": "Associated Press — Sanaa et violences en Cisjordanie, 22 novembre 2026",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/mideast-houthis-west-bank-november-22-2026-8d1680a23d592667db1ce1969b55b4f2",
+            "note": "Informations attribuées aux autorités houthies et enquête annoncée par la police israélienne."
+          },
+          {
+            "label": "Reuters — Bahreïn : bilan révisé des attaques du 21 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/bahrain-warns-residents-potential-threat-iran-conflict-persists-2026-11-21/",
+            "note": "Deux blessés selon le ministère de l’Intérieur du Bahreïn ; revendications des Gardiens de la révolution attribuées."
+          },
+          {
+            "label": "Axios — rencontre entre émissaires américains et représentants du Qatar, 20 novembre",
+            "type": "Média",
+            "url": "https://www.axios.com/2026/11/20/witkoff-kushner-meet-qatari-mediators-iran",
+            "note": "Rencontre rapportée par deux sources ; aucun accord annoncé."
+          },
+          {
+            "label": "Reuters — contacts irano-qataris, 21 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/qatari-delegation-visits-tehran-talks-iranian-official-says-2026-11-21/",
+            "note": "Visite attribuée à une déclaration d’un responsable iranien."
+          },
+          {
+            "label": "Qatar — déclaration conjointe avec l’Allemagne, 21 novembre",
+            "type": "Source officielle",
+            "url": "https://mofa.gov.qa/en/latest-articles/statements/joint-declarationon-the-occasion-of-the-state-visit-of-the-emir-of-the-state-of-qatarto-the-federal-republic-of-germany",
+            "note": "Gaza, Yémen, navigation et coopération pour la médiation."
+          },
+          {
+            "label": "France, Allemagne, Royaume-Uni et États-Unis — déclaration au Conseil des gouverneurs de l’AIEA",
+            "type": "Source officielle",
+            "url": "https://www.gov.uk/government/speeches/quad-statement-to-iaea-board-of-governors-november-2026",
+            "note": "Position des quatre pays et référence aux rapports de l’AIEA."
+          },
+          {
+            "label": "Conseil de l’UE — conclusions Affaires étrangères, 16 novembre",
+            "type": "Source officielle",
+            "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/11/16/",
+            "note": "Annonce de la prochaine concertation avec les pays du Golfe."
+          },
+          {
+            "label": "Reuters — Gaza : trois morts dont un employé de l’UNRWA, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/israeli-strike-kills-worker-with-un-palestinian-agency-gaza-agency-says-2026-11-23/",
+            "note": "Décès confirmé par l’UNRWA et bilans attribués aux autorités sanitaires."
+          },
+          {
+            "label": "Reuters — Iran et blocus naval américain, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-use-all-available-tools-confront-us-naval-blockade-2026-11-23/",
+            "note": "Déclaration officielle iranienne, non annonce d’attaque."
+          },
+          {
+            "label": "Reuters — revendication houthie concernant Rabigh, 22 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-rabigh-oil-refinery-2026-11-22/",
+            "note": "Impacts et dommages non confirmés indépendamment."
+          },
+          {
+            "label": "Reuters — Gaza : au moins six morts dans deux frappes du 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-least-three-palestinians-southern-gaza-medics-say-2026-11-24/",
+            "note": "Bilans attribués aux autorités locales ; justification militaire israélienne également rapportée."
+          },
+          {
+            "label": "Reuters — informations du WSJ sur des cyberattaques maritimes, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports-2026-11-24/",
+            "note": "Enquête et soupçons rapportés, non attribution vérifiée."
+          },
+          {
+            "label": "Reuters — revendication iranienne concernant trois pétroliers, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/business/energy/oil-holds-near-three-month-low-rising-supply-offsets-hormuz-threat-2026-11-24/",
+            "note": "Revendication rapportée au sujet du 23 novembre."
+          },
+          {
+            "label": "Anadolu — déclaration de la marine des Gardiens de la révolution",
+            "type": "Agence de presse",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-corps-navy-says-mine-blasts-set-3-oil-tankers-ablaze-in-strait-of-hormuz/4135182",
+            "note": "Déclaration iranienne, impacts non vérifiés."
+          },
+          {
+            "label": "UKMTO — signalements officiels d'incidents maritimes",
+            "type": "Source officielle",
+            "url": "https://www.ukmto.org/recent-incidents",
+            "note": "Avis de sécurité maritime distincts des revendications iraniennes."
+          },
+          {
+            "label": "Associated Press — frappes alléguées à Hodeïda et Lahj, 23 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/c2cb6de3515f887a5786c1147e918489",
+            "note": "Bilan préliminaire et absence de vérification indépendante."
+          },
+          {
+            "label": "AFP reprise par Dawn — bilan houthi révisé à dix-sept morts",
+            "type": "Agence de presse",
+            "url": "https://www.dawn.com/news/2046665/houthis-say-air-strikes-by-saudi-led-coalition-kill-17-in-yemen",
+            "note": "Bilan plus récent attribué au ministère houthi, sans confirmation indépendante."
+          },
+          {
+            "label": "Département du Trésor américain — Operation Economic Outcast, 23 novembre",
+            "type": "Source officielle",
+            "url": "https://home.treasury.gov/news/press-releases/sb0699",
+            "note": "Communiqué officiel sur les désignations et leur motivation."
+          },
+          {
+            "label": "Associated Press — rencontres États-Unis–Qatar, publié le 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/16e0c2cb05347cfcac068ec4aebb363f",
+            "note": "Rencontres du 23 novembre ; état des médiations et absence d'accord annoncé."
+          },
+          {
+            "label": "Reuters — nouvelle attaque contre une tour de Riyad, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/",
+            "note": "Attaque et bilan rapportés ; attribution à distinguer d’une revendication."
+          },
+          {
+            "label": "Financial Times — attaque contre le siège du fonds souverain saoudien",
+            "type": "Média",
+            "url": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24",
+            "note": "Identification du bâtiment et contexte."
+          },
+          {
+            "label": "Associated Press — Aden, Iran et Gaza, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5",
+            "note": "Déclarations des autorités yéménites et iraniennes et bilans attribués aux sources locales."
+          },
+          {
+            "label": "Reuters — décès d’un responsable de la sécurité intérieure du Hamas, 24 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/israeli-airstrike-kills-senior-hamas-security-official-gaza-hamas-sources-say-2026-11-24/",
+            "note": "Identification attribuée aux sources du Hamas ; complément à l’édition du matin."
+          },
+          {
+            "label": "UKMTO — avis maritime 219-26, incident du 23 novembre",
+            "type": "Source officielle",
+            "url": "https://www.ukmto.org/recent-incidents?gsid=745e071d-c4fc-42ab-8dca-d38952901465",
+            "note": "Rapport vérifié concernant trois navires, nature des projectiles non établie."
+          },
+          {
+            "label": "France Diplomatie — déclaration sur les attaques de colons en Cisjordanie, 23 novembre",
+            "type": "Source officielle",
+            "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/israelpalestine-attaques-de-colons-israeliens-en-cisjordanie-durant-la-nuit-du-21-au-22-novembre",
+            "note": "Position officielle française et rappel du droit international."
+          },
+          {
+            "label": "Reuters repris par The News — Hodeïda et menaces portuaires, 25 novembre",
+            "url": "https://www.thenews.pk/liveblog/us-israel-strike-iran",
+            "note": "Dépêches attribuant les annonces aux parties.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — avertissement d’évacuation",
+            "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-issues-evacuation-warning-yemens-hodeidah-port-2026-11-24/",
+            "note": "Annonce de la coalition.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — revendication houthie et réponse saoudienne",
+            "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/",
+            "note": "Déclarations contradictoires et observations satellitaires.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — déclaration iranienne sur Ormuz",
+            "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+            "note": "Revendication iranienne non corroborée indépendamment.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Gouvernement britannique — communiqué du 24 novembre",
+            "url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+            "note": "Décision officielle et exception humanitaire.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Parlement britannique — déclaration écrite",
+            "url": "https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Lords-2026-11-24.pdf",
+            "note": "Confirmation parlementaire des mesures.",
+            "type": "Source officielle"
+          },
+          {
+            "label": "Reuters — situation économique iranienne, 25 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/",
+            "note": "Déclarations gouvernementales et statistiques iraniennes rapportées."
+          },
+          {
+            "label": "Reuters — déclaration conjointe Trump–Rutte, 26 novembre",
+            "type": "Agence de presse",
+            "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/",
+            "note": "Compte rendu de la rencontre du 25 novembre, publié le 26 à 04 h 20 UTC."
+          },
+          {
+            "label": "Reuters — frappe du 25 novembre",
+            "url": "https://www.reuters.com/world/middle-east/israeli-strike-kills-hamas-official-his-wife-children-2026-11-25/",
+            "note": "Confirmation israélienne du décès du responsable et bilan familial attribué aux sources locales.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Associated Press — synthèse du 25 novembre",
+            "url": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e",
+            "note": "Bilans locaux et déclarations des parties.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Associated Press — bilan du 26 novembre",
+            "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+            "note": "Dépêche ouverte ; informations attribuées aux hôpitaux, autorités israéliennes et UKMTO.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters via Arab News — 26 novembre",
+            "url": "https://www.arabnews.com/middle-east/ukmto-reports-explosion-near-tanker-west-of-dubai-3014072",
+            "note": "Dépêche citant l’avis UKMTO ; avis original non consulté.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Associated Press — synthèse actualisée du 26 novembre",
+            "url": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+            "note": "Déclarations nationales et avis maritime relayés; article ouvert.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — marchés et infrastructures, 27 novembre",
+            "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
+            "note": "Dépêche ouverte, conséquences énergétiques.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Associated Press — alerte alimentaire ONU",
+            "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762",
+            "note": "Article ouvert; incohérence de millésime dans la période rapportée, chiffres non repris.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "Reuters — ratification turque",
+            "url": "https://www.reuters.com/world/asia-pacific/erdogan-completes-turkeys-ratification-mecca-defence-pact-2026-11-27/",
+            "note": "Article ouvert, citant le journal officiel turc.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "AP — actualités régionales du 27 novembre",
+            "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+            "note": "Article ouvert, déclarations et bilans attribués.",
+            "type": "Agence de presse"
+          },
+          {
+            "label": "AP — intervention maritime américaine",
+            "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
+            "note": "Déclaration du commandement américain relayée le 27 novembre.",
+            "type": "Agence de presse"
+          }
+        ],
+        "seo_description": "Proche-Orient : synthèse du 4 décembre 2026, situation humanitaire, initiatives de stabilisation, tensions régionales et Code One de Diploval.",
+        "category": "Géopolitique · Proche-Orient"
+      }
     }
   ]
 }

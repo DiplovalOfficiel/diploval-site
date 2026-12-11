@@ -1705,6 +1705,165 @@
       "published_at": "2026-12-10T13:19:01+01:00",
       "validated_on": "2026-12-10",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur07-cyprus-crossings-20261210",
+      "dossier_id": "EUR-07",
+      "event_date": "2026-12-10",
+      "title": "Chypre — Accord sur deux nouveaux points de passage",
+      "summary": "Lors de la rencontre tripartite du 10 décembre à New York, les dirigeants chypriotes grec et turc conviennent d’ouvrir deux points de passage supplémentaires et de poursuivre les mesures de confiance. António Guterres salue cette avancée. La mise en service des passages et la reprise de négociations de règlement global restent à établir.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Reuters — 11 décembre",
+          "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/"
+        },
+        {
+          "label": "Cyprus Mail — 11 décembre",
+          "url": "https://www.cyprus-mail.com/2026/12/11/christodoulides-offered-e5m-for-un-control-of-varosha-after-crossings-agreed"
+        },
+        {
+          "label": "ONU — déclaration du secrétaire général à la presse, vidéo du 11 décembre",
+          "url": "https://www.youtube.com/watch?v=CirkOb8015w"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-us-humanitarian-truce-20261209",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-09",
+      "title": "Soudan — Washington appelle à une trêve humanitaire de 90 jours",
+      "summary": "Le 9 décembre, Marco Rubio demande une suspension des hostilités d’au moins 90 jours afin de faciliter l’accès humanitaire. Le secrétaire d’État américain souligne les difficultés de la médiation dans le contexte des soutiens extérieurs aux parties. Cette proposition ne constitue ni un accord entre les belligérants ni une trêve entrée en vigueur.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Sudan Tribune — déclaration du 9 décembre",
+          "url": "https://sudantribune.com/article/322183"
+        },
+        {
+          "label": "Al Jazeera — 10 décembre",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-blue-nile-msf-20261210",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-10",
+      "title": "Soudan — MSF alerte sur l’aggravation des besoins dans le Nil Bleu",
+      "summary": "Le 10 décembre, Médecins Sans Frontières décrit une forte augmentation des déplacements et des besoins humanitaires dans le Nil Bleu, sur fond d’intensification des affrontements. L’ONU avait également alerté le 9 décembre sur la progression des déplacements. Les besoins en abris, eau et soins et la sécurité des équipes humanitaires restent prioritaires. Il s’agit d’une nouvelle alerte documentaire, non d’un décompte additionnel des déplacés déjà recensés.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "MSF — communiqué du 10 décembre",
+          "url": "https://www.msf.org/humanitarian-needs-soar-fighting-escalates-blue-nile-state"
+        },
+        {
+          "label": "ONU Genève — index des actualités du 9 décembre",
+          "url": "https://www.ungeneva.org/en/news-media/news-list?destination=&page=0"
+        },
+        {
+          "label": "The Manila Times — reprise du bulletin ONU du 9 décembre",
+          "url": "https://s14255.pcdn.co/2026/12/10/world/un-news/world-news-in-brief-2-billion-appeal-for-myanmar-blue-nile-displacement-doubles-in-sudan-pregnant-women-at-risk-in-yemen/2487355"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi08-humanitarian-plan-2027-20261209",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-12-09",
+      "title": "Myanmar — Appel humanitaire de 2 milliards de dollars pour 2027",
+      "summary": "L’ONU et ses partenaires lancent le 9 décembre le plan de réponse humanitaire 2027, avec un objectif de 2 milliards de dollars pour assister 11,1 millions de personnes. Le plan est publié le 10 décembre. Il s’agit d’un besoin de financement et d’un objectif d’assistance, non de sommes déjà versées ou de bénéficiaires déjà pris en charge. La protection des populations et l’accès humanitaire restent essentiels.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU Myanmar — annonce du 9 décembre",
+          "url": "https://myanmar.un.org/en/327295-un-and-humanitarian-partners-appeal-us2-billion-assist-111-million-people-myanmar-2027"
+        },
+        {
+          "label": "ONU Myanmar — plan publié le 10 décembre (même dispositif)",
+          "url": "https://myanmar.un.org/en/327375-myanmar-humanitarian-needs-and-response-plan-2027"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame01-carrefour-displacement-20261209",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-09",
+      "title": "Haïti — Déplacements de population à Carrefour",
+      "summary": "Associated Press rapporte le 9 décembre que des centaines d’habitants fuient Carrefour tandis que les forces haïtiennes et leurs partenaires intensifient les opérations contre les groupes armés. Le 10 décembre, Gazette Haïti rapporte les annonces gouvernementales relatives à l’accueil des familles déplacées et à la poursuite des opérations. Le retour durable à la sécurité n’est pas établi ; la protection des civils et l’accès aux secours restent à suivre.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Associated Press — 9 décembre",
+          "url": "https://apnews.com/article/c2727e9b081822b8e861b4d227416a71"
+        },
+        {
+          "label": "Gazette Haïti — 10 décembre",
+          "url": "https://ftp.gazettehaiti.com/index.php/node/14666"
+        },
+        {
+          "label": "OCHA — bulletin du 10 décembre relayé par Humara",
+          "url": "https://humara.org/report/1477c215-b32d-4b58-9074-a192190767ac"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor02-return-recovery-20261207",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-07",
+      "title": "Liban — Le retour des familles déplacées ne suffit pas à rétablir leurs conditions de vie",
+      "summary": "Dans un point de situation du 7 décembre, les Nations unies décrivent les difficultés des familles revenues dans le sud du Liban : dégâts aux logements, services essentiels et moyens de subsistance, notamment agricoles. La restauration des conditions de vie et le respect durable de la cessation des hostilités sont des enjeux distincts du retour physique des populations.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU au Liban — article de l’ONU du 7 décembre, repris le 8",
+          "url": "https://lebanon.un.org/en/327225-lebanon-two-years-after-conflict-return-not-recovery-displaced-families"
+        },
+        {
+          "label": "ONU Genève — point de situation du 7 décembre",
+          "url": "https://www.unognewsroom.org/story/en/3354/update-on-the-situation-in-lebanon-un-lebanon"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi07-reciprocal-strikes-20261209",
+      "dossier_id": "ASI-07",
+      "event_date": "2026-12-09",
+      "title": "Afghanistan–Pakistan — Nouvelles frappes réciproques revendiquées",
+      "summary": "Les 8 et 9 décembre, les autorités pakistanaises et afghanes font état de nouvelles frappes transfrontalières, qu’elles présentent comme des réponses à des attaques antérieures. Reuters et Associated Press rapportent des versions et des bilans divergents. Il convient de distinguer les revendications des parties des faits indépendamment établis. La protection des populations et la recherche d’un cadre de dialogue restent prioritaires.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters via Investing.com — 9 décembre",
+          "url": "https://www.investing.com/news/world-news/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes-5074542"
+        },
+        {
+          "label": "Associated Press — 9 décembre",
+          "url": "https://apnews.com/article/c961b5c680deab3eeb55552867b59509"
+        }
+      ],
+      "published_at": "2026-12-11T21:45:03+01:00",
+      "validated_on": "2026-12-11",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []

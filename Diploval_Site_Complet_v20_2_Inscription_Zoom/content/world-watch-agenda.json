@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-11",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -88,11 +88,11 @@
       "end": "2026-12-07",
       "title": "Doha Forum",
       "where": "Doha, Qatar",
-      "status": "en_cours",
-      "focus": "Ouverture confirmée le 5 décembre. Les participants abordent notamment la médiation Iran–États-Unis, Gaza et la coopération régionale. Les échanges du premier jour ne constituent pas un accord de paix. Programme principal les 5–6 ; événements partenaires le 7.",
+      "status": "resultats",
+      "focus": "Programme principal clôturé le 6 décembre ; rencontres partenaires et Forum de la médiation le 7. Appels à la désescalade et à la reprise des négociations, notamment sur les conflits régionaux. Aucun accord de paix général n’est établi.",
       "source": {
-        "label": "Euronews — compte rendu de l’ouverture du 5 décembre",
-        "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
+        "label": "Doha Forum — communiqué de clôture du 6 décembre",
+        "url": "https://dohaforum.org/press-releases/doha-forum-2026-closes-main-program-with-calls-for-de-escalation-and-resumption-of-negotiations"
       },
       "dossiers": [
         "MOR-01",
@@ -136,11 +136,11 @@
       "end": "2026-12-10",
       "title": "Conférence des Nations unies sur l’eau",
       "where": "Abou Dhabi, Émirats arabes unis",
-      "status": "annoncee",
-      "focus": "Sécurité hydrique, accès à l’eau et coopération internationale ; ODD 6.",
+      "status": "resultats",
+      "focus": "Conférence clôturée le 10 décembre à Abu Dhabi. L’ONU annonce des engagements de financement, de nouveaux partenariats et initiatives visant l’accès à l’eau et à l’assainissement. Les engagements ne constituent pas des financements déjà versés ; leur réalisation reste à suivre.",
       "source": {
-        "label": "ONU — dates révisées",
-        "url": "https://sdgs.un.org/conferences/water2026/documentation"
+        "label": "ONU — communiqué de clôture du 10 décembre",
+        "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/"
       },
       "dossiers": []
     },
@@ -150,15 +150,16 @@
       "end": "2026-12-10",
       "title": "Chypre — rencontre tripartite avec le secrétaire général de l’ONU",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Poursuite du dialogue et examen des mesures de confiance.",
+      "status": "resultats",
+      "focus": "Rencontre tenue le 10 décembre. Accord annoncé sur deux nouveaux points de passage et poursuite des mesures de confiance ; reprise de négociations globales non établie.",
       "source": {
-        "label": "ONU — mission de bons offices, 2 décembre",
-        "url": "https://uncyprustalks.unmissions.org/en/news/representatives-of-the-two-cypriot-leaders-meet-ahead-of-10-december-trilateral"
+        "label": "Reuters — résultats publiés le 11 décembre",
+        "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/"
       },
       "dossiers": [
         "EUR-07"
-      ]
+      ],
+      "event_uid": "ww-eur07-cyprus-crossings-20261210"
     },
     {
       "id": "eu-fac-2026-12",
@@ -293,11 +294,11 @@
       "end": "2026-12-07",
       "title": "Conférence de haut niveau sur l’humanité dans la guerre",
       "where": "Mer Morte, Jordanie",
-      "status": "annoncee",
-      "focus": "Renforcer l’engagement politique pour le droit international humanitaire. Protection des civils, des personnels de santé et accès aux secours ; participation du secrétaire général de l’ONU annoncée. La Commission européenne confirme le 4 décembre la participation de la commissaire Hadja Lahbib, aux côtés de représentants de plus de 100 pays et d’organisations internationales.",
+      "status": "resultats",
+      "focus": "Conférence tenue le 7 décembre. Adoption de la Déclaration sur la préservation de l’humanité dans la guerre : réaffirmation du respect du droit international humanitaire et de la protection des civils. La traduction des engagements en mesures concrètes reste à suivre.",
       "source": {
-        "label": "Commission européenne — annonce du 4 décembre",
-        "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commissioner-lahbib-reaffirm-eu-commitment-international-humanitarian-law-humanity-war-conference-2026-12-04_en"
+        "label": "CICR — compte rendu et déclaration du 7 décembre",
+        "url": "https://www.icrc.org/en/article/drawing-humanitys-red-line-states-meet-jordan-uphold-rules-war"
       },
       "dossiers": []
     },
