@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-12",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -15,6 +15,88 @@
         "url": "https://transcripts.un.org/en/asset/k1n/k1ngmw9zuc"
       },
       "dossiers": []
+    },
+    {
+      "id": "baghdad-erbil-dialogue-20261201",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "title": "Irak — Dialogue national Bagdad–Erbil",
+      "where": "Bagdad, Irak",
+      "status": "resultats",
+      "focus": "Accord partiel annoncé ; suivi de son application et des désaccords restant ouverts.",
+      "source": {
+        "label": "Conseil supérieur de la magistrature irakienne — communiqué du 1er décembre",
+        "url": "https://www.sjc.iq/view-en.81299/"
+      },
+      "dossiers": [
+        "MOR-05"
+      ],
+      "event_uid": "ww-mor05-baghdad-erbil-dialogue-20261201"
+    },
+    {
+      "id": "china-dprk-2026-12",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "title": "Rencontre Chine–Corée du Nord",
+      "where": "Pékin, Chine",
+      "status": "tenue",
+      "focus": "Relations bilatérales et enjeux nucléaires ; consulter le suivi documenté.",
+      "source": {
+        "label": "Associated Press — analyse du sommet, 2 décembre",
+        "url": "https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73"
+      },
+      "dossiers": [
+        "ASI-04"
+      ],
+      "event_uid": "ww-asi04-china-dprk-dialogue-20261203"
+    },
+    {
+      "id": "pap-session-2026",
+      "start": "2026-12-01",
+      "end": "2026-12-15",
+      "title": "Session du Parlement panafricain",
+      "where": "Midrand, Afrique du Sud",
+      "status": "en_cours",
+      "focus": "Travaux préparatoires dès le 1er décembre ; ouverture officielle le 7 décembre, session plénière jusqu’au 15 décembre selon le calendrier du Parlement et le communiqué du 7. Prévention des conflits, alerte précoce et diplomatie parlementaire. Clôture et décisions définitives à vérifier.",
+      "source": {
+        "label": "Parlement panafricain — ouverture du 7 décembre",
+        "url": "https://pap.au.int/en/news/press-releases/2026-12-07/chads-speaker-calls-africa-speak-one-voice-opening-pan-africa"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "usa-azerbaijan-2026-12",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "title": "Rencontre États-Unis–Azerbaïdjan",
+      "where": "Washington, États-Unis",
+      "status": "tenue",
+      "focus": "Partenariat stratégique ; distinct du traité de paix arméno-azerbaïdjanais.",
+      "source": {
+        "label": "Maison-Blanche — cérémonie de signature du 1er décembre",
+        "url": "https://www.whitehouse.gov/gallery/president-donald-j-trump-hosts-a-bilateral-meeting-with-president-ilham-aliyev-of-azerbaijan-december-1-2026/"
+      },
+      "dossiers": [
+        "EUR-06"
+      ],
+      "event_uid": "ww-eur06-usa-azerbaijan-partnership-20261201"
+    },
+    {
+      "id": "cyprus-preparation-2026-12",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "title": "Chypre — réunion préparatoire sous l’égide de l’ONU",
+      "where": "Nicosie, Chypre",
+      "status": "tenue",
+      "focus": "Mesures de confiance et préparation du 10 décembre.",
+      "source": {
+        "label": "ONU — mission de bons offices, 2 décembre",
+        "url": "https://uncyprustalks.unmissions.org/en/news/representatives-of-the-two-cypriot-leaders-meet-ahead-of-10-december-trilateral"
+      },
+      "dossiers": [
+        "EUR-07"
+      ],
+      "event_uid": "ww-eur07-cyprus-preparations-20261202"
     },
     {
       "id": "nato-ministers-2026-12",
@@ -35,21 +117,38 @@
       "event_uid": "ww-eur02-nato-ministerial-20261202"
     },
     {
-      "id": "cyprus-preparation-2026-12",
+      "id": "un-yemen-2026-12",
       "start": "2026-12-02",
       "end": "2026-12-02",
-      "title": "Chypre — réunion préparatoire sous l’égide de l’ONU",
-      "where": "Nicosie, Chypre",
+      "title": "Conseil de sécurité de l’ONU — Yémen",
+      "where": "New York, États-Unis",
       "status": "tenue",
-      "focus": "Mesures de confiance et préparation du 10 décembre.",
+      "focus": "Exposé de l’envoyé spécial et perspectives de négociation.",
       "source": {
-        "label": "ONU — mission de bons offices, 2 décembre",
-        "url": "https://uncyprustalks.unmissions.org/en/news/representatives-of-the-two-cypriot-leaders-meet-ahead-of-10-december-trilateral"
+        "label": "ONU — point de presse du 2 décembre, compte rendu officiel",
+        "url": "https://www.youtube.com/watch?v=6exM5mayVNg"
       },
       "dossiers": [
-        "EUR-07"
+        "MOR-06"
       ],
-      "event_uid": "ww-eur07-cyprus-preparations-20261202"
+      "event_uid": "ww-mor06-negotiations-20261202"
+    },
+    {
+      "id": "eco-tehran-2026",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "title": "18e sommet de l’Organisation de coopération économique",
+      "where": "Téhéran, Iran",
+      "status": "tenue",
+      "focus": "Le 4 décembre, le Premier ministre pakistanais renouvelle son offre de médiation entre l’Iran et les États-Unis. Cette proposition ne constitue pas un accord de reprise des négociations.",
+      "source": {
+        "label": "Radio Pakistan — intervention du 4 décembre",
+        "url": "https://www.radio.gov.pk/04-12-2026/pm-calls-on-eco-member-states-to-make-collective-efforts-for-regional-prosperity"
+      },
+      "dossiers": [
+        "ASI-07",
+        "MOR-03"
+      ]
     },
     {
       "id": "osce-lugano-2026",
@@ -69,16 +168,30 @@
       "event_uid": "ww-eur02-osce-lugano-20261203"
     },
     {
+      "id": "doha-mediation-protection-20261204",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "title": "Doha — Déclaration sur la protection de la médiation dans les conflits armés",
+      "where": "Doha, Qatar",
+      "status": "resultats",
+      "focus": "Réunion de haut niveau organisée par le Qatar, la Finlande et la Türkiye. Adoption d’une déclaration soutenue, selon le ministère qatari, par 72 États et quatre organisations internationales. Elle réaffirme les protections existantes, l’intégrité des médiations, la confidentialité et l’impartialité, sans créer de nouvelles obligations juridiques.",
+      "source": {
+        "label": "Ministère qatari des Affaires étrangères — communiqué du 4 décembre",
+        "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/04/convening-of-a-high-level-meeting-of-members-of-the-group-of-friends-of-mediation-in-doha"
+      },
+      "dossiers": []
+    },
+    {
       "id": "pap-eu-forum-2026",
       "start": "2026-12-04",
       "end": "2026-12-05",
       "title": "Forum interparlementaire Afrique–Europe",
       "where": "Midrand, Afrique du Sud",
-      "status": "annoncee",
-      "focus": "Prévention des conflits et coopération parlementaire.",
+      "status": "resultats",
+      "focus": "Le 5 décembre, adoption d’une déclaration commune de 32 engagements, notamment sur la paix, la sécurité, la coopération parlementaire et le suivi des engagements du sommet UA–UE. La mise en œuvre du mécanisme conjoint de contrôle reste à suivre.",
       "source": {
-        "label": "Parlement panafricain — avis officiel",
-        "url": "https://pap.au.int/en/news/press-releases/2026-11-18/public-notice-second-ordinary-session-seventh-legislature-pan-af"
+        "label": "Parlement panafricain — communiqué de clôture du 5 décembre",
+        "url": "https://pap.au.int/en/news/press-releases/2026-12-05/pan-african-parliament-and-european-parliament-commit-joint"
       },
       "dossiers": []
     },
@@ -101,222 +214,6 @@
       ]
     },
     {
-      "id": "pap-session-2026",
-      "start": "2026-12-01",
-      "end": "2026-12-15",
-      "title": "Session du Parlement panafricain",
-      "where": "Midrand, Afrique du Sud",
-      "status": "programme",
-      "focus": "Prévention des crises et diplomatie parlementaire. Ouverture officielle annoncée le 7 ; dates de clôture variables selon les annonces.",
-      "source": {
-        "label": "Parlement panafricain — avis officiel",
-        "url": "https://pap.au.int/en/news/press-releases/2026-11-18/public-notice-second-ordinary-session-seventh-legislature-pan-af"
-      },
-      "dossiers": []
-    },
-    {
-      "id": "africa-turkiye-2026",
-      "start": "2026-12-08",
-      "end": "2026-12-09",
-      "title": "Sommet Afrique–Türkiye",
-      "where": "Tripoli, Libye",
-      "status": "annoncee",
-      "focus": "Coopération et partenariats stratégiques.",
-      "source": {
-        "label": "Union africaine — annonce officielle",
-        "url": "https://au.int/en/newsevents/20261208/fourth-africa-turkiye-partnership-summit"
-      },
-      "dossiers": [
-        "AFR-12"
-      ]
-    },
-    {
-      "id": "un-water-2026",
-      "start": "2026-12-08",
-      "end": "2026-12-10",
-      "title": "Conférence des Nations unies sur l’eau",
-      "where": "Abou Dhabi, Émirats arabes unis",
-      "status": "resultats",
-      "focus": "Conférence clôturée le 10 décembre à Abu Dhabi. L’ONU annonce des engagements de financement, de nouveaux partenariats et initiatives visant l’accès à l’eau et à l’assainissement. Les engagements ne constituent pas des financements déjà versés ; leur réalisation reste à suivre.",
-      "source": {
-        "label": "ONU — communiqué de clôture du 10 décembre",
-        "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/"
-      },
-      "dossiers": []
-    },
-    {
-      "id": "cyprus-trilateral-2026",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "Chypre — rencontre tripartite avec le secrétaire général de l’ONU",
-      "where": "New York, États-Unis",
-      "status": "resultats",
-      "focus": "Rencontre tenue le 10 décembre. Accord annoncé sur deux nouveaux points de passage et poursuite des mesures de confiance ; reprise de négociations globales non établie.",
-      "source": {
-        "label": "Reuters — résultats publiés le 11 décembre",
-        "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/"
-      },
-      "dossiers": [
-        "EUR-07"
-      ],
-      "event_uid": "ww-eur07-cyprus-crossings-20261210"
-    },
-    {
-      "id": "eu-fac-2026-12",
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "title": "Conseil des affaires étrangères de l’Union européenne",
-      "where": "Bruxelles, Belgique",
-      "status": "annoncee",
-      "focus": "Selon le calendrier du 4 décembre, échanges prévus sur la guerre en Ukraine, les besoins hivernaux, le soutien européen et la pression sur la Russie.",
-      "source": {
-        "label": "Conseil de l’UE — calendrier du 7 au 20 décembre",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/"
-      },
-      "dossiers": []
-    },
-    {
-      "id": "g20-2026",
-      "start": "2026-12-14",
-      "end": "2026-12-15",
-      "title": "Sommet du G20",
-      "where": "Miami, États-Unis",
-      "status": "annoncee",
-      "focus": "Sommet prévu les 14 et 15 décembre à Miami. Le Kremlin annonce le 4 décembre que Sergueï Lavrov dirigera la délégation russe, selon l’AFP ; aucun entretien bilatéral de paix n’est confirmé.",
-      "source": {
-        "label": "AFP — annonce du Kremlin le 4 décembre",
-        "url": "https://www.afp.com/en/putin-set-skip-trump-hosted-g20-summit-florida"
-      },
-      "dossiers": []
-    },
-    {
-      "id": "eu-council-2026-12",
-      "start": "2026-12-17",
-      "end": "2026-12-18",
-      "title": "Conseil européen",
-      "where": "Bruxelles, Belgique",
-      "status": "annoncee",
-      "focus": "Orientations stratégiques ; conclusions officielles à suivre.",
-      "source": {
-        "label": "Conseil de l’UE — calendrier",
-        "url": "https://www.consilium.europa.eu/en/meetings/calendar/?filters=-3&p=1"
-      },
-      "dossiers": []
-    },
-    {
-      "id": "china-dprk-2026-12",
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "title": "Rencontre Chine–Corée du Nord",
-      "where": "Pékin, Chine",
-      "status": "tenue",
-      "focus": "Relations bilatérales et enjeux nucléaires ; consulter le suivi documenté.",
-      "source": {
-        "label": "Associated Press — analyse du sommet, 2 décembre",
-        "url": "https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73"
-      },
-      "dossiers": [
-        "ASI-04"
-      ],
-      "event_uid": "ww-asi04-china-dprk-dialogue-20261203"
-    },
-    {
-      "id": "usa-azerbaijan-2026-12",
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "title": "Rencontre États-Unis–Azerbaïdjan",
-      "where": "Washington, États-Unis",
-      "status": "tenue",
-      "focus": "Partenariat stratégique ; distinct du traité de paix arméno-azerbaïdjanais.",
-      "source": {
-        "label": "Maison-Blanche — cérémonie de signature du 1er décembre",
-        "url": "https://www.whitehouse.gov/gallery/president-donald-j-trump-hosts-a-bilateral-meeting-with-president-ilham-aliyev-of-azerbaijan-december-1-2026/"
-      },
-      "dossiers": [
-        "EUR-06"
-      ],
-      "event_uid": "ww-eur06-usa-azerbaijan-partnership-20261201"
-    },
-    {
-      "id": "un-yemen-2026-12",
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "title": "Conseil de sécurité de l’ONU — Yémen",
-      "where": "New York, États-Unis",
-      "status": "tenue",
-      "focus": "Exposé de l’envoyé spécial et perspectives de négociation.",
-      "source": {
-        "label": "ONU — point de presse du 2 décembre, compte rendu officiel",
-        "url": "https://www.youtube.com/watch?v=6exM5mayVNg"
-      },
-      "dossiers": [
-        "MOR-06"
-      ],
-      "event_uid": "ww-mor06-negotiations-20261202"
-    },
-    {
-      "id": "baghdad-erbil-dialogue-20261201",
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "title": "Irak — Dialogue national Bagdad–Erbil",
-      "where": "Bagdad, Irak",
-      "status": "resultats",
-      "focus": "Accord partiel annoncé ; suivi de son application et des désaccords restant ouverts.",
-      "source": {
-        "label": "Conseil supérieur de la magistrature irakienne — communiqué du 1er décembre",
-        "url": "https://www.sjc.iq/view-en.81299/"
-      },
-      "dossiers": [
-        "MOR-05"
-      ],
-      "event_uid": "ww-mor05-baghdad-erbil-dialogue-20261201"
-    },
-    {
-      "id": "eco-tehran-2026",
-      "start": "2026-12-03",
-      "end": "2026-12-04",
-      "title": "18e sommet de l’Organisation de coopération économique",
-      "where": "Téhéran, Iran",
-      "status": "tenue",
-      "focus": "Le 4 décembre, le Premier ministre pakistanais renouvelle son offre de médiation entre l’Iran et les États-Unis. Cette proposition ne constitue pas un accord de reprise des négociations.",
-      "source": {
-        "label": "Radio Pakistan — intervention du 4 décembre",
-        "url": "https://www.radio.gov.pk/04-12-2026/pm-calls-on-eco-member-states-to-make-collective-efforts-for-regional-prosperity"
-      },
-      "dossiers": [
-        "ASI-07",
-        "MOR-03"
-      ]
-    },
-    {
-      "id": "humanity-in-war-jordan-2026",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "title": "Conférence de haut niveau sur l’humanité dans la guerre",
-      "where": "Mer Morte, Jordanie",
-      "status": "resultats",
-      "focus": "Conférence tenue le 7 décembre. Adoption de la Déclaration sur la préservation de l’humanité dans la guerre : réaffirmation du respect du droit international humanitaire et de la protection des civils. La traduction des engagements en mesures concrètes reste à suivre.",
-      "source": {
-        "label": "CICR — compte rendu et déclaration du 7 décembre",
-        "url": "https://www.icrc.org/en/article/drawing-humanitys-red-line-states-meet-jordan-uphold-rules-war"
-      },
-      "dossiers": []
-    },
-    {
-      "id": "doha-mediation-protection-20261204",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "title": "Doha — Déclaration sur la protection de la médiation dans les conflits armés",
-      "where": "Doha, Qatar",
-      "status": "resultats",
-      "focus": "Réunion de haut niveau organisée par le Qatar, la Finlande et la Türkiye. Adoption d’une déclaration soutenue, selon le ministère qatari, par 72 États et quatre organisations internationales. Elle réaffirme les protections existantes, l’intégrité des médiations, la confidentialité et l’impartialité, sans créer de nouvelles obligations juridiques.",
-      "source": {
-        "label": "Ministère qatari des Affaires étrangères — communiqué du 4 décembre",
-        "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/04/convening-of-a-high-level-meeting-of-members-of-the-group-of-friends-of-mediation-in-doha"
-      },
-      "dossiers": []
-    },
-    {
       "id": "doha-regional-quartet-20261205",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -334,22 +231,6 @@
       ]
     },
     {
-      "id": "myanmar-hrc-special-20261207",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "title": "ONU — Session extraordinaire sur les droits des Rohingyas et des autres minorités au Myanmar",
-      "where": "Genève, Suisse",
-      "status": "resultats",
-      "focus": "Session tenue le 7 décembre : adoption d’une résolution appelant à appliquer l’arrêt de la CIJ concernant les Rohingyas. La mise en œuvre reste à vérifier.",
-      "source": {
-        "label": "ONU Genève — communiqué du 4 décembre",
-        "url": "https://www.ungeneva.org/fr/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims"
-      },
-      "dossiers": [
-        "ASI-08"
-      ]
-    },
-    {
       "id": "crimea-platform-london-20261207",
       "start": "2026-12-07",
       "end": "2026-12-07",
@@ -364,6 +245,36 @@
       "dossiers": [
         "EUR-01",
         "EUR-02"
+      ]
+    },
+    {
+      "id": "humanity-in-war-jordan-2026",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "title": "Conférence de haut niveau sur l’humanité dans la guerre",
+      "where": "Mer Morte, Jordanie",
+      "status": "resultats",
+      "focus": "Conférence tenue le 7 décembre. Adoption de la Déclaration sur la préservation de l’humanité dans la guerre : réaffirmation du respect du droit international humanitaire et de la protection des civils. La traduction des engagements en mesures concrètes reste à suivre.",
+      "source": {
+        "label": "CICR — compte rendu et déclaration du 7 décembre",
+        "url": "https://www.icrc.org/en/article/drawing-humanitys-red-line-states-meet-jordan-uphold-rules-war"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "myanmar-hrc-special-20261207",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "title": "ONU — Session extraordinaire sur les droits des Rohingyas et des autres minorités au Myanmar",
+      "where": "Genève, Suisse",
+      "status": "resultats",
+      "focus": "Session tenue le 7 décembre : adoption d’une résolution appelant à appliquer l’arrêt de la CIJ concernant les Rohingyas. La mise en œuvre reste à vérifier.",
+      "source": {
+        "label": "ONU Genève — communiqué du 4 décembre",
+        "url": "https://www.ungeneva.org/fr/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims"
+      },
+      "dossiers": [
+        "ASI-08"
       ]
     },
     {
@@ -397,6 +308,22 @@
       "status": "resultats"
     },
     {
+      "id": "africa-turkiye-2026",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "title": "Sommet Afrique–Türkiye",
+      "where": "Tripoli, Libye",
+      "status": "reportee",
+      "focus": "Sommet initialement prévu les 8 et 9 décembre. L’Union africaine confirme son report ; une nouvelle date sera fixée d’un commun accord avec la Türkiye et la Libye. Aucun résultat de sommet ni nouvelle date confirmés.",
+      "source": {
+        "label": "Union africaine — avis officiel de report",
+        "url": "https://au.int/en/newsevents/20261208/fourth-africa-turkiye-partnership-summit"
+      },
+      "dossiers": [
+        "AFR-12"
+      ]
+    },
+    {
       "id": "helsinki-civil-shelters-20261208",
       "start": "2026-12-08",
       "end": "2026-12-08",
@@ -411,6 +338,154 @@
       "dossiers": [
         "EUR-01"
       ]
+    },
+    {
+      "id": "un-water-2026",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "title": "Conférence des Nations unies sur l’eau",
+      "where": "Abou Dhabi, Émirats arabes unis",
+      "status": "resultats",
+      "focus": "Conférence clôturée le 10 décembre à Abu Dhabi. L’ONU annonce des engagements de financement, de nouveaux partenariats et initiatives visant l’accès à l’eau et à l’assainissement. Les engagements ne constituent pas des financements déjà versés ; leur réalisation reste à suivre.",
+      "source": {
+        "label": "ONU — communiqué de clôture du 10 décembre",
+        "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/"
+      },
+      "dossiers": [
+        "AFR-16"
+      ],
+      "event_uid": "ww-afr16-nile-water-conference-20261210"
+    },
+    {
+      "id": "cyprus-trilateral-2026",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "Chypre — rencontre tripartite avec le secrétaire général de l’ONU",
+      "where": "New York, États-Unis",
+      "status": "resultats",
+      "focus": "Rencontre tenue le 10 décembre. Accord annoncé sur deux nouveaux points de passage et poursuite des mesures de confiance ; reprise de négociations globales non établie.",
+      "source": {
+        "label": "Reuters — résultats publiés le 11 décembre",
+        "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/"
+      },
+      "dossiers": [
+        "EUR-07"
+      ],
+      "event_uid": "ww-eur07-cyprus-crossings-20261210"
+    },
+    {
+      "id": "eu-agrifish-20261214",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "title": "UE — Conseil Agriculture et pêche",
+      "where": "Bruxelles, Belgique",
+      "status": "annoncee",
+      "focus": "Négociations sur les possibilités de pêche pour 2027, et certaines échéances 2028–2029, dans l’Atlantique, la mer du Nord, la Méditerranée et la mer Noire. Sécurité au travail agricole. Les accords politiques et leurs implications pour les ressources marines restent à vérifier.",
+      "source": {
+        "label": "Conseil de l’UE — ordre du jour",
+        "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "eu-fac-2026-12",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "title": "Conseil des affaires étrangères de l’Union européenne",
+      "where": "Bruxelles, Belgique",
+      "status": "annoncee",
+      "focus": "Le programme actualisé du 11 décembre prévoit des échanges sur l’Ukraine, les besoins hivernaux, les matières premières critiques, le Moyen-Orient (Israël–Palestine) et un échange informel avec trois ministres africains. Aucune conclusion encore adoptée.",
+      "source": {
+        "label": "Conseil de l’UE — calendrier actualisé du 11 décembre",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "g20-2026",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "title": "Sommet du G20",
+      "where": "Miami, États-Unis",
+      "status": "annoncee",
+      "focus": "Sommet des dirigeants confirmé les 14 et 15 décembre à Miami. Économie mondiale, stabilité financière et coopération internationale ; résultats et éventuels échanges de paix à vérifier après la rencontre.",
+      "source": {
+        "label": "Conseil de l’UE — sommet du G20, dates et lieu",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "un-cso-peacebuilding-20261214",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "title": "ONU — Quatrième dialogue annuel avec la société civile sur la consolidation de la paix",
+      "where": "Nairobi, Kenya",
+      "status": "annoncee",
+      "focus": "Dialogue entre les acteurs de la société civile et l’ONU, co-présidé par le bureau de consolidation de la paix de l’ONU et ACCORD ; partenariats, confiance et action collective. Conclusions à suivre.",
+      "source": {
+        "label": "ONU — programme du dialogue 2026",
+        "url": "https://www.un.org/peacebuilding/en/cso-un-dialogue-2026"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "unsc-libya-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "Conseil de sécurité — Situation en Libye",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Exposé annoncé de la mission des Nations unies en Libye, notamment sur le processus politique. Conclusions à suivre.",
+      "source": {
+        "label": "ONU — calendrier annoncé par le DPPA le 11 décembre",
+        "url": "https://dppa.un.org/en/news/this-week-in-dppa-5-11-december-2026"
+      },
+      "dossiers": [
+        "AFR-12"
+      ]
+    },
+    {
+      "id": "unsc-youth-peace-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "Conseil de sécurité — Jeunesse, paix et sécurité",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Réunion annoncée pour le 15 décembre sur la participation des jeunes à la prévention des conflits et à la consolidation de la paix. Résultats à vérifier.",
+      "source": {
+        "label": "ONU — calendrier annoncé par le DPPA le 11 décembre",
+        "url": "https://dppa.un.org/en/news/this-week-in-dppa-5-11-december-2026"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "eu-council-2026-12",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "title": "Conseil européen",
+      "where": "Bruxelles, Belgique",
+      "status": "annoncee",
+      "focus": "Le calendrier du 11 décembre ramène la réunion des dirigeants au 16 décembre. Dîner prévu avec le Premier ministre indien Narendra Modi et décisions institutionnelles, notamment sur les nominations à la BCE. Conclusions à suivre.",
+      "source": {
+        "label": "Conseil de l’UE — calendrier actualisé du 11 décembre",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "bbnj-cop1-20270111",
+      "start": "2027-01-11",
+      "end": "2027-01-22",
+      "title": "ONU — Première COP de l’accord sur la biodiversité marine en haute mer (BBNJ)",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Première conférence des parties à l’accord entré en vigueur le 17 janvier 2026 ; segment de haut niveau les 11 et 12 janvier. Conservation et utilisation durable de la biodiversité marine au-delà des juridictions nationales, financement et dispositifs institutionnels.",
+      "source": {
+        "label": "ONU — calendrier et documents de la COP1",
+        "url": "https://www.un.org/bbnjagreement/en/COP/documents/first-meeting"
+      },
+      "dossiers": []
     }
   ]
 }
