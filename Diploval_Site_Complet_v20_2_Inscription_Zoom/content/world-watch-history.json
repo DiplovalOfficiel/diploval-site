@@ -1628,7 +1628,7 @@
       "event_date": "2026-12-09",
       "title": "Yémen — Nouvelle séquence de médiation de l’ONU",
       "summary": "L’envoyé spécial Hans Grundberg a achevé le 9 décembre une série de consultations régionales, notamment à Riyad et Doha, pour rechercher une reprise du dialogue politique et inverser la dynamique d’escalade. Aucun accord nouveau n’est annoncé.",
-      "type": "diplomatie",
+      "type": "paix",
       "sources": [
         {
           "label": "ONU — point de presse du 9 décembre",
@@ -1992,6 +1992,60 @@
         }
       ],
       "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi09-conciliation-visit-announcement-20261205",
+      "dossier_id": "ASI-09",
+      "event_date": "2026-12-05",
+      "title": "Thaïlande–Cambodge — Visites de la commission de conciliation maritime annoncées",
+      "summary": "Le 5 décembre, la Cour permanente d’arbitrage annonce des visites de la commission de conciliation dans les deux pays du 7 au 11 décembre, au titre de la Convention des Nations unies sur le droit de la mer. Le ministère thaïlandais et l’agence publique cambodgienne confirment ce calendrier. Au 12 décembre, aucun compte rendu de fin de visite n’a été identifié dans les sources examinées ; ni leur déroulement complet ni un règlement ne sont confirmés. Ce processus maritime est distinct du différend terrestre.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Cour permanente d’arbitrage — communiqué du 5 décembre",
+          "url": "https://pca-cpa.org/fr/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-7/"
+        },
+        {
+          "label": "Ministère thaïlandais des Affaires étrangères — calendrier",
+          "url": "https://www.mfa.go.th/en/content/pca-cc-site-visit-announcement-05122026-en?cate=5d5bcb4e15e39c306000683c"
+        },
+        {
+          "label": "Agence publique cambodgienne AKP — 5 décembre",
+          "url": "https://www.vps.akp.gov.kh/post/detail/388795"
+        }
+      ],
+      "published_at": "2026-12-12T19:30:28+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr16-nile-water-conference-20261210",
+      "dossier_id": "AFR-16",
+      "event_date": "2026-12-10",
+      "title": "Bassin du Nil — Coopération hydrique et divergences à la conférence de l’ONU",
+      "summary": "À la conférence de l’ONU sur l’eau à Abou Dhabi, clôturée le 10 décembre, le ministre éthiopien de l’Eau et de l’Énergie s’entretient avec des représentants de l’Ouganda et du Soudan du Sud sur la coopération régionale, selon l’agence publique éthiopienne. L’Égypte réaffirme pour sa part ses objections concernant la gestion du Nil et son soutien à des initiatives de coopération hydrique. Les positions nationales restent attribuées à leurs auteurs. La conférence mondiale annonce des engagements et partenariats, sans démontrer un accord entre l’Égypte et l’Éthiopie sur le Nil. Le partage de l’eau, les usages agricoles, les écosystèmes et la sécurité hydrique sont à suivre.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "ONU — communiqué de clôture du 10 décembre",
+          "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/"
+        },
+        {
+          "label": "ENA — déclaration éthiopienne du 10 décembre",
+          "url": "https://www.ena.et/web/eng/w/eng_10070807"
+        },
+        {
+          "label": "Service d’information égyptien — position du 10 décembre",
+          "url": "https://sis.gov.eg/en/media-center/news/irrigation-minister-rejects-ethiopias-unilateral-control-over-nile-waters/"
+        },
+        {
+          "label": "Service d’information égyptien — initiative hydrique du 10 décembre",
+          "url": "https://sis.gov.eg/en/media-center/news/irrigation-minister-affirms-egypts-support-for-international-green-water-initiative/"
+        }
+      ],
+      "published_at": "2026-12-12T19:30:28+01:00",
       "validated_on": "2026-12-12",
       "verification_mode": "assisted"
     }
