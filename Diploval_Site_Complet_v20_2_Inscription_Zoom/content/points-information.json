@@ -1832,10 +1832,33 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé. Complément du 11 décembre : de nouvelles intempéries aggravent les conditions humanitaires à Gaza ; les Nations unies soulignent également les difficultés de réinstallation des familles au Liban. Les conclusions du Forum de Doha réaffirment l’importance de la médiation sans accord de paix confirmé.",
+      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé. Complément du 11 décembre : de nouvelles intempéries aggravent les conditions humanitaires à Gaza ; les Nations unies soulignent également les difficultés de réinstallation des familles au Liban. Les conclusions du Forum de Doha réaffirment l’importance de la médiation sans accord de paix confirmé. Complément du 12 décembre : le gouvernement de Gadi Eisenkot est entré en fonctions le 10 décembre. Les conséquences de cette transition pour le dialogue régional et la protection des civils restent à observer.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Israël — Entrée en fonctions du gouvernement de Gadi Eisenkot",
+          "body": "Le 10 décembre, le gouvernement dirigé par Gadi Eisenkot entre en fonctions après le vote de confiance de la Knesset. Le ministère israélien des Affaires étrangères confirme la prestation de serment et Reuters rapporte le 11 décembre les priorités annoncées par le nouveau chef du gouvernement, notamment en matière de sécurité. Cette transition ouvre une nouvelle séquence institutionnelle et diplomatique ; elle ne démontre pas à elle seule une modification effective de la politique régionale, du cessez-le-feu ou de l’accès humanitaire.",
+          "world_topic": "droit",
+          "event_date": "2026-12-10",
+          "event_label": "10 décembre 2026",
+          "datetime": "2026-12-12T19:18",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Ministère israélien des Affaires étrangères — 11 décembre",
+              "url": "https://www.gov.il/en/pages/38th-government-assembles-at-the-president-s-residence-11-dec-2026",
+              "type": "Source officielle",
+              "note": "Confirmation de l’entrée en fonctions."
+            },
+            {
+              "label": "Reuters — 11 décembre",
+              "url": "https://www.reuters.com/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/",
+              "type": "Agence de presse",
+              "note": "Priorités annoncées, sans présumer de leur mise en œuvre."
+            }
+          ]
+        },
         {
           "title": "Gaza — Israël annonce la mort d’un responsable militaire du Hamas",
           "body": "Le 6 décembre, les autorités israéliennes annoncent avoir tué un responsable militaire du Hamas lors d’une frappe à Gaza. Reuters et Associated Press rapportent l’annonce. Des victimes supplémentaires sont signalées par l’hôpital Al-Shifa selon AP ; l’identité des personnes décédées et la qualification des circonstances restent à vérifier. L’annonce israélienne ne constitue pas une confirmation indépendante de l’identité de la personne visée. La protection des civils demeure prioritaire.",
@@ -2838,7 +2861,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-11T21:45",
+      "last_update": "2026-12-12T19:18",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

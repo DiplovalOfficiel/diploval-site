@@ -1864,6 +1864,136 @@
       "published_at": "2026-12-11T21:45:03+01:00",
       "validated_on": "2026-12-11",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-saada-detention-20261211",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-11",
+      "title": "Yémen — Frappe signalée contre un centre de détention à Saada",
+      "summary": "Une frappe contre un établissement de détention à Saada est signalée le 11 décembre. Le 12 décembre, Reuters et Associated Press font état d’un bilan humain lourd, attribué aux autorités et médias houthis, avec des chiffres divergents. Les Houthis attribuent la frappe à l’Arabie saoudite ; cette responsabilité n’est pas indépendamment établie par les sources consultées. Une enquête indépendante, la protection des personnes détenues et l’accès des secours constituent des enjeux immédiats.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 12 décembre",
+          "url": "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/"
+        },
+        {
+          "label": "Associated Press — 12 décembre",
+          "url": "https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972"
+        }
+      ],
+      "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-taiz-famine-health-20261210",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-10",
+      "title": "Yémen — Risque persistant de famine à Taïz et fragilisation des soins",
+      "summary": "Le point de presse des Nations unies du 10 décembre signale un risque persistant de famine à Taïz du fait des restrictions d’accès humanitaire et commercial. L’OMS, dans son actualisation du 11 décembre, décrit la dégradation des services de santé et les effets conjugués du conflit, de la malnutrition et des maladies. Le risque signalé ne constitue pas une déclaration de famine avérée. L’accès durable aux denrées, aux soins et aux secours demeure prioritaire.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU — point de presse du 10 décembre",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        },
+        {
+          "label": "OMS — situation sanitaire, mise à jour du 11 décembre",
+          "url": "https://www.who.int/emergencies/situations/yemen-crisis"
+        }
+      ],
+      "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-sanctions-renewal-20261211",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-11",
+      "title": "Soudan — Prolongation de deux mois du régime de sanctions de l’ONU",
+      "summary": "Le 11 décembre, le Conseil de sécurité renouvelle pour deux mois le régime de sanctions lié au Soudan. Reuters et Anadolu rapportent des divergences sur le renforcement des mesures et les accusations de soutien militaire extérieur aux parties. Ces accusations restent attribuées à leurs auteurs. La prolongation du régime ne démontre ni une interruption des livraisons d’armes ni la conclusion d’une trêve humanitaire.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — 11 décembre",
+          "url": "https://www.reuters.com/world/china/us-lashes-out-russia-sudan-despite-apparent-alignment-uae-un-bid-2026-12-11/"
+        },
+        {
+          "label": "Anadolu — 11 décembre",
+          "url": "https://cdnassets.aa.gss.superonline.net/en/world/un-security-council-extends-sudan-sanctions-regime-for-2-months/4156122"
+        }
+      ],
+      "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr03-civilian-protection-20261211",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-11",
+      "title": "RDC — Reprise des combats et protection des populations civiles",
+      "summary": "Human Rights Watch alerte le 11 décembre sur les risques pour les civils liés à une nouvelle offensive du M23 au sein du Front pour la refondation de la nation. La revue de situation de Critical Threats du même jour documente la poursuite des hostilités et des tensions régionales. La mise en œuvre effective des engagements diplomatiques reste à vérifier ; la protection des civils et l’accès humanitaire demeurent prioritaires.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Human Rights Watch — 11 décembre",
+          "url": "https://www.hrw.org/fr/news/2026/12/11/en-rd-congo-la-reprise-des-combats-ravive-les-inquietudes-concernant-la-protection"
+        },
+        {
+          "label": "Critical Threats — revue du 11 décembre",
+          "url": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-11-2026"
+        }
+      ],
+      "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi04-missile-launches-20261209",
+      "dossier_id": "ASI-04",
+      "event_date": "2026-12-09",
+      "title": "Péninsule coréenne — Nouveaux tirs signalés et concertation diplomatique",
+      "summary": "Les autorités sud-coréennes et japonaises signalent de nouveaux tirs nord-coréens le 9 décembre. Reuters et Yonhap rapportent ces annonces ; le 10 décembre, Yonhap rapporte également une concertation entre les diplomates sud-coréens, américains et japonais. Ces développements témoignent de tensions persistantes, sans établir une décision de recours à la force contre un autre État.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 9 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/north-korea-fires-unidentified-projectile-toward-sea-off-its-east-coast-seoul-2026-12-09/"
+        },
+        {
+          "label": "Yonhap — 9 décembre",
+          "url": "https://en.yna.co.kr/view/AEN20261209009251315"
+        },
+        {
+          "label": "Yonhap — concertation du 10 décembre",
+          "url": "https://en.yna.co.kr/view/AEN20261210004800315?section=nk%2Fnk"
+        }
+      ],
+      "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame05-tps-interim-order-20261211",
+      "dossier_id": "AME-05",
+      "event_date": "2026-12-11",
+      "title": "États-Unis–Venezuela — Suspension provisoire d’une décision relative à la protection des migrants",
+      "summary": "Le 11 décembre, une ordonnance provisoire de la Cour suprême américaine suspend l’effet d’une décision judiciaire susceptible de rétablir le statut de protection temporaire (TPS) de ressortissants vénézuéliens. Reuters et Associated Press indiquent que la mesure laisse provisoirement en vigueur la décision de l’administration de mettre fin à cette protection. Il ne s’agit pas d’une décision définitive sur le fond ; la situation juridique et humanitaire des personnes concernées reste à suivre.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — 11 décembre",
+          "url": "https://www.reuters.com/legal/government/supreme-court-maintains-trump-decision-end-venezuelan-deportation-protections-2026-12-11/"
+        },
+        {
+          "label": "Associated Press — 11 décembre",
+          "url": "https://apnews.com/article/59975399036a21d3ed57fd6d9e2c3ebd"
+        }
+      ],
+      "published_at": "2026-12-12T19:18:52+01:00",
+      "validated_on": "2026-12-12",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
