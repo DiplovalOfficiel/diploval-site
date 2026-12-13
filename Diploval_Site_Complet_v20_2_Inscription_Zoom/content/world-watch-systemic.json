@@ -71,14 +71,19 @@
             "AFR-15"
           ],
           "observed": "Le rapport du Groupe d’experts des Nations unies S/2026/224 du 24 mars 2026 décrit des soutiens transfrontaliers au conflit soudanais depuis la Libye et des répercussions au Niger et au Tchad (résumé et paragraphes 32 à 35).",
-          "limits": "Ces interactions sont antérieures aux événements ukrainiens de novembre 2026. Aucun lien causal avec ces événements n’est établi ici.",
+          "limits": "Ces interactions sont antérieures aux événements ukrainiens de novembre 2026. Aucun lien causal avec ces événements n’est établi ici. La mission internationale sur le Soudan a par ailleurs fait état en septembre 2026 de réseaux impliquant des personnes et entités dans plusieurs pays ; le représentant du Tchad a rejeté les accusations visant son pays. Ces constats ne démontrent pas la responsabilité de tous les États concernés. Le corrigendum S/2026/224/Corr.1 reste à examiner avant validation éditoriale définitive.",
           "mechanism": "Propagation régionale de l’instabilité et effets cumulés sur les civils.",
           "deescalation": "Application de l’embargo, coopération diplomatique régionale, protection des civils et accès humanitaire.",
           "sources": [
             {
               "date": "2026-03-24",
-              "label": "Nations unies — rapport S/2026/224, résumé et § 32–35",
-              "url": "https://digitallibrary.un.org/record/4109194?v=pdf"
+              "label": "Conseil de sécurité de l’ONU — rapport S/2026/224 et corrigendum (résumé et § 32–35 du rapport)",
+              "url": "https://main.un.org/securitycouncil/en/sanctions/1970/panel-experts/reports"
+            },
+            {
+              "date": "2026-09-03",
+              "label": "Reuters — conclusions de la mission internationale sur le Soudan et démenti du Tchad",
+              "url": "https://www.reuters.com/world/americas/foreign-support-drones-fuel-sudan-war-possible-war-crimes-un-probe-says-2026-09-03/"
             }
           ]
         },
@@ -118,6 +123,10 @@
     {
       "date": "2026-12-13",
       "note": "Ouverture du chantier ; première instruction documentaire, aucun niveau de risque attribué."
+    },
+    {
+      "date": "2026-12-13",
+      "note": "Contrôle des sources : renvoi vers l’index officiel de l’ONU incluant le corrigendum ; ajout d’un recoupement et de la position contradictoire du Tchad. Corrigendum à contrôler avant publication."
     }
   ]
 }
