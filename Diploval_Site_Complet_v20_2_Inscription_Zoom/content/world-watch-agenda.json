@@ -391,6 +391,23 @@
       "event_uid": "ww-asi10-unama-briefing-20261210"
     },
     {
+      "id": "ecowas-summit-20261213",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "title": "CEDEAO — 70e sommet des chefs d’État et de gouvernement",
+      "where": "Abuja, Nigeria",
+      "status": "tenue",
+      "focus": "Ouverture et appels au dialogue avec les États de l’AES rapportés. Communiqué final et engagements précis à vérifier ; aucun retour dans la CEDEAO établi.",
+      "source": {
+        "label": "AFP via NAMPA — 13 décembre",
+        "url": "https://www.nampa.org/text/23089576"
+      },
+      "dossiers": [
+        "AFR-04"
+      ],
+      "event_uid": "ww-afr04-ecowas-dialogue-20261213"
+    },
+    {
       "id": "eu-agrifish-20261214",
       "start": "2026-12-14",
       "end": "2026-12-15",

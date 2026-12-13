@@ -2079,7 +2079,7 @@
       "dossier_id": "MOR-03",
       "event_date": "2026-12-13",
       "title": "Détroit d’Ormuz — Allégations iraniennes d’incidents maritimes contestées par les États-Unis",
-      "summary": "Le 13 décembre, les Gardiens de la révolution iraniens affirment que plusieurs pétroliers ont heurté des mines dans le détroit d’Ormuz. Le commandement central américain conteste cette version et indique qu’aucun navire n’a été touché lors des incidents allégués. Reuters rapporte les deux positions ; d’autres médias relaient les déclarations iraniennes. Aucune confirmation indépendante des incidents allégués du 13 décembre n’est établie. La protection des équipages civils et de la navigation, ainsi que les conséquences environnementales d’éventuels sinistres, constituent des enjeux à surveiller.",
+      "summary": "Le 13 décembre, les Gardiens de la révolution iraniens affirment que plusieurs pétroliers ont heurté des mines dans le détroit d’Ormuz. Le commandement central américain conteste cette version et indique qu’aucun navire n’a été touché lors des incidents allégués. Reuters rapporte les deux positions. La publication d’Al Jazeera du 11 décembre éclaire les tensions maritimes antérieures, sans confirmer les incidents allégués le 13 décembre. Aucune confirmation indépendante des incidents allégués du 13 décembre n’est établie. La protection des équipages civils et de la navigation, ainsi que les conséquences environnementales d’éventuels sinistres, constituent des enjeux à surveiller.",
       "type": "securite",
       "sources": [
         {
@@ -2087,8 +2087,8 @@
           "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
         },
         {
-          "label": "Al Jazeera — suivi du 13 décembre, déclaration iranienne relayée",
-          "url": "https://aljazeeranews-3fuh52rgrl.edgeone.app/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?update=5241614"
+          "label": "Al Jazeera — 11 décembre, contexte maritime uniquement",
+          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
         }
       ],
       "published_at": "2026-12-13T21:49:20+01:00",
@@ -2256,6 +2256,98 @@
         {
           "label": "Anadolu — 12 décembre, reprise de la source libanaise",
           "url": "https://f.aa.com.tr/en/middle-east/israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon/4156684"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr04-ecowas-dialogue-20261213",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-12-13",
+      "title": "Sahel — Sommet de la CEDEAO et perspectives de dialogue avec les États de l’AES",
+      "summary": "Le 70e sommet de la CEDEAO se tient à Abuja le 13 décembre. Des informations de presse font état d’appels à renouer le dialogue avec le Mali, le Burkina Faso et le Niger. La préparation institutionnelle du sommet est documentée par la CEDEAO. Aucun retour de ces trois États dans l’organisation ni accord définitif de rapprochement n’est établi. Le communiqué final et les modalités concrètes du dialogue restent à vérifier.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "AFP via NAMPA — 13 décembre",
+          "url": "https://www.nampa.org/text/23089576"
+        },
+        {
+          "label": "CEDEAO — préparation institutionnelle",
+          "url": "https://www.ecowas.int/ecowas-council-of-ministers-opens-97th-ordinary-session-in-abuja-with-swearing-in-of-new-statutory-appointees/"
+        },
+        {
+          "label": "Madar — ouverture du sommet, 13 décembre",
+          "url": "https://eng.madar.mr/africa/ecowas-70th-summit-abuja-faye-collective-surge-birame-diop-sworn-in-20261213"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr08-baidoa-control-reported-20261213",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-12-13",
+      "title": "Somalie — Contrôle de Baidoa annoncé après plusieurs jours de combats",
+      "summary": "Associated Press rapporte le 13 décembre que des forces loyales à l’ancien président régional contrôlent Baidoa. L’AFP avait signalé le 8 décembre une prise de contrôle partielle de la ville. L’étendue exacte du contrôle territorial et la situation des populations restent à confirmer. Les possibilités de médiation, la protection des civils et l’accès humanitaire constituent des priorités de veille.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Associated Press — 13 décembre",
+          "url": "https://apnews.com/article/e8202cde70e97b2a58018542e0bf54c0"
+        },
+        {
+          "label": "AFP via Arab News — 8 décembre, contexte",
+          "url": "https://www.arabnews.com/world/somali-anti-government-forces-seize-much-of-key-city-after-days-of-clashes-3015697"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur05-transnistria-vote-20261213",
+      "dossier_id": "EUR-05",
+      "event_date": "2026-12-13",
+      "title": "Transnistrie — Scrutin non reconnu par les autorités moldaves",
+      "summary": "Un scrutin visant à désigner le dirigeant de la région séparatiste de Transnistrie est organisé le 13 décembre. Les autorités moldaves et l’Union européenne ne reconnaissent pas sa légitimité. Aucun résultat définitif n’est retenu dans cette édition. La tenue de ce scrutin ne modifie pas en elle-même le statut international du territoire ni le cadre du règlement du conflit.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — 13 décembre",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
+        },
+        {
+          "label": "Radio Moldova — 13 décembre",
+          "url": "https://radiomoldova.md/p/91946/moldova-s-transnistrian-region-holds-unrecognized-vote-to-pick-leader"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str03-komnas-ham-dialogue-20261210",
+      "dossier_id": "STR-03",
+      "event_date": "2026-12-10",
+      "title": "Papouasie occidentale — Appel de la commission des droits humains à mettre fin aux violences",
+      "summary": "Le bureau papou de la Commission nationale indonésienne des droits humains (Komnas HAM) présente le 10 décembre un bilan des situations de violence recensées en 2026 et demande des mesures concrètes pour mettre fin au conflit. L’appel porte sur la protection des droits fondamentaux et sur la recherche de solutions au conflit. Les données relèvent du recensement de la commission et ne constituent pas une mesure exhaustive indépendante.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Jubi — bilan de Komnas HAM",
+          "url": "https://jubi.id/polhukam/2026/komnas-ham-catat-117-kasus-kekerasan-di-tanah-papua-selama-2026/"
+        },
+        {
+          "label": "Police nationale indonésienne — appel de Komnas HAM",
+          "url": "https://inp.polri.go.id/artikel/papuan-komnas-ham-calls-for-indonesian-govt-to-take-concrete-steps-in-addresing-the-conflicts"
+        },
+        {
+          "label": "Antara — appel de la commission",
+          "url": "https://www.antaranews.com/berita/5911571/komnas-ham-papua-harap-pemerintah-segera-ambil-langkah-akhiri-konflik"
         }
       ],
       "published_at": "2026-12-13T21:49:20+01:00",
