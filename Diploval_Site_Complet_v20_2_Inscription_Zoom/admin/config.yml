@@ -227,17 +227,21 @@ collections:
           - label: "Communiqués"
             name: "communiques"
             widget: "list"
-            hint: "Liste des communiqués officiels : chaque texte public nécessite une vérification du contenu, de la signature et du PDF éventuel."
+            hint: "Parcours rapide : titre, date, résumé, PDF signé et texte intégral. Les images et options SEO sont facultatives. Enregistrer en brouillon, puis choisir Publié et activer la visibilité après vérification."
             collapsed: true
             add_to_top: true
             label_singular: "Ajouter un communiqué"
             summary: "{{fields.date}} — {{fields.title}}"
             fields:
-              - { label: "Visible sur le site", name: "visible", widget: "boolean", default: false, hint: "À activer pour que cet élément apparaisse publiquement après le déploiement Netlify. Autorise l’affichage public après enregistrement et déploiement. Désactiver pour préparer le contenu hors des pages publiques ; le fichier déposé dans les ressources peut néanmoins rester accessible par lien direct." }
-              - { label: "Afficher parmi les derniers communiqués sur l’accueil", name: "show_home", widget: "boolean", default: true , hint: "Autorise l’affichage du communiqué parmi les derniers éléments de l’accueil. Sa page reste indépendante." }
+              - { label: "Titre", name: "title", widget: "string" , hint: "Titre affiché au public sur la page et dans les listes. Le modifier peut affecter une adresse calculée automatiquement : conserver l’identifiant stable." }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
+              - { label: "Résumé court pour le site", name: "summary", widget: "text", hint: "Collez le résumé préparé pour la rubrique des communiqués. Il sera affiché avant le texte et le PDF." }
+              - { label: "PDF officiel signé (facultatif)", name: "pdf", widget: "file", required: false, choose_url: false, allow_multiple: false, hint: "Déposez ici le PDF validé et signé. Le lecteur et le téléchargement sont créés automatiquement. Aucun visuel supplémentaire n’est obligatoire." }
+              - { label: "Texte intégral du communiqué", name: "body", widget: "text", hint: "Collez le texte validé du communiqué, avec une ligne vide entre les paragraphes. Il reste lisible et accessible même sans ouvrir le PDF." }
               - label: "Type de communiqué"
                 name: "type"
                 widget: "select"
+                default: "institutionnel"
                 hint: "Présidence = prise de parole portée par le Président de Diploval. Institutionnel = annonce officielle de la structure. Liste des communiqués institutionnels et de la Présidence. Modifier une entrée publique met à jour son texte à la prochaine publication du site. Présidence : prise de parole du président. Institutionnel : communiqué porté par Diploval. Ce choix détermine l’attribution et la signature de repli."
                 options:
                   - { label: "Présidence de Diploval", value: "presidence" }
@@ -245,27 +249,25 @@ collections:
               - label: "Statut"
                 name: "status"
                 widget: "select"
+                default: "Brouillon"
                 hint: "Brouillon, publié ou archivé. Les communiqués marqués publiés et visibles peuvent apparaître sur le site après déploiement."
                 options: ["Brouillon", "Publié", "Archivé"]
-              - { label: "Identifiant interne (facultatif)", name: "id", widget: "string", required: false, hint: "Vous pouvez laisser vide pour un nouveau communiqué. Identifiant unique utilisé dans les liens internes et les adresses des pages. Ne pas le modifier après publication : les anciens liens pourraient cesser de fonctionner." }
-              - { label: "Titre", name: "title", widget: "string" , hint: "Titre affiché au public sur la page et dans les listes. Le modifier peut affecter une adresse calculée automatiquement : conserver l’identifiant stable." }
-              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
+              - { label: "Visible sur le site", name: "visible", widget: "boolean", default: false, hint: "À activer pour que cet élément apparaisse publiquement après le déploiement Netlify. Autorise l’affichage public après enregistrement et déploiement. Désactiver pour préparer le contenu hors des pages publiques ; le fichier déposé dans les ressources peut néanmoins rester accessible par lien direct." }
+              - { label: "Afficher parmi les derniers communiqués sur l’accueil", name: "show_home", widget: "boolean", default: true , hint: "Autorise l’affichage du communiqué parmi les derniers éléments de l’accueil. Sa page reste indépendante." }
               - label: "Échelle"
                 name: "scope"
                 widget: "select"
                 hint: "Indique l’échelle ou le territoire concerné par le sujet. Ce libellé apparaît comme repère de lecture."
                 required: false
                 options: ["Diploval", "Local", "Départemental", "Régional", "National", "Europe", "International", "Multi-échelles"]
-              - { label: "Résumé court", name: "summary", widget: "text" , hint: "Résumé explicatif public qui permet de comprendre le contenu avant de l’ouvrir. Rester fidèle au document sans ajouter de fait non sourcé." }
-              - { label: "Description SEO (facultative)", name: "seo_description", widget: "text", required: false, hint: "Laissez vide pour reprendre le résumé court. Courte description pour moteurs de recherche et aperçus. Si elle est absente, un résumé existant sert de repli selon la rubrique." }
-              - { label: "Image de partage 1200 × 630 (facultative)", name: "social_image", widget: "image", required: false, choose_url: false, allow_multiple: false , hint: "Visuel utilisé lors du partage d’un lien sur les réseaux et messageries. Préférer une image horizontale 1200 × 630 ; vérifier lisibilité et droits." }
-              - { label: "Publication associée", name: "related_publication", widget: "string", required: false, hint: "Identifiant de la publication à afficher dans un encadré dédié." }
-              - { label: "Texte du renvoi", name: "related_publication_label", widget: "string", required: false, hint: "Libellé du lien vers la publication associée." }
-              - { label: "Texte du communiqué", name: "body", widget: "text", hint: "Séparez les paragraphes par une ligne vide. Texte public du document ou de l’article. Vérifier les faits, le ton, les titres et la lisibilité avant la mise en ligne." }
-              - { label: "Image de présentation (facultative)", name: "cover", widget: "image", required: false, choose_url: false, allow_multiple: false , hint: "Image de présentation de la carte ou de la page. Ne remplace pas l’image du PDF ; utiliser un visuel autorisé et adapté au sujet." }
-              - { label: "PDF officiel (facultatif)", name: "pdf", widget: "file", required: false, choose_url: false, allow_multiple: false , hint: "PDF officiel en complément du texte de la page. Vérifier qu’il correspond exactement à la version validée et signée." }
               - { label: "Afficher le lecteur PDF intégré", name: "embed_pdf", widget: "boolean", default: true, required: false, hint: "Permet de lire le PDF officiel directement dans la page du communiqué. Permet de lire le PDF directement dans la page sur ordinateur et dans le lecteur du téléphone via Lire." }
               - { label: "Signature personnalisée (facultative)", name: "signature", widget: "text", required: false, hint: "Laissez vide pour utiliser la signature automatique correspondant au type de communiqué. Signature qui remplace la signature automatique de la catégorie choisie. Vérifier le titre, la fonction et l’accord du signataire." }
+              - { label: "Image de présentation (facultative)", name: "cover", widget: "image", required: false, choose_url: false, allow_multiple: false , hint: "Image de présentation de la carte ou de la page. Ne remplace pas l’image du PDF ; utiliser un visuel autorisé et adapté au sujet." }
+              - { label: "Image de partage 1200 × 630 (facultative)", name: "social_image", widget: "image", required: false, choose_url: false, allow_multiple: false , hint: "Visuel utilisé lors du partage d’un lien sur les réseaux et messageries. Préférer une image horizontale 1200 × 630 ; vérifier lisibilité et droits." }
+              - { label: "Description SEO (facultative)", name: "seo_description", widget: "text", required: false, hint: "Laissez vide pour reprendre le résumé court. Courte description pour moteurs de recherche et aperçus. Si elle est absente, un résumé existant sert de repli selon la rubrique." }
+              - { label: "Publication associée", name: "related_publication", widget: "string", required: false, hint: "Identifiant de la publication à afficher dans un encadré dédié." }
+              - { label: "Texte du renvoi", name: "related_publication_label", widget: "string", required: false, hint: "Libellé du lien vers la publication associée." }
+              - { label: "Identifiant interne (facultatif)", name: "id", widget: "string", required: false, hint: "Vous pouvez laisser vide pour un nouveau communiqué. Identifiant unique utilisé dans les liens internes et les adresses des pages. Ne pas le modifier après publication : les anciens liens pourraient cesser de fonctionner." }
               - { label: "Note de correction / mise à jour (facultative)", name: "correction_note", widget: "text", required: false , hint: "Explication destinée au public des corrections ou modifications significatives, avec la raison et, si possible, la date. Ne pas effacer la trace d’une correction importante." }
 
   - name: "articles_admin"
