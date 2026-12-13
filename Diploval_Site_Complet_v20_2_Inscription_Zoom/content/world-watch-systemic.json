@@ -1,0 +1,123 @@
+{
+  "schema_version": "0.1.0",
+  "reviewed_on": "2026-12-13",
+  "cases": [
+    {
+      "id": "DIP-VS-001",
+      "title": "De l’Europe à l’Afrique : des conflits interconnectés ?",
+      "scope": "Russie–Ukraine · Sahel · Libye · Soudan · Méditerranée · Moyen-Orient",
+      "risk_level": null,
+      "status": "Instruction documentaire en cours",
+      "assessment": "Des interactions spécifiques existent. Leur convergence et leurs conséquences cumulées restent à examiner ; aucune chaîne causale générale ni extension inévitable des conflits n’est établie.",
+      "interactions": [
+        {
+          "id": "VS-001-01",
+          "title": "Russie–Ukraine / Libye / Méditerranée",
+          "qualification": "documentee",
+          "dossiers": [
+            "EUR-01",
+            "AFR-12"
+          ],
+          "observed": "Le 24 novembre 2026, le ministère italien des Affaires étrangères a exprimé sa préoccupation au sujet d’opérations en Libye orientale revendiquées par l’Ukraine. Le Conseil suprême de défense italien a confirmé le 30 novembre son inquiétude face à l’extension géographique des opérations.",
+          "limits": "La réaction italienne et la revendication sont établies ; elles ne démontrent pas l’ouverture d’un front durable en Afrique.",
+          "mechanism": "Extension géographique des hostilités ; effets diplomatiques et maritimes possibles.",
+          "deescalation": "Respect de la souveraineté des États tiers, échanges diplomatiques et engagements de non-extension.",
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "label": "Ministère italien des Affaires étrangères — communiqué",
+              "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/11/tajani-parla-con-sybiha-espressa-preoccupazione-per-azioni-militari-in-libia/"
+            },
+            {
+              "date": "2026-11-30",
+              "label": "Représentation italienne auprès de l’OTAN — Conseil suprême de défense",
+              "url": "https://rappnato.esteri.it/en/news/dalla_rappresentanza/2026/11/president-mattarella-chaired-the-supreme-council-of-defence/"
+            }
+          ]
+        },
+        {
+          "id": "VS-001-02",
+          "title": "Ukraine / Sahel",
+          "qualification": "contestee",
+          "dossiers": [
+            "EUR-01",
+            "AFR-04"
+          ],
+          "observed": "Le Mali puis le Niger ont annoncé la rupture de leurs relations diplomatiques avec l’Ukraine en août 2024. Kyiv a rejeté les accusations d’implication militaire au Mali.",
+          "limits": "Les ruptures diplomatiques sont documentées ; les responsabilités militaires alléguées ne sont pas établies par ces déclarations.",
+          "mechanism": "Dégradation diplomatique et polarisation internationale ; éventuelle implication d’acteurs extérieurs à instruire.",
+          "deescalation": "Examen contradictoire des accusations, dialogue avec les États concernés et voies de médiation.",
+          "sources": [
+            {
+              "date": "2024-08-05",
+              "label": "Reuters via VOA — décision malienne et démenti ukrainien",
+              "url": "https://www.voanews.com/a/mali-to-cut-ties-with-ukraine-over-alleged-involvement-in-rebel-attack/7730505.html"
+            },
+            {
+              "date": "2024-08-08",
+              "label": "Gouvernement ukrainien — déclaration sur le Niger",
+              "url": "https://www.kmu.gov.ua/en/news/zaiava-mzs-ukrainy-shchodo-rishennia-vlady-respubliky-niher-rozirvaty-dyplomatychni-vidnosyny-z-ukrainoiu"
+            }
+          ]
+        },
+        {
+          "id": "VS-001-03",
+          "title": "Libye / Soudan / Sahel",
+          "qualification": "documentee",
+          "dossiers": [
+            "AFR-12",
+            "AFR-01",
+            "AFR-04",
+            "AFR-15"
+          ],
+          "observed": "Le rapport du Groupe d’experts des Nations unies S/2026/224 du 24 mars 2026 décrit des soutiens transfrontaliers au conflit soudanais depuis la Libye et des répercussions au Niger et au Tchad (résumé et paragraphes 32 à 35).",
+          "limits": "Ces interactions sont antérieures aux événements ukrainiens de novembre 2026. Aucun lien causal avec ces événements n’est établi ici.",
+          "mechanism": "Propagation régionale de l’instabilité et effets cumulés sur les civils.",
+          "deescalation": "Application de l’embargo, coopération diplomatique régionale, protection des civils et accès humanitaire.",
+          "sources": [
+            {
+              "date": "2026-03-24",
+              "label": "Nations unies — rapport S/2026/224, résumé et § 32–35",
+              "url": "https://digitallibrary.un.org/record/4109194?v=pdf"
+            }
+          ]
+        },
+        {
+          "id": "VS-001-04",
+          "title": "Méditerranée / Moyen-Orient",
+          "qualification": "non_etablie",
+          "dossiers": [
+            "AFR-12",
+            "MOR-01",
+            "MOR-02",
+            "MOR-03",
+            "MOR-04",
+            "MOR-06"
+          ],
+          "observed": "L’Italie a exprimé une préoccupation concernant l’extension du conflit russo-ukrainien à la Méditerranée.",
+          "limits": "Aucune interaction causale directe avec les conflits moyen-orientaux n’est établie dans les sources examinées pour cette fiche.",
+          "mechanism": "Effets diplomatiques, économiques et maritimes à étudier, sans assimiler coexistence et causalité.",
+          "deescalation": "Dialogue multilatéral, sécurité maritime et maintien de canaux diplomatiques distincts.",
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "label": "Ministère italien des Affaires étrangères — communiqué",
+              "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/11/tajani-parla-con-sybiha-espressa-preoccupazione-per-azioni-militari-in-libia/"
+            }
+          ]
+        }
+      ],
+      "publication": {
+        "title": "De la guerre localisée à l’embrasement systémique",
+        "status": "En préparation",
+        "url": null
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-13",
+      "note": "Ouverture du chantier ; première instruction documentaire, aucun niveau de risque attribué."
+    }
+  ]
+}
