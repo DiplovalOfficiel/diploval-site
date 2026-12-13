@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-12",
+  "checked_on": "2026-12-13",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -374,6 +374,23 @@
       "event_uid": "ww-eur07-cyprus-crossings-20261210"
     },
     {
+      "id": "unsc-afghanistan-20261210",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "Conseil de sécurité — Situation en Afghanistan",
+      "where": "New York, États-Unis",
+      "status": "resultats",
+      "focus": "Exposé de la cheffe de la MANUA sur les pressions humanitaires, les droits fondamentaux et la situation politique ; aucun nouvel accord politique établi.",
+      "source": {
+        "label": "MANUA — compte rendu du 10 décembre",
+        "url": "https://unama.unmissions.org/en/node/137889"
+      },
+      "dossiers": [
+        "ASI-10"
+      ],
+      "event_uid": "ww-asi10-unama-briefing-20261210"
+    },
+    {
       "id": "eu-agrifish-20261214",
       "start": "2026-12-14",
       "end": "2026-12-15",
@@ -408,10 +425,10 @@
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
       "status": "annoncee",
-      "focus": "Sommet des dirigeants confirmé les 14 et 15 décembre à Miami. Économie mondiale, stabilité financière et coopération internationale ; résultats et éventuels échanges de paix à vérifier après la rencontre.",
+      "focus": "Sommet confirmé les 14 et 15 décembre à Miami. Le ministère chinois des Affaires étrangères confirme le départ de Xi Jinping le 13 décembre ; des échanges avec le président américain sont annoncés. Le Kremlin indique le 13 décembre que Vladimir Poutine participera à distance selon Associated Press. Aucune conclusion du sommet ni accord de paix n’est encore établi.",
       "source": {
-        "label": "Conseil de l’UE — sommet du G20, dates et lieu",
-        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+        "label": "Reuters — perspectives du sommet, 13 décembre",
+        "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
       },
       "dossiers": []
     },
@@ -430,16 +447,48 @@
       "dossiers": []
     },
     {
+      "id": "unsc-syria-20261214",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "title": "Conseil de sécurité — Syrie, armes chimiques",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Consultations annoncées sur le dossier des armes chimiques en Syrie ; résultat à vérifier après la séance.",
+      "source": {
+        "label": "Conseil de sécurité — calendrier du 14 décembre",
+        "url": "https://main.un.org/securitycouncil/en/events/2026/12/14/1530/middle-east-syria-cw"
+      },
+      "dossiers": [
+        "MOR-04"
+      ]
+    },
+    {
+      "id": "unsc-haiti-sanctions-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "Conseil de sécurité — Sanctions concernant Haïti",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Réunion annoncée sur le régime de sanctions relatif à Haïti ; conclusions et mesures éventuelles à vérifier.",
+      "source": {
+        "label": "Conseil de sécurité — calendrier du 15 décembre",
+        "url": "https://main.un.org/securitycouncil/en/events/2026/12/15/1000/haiti-sanctions"
+      },
+      "dossiers": [
+        "AME-01"
+      ]
+    },
+    {
       "id": "unsc-libya-20261215",
       "start": "2026-12-15",
       "end": "2026-12-15",
       "title": "Conseil de sécurité — Situation en Libye",
       "where": "New York, États-Unis",
       "status": "annoncee",
-      "focus": "Exposé annoncé de la mission des Nations unies en Libye, notamment sur le processus politique. Conclusions à suivre.",
+      "focus": "Exposé de la MANUL et examen des sanctions concernant la Libye annoncés au Conseil de sécurité. Le rapport intermédiaire du groupe d’experts est également attendu le 15 décembre selon le registre des mandats. La date de remise ne présume pas de sa publication ni de ses conclusions.",
       "source": {
-        "label": "ONU — calendrier annoncé par le DPPA le 11 décembre",
-        "url": "https://dppa.un.org/en/news/this-week-in-dppa-5-11-december-2026"
+        "label": "Conseil de sécurité — séance du 15 décembre",
+        "url": "https://main.un.org/securitycouncil/en/events/2026/12/15/1030/unsmil-libya-sanctions"
       },
       "dossiers": [
         "AFR-12"
@@ -474,6 +523,66 @@
       "dossiers": []
     },
     {
+      "id": "unsc-making-peace-last-20261216",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "title": "Conseil de sécurité — Faire durer la paix",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Débat ouvert sur le leadership et les partenariats pour prévenir le retour des conflits. Les engagements et conclusions restent à vérifier.",
+      "source": {
+        "label": "Conseil de sécurité — calendrier du 16 décembre",
+        "url": "https://main.un.org/securitycouncil/en/events/2026/12/16/1000/maintenance-international-peace-and-security-making-peace-last-leadership"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "unece-water-climate-20261217",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "title": "ONU — Groupe de travail sur l’eau et le climat",
+      "where": "Genève, Suisse",
+      "status": "annoncee",
+      "focus": "Seizième réunion du groupe de travail relevant de la Convention sur les eaux transfrontalières : adaptation climatique, coopération entre États riverains et résilience hydrique. Conclusions à suivre.",
+      "source": {
+        "label": "CEE-ONU — calendrier de la Convention sur l’eau",
+        "url": "https://unece.org/info/events/unece-meetings-and-events/environmental-policy/water-convention"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "unsc-monusco-20261217",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "title": "Conseil de sécurité — MONUSCO",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Séance annoncée concernant la mission de stabilisation en RDC, dont le mandat doit être examiné. Aucun renouvellement ni modification de mandat n’est encore établi.",
+      "source": {
+        "label": "Conseil de sécurité — calendrier du 17 décembre",
+        "url": "https://main.un.org/securitycouncil/en/events/2026/12/17/1530/monusco"
+      },
+      "dossiers": [
+        "AFR-03"
+      ]
+    },
+    {
+      "id": "car-outstanding-elections-20261220",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "title": "Centrafrique — Élections résiduelles",
+      "where": "République centrafricaine",
+      "status": "annoncee",
+      "focus": "Scrutins municipaux, régionaux et législatifs résiduels annoncés ; la MINUSCA appuie le dispositif national de préparation et de sécurisation. Leur tenue et leurs résultats restent à vérifier.",
+      "source": {
+        "label": "MINUSCA — préparatifs du 9 décembre",
+        "url": "https://minusca.unmissions.org/fr/press-releases/elections-residuelles-du-20-decembre-une-appropriation-nationale-renforcee-et-un-appui-soutenu-de-la-minusca-pour-parachever-le-cycle-electoral"
+      },
+      "dossiers": [
+        "AFR-09"
+      ]
+    },
+    {
       "id": "bbnj-cop1-20270111",
       "start": "2027-01-11",
       "end": "2027-01-22",
@@ -486,6 +595,22 @@
         "url": "https://www.un.org/bbnjagreement/en/COP/documents/first-meeting"
       },
       "dossiers": []
+    },
+    {
+      "id": "south-sudan-elections-20270211",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "title": "Soudan du Sud — Élections nationales reprogrammées",
+      "where": "Soudan du Sud",
+      "status": "annoncee",
+      "focus": "Date fixée par le calendrier révisé de la Commission électorale nationale publié le 14 novembre. Le scrutin a été reporté du 22 décembre 2026 au 11 février 2027 ; les préparatifs et la tenue effective restent incertains.",
+      "source": {
+        "label": "Associated Press — annonce du calendrier révisé le 14 novembre",
+        "url": "https://apnews.com/article/c62033bb79a606ef8ce7e335cfc8478b"
+      },
+      "dossiers": [
+        "AFR-02"
+      ]
     }
   ]
 }
