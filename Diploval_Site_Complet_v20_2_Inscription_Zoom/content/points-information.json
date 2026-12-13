@@ -3,10 +3,39 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 10 décembre 2026. Les consultations sur les garanties de sécurité se poursuivent sans accord commun établi avec Moscou. L’échange de prisonniers envisagé avant Noël demeure à confirmer. Le rapport du HCDH du 9 décembre documente l’aggravation des atteintes aux civils et des violations concernant les personnes détenues. Une nouvelle interruption électrique à Zaporijjia est signalée par Energoatom. Les déclarations sur Kaliningrad, la coordination sino-russe et le financement américain sont suivies dans le dossier Russie–OTAN. Aucun cessez-le-feu général n’est établi par les sources examinées. Code One inchangé.",
+      "summary": "Actualisation du 10 décembre 2026. Les consultations sur les garanties de sécurité se poursuivent sans accord commun établi avec Moscou. L’échange de prisonniers envisagé avant Noël demeure à confirmer. Le rapport du HCDH du 9 décembre documente l’aggravation des atteintes aux civils et des violations concernant les personnes détenues. Une nouvelle interruption électrique à Zaporijjia est signalée par Energoatom. Les déclarations sur Kaliningrad, la coordination sino-russe et le financement américain sont suivies dans le dossier Russie–OTAN. Aucun cessez-le-feu général n’est établi par les sources examinées. Code One inchangé. Complément du 13 décembre : deux trêves temporaires des fêtes sont annoncées et un échange de prisonniers est en préparation. Leur mise en œuvre reste à vérifier ; aucun cessez-le-feu général établi.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Russie–Ukraine — Trêves des fêtes annoncées et échange de prisonniers en préparation",
+          "body": "Le 11 décembre, après des échanges avec le président américain, Moscou confirme avoir proposé deux pauses temporaires des hostilités, du 31 décembre au 2 janvier et du 6 au 8 janvier 2027. Kyiv exprime son soutien à une trêve et confirme les préparatifs d’un échange de prisonniers. Une pause autour du 24 au 26 décembre est également évoquée, avec des formulations différentes selon les parties. Les modalités, mécanismes de vérification, dates définitivement retenues et exécution de l’échange restent à confirmer. Les hostilités se poursuivent selon les comptes rendus du 13 décembre. Il ne s’agit pas d’un cessez-le-feu général ou durable.",
+          "world_topic": "paix",
+          "event_date": "2026-12-11",
+          "event_label": "11 décembre 2026",
+          "datetime": "2026-12-13T21:49",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Présidence ukrainienne — déclaration du 11 décembre",
+              "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Reuters — 11 décembre, confirmations et positions des parties",
+              "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Associated Press — 13 décembre, situation et perspectives",
+              "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "Zaporijjia — Nouvelle interruption de l’alimentation électrique extérieure",
           "body": "Le 9 décembre, l’opérateur ukrainien Energoatom signale une perte temporaire de l’alimentation électrique extérieure de la centrale, rétablie après environ deux heures. Plusieurs médias ukrainiens relaient cette même déclaration. Ce nouvel incident, distinct des réparations du 5 décembre, illustre la fragilité de l’alimentation électrique nécessaire à la sûreté nucléaire. La cause exacte et l’appréciation indépendante de l’AIEA restent à vérifier.",
@@ -1393,7 +1422,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-10T13:19",
+      "last_update": "2026-12-13T21:49",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1832,10 +1861,56 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé. Complément du 11 décembre : de nouvelles intempéries aggravent les conditions humanitaires à Gaza ; les Nations unies soulignent également les difficultés de réinstallation des familles au Liban. Les conclusions du Forum de Doha réaffirment l’importance de la médiation sans accord de paix confirmé. Complément du 12 décembre : le gouvernement de Gadi Eisenkot est entré en fonctions le 10 décembre. Les conséquences de cette transition pour le dialogue régional et la protection des civils restent à observer.",
+      "summary": "Actualisation du 6 décembre 2026. Les consultations de Doha se poursuivent malgré les obstacles à la médiation Iran–États-Unis. La coalition dirigée par Riyad annonce une riposte aux attaques attribuées aux Houthis le 5 décembre. Au Liban, le président appelle à la désescalade. À Gaza, une nouvelle frappe et une annonce militaire israélienne sont rapportées ; les risques sanitaires et la protection des civils demeurent préoccupants. Code One régional inchangé. Complément du 11 décembre : de nouvelles intempéries aggravent les conditions humanitaires à Gaza ; les Nations unies soulignent également les difficultés de réinstallation des familles au Liban. Les conclusions du Forum de Doha réaffirment l’importance de la médiation sans accord de paix confirmé. Complément du 12 décembre : le gouvernement de Gadi Eisenkot est entré en fonctions le 10 décembre. Les conséquences de cette transition pour le dialogue régional et la protection des civils restent à observer. Complément du 13 décembre : de nouvelles victimes civiles sont signalées à Gaza et une rencontre israélo-américaine est envisagée. Aucun nouveau règlement de paix n’est établi.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza — Nouvelles victimes civiles signalées les 11 et 12 décembre",
+          "body": "Reuters et Associated Press rapportent le 12 décembre de nouvelles victimes civiles à Gaza, notamment la mort d’un couple et la prise en charge médicale de leur enfant. L’armée israélienne indique avoir visé un membre d’un groupe armé dans le secteur. Cette déclaration ne permet pas de trancher les circonstances de l’ensemble des victimes. Les frappes persistantes, la protection des civils et l’accès aux soins restent à suivre malgré le cessez-le-feu annoncé en octobre 2025.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-12",
+          "event_label": "12 décembre 2026",
+          "datetime": "2026-12-13T21:49",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 12 décembre",
+              "url": "https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Associated Press — 12 décembre",
+              "url": "https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
+        {
+          "title": "Israël–États-Unis — Rencontre entre les dirigeants envisagée après le 20 décembre",
+          "body": "Le 13 décembre, Reuters et Associated Press rapportent qu’une rencontre entre le Premier ministre israélien Gadi Eisenkot et le président américain Donald Trump est envisagée en Floride, durant la semaine suivant le 20 décembre selon un responsable israélien. Le nouveau gouvernement annonce également une enquête sur les défaillances de sécurité de 2023. La rencontre n’a pas encore eu lieu et aucun accord nouveau concernant Gaza n’est établi.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-13",
+          "event_label": "13 décembre 2026",
+          "datetime": "2026-12-13T21:49",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — 13 décembre, rencontre envisagée",
+              "url": "https://www.reuters.com/world/us/israels-eisenkot-expected-meet-trump-florida-this-month-official-says-2026-12-13/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Associated Press — 13 décembre",
+              "url": "https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "Israël — Entrée en fonctions du gouvernement de Gadi Eisenkot",
           "body": "Le 10 décembre, le gouvernement dirigé par Gadi Eisenkot entre en fonctions après le vote de confiance de la Knesset. Le ministère israélien des Affaires étrangères confirme la prestation de serment et Reuters rapporte le 11 décembre les priorités annoncées par le nouveau chef du gouvernement, notamment en matière de sécurité. Cette transition ouvre une nouvelle séquence institutionnelle et diplomatique ; elle ne démontre pas à elle seule une modification effective de la politique régionale, du cessez-le-feu ou de l’accès humanitaire.",
@@ -2861,7 +2936,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-12T19:18",
+      "last_update": "2026-12-13T21:49",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

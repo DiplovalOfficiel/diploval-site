@@ -2048,6 +2048,311 @@
       "published_at": "2026-12-12T19:30:28+01:00",
       "validated_on": "2026-12-12",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr07-algiers-agreement-20261212",
+      "dossier_id": "AFR-07",
+      "event_date": "2026-12-12",
+      "title": "Éthiopie–Érythrée — Appels à la désescalade et à l’application de l’accord d’Alger",
+      "summary": "À l’occasion du 26e anniversaire de l’accord d’Alger du 12 décembre 2000, l’Union européenne et les États-Unis appellent les deux États à respecter leur souveraineté et leur intégrité territoriale, à mettre en œuvre les décisions de la commission frontalière et à rechercher des solutions pacifiques. Ces déclarations sont des initiatives diplomatiques de désescalade ; elles n’établissent ni une reprise effective des négociations ni une cessation des hostilités.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Service européen pour l’action extérieure — déclaration du 12 décembre",
+          "url": "https://www.eeas.europa.eu/eeas/ethiopiaeritrea-statement-spokesperson-26th-anniversary-algiers-agreement_en"
+        },
+        {
+          "label": "Département d’État américain — déclaration du 12 décembre, reprise intégrale",
+          "url": "https://pubt.io/view/26677A97095C40CB773CE704EA9A9F24B26209C1"
+        },
+        {
+          "label": "Capital Ethiopia — 12 décembre",
+          "url": "https://capitalethiopia.com/2026/12/12/u-s-urges-ethiopia-and-eritrea-to-implement-algiers-agreement-amid-rising-tensions/"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor03-hormuz-disputed-claims-20261213",
+      "dossier_id": "MOR-03",
+      "event_date": "2026-12-13",
+      "title": "Détroit d’Ormuz — Allégations iraniennes d’incidents maritimes contestées par les États-Unis",
+      "summary": "Le 13 décembre, les Gardiens de la révolution iraniens affirment que plusieurs pétroliers ont heurté des mines dans le détroit d’Ormuz. Le commandement central américain conteste cette version et indique qu’aucun navire n’a été touché lors des incidents allégués. Reuters rapporte les deux positions. La publication d’Al Jazeera du 11 décembre éclaire les tensions maritimes antérieures, sans confirmer les incidents allégués le 13 décembre. Aucune confirmation indépendante des incidents allégués du 13 décembre n’est établie. La protection des équipages civils et de la navigation, ainsi que les conséquences environnementales d’éventuels sinistres, constituent des enjeux à surveiller.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — 13 décembre, déclarations contradictoires",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
+        },
+        {
+          "label": "Al Jazeera — 11 décembre, contexte maritime uniquement",
+          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame01-carrefour-evacuations-20261212",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-12",
+      "title": "Haïti — Évacuations de plusieurs milliers de personnes à Carrefour",
+      "summary": "Les autorités haïtiennes organisent le 12 décembre l’évacuation de plusieurs milliers d’habitants de Carrefour, où des forces haïtiennes et internationales affrontent des groupes armés, selon Associated Press. Un point de presse antérieur de l’ONU avait fait état de déplacements depuis le 30 novembre et de difficultés d’accès aux services essentiels. Les chiffres des déplacés et des évacués portent sur des périodes et des populations différentes et ne doivent pas être additionnés. La protection des civils, les soins, l’eau et l’accueil des familles déplacées demeurent prioritaires.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Associated Press — évacuations du 12 décembre",
+          "url": "https://apnews.com/article/fb94f250eb33c06bffce2424f96b8e18"
+        },
+        {
+          "label": "ONU — point de presse, situation de Carrefour",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        },
+        {
+          "label": "Caribbean Broadcasting Corporation / CMC — 12 décembre",
+          "url": "https://www.cbc.bb/main-stories/escalating-gang-violence-displaces-thousands-in-haiti/"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame02-colombia-attacks-20261213",
+      "dossier_id": "AME-02",
+      "event_date": "2026-12-13",
+      "title": "Colombie — Nouvelles attaques contre les forces gouvernementales",
+      "summary": "Le 13 décembre, Associated Press rapporte que l’armée colombienne annonce plusieurs attaques meurtrières contre ses personnels. El País et l’AFP documentent également la recrudescence des violences. L’attribution précise des différents incidents et leurs bilans restent à consolider. Ces événements sont distincts du suivi de l’accord de paix de 2016 et soulignent les difficultés persistantes de sécurisation des territoires et de protection des populations.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Associated Press — 13 décembre",
+          "url": "https://apnews.com/article/8492a13bcf271257b762f8cc0f430196"
+        },
+        {
+          "label": "El País — 13 décembre",
+          "url": "https://elpais.com/america-colombia/2026-12-13/seis-militares-mueren-en-un-nuevo-atentado-con-drones-en-norte-de-santander.html"
+        },
+        {
+          "label": "AFP via Yahoo — 13 décembre",
+          "url": "https://malaysia.news.yahoo.com/six-soldiers-killed-drone-attack-173929070.html"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi04-nuclear-dialogue-20261211",
+      "dossier_id": "ASI-04",
+      "event_date": "2026-12-11",
+      "title": "Péninsule coréenne — Divergences réaffirmées sur la dénucléarisation",
+      "summary": "Après la réunion du groupe consultatif nucléaire entre les États-Unis et la Corée du Sud des 7 et 8 décembre, les deux pays réaffirment le 10 décembre leur objectif de dénucléarisation de la Corée du Nord. Le 11 décembre, Pyongyang rejette cet objectif, qu’il présente comme contraire à son statut constitutionnel. Ces déclarations opposées ne constituent pas une rupture d’un accord de négociation ni l’annonce d’une action militaire nouvelle. Les possibilités de dialogue et de réduction des risques restent à suivre.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters via Investing.com — 10 décembre",
+          "url": "https://www.investing.com/news/world-news/south-korea-us-reaffirm-north-korea-denuclearisation-goal-at-talks-5077927"
+        },
+        {
+          "label": "Yonhap — réaction nord-coréenne du 11 décembre",
+          "url": "https://en.yna.co.kr/view/AEN20261211000600315"
+        },
+        {
+          "label": "Korea JoongAng Daily — 11 décembre",
+          "url": "https://www.koreajoongangdaily.com/korea/denuclearization-is-our-enemy-north-korea-slams-south-koreaus-nuclear-talks/13018037"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str02-melanesia-drought-20261210",
+      "dossier_id": "STR-02",
+      "event_date": "2026-12-10",
+      "title": "Pacifique insulaire — Sécheresse en Mélanésie et coopération pour la sécurité hydrique",
+      "summary": "Une étude de World Weather Attribution publiée le 10 décembre identifie El Niño comme un facteur majeur des déficits pluviométriques à Fidji et en Nouvelle-Guinée. Les auteurs soulignent notamment les limites des observations et des modèles pour attribuer avec confiance un effet du réchauffement en Nouvelle-Guinée. L’OMM avait présenté le 8 décembre des efforts de préparation à la sécheresse en Papouasie-Nouvelle-Guinée. Le Centre climatique de la Croix-Rouge et du Croissant-Rouge signale le 11 décembre des difficultés d’accès à l’eau, de production agricole et d’approvisionnement énergétique. La coopération régionale, la résilience des infrastructures et le financement de l’adaptation restent à suivre.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "World Weather Attribution — étude du 10 décembre",
+          "url": "https://www.worldweatherattribution.org/el-nino-not-climate-change-driving-melanesia-drought/"
+        },
+        {
+          "label": "Organisation météorologique mondiale — 8 décembre",
+          "url": "https://wmo.int/media/project-update/papua-new-guinea-strengthens-drought-preparedness-el-nino-conditions-persist"
+        },
+        {
+          "label": "Centre climatique Croix-Rouge/Croissant-Rouge — 11 décembre",
+          "url": "https://www.climatecentre.org/18558/un-more-than-a-million-people-now-affected-by-pacific-drought-scientists-say-driven-by-el-nino/"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi10-unama-briefing-20261210",
+      "dossier_id": "ASI-10",
+      "event_date": "2026-12-10",
+      "title": "Afghanistan — Le Conseil de sécurité examine les pressions humanitaires et les droits fondamentaux",
+      "summary": "Le 10 décembre, la représentante spéciale du secrétaire général et cheffe de la MANUA, Rabab Fatima, présente son premier exposé au Conseil de sécurité. Elle décrit des pressions politiques, économiques, humanitaires et sociales croissantes. Les interventions abordent aussi les restrictions imposées aux femmes et aux filles et les difficultés d’accès à l’aide. La mission permanente afghane auprès de l’ONU appelle, pour sa part, à un processus politique inclusif facilité par l’ONU. Aucun nouvel accord politique n’est établi par cette réunion.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "MANUA — transcription de l’exposé du 10 décembre",
+          "url": "https://unama.unmissions.org/en/node/137889"
+        },
+        {
+          "label": "Département des affaires politiques et de la consolidation de la paix de l’ONU — 11 décembre",
+          "url": "https://dppa.un.org/en/node/137904"
+        },
+        {
+          "label": "Mission permanente afghane auprès de l’ONU — déclaration du 10 décembre",
+          "url": "https://afghanmission-un.org/afghanistan-statement-un-security-council-10-december-2026/"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi08-unicef-displaced-households-20261210",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-12-10",
+      "title": "Myanmar — L’UNICEF alerte sur les besoins essentiels des familles déplacées",
+      "summary": "Dans une actualisation du 10 décembre, l’UNICEF indique que près de huit ménages déplacés sur dix déclarent ne pouvoir satisfaire que la moitié ou moins de leurs besoins essentiels. L’agence précise que la diminution du nombre estimé de personnes ayant besoin d’aide dans le plan 2027 reflète un périmètre géographique plus restreint, et non une amélioration de la situation. Ce complément précise les enjeux de protection de l’enfance, de santé et d’accès à l’aide déjà signalés dans l’appel humanitaire du 9 décembre.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "UNICEF Myanmar — 10 décembre",
+          "url": "https://www.unicef.org/myanmar/stories/protecting-childhood-amid-crisis-unicef-calls-urgent-humanitarian-support-myanmar"
+        },
+        {
+          "label": "ONU Myanmar — plan humanitaire 2027, contexte de l’appel",
+          "url": "https://myanmar.un.org/en/327375-myanmar-humanitarian-needs-and-response-plan-2027"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor02-south-lebanon-strikes-20261212",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-12",
+      "title": "Liban — Nouvelles frappes et destructions signalées dans le sud",
+      "summary": "L’agence nationale d’information libanaise signale le 12 décembre de nouvelles frappes et destructions dans le sud du pays. Anadolu et Lebanese Insider relaient ces informations, issues principalement de la même source primaire. L’étendue des dégâts et les circonstances précises restent à établir de façon indépendante. La protection des civils, le retour des populations et l’application durable des engagements de cessation des hostilités demeurent prioritaires.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Agence nationale d’information libanaise via Lebanese Insider — 12 décembre",
+          "url": "https://lebaneseinsider.com/en/news/israeli-airstrikes-and-gunfire-target-southern-lebanon"
+        },
+        {
+          "label": "Anadolu — 12 décembre, reprise de la source libanaise",
+          "url": "https://f.aa.com.tr/en/middle-east/israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon/4156684"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr04-ecowas-dialogue-20261213",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-12-13",
+      "title": "Sahel — Sommet de la CEDEAO et perspectives de dialogue avec les États de l’AES",
+      "summary": "Le 70e sommet de la CEDEAO se tient à Abuja le 13 décembre. Des informations de presse font état d’appels à renouer le dialogue avec le Mali, le Burkina Faso et le Niger. La préparation institutionnelle du sommet est documentée par la CEDEAO. Aucun retour de ces trois États dans l’organisation ni accord définitif de rapprochement n’est établi. Le communiqué final et les modalités concrètes du dialogue restent à vérifier.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "AFP via NAMPA — 13 décembre",
+          "url": "https://www.nampa.org/text/23089576"
+        },
+        {
+          "label": "CEDEAO — préparation institutionnelle",
+          "url": "https://www.ecowas.int/ecowas-council-of-ministers-opens-97th-ordinary-session-in-abuja-with-swearing-in-of-new-statutory-appointees/"
+        },
+        {
+          "label": "Madar — ouverture du sommet, 13 décembre",
+          "url": "https://eng.madar.mr/africa/ecowas-70th-summit-abuja-faye-collective-surge-birame-diop-sworn-in-20261213"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr08-baidoa-control-reported-20261213",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-12-13",
+      "title": "Somalie — Contrôle de Baidoa annoncé après plusieurs jours de combats",
+      "summary": "Associated Press rapporte le 13 décembre que des forces loyales à l’ancien président régional contrôlent Baidoa. L’AFP avait signalé le 8 décembre une prise de contrôle partielle de la ville. L’étendue exacte du contrôle territorial et la situation des populations restent à confirmer. Les possibilités de médiation, la protection des civils et l’accès humanitaire constituent des priorités de veille.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Associated Press — 13 décembre",
+          "url": "https://apnews.com/article/e8202cde70e97b2a58018542e0bf54c0"
+        },
+        {
+          "label": "AFP via Arab News — 8 décembre, contexte",
+          "url": "https://www.arabnews.com/world/somali-anti-government-forces-seize-much-of-key-city-after-days-of-clashes-3015697"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur05-transnistria-vote-20261213",
+      "dossier_id": "EUR-05",
+      "event_date": "2026-12-13",
+      "title": "Transnistrie — Scrutin non reconnu par les autorités moldaves",
+      "summary": "Un scrutin visant à désigner le dirigeant de la région séparatiste de Transnistrie est organisé le 13 décembre. Les autorités moldaves et l’Union européenne ne reconnaissent pas sa légitimité. Aucun résultat définitif n’est retenu dans cette édition. La tenue de ce scrutin ne modifie pas en elle-même le statut international du territoire ni le cadre du règlement du conflit.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — 13 décembre",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
+        },
+        {
+          "label": "Radio Moldova — 13 décembre",
+          "url": "https://radiomoldova.md/p/91946/moldova-s-transnistrian-region-holds-unrecognized-vote-to-pick-leader"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str03-komnas-ham-dialogue-20261210",
+      "dossier_id": "STR-03",
+      "event_date": "2026-12-10",
+      "title": "Papouasie occidentale — Appel de la commission des droits humains à mettre fin aux violences",
+      "summary": "Le bureau papou de la Commission nationale indonésienne des droits humains (Komnas HAM) présente le 10 décembre un bilan des situations de violence recensées en 2026 et demande des mesures concrètes pour mettre fin au conflit. L’appel porte sur la protection des droits fondamentaux et sur la recherche de solutions au conflit. Les données relèvent du recensement de la commission et ne constituent pas une mesure exhaustive indépendante.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Jubi — bilan de Komnas HAM",
+          "url": "https://jubi.id/polhukam/2026/komnas-ham-catat-117-kasus-kekerasan-di-tanah-papua-selama-2026/"
+        },
+        {
+          "label": "Police nationale indonésienne — appel de Komnas HAM",
+          "url": "https://inp.polri.go.id/artikel/papuan-komnas-ham-calls-for-indonesian-govt-to-take-concrete-steps-in-addresing-the-conflicts"
+        },
+        {
+          "label": "Antara — appel de la commission",
+          "url": "https://www.antaranews.com/berita/5911571/komnas-ham-papua-harap-pemerintah-segera-ambil-langkah-akhiri-konflik"
+        }
+      ],
+      "published_at": "2026-12-13T21:49:20+01:00",
+      "validated_on": "2026-12-13",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": []
