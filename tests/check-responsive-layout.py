@@ -320,6 +320,37 @@ def check_world_watch(browser, width, failures):
         if total < 57 or pins.count() != total:
             failures.append(prefix + " registre ou repères incomplets")
             return
+        # Vigilance systémique : panneau compact, distinct des niveaux existants.
+        systemic = page.locator("#ww-systemic")
+        if systemic.count() != 1 or not systemic.is_visible():
+            failures.append(prefix + " vigilance systémique absente ou dupliquée")
+        else:
+            if systemic.locator("h2").inner_text() != "Vigilance systémique":
+                failures.append(prefix + " titre systémique incorrect")
+            if systemic.locator("h2").evaluate("el => getComputedStyle(el).color") != "rgb(52, 86, 115)":
+                failures.append(prefix + " repère bleu absent")
+            if systemic.locator(".ww-level").count() or "Aucun niveau attribué" not in systemic.inner_text():
+                failures.append(prefix + " niveau systémique prématuré")
+            if systemic.locator("details[open]").count():
+                failures.append(prefix + " panneau systémique non replié")
+            if not systemic.evaluate("el => !!(document.querySelector('#ww-synthesis').compareDocumentPosition(el)&4) && !!(el.compareDocumentPosition(document.querySelector('#ww-news-title'))&4)"):
+                failures.append(prefix + " emplacement systémique incorrect")
+            disclosure = systemic.locator(".ww-systemic-case details").first
+            disclosure.locator("summary").click()
+            if disclosure.locator(".ww-systemic-interaction").count() != 4 or not disclosure.locator(".ww-systemic-interaction").last.is_visible():
+                failures.append(prefix + " interactions incomplètes")
+            if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
+                failures.append(prefix + " débordement horizontal du panneau ouvert")
+            if not systemic.evaluate("el => [...el.querySelectorAll('[data-ww-systemic-link]')].every(a => document.getElementById(a.hash.slice(1)))"):
+                failures.append(prefix + " renvoi systémique orphelin")
+            page.screenshot(path=f"layout-screenshots/{browser.browser_type.name}-systemique-{width}px.png", animations="disabled")
+            # Vérifier le renvoi même lorsqu’un dossier est masqué par un filtre.
+            page.locator("#world-query").fill("aucun-dossier-test")
+            disclosure.locator('a[href="#ww-AFR-12"]').first.click()
+            if not page.locator("#ww-AFR-12").is_visible() or not page.url.endswith("#ww-AFR-12"):
+                failures.append(prefix + " renvoi systémique vers dossier filtré inopérant")
+            # Repartir de l'état initial pour ne pas altérer les tests historiques.
+            page.goto(BASE.rstrip("/") + "/points-information/monde/", wait_until="domcontentloaded", timeout=30000)
         if not page.locator("h1").first.is_visible():
             failures.append(prefix + " titre absent")
         if page.locator("main .ww-hero img").count() != 1 or not page.locator("main .ww-hero img").evaluate("el => el.decode().then(() => el.naturalWidth > 0).catch(() => false)"):
