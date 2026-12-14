@@ -45,3 +45,39 @@
 .dv-dico-perspective-note{font-size:.87rem;color:#566676;border-top:1px solid #ddd6cb;padding-top:.75rem;margin-top:.9rem}
 .dv-dico-perspective a,.dv-dico-official a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.15em}
 @media(max-width:640px){.dv-dico-reference,.dv-dico-perspective{padding:.9rem 1rem}}
+
+/* Repères éditoriaux : Dico Diplo (livre + pointillés), sources (bronze + trait continu). */
+.seo-detail-body a.dv-dico-autolink,
+.seo-detail-body .article-prose a.dv-dico-autolink {
+  color:#174f79;
+  text-decoration:underline dotted;
+  text-decoration-thickness:1.5px;
+  text-underline-offset:.2em;
+}
+.seo-detail-body a.dv-dico-autolink::after {
+  content:"";
+  display:inline-block;
+  width:.85em;
+  height:.85em;
+  margin-inline-start:.18em;
+  vertical-align:-.05em;
+  background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23174f79' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6c-3-2-6-3-10-2v14c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v14'/%3E%3C/svg%3E");
+}
+.seo-detail-body .article-prose a[target="_blank"]:not(.dv-dico-autolink),
+.seo-detail-body .article-sources a:not(.dv-dico-autolink) {
+  color:#8d4a27;
+  text-decoration:underline solid;
+  text-underline-offset:.2em;
+}
+.seo-detail-body a.dv-dico-autolink:hover,
+.seo-detail-body a.dv-dico-autolink:focus-visible {
+  color:#174f79;
+  text-decoration-style:solid;
+}
+.seo-detail-body a.dv-dico-autolink:focus-visible,
+.seo-detail-body .article-prose a[target="_blank"]:focus-visible,
+.seo-detail-body .article-sources a:focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:3px;
+  border-radius:2px;
+}
