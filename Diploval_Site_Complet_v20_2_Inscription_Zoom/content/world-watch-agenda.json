@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-13",
+  "checked_on": "2026-12-14",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -413,7 +413,7 @@
       "end": "2026-12-15",
       "title": "UE — Conseil Agriculture et pêche",
       "where": "Bruxelles, Belgique",
-      "status": "annoncee",
+      "status": "en_cours",
       "focus": "Négociations sur les possibilités de pêche pour 2027, et certaines échéances 2028–2029, dans l’Atlantique, la mer du Nord, la Méditerranée et la mer Noire. Sécurité au travail agricole. Les accords politiques et leurs implications pour les ressources marines restent à vérifier.",
       "source": {
         "label": "Conseil de l’UE — ordre du jour",
@@ -427,11 +427,11 @@
       "end": "2026-12-14",
       "title": "Conseil des affaires étrangères de l’Union européenne",
       "where": "Bruxelles, Belgique",
-      "status": "annoncee",
-      "focus": "Le programme actualisé du 11 décembre prévoit des échanges sur l’Ukraine, les besoins hivernaux, les matières premières critiques, le Moyen-Orient (Israël–Palestine) et un échange informel avec trois ministres africains. Aucune conclusion encore adoptée.",
+      "status": "en_cours",
+      "focus": "Mesures restrictives sur les activités hybrides attribuées à la Russie adoptées le 14 décembre ; bilan définitif de la réunion à vérifier.",
       "source": {
-        "label": "Conseil de l’UE — calendrier actualisé du 11 décembre",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+        "label": "Conseil de l’UE — mesures restrictives du 14 décembre",
+        "url": "https://www.consilium.europa.eu/mt/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
       },
       "dossiers": []
     },
@@ -441,11 +441,11 @@
       "end": "2026-12-15",
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
-      "status": "annoncee",
-      "focus": "Sommet confirmé les 14 et 15 décembre à Miami. Le ministère chinois des Affaires étrangères confirme le départ de Xi Jinping le 13 décembre ; des échanges avec le président américain sont annoncés. Le Kremlin indique le 13 décembre que Vladimir Poutine participera à distance selon Associated Press. Aucune conclusion du sommet ni accord de paix n’est encore établi.",
+      "status": "en_cours",
+      "focus": "Sommet ouvert le 14 décembre à Miami ; discussions sur croissance, innovation et énergie. Conclusions finales à vérifier après clôture.",
       "source": {
-        "label": "Reuters — perspectives du sommet, 13 décembre",
-        "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
+        "label": "Conseil européen — sommet du G20 en cours",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
       },
       "dossiers": []
     },
@@ -627,6 +627,54 @@
       },
       "dossiers": [
         "AFR-02"
+      ]
+    },
+    {
+      "id": "ukraine-truce-western-christmas-2026",
+      "start": "2026-12-24",
+      "end": "2026-12-26",
+      "title": "Ukraine–Russie — Pause de Noël occidental annoncée",
+      "where": "Ukraine et Russie",
+      "status": "annoncee",
+      "focus": "Période de 48 heures annoncée par le ministère russe de la Défense le 14 décembre ; réciprocité et mise en œuvre effective à vérifier. Il ne s’agit pas d’un accord de paix général.",
+      "source": {
+        "label": "Associated Press — les trois périodes annoncées et les positions des parties",
+        "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+      },
+      "dossiers": [
+        "EUR-01"
+      ]
+    },
+    {
+      "id": "ukraine-truce-new-year-2026",
+      "start": "2026-12-31",
+      "end": "2027-01-02",
+      "title": "Ukraine–Russie — Pause du Nouvel An annoncée",
+      "where": "Ukraine et Russie",
+      "status": "annoncee",
+      "focus": "Période de 48 heures annoncée par le ministère russe de la Défense le 14 décembre ; réciprocité et mise en œuvre effective à vérifier. Il ne s’agit pas d’un accord de paix général.",
+      "source": {
+        "label": "Associated Press — les trois périodes annoncées et les positions des parties",
+        "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+      },
+      "dossiers": [
+        "EUR-01"
+      ]
+    },
+    {
+      "id": "ukraine-truce-orthodox-christmas-2027",
+      "start": "2027-01-06",
+      "end": "2027-01-08",
+      "title": "Ukraine–Russie — Pause de Noël orthodoxe annoncée",
+      "where": "Ukraine et Russie",
+      "status": "annoncee",
+      "focus": "Période de 48 heures annoncée par le ministère russe de la Défense le 14 décembre ; réciprocité et mise en œuvre effective à vérifier. Il ne s’agit pas d’un accord de paix général.",
+      "source": {
+        "label": "Associated Press — les trois périodes annoncées et les positions des parties",
+        "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+      },
+      "dossiers": [
+        "EUR-01"
       ]
     }
   ]

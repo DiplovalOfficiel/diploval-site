@@ -2353,7 +2353,204 @@
       "published_at": "2026-12-13T21:49:20+01:00",
       "validated_on": "2026-12-13",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr12-iran-tripoli-20261213",
+      "dossier_id": "AFR-12",
+      "event_date": "2026-12-13",
+      "title": "Libye — Visite du ministre iranien des Affaires étrangères à Tripoli",
+      "summary": "Le 13 décembre, Abbas Araghchi rencontre des responsables du Gouvernement d’union nationale libyen à Tripoli. Les échanges portent sur la reprise et le renforcement des relations. Le ministre iranien s’exprime aussi sur les pressions américaines et privilégie, dans ses déclarations, une solution politique. Cette visite est un fait diplomatique ; elle n’établit pas un engagement militaire commun.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Africanews (AFP/AP) — rencontre à Tripoli",
+          "url": "https://www.africanews.com/2026/12/14/irans-araghchi-denounces-us-pressure-in-visit-to-libya/"
+        },
+        {
+          "label": "Le Monde — déplacement en Libye et au Sahel",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr04-iran-aes-niamey-20261214",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-12-14",
+      "title": "Sahel — Première réunion ministérielle Iran–Alliance des États du Sahel",
+      "summary": "Le 14 décembre à Niamey, les ministres des Affaires étrangères de l’Iran, du Niger, du Mali et du Burkina Faso se réunissent pour renforcer leurs relations politiques et économiques. Une déclaration conjointe condamne les attaques américano-israéliennes contre l’Iran. La portée concrète des engagements reste à examiner. Aucun front militaire commun ne peut être déduit de cette rencontre.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Associated Press — rencontre des quatre ministres à Niamey",
+          "url": "https://apnews.com/article/99310429f1ca42effe7cbc6b6ee48ee5"
+        },
+        {
+          "label": "Le Monde — déclaration conjointe et rapprochement",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
+        },
+        {
+          "label": "Tasnim — compte rendu iranien de la réunion",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/14/3772598/iran-sahel-states-hold-quadripartite-ministerial-meeting-in-niger"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-haavisto-khartoum-20261213",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-13",
+      "title": "Soudan — L’émissaire de l’ONU appelle à une trêve humanitaire",
+      "summary": "Pekka Haavisto rencontre Abdel Fattah al-Burhan à Khartoum le 13 décembre et appelle à une cessation des hostilités permettant la protection des civils et l’accès de l’aide. L’alliance civile Somoud annonce parallèlement sa participation aux consultations prévues à Kigali. Ces initiatives ne constituent pas une trêve entrée en vigueur. Niveau Code One inchangé.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Daily News Egypt — rencontre et consultations de Kigali",
+          "url": "https://africa.dailynewsegypt.com/sudan-somoud-kigali-talks/"
+        },
+        {
+          "label": "Xinhua via Tasnim — appel de l’émissaire onusien",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/14/3772509/un-envoy-calls-for-urgent-humanitarian-truce-in-sudan"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr02-rjmec-dialogue-20261210",
+      "dossier_id": "AFR-02",
+      "event_date": "2026-12-10",
+      "title": "Soudan du Sud — Appels renouvelés au respect du cessez-le-feu et au dialogue inclusif",
+      "summary": "À la réunion du RJMEC du 10 décembre, la représentante de l’ONU et la commission de suivi de l’accord de paix soulignent la fragilité de la transition, la nécessité du dialogue inclusif et du respect du cessez-le-feu. Les garanties politiques et sécuritaires entourant les élections restent à consolider.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "UNMISS — intervention au RJMEC le 10 décembre",
+          "url": "https://unmiss.unmissions.org/en/press-releases/statement-by-anita-kiki-gbeho-srsg-and-head-of-unmiss-to-rjmec-5th-extraordinary-meeting-10-december-2026-as-delivered"
+        },
+        {
+          "label": "RJMEC — compte rendu du 11 décembre",
+          "url": "https://www.jmecsouthsudan.org/index.php/media-center/news/item/841-rjmec-cautions-south-sudan-s-peace-remains-stable-but-fragile-calls-for-adherence-to-the-r-arcss-safeguards"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-eu-hybrid-sanctions-20261214",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-14",
+      "title": "Europe — Nouvelles sanctions de l’UE liées aux activités hybrides attribuées à la Russie",
+      "summary": "Le Conseil de l’Union européenne adopte le 14 décembre de nouvelles mesures restrictives contre huit personnes et trois entités en raison d’activités hybrides, dont des opérations de manipulation de l’information. La Haute représentante réaffirme la position de l’UE. Les attributions de responsabilité sont celles des institutions européennes ; ces mesures ne signifient pas une extension automatique des hostilités.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Conseil de l’UE — mesures restrictives du 14 décembre",
+          "url": "https://www.consilium.europa.eu/mt/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+        },
+        {
+          "label": "Déclaration de la Haute représentante au nom de l’UE",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr03-eu-mineral-sanctions-20261211",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-11",
+      "title": "RDC — Renouvellement des mesures européennes et nouvelle inscription liée aux ressources minières",
+      "summary": "Le 11 décembre, le Conseil de l’UE renouvelle son régime autonome de sanctions concernant la RDC jusqu’au 12 décembre 2027. Reuters précise le 14 décembre qu’une responsable rwandaise du secteur minier figure parmi les personnes visées en lien avec l’exploitation et le commerce de ressources en provenance de RDC, selon les motifs européens. Cette attribution ne vaut pas décision judiciaire indépendante. Suivre les effets sur la protection des civils et les circuits de financement du conflit.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Conseil de l’UE — renouvellement des sanctions du 11 décembre",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/"
+        },
+        {
+          "label": "Reuters — inscription d’une responsable du secteur minier rwandais",
+          "url": "https://www.reuters.com/world/africa/eu-sanctions-senior-rwandan-mining-official-over-minerals-trafficked-congo-2026-12-14/"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor02-unifil-draft-20261214",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-14",
+      "title": "Liban — Consultations sur le rôle de la FINUL pendant son retrait",
+      "summary": "Selon Reuters le 14 décembre, la France cherche un vote du Conseil de sécurité cette semaine sur un rôle limité de la FINUL pendant son retrait. Associated Press avait décrit le projet et les discussions en cours le 10 décembre. La rédaction définitive et le résultat du vote restent à vérifier ; aucune nouvelle résolution n’est ici présentée comme adoptée.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Reuters — consultations sur le projet français",
+          "url": "https://www.reuters.com/world/china/france-seeks-un-vote-this-week-reduced-lebanon-peacekeeper-role-diplomats-say-2026-12-14/"
+        },
+        {
+          "label": "Associated Press — projet et calendrier envisagé",
+          "url": "https://apnews.com/article/89f2c73ad48299ba12294960d2521b6a"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi01-taiwan-us-dialogue-20261214",
+      "dossier_id": "ASI-01",
+      "event_date": "2026-12-14",
+      "title": "Taïwan — Taipei réaffirme sa position sur les relations avec Washington avant le G20",
+      "summary": "Le 14 décembre, le ministre taïwanais de la Défense souligne l’importance des échanges militaires avec les États-Unis pour la sécurité régionale. Le ministère des Affaires étrangères indique suivre les échanges sino-américains et réaffirme son objectif de maintien de la paix dans le détroit. Il s’agit de positions officielles attribuées à Taipei ; aucun nouvel engagement américain n’est établi par ces déclarations.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — position du ministre taïwanais de la Défense",
+          "url": "https://www.reuters.com/world/china/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace-2026-12-14/"
+        },
+        {
+          "label": "Taiwan News — déclaration du ministère taïwanais des Affaires étrangères",
+          "url": "https://www.taiwannews.com.tw/news/6488340"
+        }
+      ],
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
     }
   ],
-  "reviews": []
+  "reviews": [],
+  "thematic_events": [
+    {
+      "uid": "ww-vivant-raoni-20261214",
+      "topic_title": "Brésil — Amazonie",
+      "event_date": "2026-12-14",
+      "title": "Disparition de Raoni Metuktire, figure internationale de la défense du vivant",
+      "summary": "Le chef autochtone Raoni Metuktire, figure historique du peuple Kayapó et défenseur de l’Amazonie, est décédé le 14 décembre 2026. Son engagement international a contribué à la défense des droits des peuples autochtones et à la préservation des écosystèmes. Diploval lui rend hommage et rappelle la responsabilité collective de préserver le vivant et de respecter les peuples qui le protègent. Ce repère thématique n’est pas une alerte géopolitique.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "FUNAI — note officielle de condoléances du 14 décembre",
+          "url": "https://www.gov.br/funai/pt-br/assuntos/noticias/2026/nota-de-pesar-raoni-metyktire"
+        },
+        {
+          "label": "Le Monde — disparition de Raoni Metuktire",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html"
+        }
+      ],
+      "related_url": "https://diploval.fr/communiques/hommage-au-chef-raoni-metuktire-une-voix-du-vivant-s-est-eteinte/",
+      "related_label": "Lire l’hommage de Diploval",
+      "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    }
+  ]
 }

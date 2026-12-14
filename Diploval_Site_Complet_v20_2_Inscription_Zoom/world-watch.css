@@ -111,3 +111,8 @@
 .ww #ww-news-title,.ww #ww-agenda,.ww #ww-method,.ww #ww-map-heading{scroll-margin-top:7rem}
 @media(min-width:760px){.ww .ww-agenda-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
 @media(max-width:650px){.ww .ww-quick-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.ww .ww-quick-nav a{justify-content:flex-start;padding:.6rem .65rem;font-size:.88rem}.ww .ww-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}.ww .ww-topics button{text-align:left;padding:.45rem .55rem;min-height:44px}.ww .ww-more,.ww #ww-entry-more{width:100%}.ww .ww-agenda-when{font-size:.78rem}}
+
+/* Vigilance systémique : repère bleu, sans valeur d’alerte. */
+.ww .ww-systemic{border:1px solid #b6c4d2;border-left:4px solid #345673;border-radius:.75rem;background:#f5f8fa;color:#142b43;padding:clamp(.85rem,2vw,1.3rem);min-width:0;scroll-margin-top:7rem;overflow-wrap:anywhere}
+.ww .ww-systemic h2{color:#345673;margin:0 0 .45rem;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.ww .ww-systemic p{margin:.4rem 0}.ww .ww-systemic-case h3{margin:.35rem 0;font-size:1.12rem}.ww .ww-systemic-case{border-top:1px solid #d5dfe6;margin-top:.7rem;padding-top:.6rem}.ww .ww-systemic .ww-analysis{background:#fff;margin:.65rem 0}.ww .ww-systemic-interaction{border-top:1px solid #d5dfe6;padding:.65rem 0}.ww .ww-systemic-interaction h4{margin:.25rem 0;font-size:1rem}.ww .ww-systemic-qualification{font-size:.875rem;font-weight:650;color:#41576c}.ww .ww-systemic-publication{padding:.45rem 0}.ww .ww-systemic a{color:#345673;text-decoration:underline;text-underline-offset:.12em}.ww .ww-systemic .ww-analysis>summary{min-height:44px}.ww .ww-systemic .ww-sources{margin:.45rem 0}

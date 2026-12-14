@@ -32,7 +32,7 @@ entryMore?.addEventListener('click',()=>{entryLimit+=PAGE;filter()});q.addEventL
 zoomIn?.addEventListener('click',()=>zoom(.65));zoomOut?.addEventListener('click',()=>zoom(1/.65));fit?.addEventListener('click',fitVisible);
 for(const pin of pins){pin.addEventListener('click',ev=>{ev.preventDefault();let best=pin;if(ev.detail&&Number.isFinite(ev.clientX)){const ctm=map.getScreenCTM();if(ctm){let distance=Infinity;for(const p of visiblePins()){const x=Number(p.dataset.x),y=Number(p.dataset.y);const d=Math.hypot(ctm.a*x+ctm.c*y+ctm.e-ev.clientX,ctm.b*x+ctm.d*y+ctm.f-ev.clientY);if(d<distance){distance=d;best=p}}}}selectPin(best)});pin.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();selectPin(pin)}})}
 open.addEventListener('click',ev=>{if(selected){ev.preventDefault();showEntry(byEntry.get(selected.dataset.worldPin))}});
-for(const link of document.querySelectorAll('.ww-register a[href^="#ww-"]:not(.ww-back-map)'))link.addEventListener('click',ev=>{const target=document.getElementById(link.hash.slice(1));if(target){ev.preventDefault();showEntry(target)}});
+for(const link of document.querySelectorAll('.ww-register a[href^="#ww-"]:not(.ww-back-map), [data-ww-systemic-link]'))link.addEventListener('click',ev=>{const target=document.getElementById(link.hash.slice(1));if(target){ev.preventDefault();showEntry(target)}});
 // Time filters are based on the editorial publication timestamp, not the event date.
 const periods=[...document.querySelectorAll('[data-ww-period]')],updates=[...document.querySelectorAll('[data-ww-update]')],newsStatus=document.querySelector('#ww-news-result'),more=document.querySelector('#ww-news-more');
 let period='24',limit=PAGE;
