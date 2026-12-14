@@ -8,6 +8,29 @@
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "Ukraine — Le Conseil de sécurité examine l’aggravation des atteintes aux civils",
+          "body": "Le 14 décembre, Rosemary DiCarlo présente au Conseil de sécurité un bilan préoccupant de la guerre en 2026, évoque les conséquences croissantes pour les civils en Ukraine et en Russie et salue l’annonce des pauses des fêtes. Le coordonnateur humanitaire de l’ONU en Ukraine alerte séparément sur les atteintes au transport civil qu’il attribue aux forces russes. La mise en œuvre de pauses vérifiables et la protection des civils demeurent essentielles. Code One inchangé.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-14",
+          "event_label": "14 décembre 2026",
+          "datetime": "2026-12-14T22:06",
+          "correction": false,
+          "sources": [
+            {
+              "label": "DPPA — intervention de Rosemary DiCarlo du 14 décembre",
+              "url": "https://dppa.un.org/en/node/137929",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "ONU en Ukraine — déclaration du coordonnateur humanitaire",
+              "url": "https://ukraine.un.org/en/327528-civilian-transport-ukraine-increasingly-under-attack",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
+        {
           "title": "Russie–Ukraine — Confirmation russe des trois pauses temporaires des fêtes",
           "body": "Le 14 décembre, le ministère russe de la Défense confirme trois pauses de 48 heures : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier 2027. Kyiv avait exprimé son soutien aux propositions le 11 décembre ; les modalités réciproques, la vérification et l’application effective restent à établir. Cette annonce précise celle du 11 décembre ; aucun cessez-le-feu général n’est en vigueur. Code One inchangé.",
           "world_topic": "paix",
@@ -1445,7 +1468,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-14T21:56",
+      "last_update": "2026-12-14T22:06",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1888,6 +1911,29 @@
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Israël — Création d’une commission d’enquête d’État sur les attaques du 7 octobre 2023",
+          "body": "Le gouvernement israélien approuve le 14 décembre la création d’une commission d’enquête d’État consacrée aux attaques du 7 octobre 2023 et aux défaillances qui les ont précédées. Associated Press rapporte cette décision et les réactions divergentes qu’elle suscite. Le mandat détaillé, les conclusions et les éventuelles responsabilités individuelles restent à établir. Cette démarche institutionnelle ne constitue pas un changement automatique de la situation humanitaire à Gaza ni du niveau régional de vigilance.",
+          "world_topic": "droit",
+          "event_date": "2026-12-14",
+          "event_label": "14 décembre 2026",
+          "datetime": "2026-12-14T22:06",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Ministère israélien des Affaires étrangères — annonce gouvernementale du 14 décembre",
+              "url": "https://www.gov.il/en/departments/ministry_of_foreign_affairs/govil-landing-page?id=31",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Associated Press — création de la commission et contexte",
+              "url": "https://apnews.com/article/7a0f024a2ada1678e6ef377da7ba849f",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "Gaza — Publication de nouveaux repères de l’OMS sur les services de santé",
           "body": "Le 14 décembre, l’OMS publie des données HeRAMS portant sur la situation des services de santé à Gaza au 30 novembre. Leur validation se poursuit. Dans une mise au point du 11 décembre, MSF décrit les difficultés d’accès et les restrictions pesant sur les organisations humanitaires, tout en rappelant ses obligations de neutralité et de sécurité des soins. Les deux sources soulignent l’importance du suivi de l’accès aux soins ; elles ne portent pas sur la même période ni sur les mêmes indicateurs. Niveau du suivi régional inchangé.",
@@ -2982,7 +3028,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-14T21:56",
+      "last_update": "2026-12-14T22:06",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

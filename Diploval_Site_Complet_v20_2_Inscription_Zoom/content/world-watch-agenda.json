@@ -427,11 +427,11 @@
       "end": "2026-12-14",
       "title": "Conseil des affaires étrangères de l’Union européenne",
       "where": "Bruxelles, Belgique",
-      "status": "en_cours",
-      "focus": "Mesures restrictives sur les activités hybrides attribuées à la Russie adoptées le 14 décembre ; bilan définitif de la réunion à vérifier.",
+      "status": "tenue",
+      "focus": "Réunion tenue le 14 décembre ; nouvelles mesures restrictives concernant les activités hybrides attribuées à la Russie. Une conférence de presse a suivi les travaux. Examiner les décisions et leur mise en œuvre.",
       "source": {
-        "label": "Conseil de l’UE — mesures restrictives du 14 décembre",
-        "url": "https://www.consilium.europa.eu/mt/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+        "label": "Conseil de l’UE — conférence de presse du 14 décembre",
+        "url": "https://www.consilium.europa.eu/en/meetings/mpo/2026/12/press-conference-foreign-affairs-council-%28373481%29/"
       },
       "dossiers": []
     },
@@ -676,6 +676,39 @@
       "dossiers": [
         "EUR-01"
       ]
+    },
+    {
+      "id": "unsc-ukraine-20261214",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "title": "Conseil de sécurité — Situation en Ukraine",
+      "where": "New York, États-Unis",
+      "status": "tenue",
+      "focus": "Briefing de Rosemary DiCarlo : aggravation des atteintes aux civils et accueil favorable de l’annonce des pauses des fêtes. Leur application et la recherche d’une paix durable restent à suivre.",
+      "source": {
+        "label": "DPPA — intervention au Conseil de sécurité",
+        "url": "https://dppa.un.org/en/node/137929"
+      },
+      "dossiers": [
+        "EUR-01"
+      ]
+    },
+    {
+      "id": "baghdad-erbil-dialogue-20261212",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "title": "Irak — Deuxième cycle du dialogue national Bagdad–Erbil",
+      "where": "Bagdad, Irak",
+      "status": "tenue",
+      "focus": "Rapprochements partiels rapportés ; désaccords persistants et absence d’accord final.",
+      "source": {
+        "label": "Rudaw — bilan du deuxième cycle",
+        "url": "https://rudaw.net/english/categories/iraq/1080575/erbil-baghdad-fail-to-resolve-disputes-as-army-deployment-remains-a-sticking-point"
+      },
+      "dossiers": [
+        "MOR-05"
+      ],
+      "event_uid": "ww-mor05-baghdad-erbil-second-dialogue-20261212"
     }
   ]
 }

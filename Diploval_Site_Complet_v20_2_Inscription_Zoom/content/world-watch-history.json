@@ -2100,7 +2100,7 @@
       "dossier_id": "AME-01",
       "event_date": "2026-12-12",
       "title": "Haïti — Évacuations de plusieurs milliers de personnes à Carrefour",
-      "summary": "Les autorités haïtiennes organisent le 12 décembre l’évacuation de plusieurs milliers d’habitants de Carrefour, où des forces haïtiennes et internationales affrontent des groupes armés, selon Associated Press. Un point de presse antérieur de l’ONU avait fait état de déplacements depuis le 30 novembre et de difficultés d’accès aux services essentiels. Les chiffres des déplacés et des évacués portent sur des périodes et des populations différentes et ne doivent pas être additionnés. La protection des civils, les soins, l’eau et l’accueil des familles déplacées demeurent prioritaires.",
+      "summary": "Les autorités haïtiennes organisent le 12 décembre l’évacuation de plusieurs milliers d’habitants de Carrefour, où des forces haïtiennes et internationales affrontent des groupes armés, selon Associated Press. Un point de presse antérieur de l’ONU avait fait état de déplacements depuis le 30 novembre et de difficultés d’accès aux services essentiels. Les chiffres des déplacés et des évacués portent sur des périodes et des populations différentes et ne doivent pas être additionnés. La protection des civils, les soins, l’eau et l’accueil des familles déplacées demeurent prioritaires. Recoupement documentaire du 14 décembre : Reuters confirme les évacuations et l’OIM documente les déplacements du 1er au 9 décembre dans les communes de Carrefour et Port-au-Prince. Ces données ne constituent pas un nouvel événement du 14 décembre.",
       "type": "humanitaire",
       "sources": [
         {
@@ -2114,11 +2114,20 @@
         {
           "label": "Caribbean Broadcasting Corporation / CMC — 12 décembre",
           "url": "https://www.cbc.bb/main-stories/escalating-gang-violence-displaces-thousands-in-haiti/"
+        },
+        {
+          "label": "Reuters — évacuations et conditions des familles, 13 décembre",
+          "url": "https://www.reuters.com/world/americas/haitians-fleeing-gang-violence-ferried-safety-fighting-displaces-thousands-2026-12-13/"
+        },
+        {
+          "label": "OIM — suivi des urgences 117, période du 1er au 9 décembre",
+          "url": "https://dtm.iom.int/fr/reports/haiti-suivi-des-urgences-117-deplacements-suite-aux-violences-armees-dans-les-communes-de"
         }
       ],
       "published_at": "2026-12-13T21:49:20+01:00",
       "validated_on": "2026-12-13",
-      "verification_mode": "assisted"
+      "verification_mode": "assisted",
+      "revalidated_on": "2026-12-14"
     },
     {
       "uid": "ww-ame02-colombia-attacks-20261213",
@@ -2523,6 +2532,357 @@
         }
       ],
       "published_at": "2026-12-14T21:56:03+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi08-peace-framework-20261214",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-12-14",
+      "title": "Myanmar — Un nouveau cadre de négociations en préparation",
+      "summary": "Reuters rapporte le 14 décembre, à partir d’un document et d’une source informée, que le gouvernement soutenu par les militaires prépare un cadre de dialogue avec des groupes armés parallèlement à la poursuite des opérations. Le média officiel Global New Light of Myanmar avait annoncé le 9 décembre des préparatifs pour une conférence de paix à l’occasion de la fête de l’Union de février 2027. Cette convergence confirme les préparatifs, pas les détails du projet ni son acceptation par les groupes concernés. Aucun cessez-le-feu conclu n’est établi.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Reuters — enquête du 14 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels-2026-12-14/"
+        },
+        {
+          "label": "Global New Light of Myanmar — compte rendu officiel du 9 décembre",
+          "url": "https://www.gnlm.com.mm/central-committee-on-organizing-union-peace-conference-holds-1st-coord-meeting/"
+        },
+        {
+          "label": "Eleven Media — préparatifs de la conférence",
+          "url": "https://elevenmyanmar.com/news/myanmar-plans-union-peace-conference-for-80th-union-day-seeks-all-inclusive-eao-participation"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr03-minembwe-pause-20261213",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-13",
+      "title": "Sud-Kivu — Proposition de pause humanitaire à Minembwe, engagements encore incertains",
+      "summary": "Le gouvernement congolais indique le 13 décembre avoir reçu une proposition de pause humanitaire d’un mois portée par OCHA, avec l’appui envisagé de la MONUSCO. Kinshasa conditionne son soutien à des engagements vérifiables du Rwanda. Kigali et le FRN contestent les accusations congolaises concernant l’accès humanitaire. Radio Okapi rapporte aussi des critiques d’acteurs de la société civile sur l’impartialité de l’assistance. L’accès sans discrimination aux civils demeure prioritaire ; aucune entrée en vigueur de la pause n’est confirmée.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Actualité.cd — positions contradictoires, 14 décembre",
+          "url": "https://actualite.cd/2026/12/14/treve-humanitaire-minembwe-les-conditions-dacces-laide-et-les-accusations-mutuelles-au"
+        },
+        {
+          "label": "7sur7.cd — déclaration gouvernementale du 13 décembre",
+          "url": "https://mail.7sur7.cd/2026/12/14/pause-humanitaire-minembwe-kinshasa-approuve-et-exige-un-engagement-direct-effectif-et"
+        },
+        {
+          "label": "Radio Okapi — critiques relatives à l’assistance humanitaire",
+          "url": "https://www.radiookapi.net/2026/12/13/actualite/societe/sud-kivu-le-cojeski-rdc-denonce-une-approche-jugee-partiale-dans"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-hodeidah-hospital-20261214",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-14",
+      "title": "Yémen — Frappe signalée contre un établissement de santé à Hodeidah",
+      "summary": "Le 14 décembre, les autorités sanitaires contrôlées par les Houthis attribuent à l’Arabie saoudite une frappe meurtrière contre un établissement de santé dans le gouvernorat de Hodeidah. Reuters et l’AFP relaient cette déclaration. Le bilan et l’attribution demeurent ceux des autorités houthies ; les sources examinées ne fournissent pas de confirmation indépendante ni de réponse saoudienne précise sur cet incident. La protection des établissements de santé et des personnels soignants doit rester au centre du suivi.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — déclaration des autorités sanitaires houthies",
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people-2026-12-14/"
+        },
+        {
+          "label": "AFP via Dawn — déclaration et contexte",
+          "url": "https://www.dawn.com/news/2051181"
+        },
+        {
+          "label": "Yemen Press Agency — compte rendu local attribué à une source de sécurité",
+          "url": "https://en.ypagency.net/413688"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-blue-nile-unicef-20261214",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-14",
+      "title": "Soudan — UNICEF documente l’aggravation des déplacements dans le Nil Bleu",
+      "summary": "Dans son bilan publié le 14 décembre, l’UNICEF indique que plus de 137 000 personnes ont été déplacées entre le 15 octobre et le 25 novembre dans l’État du Nil Bleu, portant le cumul annuel à plus de 257 000. L’agence souligne les besoins en nutrition, santé, eau et protection des enfants. Il s’agit d’un bilan actualisé sur une période définie, non d’un nombre de déplacements survenus le 14 décembre. Le Code One demeure inchangé.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "UNICEF — bilan opérationnel du 14 décembre",
+          "url": "https://www.unicef.org/sudan/press-releases/operational-update-escalating-conflict-blue-nile-state-and-its-impact-children"
+        },
+        {
+          "label": "Nations unies — compte rendu du 14 décembre (même source primaire)",
+          "url": "https://www.un.org/en/escalating-violence-sudan%E2%80%99s-blue-nile-displaces-thousands"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr13-minurso-west-sites-20261214",
+      "dossier_id": "AFR-13",
+      "event_date": "2026-12-14",
+      "title": "Sahara occidental — Retrait achevé des observateurs de quatre sites de la MINURSO",
+      "summary": "Le porte-parole du secrétaire général de l’ONU confirme le 14 décembre que les quarante derniers observateurs militaires des quatre sites situés à l’ouest du mur ont été retirés au cours du week-end. La mission avait cessé ses opérations le 1er novembre après la non-reconduction de son mandat. Cette étape de liquidation ne tranche ni le statut du territoire ni le processus politique ; les conséquences sur l’observation des tensions et les bons offices de l’ONU restent à suivre.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "ONU — point de presse du 14 décembre",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        },
+        {
+          "label": "MINURSO — fin du mandat et retrait",
+          "url": "https://minurso.unmissions.org/en/"
+        },
+        {
+          "label": "Le360 — confirmation du porte-parole onusien",
+          "url": "https://fr.le360.ma/politique/sahara-la-minurso-evacue-lensemble-de-ses-quatre-sites-a-louest-du-mur-de-defense_R7LYNCUNYVAHPHUWR3JJTLNC6Y/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame02-cauca-civilians-20261214",
+      "dossier_id": "AME-02",
+      "event_date": "2026-12-14",
+      "title": "Colombie — Nouvelle attaque meurtrière contre des civils dans le Cauca",
+      "summary": "Le 14 décembre, les autorités nationales et départementales annoncent une nouvelle attaque meurtrière dans le département du Cauca, distincte des violences contre les forces gouvernementales déjà publiées le 13 décembre. Reuters et Associated Press rapportent des bilans successifs ; l’attribution exacte reste à établir. Le Défenseur des droits appelle à renforcer la protection des civils. La situation illustre la persistance des violences dans les territoires affectés par le conflit.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Associated Press — bilan actualisé et protection des civils",
+          "url": "https://apnews.com/article/b14d9a03216bfb312ac4abcb277b8911"
+        },
+        {
+          "label": "Reuters — déclaration présidentielle du 14 décembre",
+          "url": "https://www.reuters.com/world/americas/least-13-killed-seven-injured-southwest-colombia-attack-2026-12-14/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr08-puntland-jubaland-dialogue-20261212",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-12-12",
+      "title": "Somalie — Puntland et Jubaland contestent la transition politique fédérale",
+      "summary": "Dans un communiqué conjoint du 12 décembre, les dirigeants du Puntland et du Jubaland demandent au président fédéral d’annoncer son départ avant la fin de décembre et envisagent une conférence politique en janvier en cas de refus. Les positions exprimées par les deux États fédérés ne constituent pas une décision constitutionnelle ni la formation effective d’un gouvernement parallèle. Cette évolution, distincte de la situation à Baidoa, appelle un suivi des possibilités de dialogue et de préservation des institutions.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Garowe Online — communiqué conjoint",
+          "url": "https://www.garoweonline.com/en/news/puntland/hassan-sheikh-given-december-deadline-as-puntland-jubaland-threaten-national-conference"
+        },
+        {
+          "label": "Hiiraan Online — compte rendu du 12 décembre",
+          "url": "https://www.hiiraan.net/news4/2026/Dec/206983/puntland_and_jubbaland_demand_hassan_sheikh_step_down_by_end_of_december.aspx"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr05-niger-yobe-displacement-20261214",
+      "dossier_id": "AFR-05",
+      "event_date": "2026-12-14",
+      "title": "Nigeria–Niger — Arrivées de personnes en quête de protection dans l’État de Yobe",
+      "summary": "Le service nigérian de l’immigration annonce le 14 décembre avoir enregistré 3 345 personnes de la communauté arabe Mahamid arrivées du Niger, après une expulsion rapportée. L’administration rappelle ses obligations de protection et d’assistance. Les circonstances de l’expulsion et le statut individuel des personnes restent à établir ; aucune responsabilité collective ou affiliation à un groupe armé ne peut être présumée. Le suivi porte sur la protection transfrontalière et l’accès à l’aide.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Radio Nigeria — déclaration du service de l’immigration",
+          "url": "https://radionigeria.frcn.gov.ng/news/nis-profiles-3345-migrants-from-niger-republic-in-yobe"
+        },
+        {
+          "label": "The Guardian Nigeria — déclaration et cadre de protection",
+          "url": "https://guardian.ng/news/nigeria/national/nis-profiles-3345-nigerien-migrants-in-yobe-raises-security-concerns/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi09-border-demining-dispute-20261214",
+      "dossier_id": "ASI-09",
+      "event_date": "2026-12-14",
+      "title": "Thaïlande–Cambodge — Désaccords persistants sur le déminage frontalier",
+      "summary": "Le 14 décembre, un responsable militaire thaïlandais accuse le Cambodge d’entraver le déminage humanitaire et de poser de nouvelles mines. Le Centre cambodgien de lutte antimines rejette ces accusations, évoque des champs de mines anciens et appelle au respect des accords bilatéraux. Ces déclarations contradictoires ne permettent pas d’établir l’origine des mines. La protection des populations, le déminage et la reprise de la coopération technique demeurent des enjeux de désescalade.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "The Nation Thailand — déclaration thaïlandaise",
+          "url": "https://www.nationthailand.com/news/general/40074605"
+        },
+        {
+          "label": "Agence Kampuchea Presse — réponse du CMAC",
+          "url": "https://vps.akp.gov.kh/post/detail/389581"
+        },
+        {
+          "label": "Département thaïlandais des relations publiques — position à Genève",
+          "url": "https://thailand.prd.go.th/en/content/category/detail/id/49/iid/567844"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr11-acled-index-20261214",
+      "dossier_id": "AFR-11",
+      "event_date": "2026-12-14",
+      "title": "Cameroun — Nouveaux repères de l’indice annuel des conflits d’ACLED",
+      "summary": "ACLED publie le 14 décembre son indice des conflits couvrant le 1er décembre 2025 au 30 novembre 2026. Le Cameroun occupe la cinquième place de cet indice composite, contre la huitième précédemment, selon le compte rendu de Daily News Egypt. L’indice combine plusieurs dimensions de la violence politique ; il ne constitue ni une mesure des seuls événements du jour ni une évaluation de vigilance Diploval. Les régions anglophones et l’Extrême-Nord restent au centre du suivi.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "ACLED — indice des conflits 2026 et méthodologie",
+          "url": "https://acleddata.com/series/acled-conflict-index"
+        },
+        {
+          "label": "ACLED — résultats Cameroun",
+          "url": "https://acleddata.com/country/cameroon"
+        },
+        {
+          "label": "Daily News Egypt — analyse des résultats",
+          "url": "https://africa.dailynewsegypt.com/cameroon-conflict-index-acled/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor05-baghdad-erbil-second-dialogue-20261212",
+      "dossier_id": "MOR-05",
+      "event_date": "2026-12-12",
+      "title": "Irak — Deuxième cycle du dialogue Bagdad–Erbil",
+      "summary": "Le 12 décembre, des responsables fédéraux et kurdes reprennent le dialogue national engagé le 1er décembre sous l’égide du Conseil supérieur de la magistrature. Les discussions concernent notamment les recettes pétrolières et non pétrolières, les frontières et la coordination sécuritaire. Des rapprochements sont rapportés, sans accord final sur l’ensemble des points, notamment les questions de déploiement des forces. Le dialogue institutionnel reste une voie de désescalade.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Rudaw — bilan du deuxième cycle",
+          "url": "https://rudaw.net/english/categories/iraq/1080575/erbil-baghdad-fail-to-resolve-disputes-as-army-deployment-remains-a-sticking-point"
+        },
+        {
+          "label": "964media — négociations et points de divergence",
+          "url": "https://en.964media.com/57149/"
+        },
+        {
+          "label": "PUK Media — compte rendu de la réunion",
+          "url": "https://www.pukmedia.com/EN/Details/83732"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str02-pacific-climate-negotiations-20261214",
+      "dossier_id": "STR-02",
+      "event_date": "2026-12-14",
+      "title": "Pacifique insulaire — Les négociateurs maintiennent leurs exigences de financement climatique",
+      "summary": "Des représentants du Pacifique défendent, dans un article publié le 14 décembre, leur refus d’un accord climatique jugé insuffisant à la COP31. Ils préparent les discussions de 2027 sur le financement, les océans et les engagements de réduction des émissions. L’ONU avait confirmé la clôture de la COP31 sans pacte global le 23 novembre. Cette prise de position nouvelle relève du suivi du vivant et de la diplomatie climatique, sans constituer un nouvel événement à la COP31.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "PINA — positions des négociateurs du Pacifique",
+          "url": "https://pina.com.fj/2026/12/14/pacific-negotiators-defend-rejection-of-cop31-deal-warn-of-widening-climate-finance-gap/"
+        },
+        {
+          "label": "ONU — bilan de la COP31 du 23 novembre",
+          "url": "https://www.un.org/en/desa/cop31-ends-without-climate-pact-as-un-chief-warns-there-is-no-ambiguity-in-science"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor02-beirut-protests-20261214",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-14",
+      "title": "Liban — Extension des manifestations liées à une enquête judiciaire",
+      "summary": "Reuters et l’AFP rapportent le 14 décembre une extension des manifestations de partisans du Hezbollah à Beyrouth, en contestation d’une procédure judiciaire concernant une affaire présumée de trafic d’armes. Les autorités poursuivent l’enquête ; les responsabilités doivent être établies par la justice. Les conséquences sur l’accès aux services essentiels, la stabilité institutionnelle et la liberté de manifester pacifiquement restent à suivre.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — manifestations et procédure judiciaire",
+          "url": "https://www.reuters.com/world/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand-2026-12-14/"
+        },
+        {
+          "label": "AFP via Ahram — manifestations du 14 décembre",
+          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585842"
+        },
+        {
+          "label": "L’Orient Today — déclarations des acteurs",
+          "url": "https://today.lorientlejour.com/article/1557732/hezbollah-stages-protest-outside-central-bank-in-push-to-block-state-institutions.html"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr18-sudan-ethiopia-concerns-20261214",
+      "dossier_id": "AFR-18",
+      "event_date": "2026-12-14",
+      "title": "Soudan–Éthiopie — Accusations transfrontalières et appels à la prévention d’une extension du conflit",
+      "summary": "Le 14 décembre, le gouvernement soudanais accuse l’Éthiopie de faciliter des activités des Forces de soutien rapide sur son territoire et appelle les organisations internationales à intervenir diplomatiquement. EEPA rapporte ces accusations et les consultations régionales déjà engagées, notamment par l’Égypte le 10 décembre. La responsabilité éthiopienne et la réalité des mouvements allégués ne sont pas indépendamment établies par les sources consultées ; une réponse éthiopienne récente reste à rechercher. La priorité est de prévenir l’internationalisation des hostilités.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "EEPA — bulletin régional du 14 décembre",
+          "url": "https://www.eepa.be/situation-report-un-security-council-extends-darfur-arms-embargo-hrw-calls-for-indipendent-investigation-in-tigray-rsf-attacks-on-khartoum/"
+        },
+        {
+          "label": "Sudan Tribune — consultations égyptiennes",
+          "url": "https://sudantribune.com/article/322222"
+        },
+        {
+          "label": "Daily News Egypt — déclaration attribuée à l’armée soudanaise",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-sudan-ethiopia/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr06-tigray-hrw-20261211",
+      "dossier_id": "AFR-06",
+      "event_date": "2026-12-11",
+      "title": "Éthiopie — Human Rights Watch appelle à une enquête indépendante sur les atteintes aux civils",
+      "summary": "Dans une enquête publiée le 11 décembre, Human Rights Watch documente des bombardements qu’elle estime illégaux dans le sud du Tigré en septembre 2026 et appelle à une enquête indépendante. Les conclusions sont celles de l’organisation, et les faits documentés sont antérieurs à la publication. Le bulletin régional d’EEPA du 14 décembre relaie cet appel. La protection des civils et l’établissement indépendant des responsabilités restent prioritaires.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Human Rights Watch — enquête du 11 décembre",
+          "url": "https://www.hrw.org/fr/news/2026/12/11/ethiopie-des-bombardements-illegaux-ont-tue-des-civils-dans-le-sud-du-tigre"
+        },
+        {
+          "label": "EEPA — bulletin régional du 14 décembre",
+          "url": "https://www.eepa.be/situation-report-un-security-council-extends-darfur-arms-embargo-hrw-calls-for-indipendent-investigation-in-tigray-rsf-attacks-on-khartoum/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
       "validated_on": "2026-12-14",
       "verification_mode": "assisted"
     }
