@@ -237,7 +237,7 @@ collections:
               - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false , hint: "Date affichée au public ; elle doit correspondre à la date réelle de l’événement ou de la publication, pas à la date de saisie si elles diffèrent." }
               - { label: "Résumé court pour le site", name: "summary", widget: "text", hint: "Collez le résumé préparé pour la rubrique des communiqués. Il sera affiché avant le texte et le PDF." }
               - { label: "PDF officiel signé (facultatif)", name: "pdf", widget: "file", required: false, choose_url: false, allow_multiple: false, hint: "Déposez ici le PDF validé et signé. Le lecteur et le téléchargement sont créés automatiquement. Aucun visuel supplémentaire n’est obligatoire." }
-              - { label: "Texte intégral du communiqué", name: "body", widget: "text", hint: "Collez le texte validé du communiqué, avec une ligne vide entre les paragraphes. Il reste lisible et accessible même sans ouvrir le PDF." }
+              - { label: "Texte intégral du communiqué", name: "body", widget: "diploval-richtext", hint: "Collez le texte validé. Sélectionnez un passage, saisissez l’adresse de sa source et cliquez sur Insérer un lien. Les sources externes s’ouvrent dans un nouvel onglet. Le communiqué reste lisible sans ouvrir le PDF." }
               - label: "Type de communiqué"
                 name: "type"
                 widget: "select"
