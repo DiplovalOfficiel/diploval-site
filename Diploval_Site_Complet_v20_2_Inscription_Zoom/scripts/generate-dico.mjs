@@ -52,7 +52,7 @@ export function generateDico(root, {head,layout,org,website,breadcrumb,addMap}) 
     fs.mkdirSync(path.dirname(target), {recursive:true});
     fs.writeFileSync(target, html);
   };
-  const extra = html => html.replace('</head>', '<link rel="stylesheet" href="/dico.css?v=1"></head>');
+  const extra = html => html.replace('</head>', '<link rel="stylesheet" href="/dico.css?v=2"></head>');
   const grouping = [...new Set(entries.map(e => firstLetter(e.term)))].sort((a,b) => a.localeCompare(b, 'fr'));
   const alpha = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l => grouping.includes(l) ?
     '<a href="#dico-' + l + '" aria-label="Aller à la lettre ' + l + '">' + l + '</a>' :
