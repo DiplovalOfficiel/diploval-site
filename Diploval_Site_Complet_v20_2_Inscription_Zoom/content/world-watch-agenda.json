@@ -428,10 +428,10 @@
       "title": "Conseil des affaires étrangères de l’Union européenne",
       "where": "Bruxelles, Belgique",
       "status": "tenue",
-      "focus": "Réunion tenue le 14 décembre ; nouvelles mesures restrictives concernant les activités hybrides attribuées à la Russie. Une conférence de presse a suivi les travaux. Examiner les décisions et leur mise en œuvre.",
+      "focus": "Réunion tenue : mesures restrictives concernant les activités hybrides attribuées à la Russie et accord politique sur un 22e paquet de sanctions annoncé par la Haute représentante. Textes juridiques définitifs et application à vérifier.",
       "source": {
-        "label": "Conseil de l’UE — conférence de presse du 14 décembre",
-        "url": "https://www.consilium.europa.eu/en/meetings/mpo/2026/12/press-conference-foreign-affairs-council-%28373481%29/"
+        "label": "SEAE — conférence de presse du 14 décembre",
+        "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
       },
       "dossiers": []
     },
@@ -442,10 +442,10 @@
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
       "status": "en_cours",
-      "focus": "Sommet ouvert le 14 décembre à Miami ; discussions sur croissance, innovation et énergie. Conclusions finales à vérifier après clôture.",
+      "focus": "Sommet en cours : échanges économiques, intelligence artificielle et divergences sur la guerre en Ukraine. Intervention de Vladimir Poutine le 14 décembre, rencontre caucasienne annoncée le 15. Conclusions finales à vérifier.",
       "source": {
-        "label": "Conseil européen — sommet du G20 en cours",
-        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+        "label": "Associated Press — déroulement du sommet le 14 décembre",
+        "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
       },
       "dossiers": []
     },
@@ -709,6 +709,23 @@
         "MOR-05"
       ],
       "event_uid": "ww-mor05-baghdad-erbil-second-dialogue-20261212"
+    },
+    {
+      "id": "g20-caucasus-declaration-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "G20 — Déclaration de paix et de prospérité pour le Caucase du Sud et l’Asie centrale",
+      "where": "Miami, États-Unis",
+      "status": "annoncee",
+      "focus": "Rencontre annoncée avec les dirigeants arménien, azerbaïdjanais, ouzbek et kazakh. Signature et contenu définitif à confirmer ; distinct du traité bilatéral de paix.",
+      "source": {
+        "label": "Associated Press — annonce de la rencontre",
+        "url": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"
+      },
+      "dossiers": [
+        "EUR-06"
+      ],
+      "event_uid": "ww-eur06-g20-caucasus-declaration-announcement-20261214"
     }
   ]
 }

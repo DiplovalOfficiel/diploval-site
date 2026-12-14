@@ -2456,7 +2456,7 @@
       "dossier_id": "EUR-02",
       "event_date": "2026-12-14",
       "title": "Europe — Nouvelles sanctions de l’UE liées aux activités hybrides attribuées à la Russie",
-      "summary": "Le Conseil de l’Union européenne adopte le 14 décembre de nouvelles mesures restrictives contre huit personnes et trois entités en raison d’activités hybrides, dont des opérations de manipulation de l’information. La Haute représentante réaffirme la position de l’UE. Les attributions de responsabilité sont celles des institutions européennes ; ces mesures ne signifient pas une extension automatique des hostilités.",
+      "summary": "Le Conseil de l’Union européenne adopte le 14 décembre de nouvelles mesures restrictives contre huit personnes et trois entités en raison d’activités hybrides, dont des opérations de manipulation de l’information. La Haute représentante réaffirme la position de l’UE. Les attributions de responsabilité sont celles des institutions européennes ; ces mesures ne signifient pas une extension automatique des hostilités. Lors de la conférence de presse de clôture, la Haute représentante annonce également un accord politique sur le 22e paquet de sanctions. Il convient de distinguer cet accord politique des actes juridiques définitivement adoptés et publiés.",
       "type": "droit",
       "sources": [
         {
@@ -2466,6 +2466,10 @@
         {
           "label": "Déclaration de la Haute représentante au nom de l’UE",
           "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
+        },
+        {
+          "label": "SEAE — conférence de presse de clôture, 14 décembre",
+          "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
         }
       ],
       "published_at": "2026-12-14T21:56:03+01:00",
@@ -2880,6 +2884,52 @@
         {
           "label": "EEPA — bulletin régional du 14 décembre",
           "url": "https://www.eepa.be/situation-report-un-security-council-extends-darfur-arms-embargo-hrw-calls-for-indipendent-investigation-in-tigray-rsf-attacks-on-khartoum/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor03-vatican-iran-dialogue-20261214",
+      "dossier_id": "MOR-03",
+      "event_date": "2026-12-14",
+      "title": "Iran — Le Saint-Siège appelle au dialogue et à la protection des civils",
+      "summary": "Le 14 décembre, le cardinal Pietro Parolin, secrétaire d’État du Saint-Siège, s’entretient par téléphone avec le président iranien Masoud Pezeshkian. Le Vatican fait état de la préoccupation du pape Léon XIV concernant le Moyen-Orient et réaffirme la nécessité du dialogue et de la négociation en vue d’une paix juste et durable, ainsi que la protection des civils. Il s’agit d’une démarche diplomatique documentée, non de l’annonce d’une médiation acceptée par l’ensemble des parties ou d’un cessez-le-feu.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Vatican News — communiqué en français",
+          "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/entretien-telephonique-cardinal-parolin-president-iranien.html"
+        },
+        {
+          "label": "Reuters — compte rendu du 14 décembre",
+          "url": "https://www.reuters.com/world/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-peace-2026-12-14/"
+        }
+      ],
+      "published_at": "2026-12-14T22:06:14+01:00",
+      "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur06-g20-caucasus-declaration-announcement-20261214",
+      "dossier_id": "EUR-06",
+      "event_date": "2026-12-12",
+      "title": "Caucase du Sud — Déclaration multilatérale de paix et de prospérité annoncée au G20",
+      "summary": "La Maison-Blanche annonce le 12 décembre une rencontre prévue le 15 décembre à Miami avec les dirigeants de l’Arménie, de l’Azerbaïdjan, de l’Ouzbékistan et du Kazakhstan, en vue d’une déclaration sur la paix, la prospérité et la coopération régionale. Le gouvernement arménien confirme le déplacement de son Premier ministre aux États-Unis. Cette annonce ne constitue ni la signature déjà acquise de la déclaration ni la conclusion du traité bilatéral de paix arméno-azerbaïdjanais.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Reuters — annonce de la Maison-Blanche",
+          "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/"
+        },
+        {
+          "label": "Associated Press — rencontre et déclaration annoncées",
+          "url": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"
+        },
+        {
+          "label": "Gouvernement arménien — déplacement du Premier ministre",
+          "url": "https://www.primeminister.am/en/press-release/item/2026/12/13/Nikol-Pashinyan-Anons/"
         }
       ],
       "published_at": "2026-12-14T22:06:14+01:00",

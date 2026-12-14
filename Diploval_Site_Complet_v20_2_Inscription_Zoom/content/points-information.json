@@ -8,6 +8,29 @@
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "G20 — Moscou réaffirme une disponibilité conditionnelle à des négociations",
+          "body": "Dans son intervention vidéo au G20 de Miami le 14 décembre, Vladimir Poutine déclare que la Russie est prête à travailler avec l’Ukraine, les États-Unis et l’Europe en vue d’un règlement. Il subordonne cependant la conclusion d’un accord à des conditions relatives à la légitimité des autorités ukrainiennes, contestées par Kyiv. Des dirigeants européens appellent à un cessez-le-feu durable. Ces déclarations constituent des positions diplomatiques, sans accord commun nouveau ni cessez-le-feu général en vigueur. Code One inchangé.",
+          "world_topic": "paix",
+          "event_date": "2026-12-14",
+          "event_label": "14 décembre 2026",
+          "datetime": "2026-12-14T22:06",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — intervention de Vladimir Poutine au G20",
+              "url": "https://www.reuters.com/world/europe/putin-says-russia-is-ready-to-work-with-ukraine-us-and-europe-on-peace-settlement-2026-12-14/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Associated Press — positions au G20",
+              "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
+        {
           "title": "Ukraine — Le Conseil de sécurité examine l’aggravation des atteintes aux civils",
           "body": "Le 14 décembre, Rosemary DiCarlo présente au Conseil de sécurité un bilan préoccupant de la guerre en 2026, évoque les conséquences croissantes pour les civils en Ukraine et en Russie et salue l’annonce des pauses des fêtes. Le coordonnateur humanitaire de l’ONU en Ukraine alerte séparément sur les atteintes au transport civil qu’il attribue aux forces russes. La mise en œuvre de pauses vérifiables et la protection des civils demeurent essentielles. Code One inchangé.",
           "world_topic": "humanitaire",
