@@ -7,7 +7,7 @@
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function safeURL(value){const s=String(value||'').trim();return !/[\u0000-\u0020<>"`]/.test(s)&&/^(?:https?:\/\/|mailto:|\/(?!\/)|#)/i.test(s)?s:'';}
   function linkAttributes(href){
-    const external=/^https?:\/\//i.test(href)&&(()=>{try{const u=new URL(href);return !['diploval.fr','www.diploval.fr'].includes(u.hostname.toLowerCase());}catch{return false;}})();
+    const external=/^https?:\/\//i.test(href)&&!/^https?:\/\/(?:www\.)?diploval\.fr(?::\d+)?(?:[/?#]|$)/i.test(href);
     return 'href="'+esc(href)+'" rel="noopener noreferrer"'+(external?' target="_blank"':'');
   }
   const allowed=new Set(['p','br','strong','b','em','i','u','s','del','h2','h3','h4','h5','h6','blockquote','ul','ol','li','pre','code','hr','small','sub','sup','span','a','table','thead','tbody','tr','th','td']);
