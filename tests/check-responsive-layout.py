@@ -358,6 +358,13 @@ def check_world_watch(browser, width, failures):
         else:
             page.locator('[data-ww-period="all"]').click()
             page.locator('[data-ww-topic="vivant"]').click()
+            # Le fil affiche six entrées à la fois, classées par publication.
+            # Vérifier aussi l’accès aux entrées situées après la première page.
+            more_news = page.locator("#ww-news-more")
+            for _ in range(page.locator("[data-ww-update]").count()):
+                if homage.is_visible() or not more_news.is_visible():
+                    break
+                more_news.click()
             if not homage.is_visible():
                 failures.append(prefix + " hommage absent du filtre vivant")
             else:
