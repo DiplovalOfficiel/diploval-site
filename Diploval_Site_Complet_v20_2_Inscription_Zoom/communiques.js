@@ -43,7 +43,7 @@ function renderDetail(id){
  <header><span class="communique-kind">${esc(typeLabel(type))}</span><span class="communique-scope">${esc(c.scope||'')}</span><time>${esc(formatDate(c.date))}</time>
  <h2>${esc(c.title)}</h2><p>${esc(c.summary||'')}</p></header>
  ${c.cover?`<img class="communique-full-cover" src="${attr(c.cover)}" alt="" loading="lazy">`:''}
- <div class="communique-full-body">${textParagraphs(c.body||'')}</div>
+ <div class="communique-full-body article-prose">${window.DiplovalArticleFormat?window.DiplovalArticleFormat.renderEditorial(c.body||''):textParagraphs(c.body||'')}</div>
  ${c.correction_note?`<div class="communique-correction"><strong>Correction / mise à jour :</strong> ${esc(c.correction_note)}</div>`:''}
  <footer><p class="communique-signature">${sig}</p>${c.pdf?`<a class="button button-document" href="/communiques/${encodeURIComponent(id)}/#lecteur-pdf">Lire le PDF sur le site →</a><a class="button button-outline" href="${attr(c.pdf)}" download>Télécharger le PDF</a>`:''}<button class="button button-outline" id="copy-communique-link" type="button">Copier le lien</button></footer>
  </article>`;
