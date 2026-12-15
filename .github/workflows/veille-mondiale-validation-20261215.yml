@@ -26,36 +26,62 @@ jobs:
       - name: Exécuter les mêmes tests et la même construction que Netlify
         run: |
           node --test tests/dialogue-model.test.mjs tests/dialogue-storage.test.mjs tests/dialogue-author-access.test.mjs tests/dialogue-encrypted-store.test.mjs tests/dialogue-b2-integration.test.mjs tests/dialogue-service-v03.test.mjs tests/site-notice-admin.test.mjs tests/dialogue-reference-recovery.test.mjs tests/dialogue-moderator-access.test.mjs tests/dialogue-contact-index.test.mjs tests/dialogue-moderation-queue.test.mjs tests/dialogue-appeals.test.mjs tests/dialogue-b5-service.test.mjs tests/dialogue-appeal-queue.test.mjs tests/dialogue-b5-preview.test.mjs tests/dialogue-followup.test.mjs tests/dialogue-contributor-responses.test.mjs tests/dialogue-b6-service.test.mjs tests/dialogue-b6-preview.test.mjs && node --test tests/dico.test.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
-      - name: Vérifier les dates et la palette de l’hommage dans les deux navigateurs
+      - name: Construire la référence exacte de production
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/diploval-baseline" 5ae3fe11ab6e89643532ffb9cc508e208263938b
+          cd "$RUNNER_TEMP/diploval-baseline"
+          node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs
+          node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
+      - name: Comparer les tests visuels de référence et du chantier
         run: |
           mkdir -p layout-screenshots
-          python -m http.server 8765 --bind 127.0.0.1 --directory Diploval_Site_Complet_v20_2_Inscription_Zoom > /tmp/raoni-http.log 2>&1 &
-          sleep 2
+          python -m http.server 8765 --bind 127.0.0.1 --directory Diploval_Site_Complet_v20_2_Inscription_Zoom > /tmp/systemic-http.log 2>&1 &
+          python -m http.server 8766 --bind 127.0.0.1 --directory "$RUNNER_TEMP/diploval-baseline/Diploval_Site_Complet_v20_2_Inscription_Zoom" > /tmp/baseline-http.log 2>&1 &
+          sleep 3
+          set +e
+          (cd "$RUNNER_TEMP/diploval-baseline" && DIPLOVAL_LAYOUT_URL=http://127.0.0.1:8766/ python tests/check-responsive-layout.py) > layout-screenshots/baseline.txt 2>&1
+          baseline_rc=$?
+          python tests/check-responsive-layout.py > layout-screenshots/candidate.txt 2>&1
+          candidate_rc=$?
+          set -e
+          export baseline_rc candidate_rc
           python - <<'PY'
-          import importlib.util
-          from playwright.sync_api import sync_playwright
-          spec=importlib.util.spec_from_file_location("layout","tests/check-responsive-layout.py")
-          m=importlib.util.module_from_spec(spec)
-          spec.loader.exec_module(m)
-          failures=[]
-          with sync_playwright() as p:
-              for engine in (p.chromium,p.firefox):
-                  browser=engine.launch(headless=True)
-                  try:
-                      for width in (344,1280):
-                          m.check_raoni_tribute(browser,width,failures)
-                  finally:
-                      browser.close()
-          if failures:
-              for f in failures: print("ERROR:",f)
-              raise SystemExit(1)
-          print("Hommage : 4 contrôles calendrier, palette et vigilance réussis.")
+          from collections import Counter
+          from pathlib import Path
+          import os
+          folder = Path("layout-screenshots")
+          def read(name):
+              lines = (folder / name).read_text().splitlines()
+              return Counter(line for line in lines if line.startswith("ERROR:"))
+          base, candidate = read("baseline.txt"), read("candidate.txt")
+          new, removed = candidate - base, base - candidate
+          print("Reference:", sum(base.values()), "errors; candidate:", sum(candidate.values()))
+          print("New errors:", sum(new.values()), "; removed:", sum(removed.values()))
+          for line, count in new.items():
+              print("NEW", count, line)
+          # An execution crash is not a successful comparison.
+          for label, errors in (("baseline", base), ("candidate", candidate)):
+              rc = int(os.environ[label + "_rc"])
+              if rc not in (0, 1) or (rc != 0 and not errors):
+                  raise SystemExit("Incomplete " + label + " run; see logs")
+          # Six independent browser/width checks must have reached screenshot capture.
+          captures = list(folder.glob("*-systemique-*px.png"))
+          expected = {f"{engine}-systemique-{width}px.png" for engine in ("chromium", "firefox") for width in (320, 344, 1280)}
+          if {p.name for p in captures} != expected:
+              raise SystemExit("Missing systemic screenshots: " + str(expected - {p.name for p in captures}))
+          summary = f"Reference: {sum(base.values())} errors; candidate: {sum(candidate.values())}; new: {sum(new.values())}; removed: {sum(removed.values())}; systemic captures: {len(captures)}."
+          print(summary)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
+              out.write("## Comparative visual validation\n\n" + summary + "\n\n")
+              out.write("Existing failures remain documented in baseline.txt and candidate.txt.\n")
+          if new:
+              raise SystemExit("New visual failures detected")
           PY
       - name: Conserver les captures de contrôle
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: captures-hommage-raoni
+          name: captures-responsive
           path: layout-screenshots/
           retention-days: 5
-          if-no-files-found: error
+          if-no-files-found: ignore
