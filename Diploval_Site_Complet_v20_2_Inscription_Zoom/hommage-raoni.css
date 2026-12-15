@@ -61,6 +61,8 @@ html.dv-raoni-hommage .institutional-home :is(.section-heading,.works-head,.part
 html.dv-raoni-hommage .institutional-home :is(.participation-home__head,.communiques-home__head,.section-heading) .eyebrow{color:#9a3925}
 html.dv-raoni-hommage .institutional-home main :is(.home-deep,.home-collapse,.home-small-extra,.home-more-info)>summary,
 html.dv-raoni-hommage .institutional-home main :is(.home-deep,.home-collapse,.home-small-extra,.home-more-info)>summary:hover{background:#244b36;color:#fff}
+html.dv-raoni-hommage .institutional-home #travaux>.home-library>summary,
+html.dv-raoni-hommage .institutional-home #travaux>.home-library>summary:hover{background:#244b36;color:#fff}
 /* Titres et sous-titres explicites : neutraliser les couleurs bleues de la charte normale. */
 html.dv-raoni-hommage .institutional-home main :is(.home-deep,.home-collapse,.home-small-extra,.home-more-info)>summary>:is(strong,span){color:#f8f4eb!important}
 html.dv-raoni-hommage .institutional-home main :is(.home-deep,.home-collapse,.home-small-extra,.home-more-info)>summary>span:last-child{color:#e2eee3!important}
