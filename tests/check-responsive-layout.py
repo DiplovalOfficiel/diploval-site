@@ -691,6 +691,68 @@ def check_consultation_navigation(browser, width, failures):
         finally:
             page.close()
 
+def check_raoni_tribute(browser, width, failures):
+    """Simulate both CET boundaries, checking the same published pages and alert palette."""
+    prefix = f"{browser.browser_type.name} {width}px: hommage Raoni: "
+    page = browser.new_page(viewport={"width": width, "height": 850})
+    before = "2026-12-15T22:59:59Z"
+    start = "2026-12-15T23:00:00Z"
+    last = "2026-12-22T22:59:59Z"
+    end = "2026-12-22T23:00:00Z"
+    page.add_init_script(f"sessionStorage.setItem('diploval-opening-v1','1'); window.__dvTestClock = Date.parse('{before}'); Date.now = () => window.__dvTestClock")
+    def clock(iso):
+        page.evaluate("(iso) => { window.__dvTestClock = Date.parse(iso); window.dispatchEvent(new Event('pageshow')); }", iso)
+    def active():
+        return page.locator("html").evaluate("el => el.classList.contains('dv-raoni-hommage')")
+    def state(expected):
+        banner = page.locator("#dv-raoni-hommage")
+        if banner.count() != 1 or active() != expected or banner.is_visible() != expected:
+            failures.append(prefix + f"activation incorrecte à la borne (attendu {expected})")
+    def color(selector, prop):
+        return page.locator(selector).first.evaluate("(el, prop) => getComputedStyle(el)[prop]", prop)
+    try:
+        page.goto(BASE,wait_until="domcontentloaded",timeout=30000)
+        state(False)
+        initial = color(".home-shortcuts a", "backgroundColor")
+        emblem = page.locator(".brand img").first.get_attribute("src")
+        clock(start)
+        state(True)
+        if color(".home-shortcuts a", "backgroundColor") != "rgb(36, 75, 54)":
+            failures.append(prefix + "palette verte absente")
+        if page.locator(".brand img").first.get_attribute("src") != emblem:
+            failures.append(prefix + "logo modifié")
+        link = page.locator("#dv-raoni-hommage a")
+        if link.count() != 1 or link.get_attribute("href") != "/communiques/hommage-au-chef-raoni-metuktire-une-voix-du-vivant-s-est-eteinte/":
+            failures.append(prefix + "lien d'hommage absent ou incorrect")
+        elif not page.request.get(BASE.rstrip("/") + link.get_attribute("href")).ok:
+            failures.append(prefix + "communiqué inaccessible")
+        if not page.request.get(BASE.rstrip("/") + "/assets/hommage-raoni-amazonie.webp").ok:
+            failures.append(prefix + "illustration inaccessible")
+        if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
+            failures.append(prefix + "débordement horizontal")
+        page.screenshot(path=f"layout-screenshots/{browser.browser_type.name}-hommage-raoni-{width}px.png", animations="disabled")
+        clock(last)
+        state(True)
+        clock(end)
+        state(False)
+        if color(".home-shortcuts a", "backgroundColor") != initial:
+            failures.append(prefix + "charte initiale non restaurée")
+        page.goto(BASE.rstrip("/") + "/points-information/monde/",wait_until="domcontentloaded",timeout=30000)
+        state(False)
+        selectors = [("#ww-systemic h2","color"),(".ww-level-1","borderLeftColor"),(".ww-pin-level-1 .ww-dot","fill")]
+        baseline = [color(sel,prop) for sel,prop in selectors]
+        clock(start)
+        state(True)
+        if [color(sel,prop) for sel,prop in selectors] != baseline:
+            failures.append(prefix + "couleurs de vigilance modifiées")
+        clock(end)
+        state(False)
+        print(prefix + "calendrier, restauration, lien, image et niveaux contrôlés")
+    except Exception as exc:
+        failures.append(prefix + f"contrôle interrompu : {exc}")
+    finally:
+        page.close()
+
 def main():
     failures=[]
     Path("layout-screenshots").mkdir(exist_ok=True)
@@ -724,6 +786,7 @@ def main():
                     check_consultation_navigation(browser,width,failures)
                     check_world_watch(browser,width,failures)
                     check_opening(browser,width,failures)
+                    check_raoni_tribute(browser,width,failures)
                 check_world_watch(browser,320,failures)
             finally:
                 browser.close()

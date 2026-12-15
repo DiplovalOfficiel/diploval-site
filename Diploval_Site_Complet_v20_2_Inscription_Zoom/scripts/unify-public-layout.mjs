@@ -5,7 +5,7 @@ import path from 'node:path';
 // Keep page content, metadata, forms and page-specific scripts intact.
 export function unifyPublicLayout(root){
   const template=name=>fs.readFileSync(path.join(root,'scripts/templates',name),'utf8').trim();
-  const header=template('site-header.template'),footer=template('site-footer.template');
+  const header=template('site-header.template'),footer=template('site-footer.template'),tribute=template('hommage-raoni.template');
   const dialogs=template('site-dialogs.template').match(/<dialog\b[\s\S]*?<\/dialog>/g)||[];
   const files=[];
   function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
@@ -23,15 +23,21 @@ export function unifyPublicLayout(root){
     html=html.replace(/<a\b[^>]*class=["'][^"']*\bskip-link\b[^"']*["'][^>]*>[\s\S]*?<\/a>\s*/gi,'');
     const headerPattern=/<header\b[^>]*class=["'][^"']*\bsite-header\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i;
     html=headerPattern.test(html)?html.replace(headerPattern,()=>header):html.replace(/<body\b[^>]*>/i,m=>m+'\n'+header);
+    // Bannière temporaire, hors en-tête fixe. Idempotente lors d'une seconde construction.
+    html=html.replace(/<aside\b[^>]*\bid=["']dv-raoni-hommage["'][^>]*>[\s\S]*?<\/aside>\s*/gi,'');
+    html=html.replace(headerPattern,m=>m+'\n'+tribute);
     const footerPattern=/<footer\b[^>]*class=["'](?:site-footer|footer)["'][^>]*>[\s\S]*?<\/footer>/i;
     html=footerPattern.test(html)?html.replace(footerPattern,()=>footer):html.replace(/<\/body>/i,footer+'\n</body>');
     html=html.replace(/<link\b[^>]*href=["']\/institutional\.css[^"']*["'][^>]*>\s*/gi,'');
     if(!/href=["']\/styles\.css\b/.test(html))html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/styles.css?v=38">\n</head>');
     html=html.replace(/(["'])\/styles\.css(?:\?[^"']*)?\1/g,'"/styles.css?v=38"');
     html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/institutional.css?v=18">\n</head>');
-    // La charte V2.1 est chargée en dernier sur toutes les pages publiques.
+    // Charte publique, puis surcouche temporaire isolée par le calendrier.
     html=html.replace(/<link\b[^>]*href=["']\/charte-v21\.css[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/charte-v21.css?v=8">\n</head>');
+    html=html.replace(/<link\b[^>]*href=["']\/hommage-raoni\.css[^"']*["'][^>]*>\s*/gi,'');
+    html=html.replace(/<script\b[^>]*src=["']\/hommage-raoni\.js[^"']*["'][^>]*>\s*<\/script>\s*/gi,'');
+    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/hommage-raoni.css?v=1">\n<script src="/hommage-raoni.js?v=1"></script>\n</head>');
     // Nouveau monogramme : conserver l'ancien favicon PNG en secours.
     html=html.replace(/<link\b[^>]*href=["']\/assets\/diploval-embleme-v2\.webp[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<\/head>/i,'<link rel="icon" type="image/webp" sizes="96x96" href="/assets/diploval-embleme-v2.webp">\n</head>');

@@ -1,0 +1,69 @@
+/* DIPLOVAL — hommage temporaire à Raoni Metuktire, 16–22 décembre 2026.
+   Tous les changements de charte sont circonscrits à la classe de calendrier.
+   Les couleurs des alertes, statuts, liens documentaires, de la carte et du
+   panneau de vigilance systémique ne sont pas modifiées. */
+.dv-raoni-banner[hidden]{display:none!important}
+.dv-raoni-banner{display:none}
+html.dv-raoni-hommage .dv-raoni-banner:not([hidden]){
+  --raoni-green:#183e2d;
+  display:block;position:relative;isolation:isolate;overflow:hidden;
+  color:#fff;background:#173b2a;border-top:3px solid #d4ab4c;border-bottom:3px solid #b64d32;
+}
+html.dv-raoni-hommage .dv-raoni-banner::before{
+  content:"";position:absolute;z-index:-1;inset:0 0 0 40%;
+  background:linear-gradient(90deg,#173b2a 0%,rgba(23,59,42,.65) 44%,rgba(23,59,42,.20) 100%),url("/assets/hommage-raoni-amazonie.webp") center 48% / cover no-repeat;
+}
+html.dv-raoni-hommage .dv-raoni-inner{
+  width:min(1120px,calc(100% - 32px));margin:0 auto;min-height:76px;
+  padding:13px 0;display:flex;align-items:center;gap:clamp(16px,3vw,36px);
+  flex-wrap:wrap;box-sizing:border-box;
+}
+html.dv-raoni-hommage .dv-raoni-copy{min-width:0;flex:0 1 auto}
+html.dv-raoni-hommage .dv-raoni-title{
+  font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.25rem,2.4vw,2rem);
+  font-weight:600;line-height:1.2;color:#fff;margin:0;
+}
+html.dv-raoni-hommage .dv-raoni-subtitle{font-family:Georgia,"Times New Roman",serif;font-size:clamp(.95rem,1.35vw,1.16rem);line-height:1.45;color:#f8f4eb;margin:3px 0 0}
+html.dv-raoni-hommage .dv-raoni-link{
+  display:inline-flex;align-items:center;min-height:44px;max-width:100%;
+  gap:.4em;padding:3px 14px 3px 20px;border-left:2px solid #d4ab4c;
+  background:rgba(23,59,42,.78);color:#fff!important;font-size:.95rem;font-weight:650;line-height:1.4;text-decoration:underline;text-underline-offset:.2em;
+}
+html.dv-raoni-hommage .dv-raoni-link:hover{color:#f3d48f!important}
+html.dv-raoni-hommage .dv-raoni-link:focus-visible{outline:3px solid #f3d48f;outline-offset:3px}
+html.dv-raoni-hommage body.institutional-site{background:#f5efdf}
+html.dv-raoni-hommage .institutional-site .site-header{border-bottom-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-site .site-footer{border-top-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-site .header-contact{background:#e8c67f;border-color:#e8c67f}
+html.dv-raoni-hommage .institutional-home .hero{background:linear-gradient(120deg,#f5efdf,#fbf8f2);border-bottom-color:#dfd3bc}
+html.dv-raoni-hommage .institutional-home .dv-v2-intro{
+  background:linear-gradient(140deg,#183e2d,#244b36);border-color:#d4ab4c;box-shadow:0 12px 26px #183e2d18
+}
+html.dv-raoni-hommage .institutional-home .dv-v2-intro__nav a{border-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-home .dv-v2-intro__nav a[aria-current="true"]{background:#e8c67f;border-color:#d4ab4c;color:#183e2d}
+html.dv-raoni-hommage .institutional-home .dv-pitch-kicker{color:#9a3925}
+html.dv-raoni-hommage .institutional-home .home-shortcuts a{
+  background:#244b36;border-color:#244b36;border-top-color:#d4ab4c;box-shadow:0 4px 12px #183e2d12
+}
+html.dv-raoni-hommage .institutional-home .home-shortcuts a:hover,
+html.dv-raoni-hommage .institutional-home .home-shortcuts a:focus-visible{background:#183e2d;border-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-home .institutional-front>.dico-spotlight{background:linear-gradient(140deg,#183e2d,#244b36);border-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-home .institutional-front>.participation-home{background:#efe5d2;border-top-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-home .institutional-front>:is(.section,.communiques-home){border-top-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-home :is(.section-heading,.works-head,.participation-home__head,.communiques-home__head,.agenda-head,.guarantees-v207__head){border-inline-start-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-home :is(.participation-home__head,.communiques-home__head,.section-heading) .eyebrow{color:#9a3925}
+html.dv-raoni-hommage .institutional-home main :is(.home-deep,.home-collapse,.home-small-extra,.home-more-info)>summary,
+html.dv-raoni-hommage .institutional-home main :is(.home-deep,.home-collapse,.home-small-extra,.home-more-info)>summary:hover{background:#244b36;color:#fff}
+html.dv-raoni-hommage .institutional-site main :is(.seo-detail-hero,.points-hero,.communiques-hero,.pc-hero,.dp-hero){background:linear-gradient(120deg,#183e2d,#244b36);border-bottom-color:#d4ab4c}
+html.dv-raoni-hommage .ww .ww-hero{background:#183e2d;border-bottom-color:#d4ab4c}
+html.dv-raoni-hommage .institutional-site :is(.button-primary,.button-copper){background:#183e2d!important;border-color:#183e2d!important;color:#fff!important}
+html.dv-raoni-hommage .institutional-site :is(.button-primary,.button-copper):hover{background:#244b36!important;border-color:#d4ab4c!important}
+html.dv-raoni-hommage .institutional-site .button-outline{border-color:#b64d32}
+html.dv-raoni-hommage .institutional-site .button-outline:hover{background:#f5efdf;border-color:#9a3925}
+/* Écran étroit : ne jamais faire passer le texte devant une portion claire de la photo. */
+@media(max-width:760px){
+  html.dv-raoni-hommage .dv-raoni-banner::before{inset:0;background-image:linear-gradient(90deg,rgba(23,59,42,.97),rgba(23,59,42,.84)),url("/assets/hommage-raoni-amazonie.webp")}
+  html.dv-raoni-hommage .dv-raoni-inner{gap:4px;padding:12px 0;min-height:auto;align-items:flex-start}
+  html.dv-raoni-hommage .dv-raoni-copy{flex:1 1 100%}
+  html.dv-raoni-hommage .dv-raoni-link{border:0;padding:0;min-height:44px}
+}
