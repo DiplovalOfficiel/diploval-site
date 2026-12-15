@@ -3,10 +3,51 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 15 décembre 2026. Première phase de l’échange de prisonniers confirmée par Moscou et Kyiv : 500 personnes libérées de chaque côté ; la suite annoncée pour le 16 décembre reste à confirmer. Trois pauses temporaires des fêtes ont été annoncées par Moscou, sans mise en œuvre réciproque établie. Les consultations sur les garanties de sécurité se poursuivent sans accord commun ; de nouvelles atteintes aux infrastructures civiles et énergétiques sont signalées en Ukraine. Une réunion consacrée à la défense antiaérienne est annoncée à Paris le 16 décembre. Le rapport du HCDH du 9 décembre et les interruptions de l’alimentation électrique de Zaporijjia demeurent des repères importants. Aucun cessez-le-feu général établi. Code One inchangé.",
+      "summary": "Actualisation du 15 décembre 2026. Première phase de l’échange de prisonniers confirmée par Moscou et Kyiv : 500 personnes libérées de chaque côté ; la suite annoncée pour le 16 décembre reste à confirmer. Trois pauses temporaires des fêtes ont été annoncées par Moscou, sans mise en œuvre réciproque établie. Au G20, Friedrich Merz propose des négociations structurées associant les parties et les partenaires en Suisse ou aux Émirats arabes unis ; les contacts russo-américains se poursuivent sans accord commun établi ; de nouvelles atteintes aux infrastructures civiles et énergétiques sont signalées en Ukraine. Une réunion consacrée à la défense antiaérienne est annoncée à Paris le 16 décembre. Le rapport du HCDH du 9 décembre et les interruptions de l’alimentation électrique de Zaporijjia demeurent des repères importants. Aucun cessez-le-feu général établi. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "G20 — Propositions de négociations sur l’Ukraine et maintien des contacts russo-américains",
+          "body": "Le 15 décembre, Friedrich Merz propose des pourparlers structurés associant Russie, Ukraine, Europe et États-Unis, avec une offre de rencontre en Suisse ou aux Émirats arabes unis. L’ordre du jour envisagé couvre les questions territoriales, les garanties de sécurité et l’organisation de l’après-guerre. Le chancelier indique avoir discuté de cette démarche avec Donald Trump et vouloir poursuivre la coordination avec Kyiv et les Européens. En marge du sommet le 14 décembre, Sergueï Lavrov a échangé avec Marco Rubio, JD Vance et Steve Witkoff ; le contenu détaillé de ces contacts n’a pas été rendu public et Rubio en a décrit le caractère principalement social le 15 décembre. Les divergences entre Moscou et les dirigeants européens demeurent, notamment sur la responsabilité de la guerre et les conditions du règlement. Ces contacts et propositions ne constituent ni l’acceptation d’un cadre commun par les parties, ni un accord de paix. Code One inchangé.",
+          "world_topic": "diplomatie",
+          "event_date": "2026-12-15",
+          "event_label": "15 décembre 2026",
+          "datetime": "2026-12-15T21:22",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Gouvernement fédéral allemand — déclaration de Friedrich Merz du 15 décembre",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressestatement-von-bundeskanzler-merz-zum-gipfeltreffen-der-staats-und-regierungschefs-der-g20-am-15-dezember-2026-in-miami-2466642",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Reuters — propositions allemandes de négociations",
+              "url": "https://www.reuters.com/world/europe/germanys-merz-calls-comprehensive-talks-over-peace-ukraine-2026-12-15/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Le Monde — deuxième journée du G20 et contacts russo-américains",
+              "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-suivez-la-seconde-journee-du-sommet-avec-une-prise-de-parole-de-donald-trump-et-des-discussions-sur-la-regulation-de-l-ia_6821562_3210.html",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Anadolu — échanges de Sergueï Lavrov avec les responsables américains",
+              "url": "https://m.aa.com.tr/en/americas/top-russian-diplomat-meets-us-officials-musk-at-g20-reception-in-florida/4159257",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Wall Street Journal — position de Marco Rubio sur les contacts avec Moscou",
+              "url": "https://www.wsj.com/politics/policy/top-trump-officials-schmoozing-with-lavrov-is-the-g-20s-viral-moment-3a870833",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "Ukraine — Nouvelles atteintes aux infrastructures civiles et énergétiques",
           "body": "Le 15 décembre, des atteintes aux installations énergétiques, aux infrastructures de transport et à des entreprises sont signalées par les autorités ukrainiennes, notamment dans plusieurs régions de l’ouest et du sud. Leur remise en service et les conditions de vie civiles en période hivernale demeurent des enjeux immédiats. La coexistence de l’échange de prisonniers et des opérations militaires illustre le caractère limité de l’avancée diplomatique.",
@@ -1543,7 +1584,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-15T21:07",
+      "last_update": "2026-12-15T21:22",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",

@@ -4277,6 +4277,89 @@
       "published_at": "2026-12-15T21:07:00+01:00",
       "validated_on": "2026-12-15",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-diplomatie-g20-chine-europe-20261215",
+      "topic_title": "G20 — Relations internationales",
+      "event_date": "2026-12-14",
+      "title": "G20 — Dialogue entre la Chine et les Européens sur la paix et la coopération",
+      "summary": "Le 13 décembre, en marge du G20, Xi Jinping rencontre António Costa et Ursula von der Leyen. Les représentants européens demandent à Pékin de soutenir une paix durable en Ukraine fondée sur la Charte des Nations unies ; les échanges portent aussi sur la sécurité au Moyen-Orient, les déséquilibres commerciaux, le climat et la gouvernance de l’intelligence artificielle. Les deux parties conviennent de maintenir le dialogue. Le 14 décembre, Xi Jinping rencontre Emmanuel Macron et Andy Burnham ; selon les comptes rendus chinois, l’Ukraine et la coopération multilatérale figurent parmi les sujets évoqués. Ces rencontres documentent des canaux de dialogue, sans engagement chinois de médiation ni nouvel accord de paix établi.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Conseil européen — compte rendu conjoint de la rencontre UE–Chine du 13 décembre",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/"
+        },
+        {
+          "label": "Ministère chinois des Affaires étrangères — compte rendu de la rencontre UE–Chine",
+          "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261214_12079114.html"
+        },
+        {
+          "label": "Ministère chinois des Affaires étrangères — rencontre Xi Jinping–Emmanuel Macron",
+          "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261215_12080024.html"
+        },
+        {
+          "label": "Ministère chinois des Affaires étrangères — rencontre Xi Jinping–Andy Burnham",
+          "url": "https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202612/t20261215_12079998.html"
+        }
+      ],
+      "published_at": "2026-12-15T21:22:43+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-diplomatie-g20-usa-inde-vietnam-20261215",
+      "topic_title": "G20 — Diplomatie économique",
+      "event_date": "2026-12-14",
+      "title": "G20 — Avancées des discussions commerciales entre Washington, New Delhi et Hanoï",
+      "summary": "Deux déclarations conjointes du 14 décembre constatent des avancées substantielles dans les négociations commerciales des États-Unis avec le Vietnam et avec l’Inde. Le texte relatif à l’Inde porte sur un accord intérimaire, première étape de négociations plus larges. Les deux textes prévoient encore des procédures internes avant signature et entrée en vigueur des accords correspondants. Il convient de distinguer ces annonces bilatérales des conclusions collectives du G20 et de leurs effets futurs sur les relations économiques.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Maison-Blanche — déclaration conjointe États-Unis–Vietnam du 14 décembre",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+        },
+        {
+          "label": "USTR — déclaration conjointe États-Unis–Inde sur l’accord commercial intérimaire",
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf#page=1"
+        },
+        {
+          "label": "USTR — déclaration de Jamieson Greer du 14 décembre",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+        }
+      ],
+      "published_at": "2026-12-15T21:22:43+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-diplomatie-g20-cooperation-20261215",
+      "topic_title": "G20 — Gouvernance multilatérale",
+      "event_date": "2026-12-15",
+      "title": "G20 — Croissance, énergie, intelligence artificielle : des priorités et des divergences",
+      "summary": "Les travaux des 14 et 15 décembre portent sur la croissance, l’énergie et l’innovation. La France défend la réduction des déséquilibres économiques, des partenariats Nord–Sud renouvelés, la transition énergétique et une innovation responsable. L’UE insiste sur des échanges fondés sur des règles, une énergie fiable et la gestion des risques de l’intelligence artificielle. Donald Trump déclare vouloir discuter avec Xi Jinping de possibles garde-fous concernant l’intelligence artificielle, tout en exprimant son opposition à une réglementation excessive. Des divergences sur le commerce et le climat subsistent dans les discussions sur le projet de texte final, selon le South China Morning Post. À l’heure de cette actualisation, aucune déclaration finale commune n’a été confirmée par les sources consultées ; les positions nationales ne doivent pas être confondues avec des engagements collectifs.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Conseil européen — programme et priorités du G20",
+          "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+        },
+        {
+          "label": "Élysée — positions françaises au G20 du 15 décembre",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/15/g20-summit-in-miami"
+        },
+        {
+          "label": "South China Morning Post — état des discussions sur un projet de déclaration, 15 décembre",
+          "url": "https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries"
+        },
+        {
+          "label": "Reuters — déclarations de Donald Trump sur la gouvernance de l’IA et les échanges prévus avec Xi Jinping",
+          "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+        }
+      ],
+      "published_at": "2026-12-15T21:22:43+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
     }
   ]
 }

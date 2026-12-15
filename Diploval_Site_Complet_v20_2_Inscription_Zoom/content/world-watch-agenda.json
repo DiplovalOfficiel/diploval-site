@@ -442,7 +442,7 @@
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
       "status": "en_cours",
-      "focus": "Le 15 décembre, signature de la déclaration TRIPP en marge du sommet et poursuite des échanges sur l’économie, l’innovation et l’énergie. L’IRC appelle à renforcer la prévention des conflits. Conclusions générales et déclaration finale du G20 non confirmées dans le compte rendu consulté à cette heure.",
+      "focus": "Sommet des 14 et 15 décembre : poursuite des échanges sur la guerre en Ukraine, propositions allemandes de négociations structurées, contacts russo-américains, rencontres Chine–Europe et discussions sur l’économie, l’innovation et l’énergie. Déclaration TRIPP signée le 15 décembre en marge du sommet. Déclarations commerciales bilatérales États-Unis–Inde et États-Unis–Vietnam distinctes du texte collectif. La publication et l’adoption de la déclaration finale du G20 restent à vérifier ; le dîner Trump–Xi annoncé pour la soirée du 15 reste à suivre.",
       "source": {
         "label": "Conseil européen — programme et interventions du sommet",
         "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
@@ -534,7 +534,7 @@
       "title": "Conseil européen",
       "where": "Bruxelles, Belgique",
       "status": "annoncee",
-      "focus": "Le calendrier du 11 décembre ramène la réunion des dirigeants au 16 décembre. Dîner prévu avec le Premier ministre indien Narendra Modi et décisions institutionnelles, notamment sur les nominations à la BCE. Conclusions à suivre.",
+      "focus": "Le calendrier du 11 décembre ramène la réunion des dirigeants au 16 décembre. L’invitation du président Costa confirme l’Ukraine et l’approfondissement du marché unique parmi les sujets ; rencontre UE–Inde prévue. Conclusions et décisions à suivre.",
       "source": {
         "label": "Conseil de l’UE — calendrier actualisé du 11 décembre",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
@@ -823,6 +823,22 @@
         "url": "https://www.un.org/en/media/accreditation/alert.shtml?cuff=3"
       },
       "dossiers": []
+    },
+    {
+      "id": "eu-ukraine-meeting-20261217",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "title": "UE–Ukraine — Rencontre Costa, von der Leyen et Zelensky",
+      "where": "Bruxelles, Belgique",
+      "status": "annoncee",
+      "focus": "Rencontre inscrite au calendrier du président du Conseil européen. Les décisions et engagements éventuels restent à vérifier après la réunion.",
+      "source": {
+        "label": "Conseil européen — agenda officiel du 11 décembre",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/"
+      },
+      "dossiers": [
+        "EUR-01"
+      ]
     }
   ]
 }
