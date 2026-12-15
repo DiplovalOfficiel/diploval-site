@@ -718,6 +718,7 @@ def check_raoni_tribute(browser, width, failures):
         clock(start)
         state(True)
         page.wait_for_function("(expected) => getComputedStyle(document.querySelector('.home-shortcuts a')).backgroundColor === expected", arg="rgb(36, 75, 54)", timeout=3000)
+        check_summary_contrast(page,width,failures)
         if page.locator(".brand img").first.get_attribute("src") != emblem:
             failures.append(prefix + "logo modifié")
         link = page.locator("#dv-raoni-hommage .dv-raoni-link")
