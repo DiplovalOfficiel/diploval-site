@@ -717,8 +717,7 @@ def check_raoni_tribute(browser, width, failures):
         emblem = page.locator(".brand img").first.get_attribute("src")
         clock(start)
         state(True)
-        if color(".home-shortcuts a", "backgroundColor") != "rgb(36, 75, 54)":
-            failures.append(prefix + "palette verte absente")
+        page.wait_for_function("(expected) => getComputedStyle(document.querySelector('.home-shortcuts a')).backgroundColor === expected", arg="rgb(36, 75, 54)", timeout=3000)
         if page.locator(".brand img").first.get_attribute("src") != emblem:
             failures.append(prefix + "logo modifié")
         link = page.locator("#dv-raoni-hommage a")
@@ -735,8 +734,7 @@ def check_raoni_tribute(browser, width, failures):
         state(True)
         clock(end)
         state(False)
-        if color(".home-shortcuts a", "backgroundColor") != initial:
-            failures.append(prefix + "charte initiale non restaurée")
+        page.wait_for_function("(expected) => getComputedStyle(document.querySelector('.home-shortcuts a')).backgroundColor === expected", arg=initial, timeout=3000)
         page.goto(BASE.rstrip("/") + "/points-information/monde/",wait_until="domcontentloaded",timeout=30000)
         state(False)
         selectors = [("#ww-systemic h2","color"),(".ww-level-1","borderLeftColor"),(".ww-pin-level-1 .ww-dot","fill")]
