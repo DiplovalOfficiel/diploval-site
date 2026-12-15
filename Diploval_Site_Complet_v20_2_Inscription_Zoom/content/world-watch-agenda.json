@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-14",
+  "checked_on": "2026-12-15",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -57,10 +57,10 @@
       "title": "Session du Parlement panafricain",
       "where": "Midrand, Afrique du Sud",
       "status": "en_cours",
-      "focus": "Travaux préparatoires dès le 1er décembre ; ouverture officielle le 7 décembre, session plénière jusqu’au 15 décembre selon le calendrier du Parlement et le communiqué du 7. Prévention des conflits, alerte précoce et diplomatie parlementaire. Clôture et décisions définitives à vérifier.",
+      "focus": "Clôture officielle programmée le 15 décembre ; une session de l’après-midi consacrée aux résolutions et à la clôture est référencée. Conclusions et textes adoptés non vérifiés.",
       "source": {
-        "label": "Parlement panafricain — ouverture du 7 décembre",
-        "url": "https://pap.au.int/en/news/press-releases/2026-12-07/chads-speaker-calls-africa-speak-one-voice-opening-pan-africa"
+        "label": "Parlement panafricain — calendrier officiel de la session",
+        "url": "https://pap.au.int/en/news/press-releases/2026-11-18/public-notice-second-ordinary-session-seventh-legislature-pan-af"
       },
       "dossiers": []
     },
@@ -414,9 +414,9 @@
       "title": "UE — Conseil Agriculture et pêche",
       "where": "Bruxelles, Belgique",
       "status": "en_cours",
-      "focus": "Négociations sur les possibilités de pêche pour 2027, et certaines échéances 2028–2029, dans l’Atlantique, la mer du Nord, la Méditerranée et la mer Noire. Sécurité au travail agricole. Les accords politiques et leurs implications pour les ressources marines restent à vérifier.",
+      "focus": "Résultats de la journée agricole du 14 décembre publiés, dont des conclusions sur les technologies au service de la santé des végétaux. Les négociations pour les stocks halieutiques 2027 et certaines échéances 2028–2029 restent à suivre : aucun accord définitif de pêche confirmé dans le compte rendu consulté.",
       "source": {
-        "label": "Conseil de l’UE — ordre du jour",
+        "label": "Conseil de l’UE — résultats partiels et agenda",
         "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/"
       },
       "dossiers": []
@@ -442,10 +442,10 @@
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
       "status": "en_cours",
-      "focus": "Sommet en cours : échanges économiques, intelligence artificielle et divergences sur la guerre en Ukraine. Intervention de Vladimir Poutine le 14 décembre, rencontre caucasienne annoncée le 15. Conclusions finales à vérifier.",
+      "focus": "Le 15 décembre, signature de la déclaration TRIPP en marge du sommet et poursuite des échanges sur l’économie, l’innovation et l’énergie. L’IRC appelle à renforcer la prévention des conflits. Conclusions générales et déclaration finale du G20 non confirmées dans le compte rendu consulté à cette heure.",
       "source": {
-        "label": "Associated Press — déroulement du sommet le 14 décembre",
-        "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
+        "label": "Conseil européen — programme et interventions du sommet",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
       },
       "dossiers": []
     },
@@ -456,9 +456,9 @@
       "title": "ONU — Quatrième dialogue annuel avec la société civile sur la consolidation de la paix",
       "where": "Nairobi, Kenya",
       "status": "annoncee",
-      "focus": "Dialogue entre les acteurs de la société civile et l’ONU, co-présidé par le bureau de consolidation de la paix de l’ONU et ACCORD ; partenariats, confiance et action collective. Conclusions à suivre.",
+      "focus": "Dialogue programmé du 14 au 15 décembre, consacré aux partenariats, à la confiance et à la consolidation de la paix. Aucun compte rendu final repéré au moment du contrôle.",
       "source": {
-        "label": "ONU — programme du dialogue 2026",
+        "label": "ONU — programme du quatrième dialogue",
         "url": "https://www.un.org/peacebuilding/en/cso-un-dialogue-2026"
       },
       "dossiers": []
@@ -469,15 +469,16 @@
       "end": "2026-12-14",
       "title": "Conseil de sécurité — Syrie, armes chimiques",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Consultations annoncées sur le dossier des armes chimiques en Syrie ; résultat à vérifier après la séance.",
+      "status": "tenue",
+      "focus": "Exposé de la directrice générale de l’OIAC le 14 décembre sur les investigations et l’élimination des vestiges du programme chimique. Compte rendu publié le 15 ; vérifications et établissement des responsabilités à poursuivre.",
       "source": {
-        "label": "Conseil de sécurité — calendrier du 14 décembre",
-        "url": "https://main.un.org/securitycouncil/en/events/2026/12/14/1530/middle-east-syria-cw"
+        "label": "OIAC — exposé au Conseil de sécurité",
+        "url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work"
       },
       "dossiers": [
         "MOR-04"
-      ]
+      ],
+      "event_uid": "ww-mor04-opcw-security-council-20261215"
     },
     {
       "id": "unsc-haiti-sanctions-20261215",
@@ -485,11 +486,11 @@
       "end": "2026-12-15",
       "title": "Conseil de sécurité — Sanctions concernant Haïti",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Réunion annoncée sur le régime de sanctions relatif à Haïti ; conclusions et mesures éventuelles à vérifier.",
+      "status": "tenue",
+      "focus": "Séance du Conseil de sécurité du 15 décembre sur Haïti, référencée comme 10297e réunion. Aucun nouveau vote sur le régime de sanctions n’est établi dans les sources examinées à ce stade. Ne pas confondre avec l’appel distinct du Haut-Commissaire aux droits de l’homme à une enquête sur les opérations à Carrefour.",
       "source": {
-        "label": "Conseil de sécurité — calendrier du 15 décembre",
-        "url": "https://main.un.org/securitycouncil/en/events/2026/12/15/1000/haiti-sanctions"
+        "label": "ONU — enregistrement référencé de la 10297e réunion",
+        "url": "https://www.youtube.com/watch?v=8QIJt3EQnR0"
       },
       "dossiers": [
         "AME-01"
@@ -501,15 +502,16 @@
       "end": "2026-12-15",
       "title": "Conseil de sécurité — Situation en Libye",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Exposé de la MANUL et examen des sanctions concernant la Libye annoncés au Conseil de sécurité. Le rapport intermédiaire du groupe d’experts est également attendu le 15 décembre selon le registre des mandats. La date de remise ne présume pas de sa publication ni de ses conclusions.",
+      "status": "tenue",
+      "focus": "Exposé de Hanna Tetteh confirmé le 15 décembre ; appel à un budget unifié et examen d’options si le blocage persiste en février. Le dépôt ou la publication du rapport intermédiaire du groupe d’experts reste à vérifier séparément.",
       "source": {
-        "label": "Conseil de sécurité — séance du 15 décembre",
-        "url": "https://main.un.org/securitycouncil/en/events/2026/12/15/1030/unsmil-libya-sanctions"
+        "label": "MANUL — compte rendu du 15 décembre",
+        "url": "https://unsmil.unmissions.org/en/news/libyas-political-process-gains-momentum-as-un-mission-chief-calls-for-unified-budget"
       },
       "dossiers": [
         "AFR-12"
-      ]
+      ],
+      "event_uid": "ww-afr12-unsmil-briefing-20261215"
     },
     {
       "id": "unsc-youth-peace-20261215",
@@ -518,10 +520,10 @@
       "title": "Conseil de sécurité — Jeunesse, paix et sécurité",
       "where": "New York, États-Unis",
       "status": "annoncee",
-      "focus": "Réunion annoncée pour le 15 décembre sur la participation des jeunes à la prévention des conflits et à la consolidation de la paix. Résultats à vérifier.",
+      "focus": "Exposé du 15 décembre annoncé dans le calendrier officiel de l’ONU et document de cadrage S/2026/976 référencé. La réunion est prévue en fin de journée à New York ; conclusions à vérifier.",
       "source": {
-        "label": "ONU — calendrier annoncé par le DPPA le 11 décembre",
-        "url": "https://dppa.un.org/en/news/this-week-in-dppa-5-11-december-2026"
+        "label": "ONU — calendrier et note conceptuelle de la séance",
+        "url": "https://www.un.org/en/media/accreditation/events.shtml"
       },
       "dossiers": []
     },
@@ -716,16 +718,111 @@
       "end": "2026-12-15",
       "title": "G20 — Déclaration de paix et de prospérité pour le Caucase du Sud et l’Asie centrale",
       "where": "Miami, États-Unis",
-      "status": "annoncee",
-      "focus": "Rencontre annoncée avec les dirigeants arménien, azerbaïdjanais, ouzbek et kazakh. Signature et contenu définitif à confirmer ; distinct du traité bilatéral de paix.",
+      "status": "resultats",
+      "focus": "Signature confirmée le 15 décembre de la déclaration multilatérale TRIPP par les États-Unis, l’Arménie, l’Azerbaïdjan, la Türkiye, le Kazakhstan et l’Ouzbékistan. Publication du texte par la Maison-Blanche. Mise en œuvre à suivre ; distincte du traité de paix bilatéral.",
       "source": {
-        "label": "Associated Press — annonce de la rencontre",
-        "url": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"
+        "label": "Maison-Blanche — texte de la déclaration signée",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
       },
       "dossiers": [
         "EUR-06"
       ],
-      "event_uid": "ww-eur06-g20-caucasus-declaration-announcement-20261214"
+      "event_uid": "ww-eur06-g20-caucasus-declaration-signed-20261215"
+    },
+    {
+      "id": "ukraine-prisoner-exchange-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "title": "Russie–Ukraine — Échange de prisonniers de guerre",
+      "where": "Bélarus",
+      "status": "en_cours",
+      "focus": "Première phase confirmée le 15 décembre : 500 personnes libérées de chaque côté, selon les deux parties. La suite annoncée le 16 décembre et le total prévu restent à confirmer.",
+      "source": {
+        "label": "Associated Press — première phase confirmée",
+        "url": "https://apnews.com/article/80cd80e16240f05f9f13f17ba5768142"
+      },
+      "dossiers": [
+        "EUR-01"
+      ]
+    },
+    {
+      "id": "paris-ukraine-air-defence-20261216",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "title": "France — Réunion sur la défense antiaérienne ukrainienne",
+      "where": "Paris, France",
+      "status": "annoncee",
+      "focus": "Réunion annoncée avec participation du président ukrainien ; décisions et portée des engagements à vérifier après la rencontre.",
+      "source": {
+        "label": "Associated Press — préparation de la réunion",
+        "url": "https://apnews.com/article/9de3e5c13e5d27941cb69022f808f208"
+      },
+      "dossiers": [
+        "EUR-01",
+        "EUR-02"
+      ],
+      "event_uid": "ww-eur02-paris-air-defence-20261215"
+    },
+    {
+      "id": "south-sudan-election-court-20261217",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "title": "Soudan du Sud — Recours sur le calendrier électoral",
+      "where": "Djouba, Soudan du Sud",
+      "status": "annoncee",
+      "focus": "Audience ajournée au 17 décembre selon Access Radio. Aucun jugement sur le fond ni modification du calendrier annoncée.",
+      "source": {
+        "label": "Access Radio — ajournement de l’audience",
+        "url": "https://radioyei.org/news/courts-and-legal/juba-supreme-court-delays-electoral-timeline-case-to-17th-december-2026/"
+      },
+      "dossiers": [
+        "AFR-02"
+      ],
+      "event_uid": "ww-afr02-electoral-case-20261215"
+    },
+    {
+      "id": "fao-mountain-pastoralists-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "FAO — Journée internationale de la montagne : pastoralisme et écosystèmes",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Manifestation programmée à l’ONU le 15 décembre, après la Journée du 11 décembre. Savoirs locaux, moyens de subsistance, gestion durable des pâturages et biodiversité. Résultats à vérifier.",
+      "source": {
+        "label": "FAO — programme du 15 décembre",
+        "url": "https://www.fao.org/new-york/events/detail/international-mountain-day-2026-celebration--mountain-pastoralists--sustaining-rangelands--knowledge-and-livelihoods/en"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "un-sids-partnership-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "ONU — Dialogue sur les partenariats des petits États insulaires en développement",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Dialogue multipartite inscrit au programme du 15 décembre. Coopération, développement durable et résilience ; compte rendu final non disponible à cette heure.",
+      "source": {
+        "label": "ONU — séance et état de transcription",
+        "url": "https://transcripts.un.org/en/asset/k1l/k1lzofto4f"
+      },
+      "dossiers": [
+        "STR-02"
+      ]
+    },
+    {
+      "id": "ocha-cerf-pledging-20261215",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "ONU — Conférence de contributions au Fonds central d’intervention d’urgence (CERF) pour 2027",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Événement de haut niveau organisé par l’OCHA selon le programme de l’ONU. Montants des engagements et versements à confirmer séparément.",
+      "source": {
+        "label": "ONU — calendrier officiel du 15 décembre",
+        "url": "https://www.un.org/en/media/accreditation/alert.shtml?cuff=3"
+      },
+      "dossiers": []
     }
   ]
 }

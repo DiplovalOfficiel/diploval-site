@@ -2935,9 +2935,1200 @@
       "published_at": "2026-12-14T22:06:14+01:00",
       "validated_on": "2026-12-14",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr01-irc-humanitarian-watchlist-20261215",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-15",
+      "title": "Soudan — Le rapport humanitaire 2027 de l’IRC alerte sur un risque d’aggravation",
+      "summary": "L’International Rescue Committee publie le 15 décembre son analyse prospective des crises humanitaires pour 2027 et maintient le Soudan parmi ses préoccupations les plus aiguës. L’organisation souligne les effets conjugués de la durée du conflit, des atteintes aux civils, des besoins alimentaires et du recul de l’aide. Il s’agit d’une évaluation prospective d’une organisation humanitaire, non d’une nouvelle classification Diploval. Le Code One existant est maintenu.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        },
+        {
+          "label": "Reuters — présentation du rapport et appel à la diplomatie, 15 décembre",
+          "url": "https://www.reuters.com/world/uk/aid-group-criticizes-g20-ignoring-conflict-proliferation-2026-12-15/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr02-electoral-case-20261215",
+      "dossier_id": "AFR-02",
+      "event_date": "2026-12-14",
+      "title": "Soudan du Sud — Recours contre le report des élections, audience ajournée",
+      "summary": "Access Radio rapporte le 14 décembre que la formation constitutionnelle de la Cour suprême a ajourné au 17 décembre l’examen du recours contestant le calendrier électoral. Radio Tamazuj avait documenté le dépôt de ce recours le 23 novembre. Le report officiel du scrutin au 11 février 2027 demeure le calendrier annoncé ; aucune décision sur le fond du recours n’est établie.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Access Radio — audience reportée au 17 décembre",
+          "url": "https://radioyei.org/news/courts-and-legal/juba-supreme-court-delays-electoral-timeline-case-to-17th-december-2026/"
+        },
+        {
+          "label": "Radio Tamazuj — recours contre la commission électorale",
+          "url": "https://www.radiotamazuj.org/en/news/article/kornelio-kon-drags-nec-to-court-over-poll-postponement"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr03-minembwe-fighting-20261215",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-15",
+      "title": "Sud-Kivu — Combats persistants à Minembwe, pause humanitaire non concrétisée",
+      "summary": "Selon Actualité.cd et Une.cd, les combats entre forces congolaises et FRN se poursuivent le 15 décembre dans les environs de Minembwe. La pause humanitaire évoquée les jours précédents n’est donc pas confirmée comme effective. L’accès des secours, la protection des civils et les garanties de cessez-le-feu doivent être suivis. Les responsabilités et bilans des affrontements restent à établir.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Actualité.cd — absence de pause humanitaire",
+          "url": "https://actualite.cd/index.php/2026/12/15/fizi-pas-encore-de-pause-humanitaire-les-combats-entre-frn-et-fardc-se-sont-poursuivis"
+        },
+        {
+          "label": "Une.cd — nouveaux affrontements signalés",
+          "url": "https://www.une.cd/sud-kivu-de-nouveaux-affrontements-entre-fardc-et-frn-signales-dans-les-hauts-plateaux-de-fizi-pres-de-la-localite-de-minembwe"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr05-niger-yobe-update-20261215",
+      "dossier_id": "AFR-05",
+      "event_date": "2026-12-15",
+      "title": "Nigeria–Niger — Actualisation des arrivées de personnes expulsées",
+      "summary": "Les autorités nigérianes indiquent, selon Reuters le 15 décembre, qu’environ 13 000 personnes d’une communauté nomade expulsées du Niger cherchent refuge dans l’État de Yobe. Des témoignages recueillis par l’AFP décrivent leurs difficultés. Ce chiffre est une estimation attribuée aux autorités, distincte du nombre de personnes enregistrées communiqué la veille ; les deux valeurs ne doivent pas être additionnées. Protection, accueil et conditions de vie restent prioritaires.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — estimation des autorités nigérianes",
+          "url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/"
+        },
+        {
+          "label": "AFP via Arab News — témoignages et précarité de l’accueil",
+          "url": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr06-iom-irc-2027-20261215",
+      "dossier_id": "AFR-06",
+      "event_date": "2026-12-15",
+      "title": "Éthiopie — Les perspectives humanitaires de l’OIM et de l’IRC signalent des risques durables",
+      "summary": "Le plan de réponse et de relèvement 2027 de l’OIM, rendu public en décembre, décrit des crises qui se superposent dans le nord de l’Éthiopie, notamment l’insécurité, les déplacements et les chocs climatiques. Le rapport de l’IRC du 15 décembre place également le pays parmi les situations humanitaires prioritaires. Ces perspectives ne constituent ni un bilan en temps réel ni une preuve d’une nouvelle extension géographique du conflit.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "OIM — Ethiopia Response and Recovery Plan 2027",
+          "url": "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/appeal/pdf/2027_Ethiopia_Response_and_Recovery_Plan_2027--2027.pdf"
+        },
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr12-unsmil-briefing-20261215",
+      "dossier_id": "AFR-12",
+      "event_date": "2026-12-15",
+      "title": "Libye — La MANUL présente au Conseil de sécurité les prochaines étapes du processus politique",
+      "summary": "La représentante spéciale Hanna Tetteh fait le point le 15 décembre sur les efforts politiques et appelle à un cadre budgétaire unifié. Selon la mission et l’agence LANA, elle envisage de soumettre des options au Conseil de sécurité en février si le blocage persiste. Il s’agit d’une démarche de médiation, sans accord politique définitif ni résultat électoral établi.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "MANUL — compte rendu du 15 décembre",
+          "url": "https://unsmil.unmissions.org/en/news/libyas-political-process-gains-momentum-as-un-mission-chief-calls-for-unified-budget"
+        },
+        {
+          "label": "LANA — options envisagées en cas de blocage",
+          "url": "https://lana.gov.ly/post.php?id=372289&lang=en"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr15-france-defence-cooperation-20261215",
+      "dossier_id": "AFR-15",
+      "event_date": "2026-12-14",
+      "title": "Tchad — Reprise signalée d’une coopération de défense avec la France",
+      "summary": "Reuters le 14 décembre et Le Monde le 15 rapportent le retour de personnels militaires français au Tchad dans le cadre d’une reprise de la coopération de défense, après la rupture de 2024. Les termes précis de cette coopération, ses objectifs et son articulation avec les institutions tchadiennes doivent être suivis. Aucun engagement dans les conflits voisins n’est déduit de cette évolution.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — évolution de la coopération de défense",
+          "url": "https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/"
+        },
+        {
+          "label": "Le Monde — retour des personnels français, 15 décembre",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame01-carrefour-ohchr-20261215",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-15",
+      "title": "Haïti — Le Haut-Commissaire de l’ONU demande une enquête sur les conséquences d’une opération antigangs",
+      "summary": "Le 15 décembre, Volker Türk dénonce le lourd bilan humain d’opérations menées à Carrefour et appelle à une enquête sur les circonstances des morts signalées. Associated Press et Anadolu rendent compte de cet appel et des déplacements de population. Les responsabilités individuelles restent à établir ; la protection des personnes civiles et le respect des obligations de droits humains doivent rester au centre de la réponse sécuritaire.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Associated Press — appel de Volker Türk et déplacements",
+          "url": "https://apnews.com/article/80f76b87f2bd1e1f6bac0a0206b719de"
+        },
+        {
+          "label": "Anadolu — demande d’enquête de l’ONU",
+          "url": "https://www.aa.com.tr/fr/monde/ha%C3%AFti-l-onu-r%C3%A9clame-une-enqu%C3%AAte-apr%C3%A8s-la-mort-de-297-personnes-lors-d-une-op%C3%A9ration-contre-les-gangs/4159902"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame02-southwest-civilians-20261215",
+      "dossier_id": "AME-02",
+      "event_date": "2026-12-15",
+      "title": "Colombie — Nouvelle attaque ayant touché de nombreuses personnes dans le sud-ouest",
+      "summary": "Reuters et Associated Press rapportent une nouvelle attaque dans le sud-ouest du pays le 15 décembre, causant de nombreux blessés. Les autorités annoncent rechercher les responsables. L’incident est distinct de ceux signalés les jours précédents dans la région ; la responsabilité et le bilan définitif restent à établir. La protection des populations ne doit pas être subordonnée à l’issue des enquêtes.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — incident du 15 décembre",
+          "url": "https://www.reuters.com/world/americas/drone-attack-injures-more-than-50-people-southwest-colombia-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — enquête annoncée",
+          "url": "https://apnews.com/article/71981f37724a6e69514751263417425a"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi01-taiwan-mnd-20261215",
+      "dossier_id": "ASI-01",
+      "event_date": "2026-12-15",
+      "title": "Taïwan — Actualisation des activités militaires signalées autour de l’île",
+      "summary": "Le ministère de la Défense de Taïwan publie le 15 décembre un relevé d’activités aériennes et maritimes chinoises à proximité de l’île, relayé par Taiwan News. Il s’agit de données attribuées à Taipei ; la présence observée ne permet pas de conclure à l’imminence d’une opération de grande ampleur. Le suivi des communications de crise et des mécanismes de prévention des incidents est maintenu.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Ministère taïwanais de la Défense — relevé du 15 décembre",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88465"
+        },
+        {
+          "label": "Taiwan News — relevé quotidien",
+          "url": "https://www.taiwannews.com.tw/news/6488726"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi04-nuclear-policy-statements-20261215",
+      "dossier_id": "ASI-04",
+      "event_date": "2026-12-15",
+      "title": "Péninsule coréenne — Pyongyang annonce une révision envisagée de ses orientations nucléaires",
+      "summary": "Reuters et Associated Press rapportent des déclarations nord-coréennes annonçant de nouvelles orientations en matière nucléaire, dans un contexte de tensions avec les États-Unis, la Corée du Sud et le Japon. Ces annonces ne constituent pas une décision opérationnelle vérifiée ni un calendrier d’emploi. Les perspectives de dialogue, de maîtrise des armements et de réduction du risque restent à suivre.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — déclarations nord-coréennes",
+          "url": "https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/"
+        },
+        {
+          "label": "Associated Press — orientations annoncées",
+          "url": "https://apnews.com/article/ee4e1f570dafdd946c17921ca610a438"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi08-humanitarian-watchlist-20261215",
+      "dossier_id": "ASI-08",
+      "event_date": "2026-12-15",
+      "title": "Myanmar — Un risque humanitaire durable malgré les annonces de dialogue",
+      "summary": "Le rapport prospectif de l’IRC publié le 15 décembre maintient le Myanmar parmi les situations particulièrement préoccupantes pour 2027. Reuters avait documenté le 14 décembre des préparatifs de négociations parallèles à la poursuite des opérations. Le projet de dialogue ne peut pas être assimilé à un cessez-le-feu effectif ou à un rétablissement de l’accès humanitaire.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        },
+        {
+          "label": "Reuters — projet de cadre de dialogue du 14 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels-2026-12-14/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi09-demining-contradiction-20261215",
+      "dossier_id": "ASI-09",
+      "event_date": "2026-12-15",
+      "title": "Thaïlande–Cambodge — Le Cambodge conteste les accusations relatives au déminage frontalier",
+      "summary": "Après les accusations exprimées par un responsable militaire thaïlandais le 14 décembre, les autorités cambodgiennes présentent le 15 décembre leur position aux diplomates et partenaires et contestent les méthodes de déminage évoquées. Les déclarations sont attribuées à leurs auteurs. La localisation des mines, les responsabilités et la délimitation frontalière font l’objet de différends ; la coopération humanitaire et la vérification contradictoire restent nécessaires.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "The Nation Thailand — position thaïlandaise du 14 décembre",
+          "url": "https://www.nationthailand.com/news/general/40074605"
+        },
+        {
+          "label": "Kampucheathmey — présentation de la position cambodgienne du 15 décembre",
+          "url": "https://en.kampucheathmey.com/politics/1153362/"
+        },
+        {
+          "label": "Gazette Khmer — position du centre cambodgien de déminage",
+          "url": "https://gazettekhmer.com/en/cmac-accuses-thailand-of-violating-mine-clearance-agreement-as-20000-cambodians-remain-displaced-15122026/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur02-paris-air-defence-20261215",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-15",
+      "title": "Sécurité européenne — Réunion consacrée à la défense antiaérienne ukrainienne annoncée à Paris",
+      "summary": "La réunion annoncée pour le 16 décembre à Paris doit porter sur le soutien à la défense antiaérienne ukrainienne ; Associated Press et Euronews rapportent le 15 décembre que le président ukrainien est attendu. Il convient de distinguer coopération défensive, décisions effectivement adoptées et évolution des négociations. La réunion n’a pas encore eu lieu à la date de cette édition.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Associated Press — préparation de la réunion",
+          "url": "https://apnews.com/article/9de3e5c13e5d27941cb69022f808f208"
+        },
+        {
+          "label": "Euronews — annonce de la participation du président ukrainien",
+          "url": "https://fr.euronews.com/2026/12/15/guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-anti"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur05-transnistria-result-20261215",
+      "dossier_id": "EUR-05",
+      "event_date": "2026-12-14",
+      "title": "Transnistrie — Résultat annoncé du scrutin contesté",
+      "summary": "Les autorités de fait de Transnistrie annoncent la victoire de Vitaly Nyagu à l’issue du scrutin du 13 décembre, selon Reuters et Voice of Moldova le 14 décembre. Chișinău ne reconnaît pas la légitimité de ce processus. Le résultat annoncé ne constitue pas une reconnaissance internationale du territoire ni un règlement de son statut.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — résultat annoncé par les autorités de fait",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+        },
+        {
+          "label": "Voice of Moldova — résultat du scrutin",
+          "url": "https://voiceofmd.eu/moldova-news/vitaly-nyagu-wins-transnistria-s-presidential-election/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur06-g20-caucasus-declaration-signed-20261215",
+      "dossier_id": "EUR-06",
+      "event_date": "2026-12-15",
+      "title": "Caucase du Sud et Asie centrale — Signature de la déclaration multilatérale au G20",
+      "summary": "Les États-Unis, l’Arménie, l’Azerbaïdjan, la Türkiye, le Kazakhstan et l’Ouzbékistan signent une déclaration consacrée au corridor dit TRIPP et à la coopération régionale. La Maison-Blanche publie le texte et le gouvernement arménien confirme la signature. Cette déclaration multilatérale n’équivaut ni à la conclusion définitive du traité de paix bilatéral arméno-azerbaïdjanais, ni à l’entrée en service du corridor. La mise en œuvre, la souveraineté des États et les garanties de paix restent à suivre.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Maison-Blanche — texte de la déclaration",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+        },
+        {
+          "label": "Gouvernement arménien — confirmation de la signature",
+          "url": "https://www.primeminister.am/en/press-release/item/2026/12/15/Nikol-Pashinyan-Signing-of-the-Declaration/"
+        },
+        {
+          "label": "Associated Press — contexte régional",
+          "url": "https://apnews.com/article/352bf4ae9f84a5f7ffdd1d71f727cd84"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor03-hormuz-shipping-20261215",
+      "dossier_id": "MOR-03",
+      "event_date": "2026-12-15",
+      "title": "Détroit d’Ormuz — Nouveaux incidents maritimes signalés",
+      "summary": "Reuters et Associated Press rapportent le 15 décembre de nouveaux incidents impliquant des navires commerciaux dans le détroit d’Ormuz. Les circonstances précises et les responsabilités ne sont pas toutes établies ; les revendications et affirmations des parties doivent rester attribuées. Les enjeux de libre circulation, de sécurité des équipages, d’approvisionnement et de prévention des pollutions justifient un suivi distinct de toute prédiction d’escalade.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — informations du dispositif maritime britannique et déclarations iraniennes",
+          "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — bilan régional et incidents maritimes",
+          "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor04-opcw-security-council-20261215",
+      "dossier_id": "MOR-04",
+      "event_date": "2026-12-14",
+      "title": "Syrie — Le Conseil de sécurité examine les progrès et les questions ouvertes sur les armes chimiques",
+      "summary": "L’OIAC rend compte le 15 décembre de l’intervention de sa directrice générale au Conseil de sécurité la veille concernant les travaux d’identification et d’élimination des vestiges du programme chimique syrien. Les autorités syriennes présentent également leurs démarches, selon SANA. Les investigations, la vérification internationale et l’établissement des responsabilités se poursuivent ; aucune clôture du dossier n’est établie.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "OIAC — exposé au Conseil de sécurité du 14 décembre",
+          "url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work"
+        },
+        {
+          "label": "SANA — déclaration de la délégation syrienne",
+          "url": "https://sana.sy/en/syria/2368488/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor06-yemen-saudi-escalation-20261215",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-15",
+      "title": "Yémen–Arabie saoudite — Nouvelles violences et risques pour les civils",
+      "summary": "Reuters et Associated Press rapportent le 15 décembre de nouvelles opérations entre l’Arabie saoudite et les Houthis, ainsi que des victimes civiles signalées au Yémen par les autorités locales. Les sources rapportent des déclarations des parties, dont les circonstances et responsabilités restent à vérifier. La protection des civils, la sécurité régionale et la reprise de canaux de désescalade restent prioritaires.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — évolution des tensions saoudo-houthies",
+          "url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — point régional et victimes signalées au Yémen",
+          "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor07-mardin-dialogue-20261215",
+      "dossier_id": "MOR-07",
+      "event_date": "2026-12-15",
+      "title": "Türkiye — Débat sur la participation de l’opposition au processus de paix kurde",
+      "summary": "Le dirigeant du CHP Özgür Özel rencontre le 15 décembre le maire rétabli de Mardin, Ahmet Türk. Turkish Minute et Hürriyet Daily News relatent les positions exprimées à propos de la participation de l’opposition au dispositif parlementaire de suivi. Ces échanges montrent la persistance de désaccords politiques sur les modalités du processus ; ils ne constituent pas une rupture ou un accord de paix définitif.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Turkish Minute — rencontre et position du CHP",
+          "url": "https://turkishminute.com/2026/12/15/ozel-visits-reinstated-mardin-mayor-defends-boycott-of-kurdish-peace-panel/"
+        },
+        {
+          "label": "Hürriyet Daily News — visite à Mardin",
+          "url": "https://www.hurriyetdailynews.com/amp/opposition-leader-visits-reinstated-mardin-mayor-230596"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str03-papua-protest-humanitarian-20261215",
+      "dossier_id": "STR-03",
+      "event_date": "2026-12-15",
+      "title": "Papouasie occidentale — Mobilisation et difficultés des populations déplacées",
+      "summary": "UCA News rapporte le 15 décembre des heurts lors d’une mobilisation de Papous à Jakarta demandant une intervention de l’ONU. Une organisation humanitaire, CSI, signale le 14 décembre une aggravation des difficultés alimentaires de familles autochtones déplacées dans la région, liée notamment à la sécheresse et aux perturbations locales. Ces événements distincts éclairent la nécessité d’un accès humanitaire et d’une documentation indépendante ; ils n’établissent pas de chaîne causale unique.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "UCA News — mobilisation et heurts signalés",
+          "url": "https://www.ucanews.com/news/clashes-erupt-as-papuans-protest-outside-un-office-in-indonesian-capital/116707"
+        },
+        {
+          "label": "CSI — difficultés alimentaires des familles déplacées",
+          "url": "https://www.csi-int.org/news/west-papua-drought-and-riots-leave-displaced-indigenous-families-hungry/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str02-palau-climate-mobility-20261215",
+      "dossier_id": "STR-02",
+      "event_date": "2026-12-15",
+      "title": "Pacifique insulaire — Le président de Palaos demande un appui face aux déplacements climatiques",
+      "summary": "Selon PACNEWS le 15 décembre, le président de Palaos Surangel Whipps Jr appelle à renforcer la coopération internationale sur les mobilités, les déplacements climatiques et les possibilités de rester ou de revenir dans son pays. Le plan régional de mobilité climatique 2026–2028 de l’OIM apporte un cadre documentaire complémentaire, sans constituer une confirmation indépendante de la déclaration. Le suivi porte sur la résilience, le respect des choix des populations et les moyens de subsistance.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "PACNEWS — déclaration rapportée le 15 décembre",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-one-15-december-2026/"
+        },
+        {
+          "label": "OIM — plan de mobilité climatique du Pacifique sud 2026–2028",
+          "url": "https://crisisresponse.iom.int/response/south-pacific-climate-mobility-action-plan-2026-2028/year/2026"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "dossier_id": "AFR-01",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr01-irc-humanitarian-watchlist-20261215",
+      "sources": [
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        },
+        {
+          "label": "Reuters — présentation du rapport et appel à la diplomatie, 15 décembre",
+          "url": "https://www.reuters.com/world/uk/aid-group-criticizes-g20-ignoring-conflict-proliferation-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-02",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr02-electoral-case-20261215",
+      "sources": [
+        {
+          "label": "Access Radio — audience reportée au 17 décembre",
+          "url": "https://radioyei.org/news/courts-and-legal/juba-supreme-court-delays-electoral-timeline-case-to-17th-december-2026/"
+        },
+        {
+          "label": "Radio Tamazuj — recours contre la commission électorale",
+          "url": "https://www.radiotamazuj.org/en/news/article/kornelio-kon-drags-nec-to-court-over-poll-postponement"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-03",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr03-minembwe-fighting-20261215",
+      "sources": [
+        {
+          "label": "Actualité.cd — absence de pause humanitaire",
+          "url": "https://actualite.cd/index.php/2026/12/15/fizi-pas-encore-de-pause-humanitaire-les-combats-entre-frn-et-fardc-se-sont-poursuivis"
+        },
+        {
+          "label": "Une.cd — nouveaux affrontements signalés",
+          "url": "https://www.une.cd/sud-kivu-de-nouveaux-affrontements-entre-fardc-et-frn-signales-dans-les-hauts-plateaux-de-fizi-pres-de-la-localite-de-minembwe"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-04",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le rapprochement diplomatique Iran–AES, documenté le 14 décembre, a été revu ; aucune évolution distincte suffisamment étayée n’a été retenue aujourd’hui. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Associated Press — rencontre du 14 décembre",
+          "url": "https://apnews.com/article/99310429f1ca42effe7cbc6b6ee48ee5"
+        },
+        {
+          "label": "Dawn — annonce du partenariat rapportée le 15 décembre",
+          "url": "https://www.dawn.com/news/2051366"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-05",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr05-niger-yobe-update-20261215",
+      "sources": [
+        {
+          "label": "Reuters — estimation des autorités nigérianes",
+          "url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/"
+        },
+        {
+          "label": "AFP via Arab News — témoignages et précarité de l’accueil",
+          "url": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-06",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr06-iom-irc-2027-20261215",
+      "sources": [
+        {
+          "label": "OIM — Ethiopia Response and Recovery Plan 2027",
+          "url": "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/appeal/pdf/2027_Ethiopia_Response_and_Recovery_Plan_2027--2027.pdf"
+        },
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-07",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le rapport prospectif de l’IRC rappelle les tensions régionales. Aucun fait nouveau autonome suffisamment vérifié sur la relation Éthiopie–Érythrée n’a été retenu. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "IRC — rapport prospectif du 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-08",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le relevé couvre les tensions politiques fédérales et les risques humanitaires, également évoqués par l’IRC. Aucun nouvel événement autonome suffisamment recoupé. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "IRC — analyse humanitaire 2027",
+          "url": "https://www.rescue.org/10-worst-crises"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-09",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le maintien des élections résiduelles prévues le 20 décembre est examiné ; aucune confirmation de changement de calendrier dans les résultats consultés. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "MINUSCA — appui aux élections",
+          "url": "https://minusca.unmissions.org/fr/soutien-aux-elections"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-10",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AFR-11",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le rapport prospectif de l’IRC inclut le Cameroun ; absence d’élément nouveau autonome suffisamment recoupé sur les conflits locaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "IRC — perspectives humanitaires 2027",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-12",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr12-unsmil-briefing-20261215",
+      "sources": [
+        {
+          "label": "MANUL — compte rendu du 15 décembre",
+          "url": "https://unsmil.unmissions.org/en/news/libyas-political-process-gains-momentum-as-un-mission-chief-calls-for-unified-budget"
+        },
+        {
+          "label": "LANA — options envisagées en cas de blocage",
+          "url": "https://lana.gov.ly/post.php?id=372289&lang=en"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-13",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée sur le mandat de la MINURSO et le retrait des observateurs déjà documenté le 14 décembre. Aucun nouveau résultat suffisamment recoupé. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "MINURSO — mandat et repères",
+          "url": "https://minurso.unmissions.org/en/mandate"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-14",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AFR-15",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-afr15-france-defence-cooperation-20261215",
+      "sources": [
+        {
+          "label": "Reuters — évolution de la coopération de défense",
+          "url": "https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/"
+        },
+        {
+          "label": "Le Monde — retour des personnels français, 15 décembre",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-16",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "La presse égyptienne rapporte des désaccords autour du barrage GERD et des appels à un accord contraignant. Recoupement indépendant insuffisant pour publier une évolution nouvelle. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Al-Ahram — position et contexte égyptiens",
+          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585980"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-17",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AFR-18",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les accusations transfrontalières déjà publiées le 14 décembre restent en suivi ; les déclarations de Khartoum ne suffisent pas à établir une responsabilité éthiopienne. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Sudan Tribune — position des autorités soudanaises",
+          "url": "https://sudantribune.com/article/322370"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-01",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-ame01-carrefour-ohchr-20261215",
+      "sources": [
+        {
+          "label": "Associated Press — appel de Volker Türk et déplacements",
+          "url": "https://apnews.com/article/80f76b87f2bd1e1f6bac0a0206b719de"
+        },
+        {
+          "label": "Anadolu — demande d’enquête de l’ONU",
+          "url": "https://www.aa.com.tr/fr/monde/ha%C3%AFti-l-onu-r%C3%A9clame-une-enqu%C3%AAte-apr%C3%A8s-la-mort-de-297-personnes-lors-d-une-op%C3%A9ration-contre-les-gangs/4159902"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-02",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-ame02-southwest-civilians-20261215",
+      "sources": [
+        {
+          "label": "Reuters — incident du 15 décembre",
+          "url": "https://www.reuters.com/world/americas/drone-attack-injures-more-than-50-people-southwest-colombia-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — enquête annoncée",
+          "url": "https://apnews.com/article/71981f37724a6e69514751263417425a"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-03",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Une analyse du 14 décembre évoque l’infiltration des institutions par la criminalité organisée ; il ne s’agit pas d’un nouvel événement autonome recoupé. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "El País — analyse institutionnelle du 14 décembre",
+          "url": "https://english.elpais.com/international/2026-12-14/mexicos-deepest-problem-infiltration-by-organized-crime.html"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-04",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AME-05",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Reuters rapporte le 15 décembre une demande de Caracas concernant les sanctions européennes ; pas de nouvelle évolution bilatérale États-Unis–Venezuela suffisamment recoupée. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Reuters — position de Delcy Rodríguez sur les sanctions de l’UE",
+          "url": "https://www.reuters.com/world/americas/venezuelas-rodriguez-asks-eu-drop-sanction-discussion-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-06",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AME-07",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AME-08",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "AME-09",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-01",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-asi01-taiwan-mnd-20261215",
+      "sources": [
+        {
+          "label": "Ministère taïwanais de la Défense — relevé du 15 décembre",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88465"
+        },
+        {
+          "label": "Taiwan News — relevé quotidien",
+          "url": "https://www.taiwannews.com.tw/news/6488726"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-02",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-03",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-04",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-asi04-nuclear-policy-statements-20261215",
+      "sources": [
+        {
+          "label": "Reuters — déclarations nord-coréennes",
+          "url": "https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/"
+        },
+        {
+          "label": "Associated Press — orientations annoncées",
+          "url": "https://apnews.com/article/ee4e1f570dafdd946c17921ca610a438"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-05",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-06",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-07",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-08",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-asi08-humanitarian-watchlist-20261215",
+      "sources": [
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        },
+        {
+          "label": "Reuters — projet de cadre de dialogue du 14 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-09",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-asi09-demining-contradiction-20261215",
+      "sources": [
+        {
+          "label": "The Nation Thailand — position thaïlandaise du 14 décembre",
+          "url": "https://www.nationthailand.com/news/general/40074605"
+        },
+        {
+          "label": "Kampucheathmey — présentation de la position cambodgienne du 15 décembre",
+          "url": "https://en.kampucheathmey.com/politics/1153362/"
+        },
+        {
+          "label": "Gazette Khmer — position du centre cambodgien de déminage",
+          "url": "https://gazettekhmer.com/en/cmac-accuses-thailand-of-violating-mine-clearance-agreement-as-20000-cambodians-remain-displaced-15122026/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-10",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-11",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-12",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "ASI-13",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "EUR-01",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "legacy-EUR-01-1qw0e38",
+      "sources": [
+        {
+          "label": "Associated Press — confirmations des deux parties",
+          "url": "https://apnews.com/article/80cd80e16240f05f9f13f17ba5768142"
+        },
+        {
+          "label": "Reuters — première phase de l’échange",
+          "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+        },
+        {
+          "label": "AFP — confirmation ukrainienne",
+          "url": "https://www.afp.com/en/russia-ukraine-swap-500-pows-first-part-largest-exchange"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-02",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-eur02-paris-air-defence-20261215",
+      "sources": [
+        {
+          "label": "Associated Press — préparation de la réunion",
+          "url": "https://apnews.com/article/9de3e5c13e5d27941cb69022f808f208"
+        },
+        {
+          "label": "Euronews — annonce de la participation du président ukrainien",
+          "url": "https://fr.euronews.com/2026/12/15/guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-anti"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-03",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "EUR-04",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "EUR-05",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-eur05-transnistria-result-20261215",
+      "sources": [
+        {
+          "label": "Reuters — résultat annoncé par les autorités de fait",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+        },
+        {
+          "label": "Voice of Moldova — résultat du scrutin",
+          "url": "https://voiceofmd.eu/moldova-news/vitaly-nyagu-wins-transnistria-s-presidential-election/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-06",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-eur06-g20-caucasus-declaration-signed-20261215",
+      "sources": [
+        {
+          "label": "Maison-Blanche — texte de la déclaration",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+        },
+        {
+          "label": "Gouvernement arménien — confirmation de la signature",
+          "url": "https://www.primeminister.am/en/press-release/item/2026/12/15/Nikol-Pashinyan-Signing-of-the-Declaration/"
+        },
+        {
+          "label": "Associated Press — contexte régional",
+          "url": "https://apnews.com/article/352bf4ae9f84a5f7ffdd1d71f727cd84"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-07",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Recherche ciblée du 15 décembre dans les sources accessibles ; aucune évolution nouvelle suffisamment recoupée pour cette édition. Ce résultat limité ne démontre ni stabilité ni absence de faits nouveaux. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": []
+    },
+    {
+      "dossier_id": "MOR-01",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "legacy-MOR-01-1pg0kwq",
+      "sources": [
+        {
+          "label": "UNICEF — point de situation hivernale du 12 décembre",
+          "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0"
+        },
+        {
+          "label": "OCHA — rapport humanitaire du 10 décembre",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-02",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le projet de résolution concernant le rôle de la FINUL a déjà fait l’objet d’une publication le 14 décembre. Aucun vote définitif confirmé dans les sources examinées à ce stade. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Reuters — consultations sur le projet français du 14 décembre",
+          "url": "https://www.reuters.com/world/china/france-seeks-un-vote-this-week-reduced-lebanon-peacekeeper-role-diplomats-say-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-03",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-mor03-hormuz-shipping-20261215",
+      "sources": [
+        {
+          "label": "Reuters — informations du dispositif maritime britannique et déclarations iraniennes",
+          "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — bilan régional et incidents maritimes",
+          "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-04",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-mor04-opcw-security-council-20261215",
+      "sources": [
+        {
+          "label": "OIAC — exposé au Conseil de sécurité du 14 décembre",
+          "url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work"
+        },
+        {
+          "label": "SANA — déclaration de la délégation syrienne",
+          "url": "https://sana.sy/en/syria/2368488/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-05",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les divergences du second dialogue Bagdad–Erbil sont déjà documentées ; aucun accord final nouveau confirmé. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Rudaw — divergences persistantes au deuxième dialogue",
+          "url": "https://beta.rudaw.net/english/categories/iraq/1080575/erbil-baghdad-fail-to-resolve-disputes-as-army-deployment-remains-a-sticking-point"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-06",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-mor06-yemen-saudi-escalation-20261215",
+      "sources": [
+        {
+          "label": "Reuters — évolution des tensions saoudo-houthies",
+          "url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — point régional et victimes signalées au Yémen",
+          "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-07",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-mor07-mardin-dialogue-20261215",
+      "sources": [
+        {
+          "label": "Turkish Minute — rencontre et position du CHP",
+          "url": "https://turkishminute.com/2026/12/15/ozel-visits-reinstated-mardin-mayor-defends-boycott-of-kurdish-peace-panel/"
+        },
+        {
+          "label": "Hürriyet Daily News — visite à Mardin",
+          "url": "https://www.hurriyetdailynews.com/amp/opposition-leader-visits-reinstated-mardin-mayor-230596"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-01",
+      "reviewed_on": "2026-12-15",
+      "outcome": "donnees_insuffisantes",
+      "note": "Une analyse du 15 décembre décrit les tensions autour de Svalbard ; les sources consultées ne permettent pas d’établir une nouvelle évolution factuelle distincte. Le balayage ne constitue pas une vérification exhaustive.",
+      "sources": [
+        {
+          "label": "Le Monde — analyse sur la diplomatie de l’Arctique",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/15/norway-opened-the-doors-too-wide-russian-provocations-in-the-arctic-undermine-oslo-s-quiet-diplomacy_6804680_4.html"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-02",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-str02-palau-climate-mobility-20261215",
+      "sources": [
+        {
+          "label": "PACNEWS — déclaration rapportée le 15 décembre",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-one-15-december-2026/"
+        },
+        {
+          "label": "OIM — plan de mobilité climatique du Pacifique sud 2026–2028",
+          "url": "https://crisisresponse.iom.int/response/south-pacific-climate-mobility-action-plan-2026-2028/year/2026"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-03",
+      "reviewed_on": "2026-12-15",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 15 décembre ; évolution retenue et sourcée. Les niveaux de vigilance existants ne sont pas modifiés.",
+      "event_uid": "ww-str03-papua-protest-humanitarian-20261215",
+      "sources": [
+        {
+          "label": "UCA News — mobilisation et heurts signalés",
+          "url": "https://www.ucanews.com/news/clashes-erupt-as-papuans-protest-outside-un-office-in-indonesian-capital/116707"
+        },
+        {
+          "label": "CSI — difficultés alimentaires des familles déplacées",
+          "url": "https://www.csi-int.org/news/west-papua-drought-and-riots-leave-displaced-indigenous-families-hungry/"
+        }
+      ]
+    }
+  ],
   "thematic_events": [
     {
       "uid": "ww-vivant-raoni-20261214",
@@ -2960,6 +4151,131 @@
       "related_label": "Lire l’hommage de Diploval",
       "published_at": "2026-12-14T21:56:03+01:00",
       "validated_on": "2026-12-14",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-vivant-raoni-transmission-20261215",
+      "topic_title": "Brésil — Amazonie",
+      "event_date": "2026-12-15",
+      "title": "Raoni — Derniers hommages et continuité de la défense des peuples autochtones",
+      "summary": "Le 15 décembre, les hommages à Raoni Metuktire se poursuivent selon les traditions du peuple Kayapó. Associated Press et Agência Brasil documentent les préparatifs des rites et les hommages. Son neveu Megaron Txucarramãe exprime publiquement sa volonté de poursuivre son engagement, d’après la presse brésilienne. Aucun successeur unique officiellement désigné n’est retenu à ce stade : il appartient aux communautés de déterminer leurs représentations et leurs choix.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "Associated Press — rites funéraires et hommages",
+          "url": "https://apnews.com/article/4a30a8a0a39c64e4c20f5a154f604f81"
+        },
+        {
+          "label": "Agência Brasil — hommages selon les traditions Kayapó",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/cacique-raoni-recebe-homenagens-em-ritos-tradicionais-do-povo-kayapo"
+        },
+        {
+          "label": "Gazeta Digital — déclaration de Megaron le 15 décembre",
+          "url": "https://www.gazetadigital.com.br/editorias/cidades/vou-continuar-com-a-luta-do-meu-tio-diz-sobrinho-de-raoni/868078"
+        },
+        {
+          "label": "Cia de Notícias — absence de désignation officielle d’un unique successeur",
+          "url": "https://www.ciadenoticias.com.br/noticia/apontado-como-sucessor-do-cacique-raoni-saiba-quem-e-txukarramae"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-vivant-sante-vegetale-one-health-20261215",
+      "topic_title": "Coopération internationale — Le vivant",
+      "event_date": "2026-12-14",
+      "title": "UE — Santé des végétaux et approche intégrée de la santé du vivant",
+      "summary": "Le 14 décembre, le Conseil de l’Union européenne approuve des conclusions sur les technologies innovantes et numériques au service de la santé végétale, soulignant ses liens avec la santé humaine, animale et environnementale. Repère documentaire complémentaire : le 14 août 2026, l’OMS, la FAO, le PNUE et l’OMSA avaient annoncé la prolongation jusqu’en 2029 de leur plan conjoint « Une seule santé » (One Health). Ces démarches distinctes éclairent les interdépendances du vivant ; elles n’instituent pas une personnalité juridique du vivant et ne valident pas les travaux internes de Diploval.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "Conseil de l’UE — résultats Agriculture et pêche, 14 décembre",
+          "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/"
+        },
+        {
+          "label": "Conseil de l’UE — liste des points approuvés",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-17013-2026-INIT/en/pdf"
+        },
+        {
+          "label": "OMS — prolongation One Health, 14 août",
+          "url": "https://www.who.int/news/item/14-08-2026-quadripartite-collaboration-extends-the-one-health-joint-plan-of-action-to-2029"
+        },
+        {
+          "label": "OMSA — confirmation de la prolongation",
+          "url": "https://www.woah.org/en/quadripartite-collaboration-extends-the-one-health-joint-plan-of-action-to-2029/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-diplomatie-irc-watchlist-20261215",
+      "topic_title": "Coopération internationale — Prévention des conflits",
+      "event_date": "2026-12-15",
+      "title": "Crises humanitaires 2027 — L’IRC appelle à remettre la médiation au cœur de la réponse internationale",
+      "summary": "Le rapport Emergency Watchlist publié le 15 décembre par l’International Rescue Committee recense vingt pays ou territoires exposés au risque d’aggravation humanitaire en 2027, notamment le Soudan, le Yémen, l’Éthiopie, la RDC, Haïti, Gaza et le Myanmar. Reuters rapporte l’appel du directeur de l’ONG à élargir les discussions du G20 à la prévention des conflits. Les besoins humanitaires et les projections ne se confondent ni avec le registre Diploval des 57 dossiers ni avec ses niveaux de vigilance. Ce rapport constitue un repère transversal indépendant de l’évaluation Diploval.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "IRC — rapport Emergency Watchlist 2027, 15 décembre",
+          "url": "https://www.rescue.org/eu/report/watchlist-2027"
+        },
+        {
+          "label": "Reuters — présentation du rapport et appel à la diplomatie, 15 décembre",
+          "url": "https://www.reuters.com/world/uk/aid-group-criticizes-g20-ignoring-conflict-proliferation-2026-12-15/"
+        },
+        {
+          "label": "IRC — synthèse des risques humanitaires 2027",
+          "url": "https://www.rescue.org/10-worst-crises"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-vivant-fao-mountain-pastoralists-20261215",
+      "topic_title": "Le vivant — Écosystèmes et communautés",
+      "event_date": "2026-12-11",
+      "title": "FAO — Les savoirs pastoraux et la préservation des écosystèmes de montagne",
+      "summary": "À l’occasion de la Journée internationale de la montagne du 11 décembre, la FAO publie une étude portant sur la gestion des pâturages de montagne et les moyens de subsistance des communautés pastorales. Elle présente des exemples de restauration et de gestion durable et appelle à prendre en compte les savoirs locaux. Une manifestation de haut niveau est programmée le 15 décembre à l’ONU. Les solutions restent dépendantes des conditions locales ; elles ne constituent pas une recommandation uniforme sur le pâturage ou la régulation des espèces.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "FAO — présentation de l’étude du 11 décembre",
+          "url": "https://www.fao.org/newsroom/detail/international-mountain-day--fao-report-highlights-pastoralists--role-in-supporting-mountain-ecosystems/en"
+        },
+        {
+          "label": "FAO — événement de haut niveau du 15 décembre",
+          "url": "https://www.fao.org/international-mountain-day/home/international-mountain-day-2026-celebration/en"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-droit-eu-rights-democracy-20261215",
+      "topic_title": "Union européenne — Droits humains et démocratie",
+      "event_date": "2026-12-14",
+      "title": "UE — Conclusions sur le plan d’action pour les droits humains et la démocratie 2028–2034",
+      "summary": "Le Conseil de l’Union européenne approuve le 14 décembre des conclusions relatives au futur plan d’action de l’Union en matière de droits humains et de démocratie (2028–2034), selon les documents 17206/26 et le registre officiel. Cette étape institutionnelle ne constitue ni une entrée en vigueur anticipée du plan ni une évaluation de son application. Suivre la précision des engagements, leur financement et leur mise en œuvre.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Conseil de l’UE — document de conclusions 17206/26",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-17206-2026-INIT/en/pdf"
+        },
+        {
+          "label": "Conseil de l’UE — registre des conclusions",
+          "url": "https://www.consilium.europa.eu/fr/documents/public-register/council-concl/"
+        }
+      ],
+      "published_at": "2026-12-15T21:07:00+01:00",
+      "validated_on": "2026-12-15",
       "verification_mode": "assisted"
     }
   ]

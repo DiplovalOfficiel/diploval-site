@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "reviewed_on": "2026-12-14",
+  "reviewed_on": "2026-12-15",
   "cases": [
     {
       "id": "DIP-VS-001",
@@ -146,6 +146,36 @@
               "date": "2026-12-14"
             }
           ]
+        },
+        {
+          "id": "VS-001-06",
+          "title": "Iran / Yémen / Arabie saoudite / sécurité maritime",
+          "qualification": "documentee",
+          "dossiers": [
+            "MOR-03",
+            "MOR-06"
+          ],
+          "observed": "Les informations publiées le 15 décembre décrivent des incidents maritimes dans le détroit d’Ormuz et une nouvelle aggravation des tensions entre l’Arabie saoudite et les Houthis dans le contexte des hostilités impliquant l’Iran, les États-Unis et Israël. Reuters rapporte le rattachement de l’escalade saoudo-houthie à ce contexte régional.",
+          "limits": "Le lien documenté réside dans l’extension régionale rapportée et les prises de position des acteurs. La responsabilité précise des incidents maritimes n’est pas établie pour chacun d’eux. Aucune chaîne causale vers la Méditerranée, la Libye, le Sahel ou l’Ukraine n’est démontrée ; aucun effet économique ou environnemental quantifié n’est déduit.",
+          "mechanism": "Propagation régionale et risque de perturbation des échanges maritimes ; conséquences possibles sur l’accès à l’aide, les approvisionnements et les écosystèmes, à documenter.",
+          "deescalation": "Protection des civils et équipages, dialogue avec les États riverains, médiation et maintien des canaux humanitaires.",
+          "sources": [
+            {
+              "date": "2026-12-15",
+              "label": "Reuters — tensions saoudo-houthies et contexte régional",
+              "url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/"
+            },
+            {
+              "date": "2026-12-15",
+              "label": "Reuters — incidents maritimes rapportés à Ormuz",
+              "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/"
+            },
+            {
+              "date": "2026-12-15",
+              "label": "Associated Press — chronologie régionale et protection des civils",
+              "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+            }
+          ]
         }
       ],
       "publication": {
@@ -171,6 +201,10 @@
     {
       "date": "2026-12-14",
       "note": "Ajout d’une interaction diplomatique Iran–Libye–AES. Aucun lien militaire déduit et aucun niveau systémique attribué."
+    },
+    {
+      "date": "2026-12-15",
+      "note": "Ajout d’une interaction régionale Iran–Yémen–Arabie saoudite et sécurité maritime. Réexamen des sources du 15 décembre ; absence de lien causal démontré avec la Méditerranée ou l’Europe. Aucun niveau systémique attribué."
     }
   ]
 }

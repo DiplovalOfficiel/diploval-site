@@ -8,6 +8,58 @@
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
+          "title": "Ukraine — Nouvelles atteintes aux infrastructures civiles et énergétiques",
+          "body": "Le 15 décembre, des atteintes aux installations énergétiques, aux infrastructures de transport et à des entreprises sont signalées par les autorités ukrainiennes, notamment dans plusieurs régions de l’ouest et du sud. Leur remise en service et les conditions de vie civiles en période hivernale demeurent des enjeux immédiats. La coexistence de l’échange de prisonniers et des opérations militaires illustre le caractère limité de l’avancée diplomatique.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-15",
+          "event_label": "15 décembre 2026",
+          "datetime": "2026-12-15T21:07",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Le Monde — suivi du 15 décembre",
+              "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Ukrinform — déclaration du Premier ministre ukrainien",
+              "url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
+        {
+          "title": "Russie–Ukraine — Première phase effective du vaste échange de prisonniers",
+          "body": "Les autorités russes et ukrainiennes confirment le 15 décembre la libération de 500 prisonniers de guerre de chaque côté, selon Associated Press et Reuters. Cette première phase concrétise une partie de l’accord négocié en novembre sous médiation américaine. La nouvelle phase attendue le 16 décembre et le total annoncé doivent encore être confirmés. Cette avancée humanitaire n’est ni un cessez-le-feu général ni un accord de paix.",
+          "world_topic": "paix",
+          "event_date": "2026-12-15",
+          "event_label": "15 décembre 2026",
+          "datetime": "2026-12-15T21:07",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Associated Press — confirmations des deux parties",
+              "url": "https://apnews.com/article/80cd80e16240f05f9f13f17ba5768142",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Reuters — première phase de l’échange",
+              "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "AFP — confirmation ukrainienne",
+              "url": "https://www.afp.com/en/russia-ukraine-swap-500-pows-first-part-largest-exchange",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
+        {
           "title": "G20 — Moscou réaffirme une disponibilité conditionnelle à des négociations",
           "body": "Dans son intervention vidéo au G20 de Miami le 14 décembre, Vladimir Poutine déclare que la Russie est prête à travailler avec l’Ukraine, les États-Unis et l’Europe en vue d’un règlement. Il subordonne cependant la conclusion d’un accord à des conditions relatives à la légitimité des autorités ukrainiennes, contestées par Kyiv. Des dirigeants européens appellent à un cessez-le-feu durable. Ces déclarations constituent des positions diplomatiques, sans accord commun nouveau ni cessez-le-feu général en vigueur. Code One inchangé.",
           "world_topic": "paix",
@@ -1491,7 +1543,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-14T22:06",
+      "last_update": "2026-12-15T21:07",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -1934,6 +1986,29 @@
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza et Cisjordanie — Conditions hivernales et réponse humanitaire documentées",
+          "body": "Le point de situation de l’UNICEF du 12 décembre documente les besoins hivernaux et les distributions de matériel, notamment vêtements et couvertures, dans un contexte d’accès humanitaire contraint. Le rapport de l’OCHA du 10 décembre, portant sur la période du 1er au 7, apporte un contexte complémentaire. Les distributions annoncées et les besoins restant à couvrir doivent être distingués. Le niveau du suivi régional demeure inchangé.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-12",
+          "event_label": "12 décembre 2026 — repère documentaire",
+          "datetime": "2026-12-15T21:07",
+          "correction": false,
+          "sources": [
+            {
+              "label": "UNICEF — point de situation hivernale du 12 décembre",
+              "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "OCHA — rapport humanitaire du 10 décembre",
+              "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "Israël — Création d’une commission d’enquête d’État sur les attaques du 7 octobre 2023",
           "body": "Le gouvernement israélien approuve le 14 décembre la création d’une commission d’enquête d’État consacrée aux attaques du 7 octobre 2023 et aux défaillances qui les ont précédées. Associated Press rapporte cette décision et les réactions divergentes qu’elle suscite. Le mandat détaillé, les conclusions et les éventuelles responsabilités individuelles restent à établir. Cette démarche institutionnelle ne constitue pas un changement automatique de la situation humanitaire à Gaza ni du niveau régional de vigilance.",
@@ -3051,7 +3126,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-14T22:06",
+      "last_update": "2026-12-15T21:07",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

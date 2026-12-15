@@ -337,7 +337,7 @@ def check_world_watch(browser, width, failures):
                 failures.append(prefix + " emplacement systémique incorrect")
             disclosure = systemic.locator(".ww-systemic-case details").first
             disclosure.locator("summary").click()
-            if disclosure.locator(".ww-systemic-interaction").count() != 5 or not disclosure.locator(".ww-systemic-interaction").last.is_visible():
+            if disclosure.locator(".ww-systemic-interaction").count() != 6 or not disclosure.locator(".ww-systemic-interaction").last.is_visible():
                 failures.append(prefix + " interactions incomplètes")
             if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
                 failures.append(prefix + " débordement horizontal du panneau ouvert")
