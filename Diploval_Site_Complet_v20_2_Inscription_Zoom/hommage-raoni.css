@@ -10,12 +10,12 @@ html.dv-raoni-hommage .dv-raoni-banner:not([hidden]){
   color:#fff;background:#173b2a;border-top:3px solid #d4ab4c;border-bottom:3px solid #b64d32;
 }
 html.dv-raoni-hommage .dv-raoni-banner::before{
-  content:"";position:absolute;z-index:-1;inset:0 0 0 40%;
-  background:linear-gradient(90deg,#173b2a 0%,rgba(23,59,42,.65) 44%,rgba(23,59,42,.20) 100%),url("/assets/hommage-raoni-amazonie.webp") center 48% / cover no-repeat;
+  content:"";position:absolute;z-index:-1;inset:0 0 0 35%;
+  background:linear-gradient(90deg,#173b2a 0%,rgba(23,59,42,.57) 34%,rgba(23,59,42,.15) 70%,rgba(23,59,42,.02) 100%),url("/assets/hommage-raoni-amazonie.webp") center 48% / cover no-repeat;
 }
 html.dv-raoni-hommage .dv-raoni-inner{
-  width:min(1120px,calc(100% - 32px));margin:0 auto;min-height:76px;
-  padding:13px 0;display:flex;align-items:center;gap:clamp(16px,3vw,36px);
+  width:min(1120px,calc(100% - 32px));margin:0 auto;min-height:134px;
+  padding:12px 0;display:flex;align-items:center;gap:clamp(16px,3vw,36px);
   flex-wrap:wrap;box-sizing:border-box;
 }
 html.dv-raoni-hommage .dv-raoni-copy{min-width:0;flex:0 1 auto}
@@ -29,6 +29,13 @@ html.dv-raoni-hommage .dv-raoni-link{
   gap:.4em;padding:3px 14px 3px 20px;border-left:2px solid #d4ab4c;
   background:rgba(23,59,42,.78);color:#fff!important;font-size:.95rem;font-weight:650;line-height:1.4;text-decoration:underline;text-underline-offset:.2em;
 }
+html.dv-raoni-hommage .dv-raoni-portrait{
+  flex:0 0 154px;margin:0 0 0 auto;padding:4px;box-sizing:border-box;
+  background:rgba(23,59,42,.86);border:1px solid #d4ab4c;border-radius:6px;overflow:hidden;
+}
+html.dv-raoni-hommage .dv-raoni-portrait img{display:block;width:100%;height:auto;max-width:100%;border-radius:3px}
+html.dv-raoni-hommage .dv-raoni-portrait figcaption{font-size:.65rem;line-height:1.35;color:#fff;text-align:center;padding:4px 1px 1px}
+html.dv-raoni-hommage .dv-raoni-portrait figcaption a{color:#fff!important;text-decoration:underline;text-underline-offset:.12em}
 html.dv-raoni-hommage .dv-raoni-link:hover{color:#f3d48f!important}
 html.dv-raoni-hommage .dv-raoni-link:focus-visible{outline:3px solid #f3d48f;outline-offset:3px}
 html.dv-raoni-hommage body.institutional-site{background:#f5efdf}
@@ -62,8 +69,10 @@ html.dv-raoni-hommage .institutional-site .button-outline{border-color:#b64d32}
 html.dv-raoni-hommage .institutional-site .button-outline:hover{background:#f5efdf;border-color:#9a3925}
 /* Écran étroit : ne jamais faire passer le texte devant une portion claire de la photo. */
 @media(max-width:760px){
-  html.dv-raoni-hommage .dv-raoni-banner::before{inset:0;background-image:linear-gradient(90deg,rgba(23,59,42,.97),rgba(23,59,42,.84)),url("/assets/hommage-raoni-amazonie.webp")}
-  html.dv-raoni-hommage .dv-raoni-inner{gap:4px;padding:12px 0;min-height:auto;align-items:flex-start}
+  html.dv-raoni-hommage .dv-raoni-banner::before{inset:0;background-image:linear-gradient(180deg,rgba(23,59,42,.94) 0%,rgba(23,59,42,.86) 42%,rgba(23,59,42,.45) 64%,rgba(23,59,42,.04) 100%),url("/assets/hommage-raoni-amazonie.webp");background-position:center,66% 52%;background-size:cover,cover}
+  html.dv-raoni-hommage .dv-raoni-inner{gap:8px 12px;padding:14px 0;min-height:auto;align-items:flex-start}
   html.dv-raoni-hommage .dv-raoni-copy{flex:1 1 100%}
-  html.dv-raoni-hommage .dv-raoni-link{border:0;padding:0;min-height:44px}
+  html.dv-raoni-hommage .dv-raoni-link{border:0;padding:0 8px;min-height:44px;border-radius:3px;align-self:center}
+  html.dv-raoni-hommage .dv-raoni-portrait{flex-basis:128px;margin-left:auto;align-self:flex-end}
+  html.dv-raoni-hommage .dv-raoni-portrait figcaption{font-size:.65rem}
 }

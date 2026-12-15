@@ -37,7 +37,7 @@ export function unifyPublicLayout(root){
     html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/charte-v21.css?v=8">\n</head>');
     html=html.replace(/<link\b[^>]*href=["']\/hommage-raoni\.css[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<script\b[^>]*src=["']\/hommage-raoni\.js[^"']*["'][^>]*>\s*<\/script>\s*/gi,'');
-    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/hommage-raoni.css?v=1">\n<script src="/hommage-raoni.js?v=2"></script>\n</head>');
+    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/hommage-raoni.css?v=2">\n<script src="/hommage-raoni.js?v=2"></script>\n</head>');
     // Nouveau monogramme : conserver l'ancien favicon PNG en secours.
     html=html.replace(/<link\b[^>]*href=["']\/assets\/diploval-embleme-v2\.webp[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<\/head>/i,'<link rel="icon" type="image/webp" sizes="96x96" href="/assets/diploval-embleme-v2.webp">\n</head>');

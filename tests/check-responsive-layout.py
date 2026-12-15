@@ -720,11 +720,21 @@ def check_raoni_tribute(browser, width, failures):
         page.wait_for_function("(expected) => getComputedStyle(document.querySelector('.home-shortcuts a')).backgroundColor === expected", arg="rgb(36, 75, 54)", timeout=3000)
         if page.locator(".brand img").first.get_attribute("src") != emblem:
             failures.append(prefix + "logo modifié")
-        link = page.locator("#dv-raoni-hommage a")
+        link = page.locator("#dv-raoni-hommage .dv-raoni-link")
         if link.count() != 1 or link.get_attribute("href") != "/communiques/hommage-au-chef-raoni-metuktire-une-voix-du-vivant-s-est-eteinte/":
             failures.append(prefix + "lien d'hommage absent ou incorrect")
         elif not page.request.get(BASE.rstrip("/") + link.get_attribute("href")).ok:
             failures.append(prefix + "communiqué inaccessible")
+        banner = page.locator("#dv-raoni-hommage")
+        if banner.bounding_box()["height"] < (165 if width <= 760 else 134):
+            failures.append(prefix + "bandeau insuffisamment haut")
+        portrait = banner.locator(".dv-raoni-portrait img")
+        if portrait.count() != 1 or not portrait.is_visible():
+            failures.append(prefix + "portrait absent")
+        else:
+            page.wait_for_function("() => { const img = document.querySelector(\".dv-raoni-portrait img\"); return img && img.complete && img.naturalWidth > 0; }", timeout=5000)
+        if banner.locator(".dv-raoni-portrait figcaption a").count() != 2:
+            failures.append(prefix + "crédit photographique ou licence absent")
         if not page.request.get(BASE.rstrip("/") + "/assets/hommage-raoni-amazonie.webp").ok:
             failures.append(prefix + "illustration inaccessible")
         if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):

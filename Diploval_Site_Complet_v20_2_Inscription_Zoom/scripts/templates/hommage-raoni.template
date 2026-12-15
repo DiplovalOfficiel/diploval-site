@@ -5,5 +5,9 @@
       <p class="dv-raoni-subtitle">Une semaine en mémoire d’une voix du vivant</p>
     </div>
     <a class="dv-raoni-link" href="/communiques/hommage-au-chef-raoni-metuktire-une-voix-du-vivant-s-est-eteinte/">Lire l’hommage <span aria-hidden="true">→</span></a>
+    <figure class="dv-raoni-portrait">
+      <img src="/assets/hommage-raoni-portrait.jpg" width="828" height="623" loading="lazy" decoding="async" alt="Portrait photographique du chef Raoni Metuktire">
+      <figcaption><a href="https://commons.wikimedia.org/wiki/File:Raoni---portrait.jpg" target="_blank" rel="noopener noreferrer">Gert-Peter Bruch</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></figcaption>
+    </figure>
   </div>
 </aside>
