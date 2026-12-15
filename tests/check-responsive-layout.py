@@ -104,13 +104,17 @@ def check(page, width, failures):
 
 def check_identity(page, width, failures):
     # Vérifier le rendu du logo commun et de la présentation à quatre panneaux.
-    logo = page.locator(".site-header .brand img").first
-    if not logo.count() or not logo.get_attribute("src").endswith("/diploval-embleme-v2.webp"):
-        failures.append(f"{width}px: nouveau logo absent")
-    elif not logo.evaluate("el => el.complete && el.naturalWidth > 0"):
+    # Charte publique actuelle : en-tête blanc, emblème bleu-or et nom en texte.
+    logo = page.locator(".site-header .brand img[src='/assets/diploval-embleme-bleu-or.webp']")
+    if logo.count() != 1:
+        failures.append(f"{width}px: emblème bleu-or absent ou dupliqué")
+    elif not logo.evaluate("el => el.decode().then(() => el.naturalWidth > 0).catch(() => false)"):
         failures.append(f"{width}px: logo non chargé")
-    if page.locator(".site-header").evaluate("el => getComputedStyle(el).backgroundColor") != "rgb(6, 32, 57)":
-        failures.append(f"{width}px: en-tête institutionnel bleu nuit absent")
+    brand = page.locator(".site-header .dv-brand-name")
+    if brand.count() != 1 or not brand.is_visible() or brand.inner_text().strip() != "DIPLOVAL":
+        failures.append(f"{width}px: nom institutionnel absent")
+    if page.locator(".site-header").evaluate("el => getComputedStyle(el).backgroundColor") != "rgb(255, 255, 255)":
+        failures.append(f"{width}px: en-tête institutionnel blanc absent")
     track = page.locator(".dv-v2-intro__track")
     if not track.count() or track.locator(".dv-v2-intro__panel").count() != 4:
         failures.append(f"{width}px: présentation institutionnelle incomplète")
@@ -137,9 +141,10 @@ def check_public_pages(browser, width, failures):
             if not response or response.status >= 400:
                 failures.append(f"{width}px: page indisponible {route}")
                 continue
-            if page.locator(".site-header .brand img[src='/assets/diploval-embleme-v2.webp']").count() != 1:
-                failures.append(f"{width}px: logo commun absent sur {route}")
-            if page.locator("link[href='/charte-v21.css?v=5']").count() != 1:
+            logo = page.locator(".site-header .brand img[src='/assets/diploval-embleme-bleu-or.webp']")
+            if logo.count() != 1 or not logo.evaluate("el => el.decode().then(() => el.naturalWidth > 0).catch(() => false)"):
+                failures.append(f"{width}px: logo commun absent ou non chargé sur {route}")
+            if page.locator("link[rel='stylesheet'][href^='/charte-v21.css?v=']").count() != 1 or not page.locator("link[rel='stylesheet'][href^='/charte-v21.css?v=']").evaluate("el => !!el.sheet"):
                 failures.append(f"{width}px: charte globale absente sur {route}")
             if page.locator("link[rel='icon'][href='/assets/diploval-embleme-v2.webp']").count() != 1:
                 failures.append(f"{width}px: emblème absent ou répété sur {route}")
@@ -183,7 +188,7 @@ def check_home_modules(page, width, failures):
     for ident in ("AFR-01","EUR-01","MOR-01"):
         if watch.locator(f'a.strategic-watch__main[href="/points-information/monde#ww-{ident}"]').count() != 1:
             failures.append(f"{width}px: alerte {ident} absente ou dupliquée")
-    if dico.locator("h2").evaluate("el => getComputedStyle(el).color") != "rgb(245, 240, 230)":
+    if dico.locator("h2").evaluate("el => getComputedStyle(el).color") != "rgb(248, 244, 235)":
         failures.append(f"{width}px: titre Dico illisible ou non harmonisé")
 
 
@@ -380,27 +385,37 @@ def check_world_watch(browser, width, failures):
             failures.append(prefix + " visuel absent ou non chargé")
         if page.locator("link[rel=canonical]").get_attribute("href") != "https://diploval.fr/points-information/monde":
             failures.append(prefix + " URL canonique incorrecte")
+        # Niveaux validés uniquement : Soudan individuel, Ukraine historique.
+        # Le suivi régional Proche-Orient reste distinct du dossier Israël–Palestine.
+        alerts = page.locator('[data-world-alert]').evaluate_all("els => els.map(e => e.dataset.worldAlert)")
+        regional = page.locator('[data-regional-alert]').evaluate_all("els => els.map(e => e.dataset.worldEntry)")
+        red = page.locator('.ww-pin-level-1').evaluate_all("els => els.map(e => e.dataset.worldPin)")
+        if alerts != ["AFR-01"] or sorted(regional) != ["EUR-01", "MOR-01"] or sorted(red) != ["AFR-01", "EUR-01"] or page.locator('.ww-pin-level-2, .ww-pin-level-3').count():
+            failures.append(prefix + " niveaux non validés, manquants ou doublons")
         if page.locator('[data-world-alert="AFR-01"] .ww-level-1').count() != 1:
             failures.append(prefix + " Code One Soudan absent ou dupliqué")
-        if page.locator('[data-world-alert]').count() != 1 or page.locator('.ww-pin-level-1').count() != 2 or page.locator('.ww-pin-level-2').count() != 1 or page.locator('[data-regional-alert]').count() != 2:
-            failures.append(prefix + " nouveaux niveaux non validés ou doublons")
-        if page.locator('#ww-AFR-01 .ww-analysis:not(.ww-chronology):not(.ww-background) a[href^="https://"]').count() < 3:
-            failures.append(prefix + " sources Soudan insuffisantes")
-        if page.locator('#ww-AFR-02 .ww-analysis:not(.ww-chronology):not(.ww-background) a[href^="https://"]').count() < 2:
-            failures.append(prefix + " sources Soudan du Sud insuffisantes")
         if "aucun niveau attribué" not in page.locator('#ww-AFR-02 .ww-state').inner_text():
             failures.append(prefix + " niveau Soudan du Sud attribué sans validation")
-        for ident in ("AFR-01", "AFR-02"):
-            label = page.locator(f'#ww-{ident} .ww-analysis:not(.ww-chronology):not(.ww-background) .ww-summary-label')
-            if label.count() != 1 or label.evaluate("el => el.getBoundingClientRect().width < 125 || el.getBoundingClientRect().height > 90"):
-                failures.append(prefix + " libellé accordéon trop étroit ou découpé")
+        # La chronologie, les repères et l'analyse sont des panneaux distincts.
+        for ident, minimum in (("AFR-01", 3), ("AFR-02", 2)):
+            page.locator("#world-query").fill(ident)
+            assessment = page.locator(f'#ww-{ident} .ww-assessment')
+            if assessment.count() != 1:
+                failures.append(prefix + f" analyse absente ou dupliquée : {ident}")
+                continue
+            if assessment.locator('a[href^="https://"]').count() < minimum:
+                failures.append(prefix + f" sources insuffisantes : {ident}")
+            label = assessment.locator('summary .ww-summary-label')
+            if not label.is_visible() or label.evaluate("el => el.getBoundingClientRect().width < 125 || el.getBoundingClientRect().height > 90"):
+                failures.append(prefix + f" libellé accordéon trop étroit ou découpé : {ident}")
+            assessment.locator('summary').click()
+            if not assessment.locator('a[href^="https://"]').first.is_visible():
+                failures.append(prefix + f" sources non accessibles : {ident}")
+            assessment.locator('summary').click()
         for slug in ("russie-ukraine-negociations-cessez-le-feu-et-risque-d-escalade","proche-orient-israel-palestine-iran-escalade-regionale"):
             if page.locator(f'main a.ww-link[href="/points-information/{slug}/"]').count() != 1:
                 failures.append(prefix + " suivi régional dupliqué")
-        page.locator('#ww-AFR-01 .ww-analysis:not(.ww-chronology):not(.ww-background) summary').click()
-        if not page.locator('#ww-AFR-01 .ww-analysis:not(.ww-chronology):not(.ww-background) a').first.is_visible():
-            failures.append(prefix + " sources non accessibles")
-        page.locator('#ww-AFR-01 .ww-analysis:not(.ww-chronology):not(.ww-background) summary').click()
+        page.locator("#world-reset").click()
         if page.locator('#ww-documentary-notice').count() != 1 or not page.locator('#ww-documentary-notice').is_visible():
             failures.append(prefix + " bandeau documentaire absent")
         if page.locator('.ww-background h4', has_text='Sources et état de consultation').count() != total:
@@ -412,6 +427,7 @@ def check_world_watch(browser, width, failures):
             bg = page.locator(f'#ww-STR-{i:02d} .ww-background')
             if bg.count() != 1 or bg.locator('a[href^="https://"]').count() < 2:
                 failures.append(prefix + f" socle ou références incomplets STR-{i:02d}")
+        page.locator("#world-query").fill("STR-03")
         bg = page.locator('#ww-STR-03 .ww-background')
         bg.locator('summary').click()
         if not bg.locator('h4').first.is_visible() or bg.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
@@ -421,6 +437,7 @@ def check_world_watch(browser, width, failures):
             bg = page.locator(f'#ww-AME-{i:02d} .ww-background')
             if bg.count() != 1 or bg.locator('a[href^="https://"]').count() < 2:
                 failures.append(prefix + f" socle ou références incomplets AME-{i:02d}")
+        page.locator("#world-query").fill("AME-06")
         bg = page.locator('#ww-AME-06 .ww-background')
         bg.locator('summary').click()
         if not bg.locator('h4').first.is_visible() or bg.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
@@ -430,6 +447,7 @@ def check_world_watch(browser, width, failures):
             bg = page.locator(f'#ww-EUR-{i:02d} .ww-background')
             if bg.count() != 1 or bg.locator('a[href^="https://"]').count() < 2:
                 failures.append(prefix + f" socle ou références incomplets EUR-{i:02d}")
+        page.locator("#world-query").fill("EUR-06")
         bg = page.locator('#ww-EUR-06 .ww-background')
         bg.locator('summary').click()
         if not bg.locator('h4').first.is_visible() or bg.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
@@ -439,6 +457,7 @@ def check_world_watch(browser, width, failures):
             bg = page.locator(f'#ww-ASI-{i:02d} .ww-background')
             if bg.count() != 1 or bg.locator('a[href^="https://"]').count() < 2:
                 failures.append(prefix + f" socle ou références incomplets ASI-{i:02d}")
+        page.locator("#world-query").fill("ASI-08")
         bg = page.locator('#ww-ASI-08 .ww-background')
         bg.locator('summary').click()
         if not bg.locator('h4').first.is_visible() or bg.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
@@ -448,6 +467,7 @@ def check_world_watch(browser, width, failures):
             bg = page.locator(f'#ww-MOR-{i:02d} .ww-background')
             if bg.count() != 1 or bg.locator('a[href^="https://"]').count() < 2:
                 failures.append(prefix + f" socle ou références incomplets MOR-{i:02d}")
+        page.locator("#world-query").fill("MOR-04")
         bg = page.locator('#ww-MOR-04 .ww-background')
         bg.locator('summary').click()
         if not bg.locator('h4').first.is_visible() or bg.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
@@ -457,11 +477,13 @@ def check_world_watch(browser, width, failures):
             bg = page.locator(f'#ww-AFR-{i:02d} .ww-background')
             if bg.count() != 1 or bg.locator('a[href^="https://"]').count() < 2:
                 failures.append(prefix + f" socle ou références incomplets AFR-{i:02d}")
+        page.locator("#world-query").fill("AFR-09")
         bg = page.locator('#ww-AFR-09 .ww-background')
         bg.locator('summary').click()
         if not bg.locator('h4').first.is_visible() or bg.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
             failures.append(prefix + " socle documentaire illisible")
         bg.locator('summary').click()
+        page.locator("#world-reset").click()
         # The newest update is the test clock reference; no dependency on the CI wall clock.
         if page.locator('.ww-chronology').count() != total or page.locator('.ww-dates').count() != total:
             failures.append(prefix + " chronologies ou dates manquantes")
@@ -474,13 +496,13 @@ def check_world_watch(browser, width, failures):
             for period, hours in (("24",24),("168",168),("720",720),("all",None)):
                 page.locator(f'[data-ww-period="{period}"]').click()
                 expected = sum(ms <= now and (hours is None or now-ms < hours*3600000) for ms in timestamps)
-                if page.locator('[data-ww-update]:visible').count() != min(12,expected):
+                if page.locator('[data-ww-update]:visible').count() != min(6,expected):
                     failures.append(prefix + f" filtre temporel {period} incorrect")
-                if page.locator('#ww-news-more').is_visible() != (expected>12):
+                if page.locator('#ww-news-more').is_visible() != (expected>6):
                     failures.append(prefix + " pagination incorrecte")
             if page.locator('#ww-news-more').is_visible():
                 page.locator('#ww-news-more').click()
-                if page.locator('[data-ww-update]:visible').count() != min(24,len(timestamps)):
+                if page.locator('[data-ww-update]:visible').count() != min(12,len(timestamps)):
                     failures.append(prefix + " affichage de la suite incorrect")
             page.locator('[data-ww-period="24"]').click()
             rings = page.locator('[data-ww-last-evolution]').evaluate_all("(els) => els.filter(e => Number(e.dataset.wwLastEvolution)<=Date.now() && Date.now()-Number(e.dataset.wwLastEvolution)<86400000).length")
@@ -495,22 +517,30 @@ def check_world_watch(browser, width, failures):
         q = page.locator("#world-query")
         region = page.locator("#world-region")
         svg = page.locator("#ww-map")
-        if cards.filter(visible=True).count() != total or svg.get_attribute("viewBox") != "0 0 720 360":
+        page.locator("#world-reset").click()
+        if cards.filter(visible=True).count() != min(6,total) or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != total or svg.get_attribute("viewBox") != "0 0 720 360":
             failures.append(prefix + " vue initiale incorrecte")
+        entry_more = page.locator("#ww-entry-more")
+        if entry_more.is_visible():
+            entry_more.click()
+            if cards.filter(visible=True).count() != min(12,total):
+                failures.append(prefix + " pagination des dossiers incorrecte")
+        elif total > 6:
+            failures.append(prefix + " chargement des dossiers inaccessible")
         region.select_option("Afrique")
         africa = page.locator('[data-world-entry][data-region="Afrique"]').count()
-        if cards.filter(visible=True).count() != africa or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != africa:
+        if cards.filter(visible=True).count() != min(6,africa) or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != africa:
             failures.append(prefix + " filtre géographique et repères désynchronisés")
         if svg.get_attribute("viewBox") == "0 0 720 360":
             failures.append(prefix + " zoom régional inopérant")
         q.fill("ethiopie")
-        if cards.filter(visible=True).count() < 2 or cards.filter(visible=True).count() != page.locator('[data-world-pin]:not(.ww-pin-hidden)').count():
+        if cards.filter(visible=True).count() < 2 or cards.filter(visible=True).count() != min(6,page.locator('[data-world-pin]:not(.ww-pin-hidden)').count()):
             failures.append(prefix + " recherche normalisée inopérante")
         q.fill("xyz-aucun-dossier-123")
         if cards.filter(visible=True).count() != 0:
             failures.append(prefix + " recherche vide incorrecte")
         page.locator("#world-reset").click()
-        if cards.filter(visible=True).count() != total or svg.get_attribute("viewBox") != "0 0 720 360":
+        if cards.filter(visible=True).count() != min(6,total) or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != total or svg.get_attribute("viewBox") != "0 0 720 360":
             failures.append(prefix + " réinitialisation inopérante")
         # A filtered map has a single marker for this exact reference.
         q.fill("AFR-01")
@@ -571,6 +601,8 @@ def check_world_watch(browser, width, failures):
             if abs(marker.bounding_box()['width'] - diameter) > .6:
                 failures.append(prefix + " taille du repère modifiée à la molette")
             page.locator('#ww-fit').click()
+            # Wait out the intentional post-drag click suppression window.
+            page.wait_for_timeout(450)
             # Exercise an actual pointer tap at the visible dot centre.
             pin.locator('.ww-dot').scroll_into_view_if_needed()
             dot = pin.locator('.ww-dot').bounding_box()
@@ -599,6 +631,8 @@ def check_world_watch(browser, width, failures):
         page.evaluate("window.scrollTo(0,0)")
         page.screenshot(path=f"layout-screenshots/{browser.browser_type.name}-monde-{width}px.png", animations="disabled")
         for selector, suffix in ((".ww-news", "nouveautes"), (".ww-map-shell", "carte"), ("#ww-AFR-01", "fiche")):
+            if suffix == "fiche":
+                page.locator("#world-query").fill("AFR-01")
             page.locator(selector).evaluate("el => el.scrollIntoView({block:'start',behavior:'instant'})")
             page.screenshot(path=f"layout-screenshots/{browser.browser_type.name}-monde-{width}px-{suffix}.png", animations="disabled")
         print(f"{browser.browser_type.name}: monde sous vigilance checked at {width}px")
@@ -624,11 +658,14 @@ def check_consultation_navigation(browser, width, failures):
             if not response or response.status >= 400:
                 failures.append(prefix + "page indisponible")
                 continue
+            # La réception est suspendue : ne pas réactiver les anciens formulaires.
             grid = page.locator(".dp-entry-grid")
-            if grid.locator(".dp-entry").count() != 4:
-                failures.append(prefix + "quatre parcours attendus")
+            if grid.locator(".dp-entry").count() != 3:
+                failures.append(prefix + "trois parcours de lecture attendus pendant la suspension")
                 continue
-            for key in ("comprendre", "lire", "suites", "contribuer"):
+            if page.locator(".dp-tabs button").count() != 4:
+                failures.append(prefix + "quatre onglets de navigation attendus")
+            for key in ("comprendre", "lire", "suites"):
                 button = grid.locator(f'[data-jump="{key}"]')
                 if button.locator("svg").count() != 1:
                     failures.append(prefix + f"pictogramme absent : {key}")
@@ -637,22 +674,18 @@ def check_consultation_navigation(browser, width, failures):
                     failures.append(prefix + f"parcours inaccessible : {key}")
                 if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
                     failures.append(prefix + f"débordement horizontal : {key}")
-            form = page.locator("#dp-form")
-            if form.count() != 1 or form.get_attribute("name") != form_name:
-                failures.append(prefix + "contrat du formulaire historique modifié")
-                continue
-            if form.get_attribute("action") != "/merci-contribution.html" or form.get_attribute("data-netlify") != "true":
-                failures.append(prefix + "destination historique modifiée")
-            form.locator(".dp-choice").first.click()
-            form.locator('[data-formstep="1"] [data-next]').click()
-            form.locator('[name="contribution"]').fill("Texte de réception fictif — ne pas transmettre.")
-            form.locator('[data-formstep="2"] [data-next]').click()
-            form.locator('[data-formstep="3"] [data-next]').click()
-            if "Texte de réception fictif" not in form.locator("#dp-review").inner_text():
-                failures.append(prefix + "récapitulatif incomplet")
+            page.locator('.dp-tab[data-panel="contribuer"]').click()
+            panel = page.locator("#panel-contribuer")
+            if not panel.is_visible() or "temporairement suspendue" not in panel.inner_text().lower():
+                failures.append(prefix + "suspension non expliquée au public")
+            if page.locator(f'form[name="{form_name}"], #dp-form').count() or panel.locator('[type="submit"]').count():
+                failures.append(prefix + "ancien formulaire accessible malgré la suspension")
+            if route.startswith("dossiers/"):
+                trial = panel.locator('a[href="/essai-consultation-droit.html"]')
+                if trial.count() != 1 or not trial.is_visible() or "sans envoi" not in trial.inner_text().lower():
+                    failures.append(prefix + "lien vers l’essai sans envoi absent")
             page.screenshot(path=f"layout-screenshots/{browser.browser_type.name}-consultation-{form_name}-{width}px.png", animations="disabled")
-            # Ne jamais cliquer sur Envoyer.
-            print(prefix + "parcours historiques et raccourcis vérifiés")
+            print(prefix + "navigation et suspension vérifiées")
         except Exception as exc:
             failures.append(prefix + f"contrôle interrompu : {exc}")
         finally:
