@@ -695,8 +695,8 @@ def check_raoni_tribute(browser, width, failures):
     """Simulate both CET boundaries, checking the same published pages and alert palette."""
     prefix = f"{browser.browser_type.name} {width}px: hommage Raoni: "
     page = browser.new_page(viewport={"width": width, "height": 850})
-    before = "2026-12-15T22:59:59Z"
-    start = "2026-12-15T23:00:00Z"
+    before = "2026-12-15T20:58:59Z"
+    start = "2026-12-15T20:59:00Z"
     last = "2026-12-22T22:59:59Z"
     end = "2026-12-22T23:00:00Z"
     page.add_init_script(f"sessionStorage.setItem('diploval-opening-v1','1'); window.__dvTestClock = Date.parse('{before}'); Date.now = () => window.__dvTestClock")

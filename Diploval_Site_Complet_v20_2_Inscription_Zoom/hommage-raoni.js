@@ -2,7 +2,7 @@
  * Aucun stockage, aucune collecte et aucun changement des niveaux de vigilance. */
 (() => {
   'use strict';
-  const start = Date.parse('2026-12-16T00:00:00+01:00');
+  const start = Date.parse('2026-12-15T21:59:00+01:00');
   const end = Date.parse('2026-12-23T00:00:00+01:00');
   let timer;
   function refresh() {
