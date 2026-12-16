@@ -1056,3 +1056,8 @@
 .institutional-home #agenda .agenda-next .agenda-next-copy h3{color:#fff!important;font-weight:650!important;line-height:1.35!important;overflow-wrap:break-word}
 .institutional-home #agenda .agenda-next .agenda-next-copy p{color:#e5edf5!important;line-height:1.55!important}
 .institutional-home #agenda .agenda-next .agenda-next-copy small{color:#f3e0bf!important}
+
+/* Accès à l’espace territorial depuis l’accueil général. */
+@media(min-width:1001px){.institutional-home .home-shortcuts{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.home-shortcuts .territory-home-link{border-color:#a88b4a;background:#faf7ed}
+@media(min-width:361px) and (max-width:1000px){.home-shortcuts .territory-home-link{grid-column:1/-1}}

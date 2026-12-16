@@ -5,11 +5,12 @@
   const header = document.querySelector('.site-header');
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.main-nav');
-  // Menu à six tuiles sur mobile, navigation horizontale inchangée sur ordinateur.
+  // Menu en tuiles sur mobile, navigation horizontale sur ordinateur.
   if (nav) {
     const icons = {
       publications:'<path d="M12 7v14"/><path d="M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13a1 1 0 0 1-1 1h-4a4 4 0 0 0-4 2 4 4 0 0 0-4-2H4a1 1 0 0 1-1-1z"/>',
       information:'<circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M5 5a10 10 0 0 0 0 14"/><path d="M19 5a10 10 0 0 1 0 14"/>',
+      territoires:'<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>',
       participer:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
       missions:'<rect width="20" height="14" x="2" y="7" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M2 12h20"/>',
       apropos:'<path d="m3 10 9-7 9 7"/><path d="M4 10h16v10H4z"/><path d="M9 20v-7h6v7"/>',
@@ -18,6 +19,7 @@
     const links = [
       ['Dossiers','/#travaux','publications'],
       ['Points d’info','/points-information','information'],
+      ['Territoires','/territoires/','territoires'],
       ['Participer','/propositions-contributions','participer'],
       ['Missions','/#services','missions'],
       ['À propos','/#apropos','apropos'],
@@ -27,7 +29,8 @@
     nav.innerHTML='<span class="dv-nav-intro" aria-hidden="true">Explorer Diploval</span>'+
       links.map(([label,href,type])=>{
         const current = (href==='/points-information' && location.pathname.startsWith('/points-information')) ||
-          (href==='/propositions-contributions' && location.pathname.startsWith('/propositions-contributions'));
+          (href==='/propositions-contributions' && location.pathname.startsWith('/propositions-contributions')) ||
+          (href==='/territoires/' && location.pathname.startsWith('/territoires'));
         const glyph='<svg class="dv-nav-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+icons[type]+'</svg>';
         return '<a class="dv-nav-item" href="'+href+'"'+(current?' aria-current="page"':'')+'>'+glyph+'<span>'+label+'</span></a>';
       }).join('');
