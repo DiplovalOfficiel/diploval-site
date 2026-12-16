@@ -173,3 +173,10 @@ img{display:block;max-width:100%;height:auto}
 
 /* Avoid scroll animations competing with successive registry and filter actions. */
 html{scroll-behavior:auto}
+
+/* Sélection dynamique des travaux publiés, sans modifier leur classification d’origine. */
+.t-resource-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.t-resource-grid .t-resource-meta{font-size:12px;font-weight:600;color:#52675b;line-height:1.4}
+.t-resource-more{margin-top:14px}
+.t-resource-more summary{cursor:pointer;font:600 15px/1.5 var(--sans);color:var(--navy);margin-bottom:12px;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.t-resource-grid{grid-template-columns:1fr}}

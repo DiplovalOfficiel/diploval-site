@@ -94,6 +94,7 @@ collections:
                   - { label: "Europe", value: "europe" }
                   - { label: "International", value: "international" }
                   - { label: "Multi-échelles", value: "multi" }
+              - { label: "Également utile aux territoires", name: "territory_relevant", widget: "boolean", default: false, required: false, hint: "Pour un travail national, européen, international ou multi-échelles pertinent pour les collectivités : le faire apparaître aussi dans la rubrique Territoires. Les publications territoriales, locales, départementales ou régionales y apparaissent déjà automatiquement si elles sont publiées, visibles et disposent d’un PDF. Ne change ni le statut ni la visibilité." }
               - label: "Statut"
                 name: "status"
                 widget: "select"

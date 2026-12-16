@@ -239,7 +239,8 @@
       "title": "Protéger les territoires : une question de responsabilité et de priorités",
       "type": "Note d’alerte",
       "id": "territoires",
-      "type_filter": "note"
+      "type_filter": "note",
+      "territory_relevant": true
     },
     {
       "details": "Ce document présente la méthode des « Écarts du réel » : douze thèmes sont regardés selon quatre niveaux — décisions politiques, état des lois, concrétisation et réalité sur le terrain. La grille est critique, mais elle reste ouverte au contradictoire, aux données nouvelles et aux retours de terrain.",
@@ -260,7 +261,8 @@
       "title": "Les écarts du réel — grille Diploval d’évaluation de l’action publique",
       "type": "Document de cadrage",
       "id": "ecarts",
-      "type_filter": "referentiel"
+      "type_filter": "referentiel",
+      "territory_relevant": true
     },
     {
       "details": "La note propose une trajectoire de réforme : faire de la garde une responsabilité, mieux reconnaître les intérêts propres des animaux, protéger la faune libre et ses conditions d’existence, organiser le secours et la réparation. Elle contient une loi modèle, dont chaque disposition doit encore être éprouvée par un audit juridique complet.",

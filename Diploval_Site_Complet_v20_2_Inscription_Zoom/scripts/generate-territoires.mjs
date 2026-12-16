@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {isPublic,publicationId} from './consultations.mjs';
 const categories={initiative:'Initiative locale',elu:'Contribution d’un élu',proposition:'Proposition citoyenne',problematique:'Problématique territoriale'};
 const bounds={"11":[1.44645,48.12054,3.55851,49.24131],"24":[0.05297,46.34719,3.12857,48.94105],"27":[2.84519,46.15594,7.14346,48.39939],"28":[-1.94808,48.17989,1.80268,50.07203],"32":[1.38065,48.83944,4.2557,51.089],"44":[3.38336,47.42022,8.23334,50.16912],"52":[-2.62341,46.26651,0.91665,48.56799],"53":[-5.14026,47.2784,-1.01577,48.90064],"75":[-1.79235,42.77752,2.61157,47.17576],"76":[-0.32717,42.33305,4.84555,45.04669],"84":[2.06291,44.11538,7.18589,46.80401],"93":[4.23028,42.98181,7.71881,45.12685],"94":[8.53514,41.33363,9.55996,43.02766],"01":[-61.80958,15.8321,-61.00208,16.51429],"02":[-61.22927,14.38867,-60.80949,14.87878],"03":[-54.60155,2.11132,-51.61907,5.74816],"04":[55.21653,-21.38936,55.83668,-20.87174],"06":[45.01833,-13.00526,45.29999,-12.63659]};
 const overseas=['01','02','03','04','06'];
@@ -20,6 +21,36 @@ function attrs(e){return ' data-region-code="'+esc(e.region_code)+'" data-catego
 function source(s){return '<li><a href="'+url(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a> · '+(s.date?fmt(s.date):'consulté le '+fmt(s.consulted_date))+'</li>';}
 function card(e){return '<article class="t-record" id="fiche-'+esc(e.id)+'" tabindex="-1"'+attrs(e)+'><div class="t-record-meta"><span class="t-dot"></span>'+esc(categories[e.category])+' · '+esc(e.origin)+' · '+fmt(e.publication_date)+'</div><p class="t-record-place">'+esc(e.commune)+' · '+esc(e.department)+(e.department===e.region?'':' · '+esc(e.region))+'</p><h3>'+esc(e.title)+'</h3><p class="t-record-status">'+esc(e.theme)+' — '+esc(e.status)+'</p><p>'+esc(e.facts)+'</p><details><summary>Analyse, suivi et sources</summary><h4>Lecture de Diploval</h4><p>'+esc(e.analysis)+'</p><h4>À suivre</h4><p>'+esc(e.followup)+'</p><h4>Sources publiques</h4><ul>'+e.sources.map(source).join('')+'</ul>'+(e.geo_url?'<p><a href="'+url(e.geo_url)+'" target="_blank" rel="noopener noreferrer">Repère géographique : commune</a></p>':'')+'</details></article>';}
 function replaceBlock(h,name,value){const start='<!--territory-'+name+':start-->',end='<!--territory-'+name+':end-->';const a=h.indexOf(start),b=h.indexOf(end);if(a<0||b<a)throw Error('Bloc territorial manquant : '+name);return h.slice(0,a+start.length)+value+h.slice(b);}
+
+const territorialScopes=new Set(['local','departemental','regional','territorial']);
+const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+const months=['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
+function publicationDateKey(p){
+  const value=fold(p.date_label);
+  const iso=value.match(/(\d{4})-(\d{2})-(\d{2})/);
+  if(iso)return Number(iso[1])*10000+Number(iso[2])*100+Number(iso[3]);
+  const year=value.match(/\b(20\d{2})\b/);
+  if(!year)return 0;
+  const month=months.findIndex(m=>new RegExp('\\b'+m+'\\b').test(value));
+  const day=value.match(/\b(\d{1,2})(?:er)?\s+([a-z]+)\s+20\d{2}\b/);
+  return Number(year[1])*10000+(month+1)*100+(day?Number(day[1]):0);
+}
+export function territorialPublications(publications){
+  return publications.filter(p=>isPublic(p)&&p.visible===true&&p.status==='Publié'&&
+    (p.scope_filter==='territorial'||territorialScopes.has(fold(p.scope))||p.territory_relevant===true))
+    .sort((a,b)=>publicationDateKey(b)-publicationDateKey(a));
+}
+function resourceCard(p){
+  const id=publicationId(p);
+  return '<a href="/publications/'+esc(encodeURIComponent(id))+'/"><strong>'+esc(p.title)+'</strong><span class="t-resource-meta">'+esc([p.scope,p.date_label].filter(Boolean).join(' · '))+'</span><span>'+esc(p.short_summary||p.summary||'')+'</span><span class="t-resource-action">Consulter la publication →</span></a>';
+}
+function resourcesMarkup(publications){
+  const list=territorialPublications(publications);
+  if(!list.length)return '<p class="t-note">Aucune publication territoriale n’est actuellement disponible.</p>';
+  const grid=items=>'<div class="t-resource-grid">'+items.map(resourceCard).join('')+'</div>';
+  if(list.length<=6)return grid(list);
+  return grid(list.slice(0,6))+'<details class="t-resource-more"><summary>Consulter les '+(list.length-6)+' autres publications</summary>'+grid(list.slice(6))+'</details>';
+}
 export function generateTerritoires(root){
   const data=JSON.parse(fs.readFileSync(path.join(root,'content/territoires.json'),'utf8'));
   if(data.version!==1||!Array.isArray(data.entries))throw Error('Registre territorial invalide');
@@ -43,6 +74,10 @@ export function generateTerritoires(root){
   h=replaceBlock(h,'records',entries.map(card).join('\n'));
   h=replaceBlock(h,'editions',dates.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join(''));
   h=replaceBlock(h,'date',dates.length?'Dernière édition : '+fmt(dates[0])+' · '+entries.length+' fiche'+(entries.length===1?'':'s')+' au registre':'Aucune édition publiée.');
+  const publicationData=JSON.parse(fs.readFileSync(path.join(root,'content/publications.json'),'utf8'));
+  if(!Array.isArray(publicationData.publications))throw Error('Bibliothèque de publications invalide');
+  h=replaceBlock(h,'publications',resourcesMarkup(publicationData.publications));
   fs.writeFileSync(file,h);
+  console.log('Publications utiles aux territoires : '+territorialPublications(publicationData.publications).length);
   console.log('Registre territorial : '+entries.length+' fiches, '+dates.length+' éditions.');
 }
