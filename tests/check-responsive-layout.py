@@ -420,13 +420,13 @@ def check_world_watch(browser, width, failures):
                 continue
             if assessment.locator('a[href^="https://"]').count() < minimum:
                 failures.append(prefix + f" sources insuffisantes : {ident}")
-            label = assessment.locator('summary .ww-summary-label')
+            label = assessment.locator(':scope > summary .ww-summary-label')
             if not label.is_visible() or label.evaluate("el => el.getBoundingClientRect().width < 125 || el.getBoundingClientRect().height > 90"):
                 failures.append(prefix + f" libellé accordéon trop étroit ou découpé : {ident}")
-            assessment.locator('summary').click()
+            assessment.locator(':scope > summary').click()
             if not assessment.locator('a[href^="https://"]').first.is_visible():
                 failures.append(prefix + f" sources non accessibles : {ident}")
-            assessment.locator('summary').click()
+            assessment.locator(':scope > summary').click()
         for slug in ("russie-ukraine-negociations-cessez-le-feu-et-risque-d-escalade","proche-orient-israel-palestine-iran-escalade-regionale"):
             if page.locator(f'main a.ww-link[href="/points-information/{slug}/"]').count() != 1:
                 failures.append(prefix + " suivi régional dupliqué")
