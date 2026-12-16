@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "reviewed_on": "2026-12-15",
+  "reviewed_on": "2026-12-16",
   "cases": [
     {
       "id": "DIP-VS-001",
@@ -176,6 +176,39 @@
               "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
             }
           ]
+        },
+        {
+          "id": "VS-001-07",
+          "title": "Soudan / Éthiopie / Corne de l’Afrique",
+          "qualification": "contestee",
+          "dossiers": [
+            "AFR-01",
+            "AFR-06",
+            "AFR-07",
+            "AFR-16",
+            "AFR-18"
+          ],
+          "observed": "Le G7, l’UE et la Suède ont exprimé le 16 décembre une inquiétude face aux signalements de renforcement militaire près de la frontière Soudan–Éthiopie. La réunion d’Égypte, du Soudan et de l’Érythrée au Caire le 15 décembre illustre une coordination diplomatique régionale ; elle ne rassemble pas l’ensemble des États riverains du Nil ni des acteurs de la crise.",
+          "limits": "La déclaration du G7 et la réunion du Caire sont documentées. Les accusations réciproques de soutien armé sont contestées et le lien opérationnel entre les conflits internes n’est pas démontré. Il n’existe pas ici de preuve de décision concertée d’extension militaire ni de chaîne causale vers la Libye, le Sahel ou l’Europe.",
+          "mechanism": "Risque de débordement transfrontalier, de crispation diplomatique et de pressions supplémentaires sur les déplacements, les ressources et l’accès à l’aide ; effets à documenter.",
+          "deescalation": "Dialogue direct entre Khartoum et Addis-Abeba, médiations régionales et internationales, protection des civils et non-confusion des différends sur le Nil avec les accusations militaires.",
+          "sources": [
+            {
+              "date": "2026-12-16",
+              "label": "Reuters — déclaration du G7",
+              "url": "https://www.reuters.com/world/africa/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-2026-12-16/"
+            },
+            {
+              "date": "2026-12-16",
+              "label": "Ministère de l’Information érythréen — communiqué du Caire",
+              "url": "https://shabait.com/2026/12/16/first-meeting-of-the-follow-up-mechanism-to-the-el-alamein-quadripartite-consultative-summit-egypt-sudan-eritrea-cairo-15-december-2026/"
+            },
+            {
+              "date": "2026-12-16",
+              "label": "Al Jazeera — analyse des tensions régionales",
+              "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+            }
+          ]
         }
       ],
       "publication": {
@@ -205,6 +238,10 @@
     {
       "date": "2026-12-15",
       "note": "Ajout d’une interaction régionale Iran–Yémen–Arabie saoudite et sécurité maritime. Réexamen des sources du 15 décembre ; absence de lien causal démontré avec la Méditerranée ou l’Europe. Aucun niveau systémique attribué."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Ajout de l’interaction Soudan–Éthiopie–Corne de l’Afrique : alerte diplomatique du G7 et réunion du Caire documentées, accusations transfrontalières contestées. Actualisation des tensions maritimes sans chaîne causale générale établie. Aucun niveau systémique attribué."
     }
   ]
 }

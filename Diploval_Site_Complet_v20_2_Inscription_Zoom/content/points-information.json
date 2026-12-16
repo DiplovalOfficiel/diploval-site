@@ -3,10 +3,39 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 15 décembre 2026. Première phase de l’échange de prisonniers confirmée par Moscou et Kyiv : 500 personnes libérées de chaque côté ; la suite annoncée pour le 16 décembre reste à confirmer. Trois pauses temporaires des fêtes ont été annoncées par Moscou, sans mise en œuvre réciproque établie. Au G20, Friedrich Merz propose des négociations structurées associant les parties et les partenaires en Suisse ou aux Émirats arabes unis ; les contacts russo-américains se poursuivent sans accord commun établi ; de nouvelles atteintes aux infrastructures civiles et énergétiques sont signalées en Ukraine. Une réunion consacrée à la défense antiaérienne est annoncée à Paris le 16 décembre. Le rapport du HCDH du 9 décembre et les interruptions de l’alimentation électrique de Zaporijjia demeurent des repères importants. Aucun cessez-le-feu général établi. Code One inchangé.",
+      "summary": "Actualisation du 16 décembre 2026. La deuxième phase de l’échange de prisonniers est confirmée, portant à plus de 2 000 les libérations en deux jours. À Paris, France et Ukraine ont participé à la réunion de la coalition européenne de défense antiaérienne. Le G20 a publié la déclaration de Doral, essentiellement économique ; Lavrov évoque certaines convergences avec Washington mais critique l’orientation européenne, sans accord commun établi. Washington revendique des avancées sur les pauses de Noël et du Nouvel An. Leur mise en œuvre réciproque reste à établir. Les hostilités et les risques humanitaires persistent. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Russie–Ukraine — Nouvelle phase de l’échange de prisonniers confirmée",
+          "body": "Selon Associated Press et les responsables cités, 502 prisonniers de chaque partie ont été échangés le 16 décembre, portant à plus de 2 000 le nombre de libérations sur deux jours. L’opération concrétise un accord négocié avec la médiation américaine. Les pauses de Noël et du Nouvel An restent des annonces à suivre et ne prouvent pas un cessez-le-feu général ou un règlement du conflit. À la clôture du G20, Sergueï Lavrov a évoqué certaines convergences avec Washington tout en contestant la contribution européenne aux négociations ; il s’agit de la position de Moscou, non d’un accord signé.",
+          "world_topic": "paix",
+          "event_date": "2026-12-16",
+          "event_label": "16 décembre 2026",
+          "datetime": "2026-12-16T19:21",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Associated Press — confirmation de la deuxième phase",
+              "url": "https://apnews.com/article/34d78ab93323acf8ffc1656803792968",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Élysée — position française sur les trêves proposées",
+              "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Reuters — conférence de presse de Sergueï Lavrov à la clôture du G20",
+              "url": "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "G20 — Propositions de négociations sur l’Ukraine et maintien des contacts russo-américains",
           "body": "Le 15 décembre, Friedrich Merz propose des pourparlers structurés associant Russie, Ukraine, Europe et États-Unis, avec une offre de rencontre en Suisse ou aux Émirats arabes unis. L’ordre du jour envisagé couvre les questions territoriales, les garanties de sécurité et l’organisation de l’après-guerre. Le chancelier indique avoir discuté de cette démarche avec Donald Trump et vouloir poursuivre la coordination avec Kyiv et les Européens. En marge du sommet le 14 décembre, Sergueï Lavrov a échangé avec Marco Rubio, JD Vance et Steve Witkoff ; le contenu détaillé de ces contacts n’a pas été rendu public et Rubio en a décrit le caractère principalement social le 15 décembre. Les divergences entre Moscou et les dirigeants européens demeurent, notamment sur la responsabilité de la guerre et les conditions du règlement. Ces contacts et propositions ne constituent ni l’acceptation d’un cadre commun par les parties, ni un accord de paix. Code One inchangé.",
@@ -1584,11 +1613,29 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-15T21:22",
+      "last_update": "2026-12-16T19:21",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
       "sources": [
+        {
+          "label": "Reuters — conférence de presse de Sergueï Lavrov à la clôture du G20",
+          "url": "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/",
+          "type": "Source documentaire",
+          "note": "Vérification documentaire assistée du 16 décembre."
+        },
+        {
+          "label": "Associated Press — confirmation de la deuxième phase",
+          "url": "https://apnews.com/article/34d78ab93323acf8ffc1656803792968",
+          "type": "Source documentaire",
+          "note": "Vérification documentaire assistée du 16 décembre."
+        },
+        {
+          "label": "Élysée — position française sur les trêves proposées",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting",
+          "type": "Source documentaire",
+          "note": "Vérification documentaire assistée du 16 décembre."
+        },
         {
           "label": "Conseil de l’Union européenne — prolongation de l’EUMAM Ukraine",
           "type": "Source officielle",
@@ -2023,10 +2070,33 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 15 décembre 2026. L’UNICEF documente les besoins hivernaux et l’accès contraint à l’aide à Gaza et en Cisjordanie. De nouveaux incidents maritimes sont signalés dans le détroit d’Ormuz et les tensions saoudo-houthies persistent. Au Liban, les consultations sur la FINUL et les difficultés des populations déplacées restent en suivi. La transition gouvernementale israélienne du 10 décembre et les consultations diplomatiques régionales n’établissent pas de nouveau règlement de paix. Les responsabilités et bilans contestés sont attribués aux sources ; aucun cessez-le-feu régional général n’est établi. Code One régional inchangé.",
+      "summary": "Actualisation du 16 décembre 2026. Le pape Léon XIV s’est entretenu avec Isaac Herzog sur la situation humanitaire à Gaza, les violences en Cisjordanie et la reprise du dialogue. Le projet français sur le retrait de la FINUL demeure soumis aux discussions du Conseil de sécurité ; un incident en Syrie a touché des Casques bleus népalais, et des incidents maritimes persistent à Ormuz. Les tensions saoudo-houthies et la protection des civils restent en surveillance. Aucun cessez-le-feu régional général n’est établi. Code One régional inchangé.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Israël–Palestine — Le pape Léon XIV s’entretient avec le président israélien",
+          "body": "Selon le Vatican cité par Reuters, le pape a exprimé ses préoccupations au sujet de la situation humanitaire à Gaza et des violences contre les civils en Cisjordanie, et plaidé pour une reprise du dialogue en vue d’une paix durable. Cet échange diplomatique ne constitue pas un accord de cessez-le-feu.",
+          "world_topic": "paix",
+          "event_date": "2026-12-16",
+          "event_label": "16 décembre 2026",
+          "datetime": "2026-12-16T19:21",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Reuters — entretien téléphonique confirmé par le Vatican",
+              "url": "https://www.reuters.com/world/middle-east/pope-leo-tells-israeli-president-his-concern-gaza-west-bank-2026-12-16/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Vatican News — compte rendu du 16 décembre",
+              "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-entretien-telephonique-president-d-israel.html",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            }
+          ]
+        },
         {
           "title": "Gaza et Cisjordanie — Conditions hivernales et réponse humanitaire documentées",
           "body": "Le point de situation de l’UNICEF du 12 décembre documente les besoins hivernaux et les distributions de matériel, notamment vêtements et couvertures, dans un contexte d’accès humanitaire contraint. Le rapport de l’OCHA du 10 décembre, portant sur la période du 1er au 7, apporte un contexte complémentaire. Les distributions annoncées et les besoins restant à couvrir doivent être distingués. Le niveau du suivi régional demeure inchangé.",
@@ -3167,10 +3237,22 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-15T21:07",
+      "last_update": "2026-12-16T19:21",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [
+        {
+          "label": "Reuters — entretien téléphonique confirmé par le Vatican",
+          "url": "https://www.reuters.com/world/middle-east/pope-leo-tells-israeli-president-his-concern-gaza-west-bank-2026-12-16/",
+          "type": "Source documentaire",
+          "note": "Vérification documentaire assistée du 16 décembre."
+        },
+        {
+          "label": "Vatican News — compte rendu du 16 décembre",
+          "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-entretien-telephonique-president-d-israel.html",
+          "type": "Source documentaire",
+          "note": "Vérification documentaire assistée du 16 décembre."
+        },
         {
           "label": "OCHA — rapport humanitaire, 13 novembre 2026",
           "type": "Organisation internationale",
