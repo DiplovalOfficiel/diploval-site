@@ -180,15 +180,20 @@ def check_home_modules(page, width, failures):
         for el in page.locator(selector).all():
             if el.is_visible() and el.evaluate("el => el.scrollWidth > el.clientWidth + 3"):
                 failures.append(f"{width}px: débordement interne {selector}")
-    if watch.locator(".strategic-watch__item").count() != 3:
-        failures.append(f"{width}px: les trois alertes consolidées ne sont pas affichées")
+    # Home highlights the critical dossiers and the distinct historical Middle East follow-up.
+    validated = json.loads((Path(__file__).resolve().parents[1] / "Diploval_Site_Complet_v20_2_Inscription_Zoom/content/world-watch-analyses.json").read_text(encoding="utf-8"))["analyses"]
+    critical_ids = [a["id"] for a in validated if a["level"] == "1"] + ["EUR-01"]
+    if watch.locator(".strategic-watch__item").count() != len(critical_ids)+1:
+        failures.append(f"{width}px: les alertes critiques consolidées ne sont pas toutes affichées")
     if not watch.locator('.strategic-watch__world-link[href="/points-information/monde"]').is_visible():
         failures.append(f"{width}px: accès direct au point mondial absent")
     if "57 dossiers" not in watch.locator("#strategic-watch-count").inner_text():
         failures.append(f"{width}px: registre mondial non synchronisé")
-    for ident in ("AFR-01","EUR-01","MOR-01"):
+    for ident in critical_ids:
         if watch.locator(f'a.strategic-watch__main[href="/points-information/monde#ww-{ident}"]').count() != 1:
             failures.append(f"{width}px: alerte {ident} absente ou dupliquée")
+    if watch.locator('a.strategic-watch__main[href="/points-information/proche-orient-israel-palestine-iran-escalade-regionale/"]').count() != 1:
+        failures.append(f"{width}px: suivi régional critique non distinct")
     if dico.locator("h2").evaluate("el => getComputedStyle(el).color") != "rgb(248, 244, 235)":
         failures.append(f"{width}px: titre Dico illisible ou non harmonisé")
 
@@ -386,17 +391,26 @@ def check_world_watch(browser, width, failures):
             failures.append(prefix + " visuel absent ou non chargé")
         if page.locator("link[rel=canonical]").get_attribute("href") != "https://diploval.fr/points-information/monde":
             failures.append(prefix + " URL canonique incorrecte")
-        # Niveaux validés uniquement : Soudan individuel, Ukraine historique.
-        # Le suivi régional Proche-Orient reste distinct du dossier Israël–Palestine.
+        # Published codes must match the validated scoped editorial register.
+        data = json.loads((Path(__file__).resolve().parents[1] / "Diploval_Site_Complet_v20_2_Inscription_Zoom/content/world-watch-analyses.json").read_text(encoding="utf-8"))
+        assessments = {a["id"]: a for a in data["analyses"] if a["level"]}
+        confirmed = {ident: a["level"] for ident,a in assessments.items()}
+        confirmed["EUR-01"] = "1"  # historical follow-up
+        expected_levels = {level:sum(l == level for l in confirmed.values()) for level in ("1","2","3")}
         alerts = page.locator('[data-world-alert]').evaluate_all("els => els.map(e => e.dataset.worldAlert)")
         regional = page.locator('[data-regional-alert]').evaluate_all("els => els.map(e => e.dataset.worldEntry)")
-        red = page.locator('.ww-pin-level-1').evaluate_all("els => els.map(e => e.dataset.worldPin)")
-        if alerts != ["AFR-01"] or sorted(regional) != ["EUR-01", "MOR-01"] or sorted(red) != ["AFR-01", "EUR-01"] or page.locator('.ww-pin-level-2, .ww-pin-level-3').count():
+        actual = page.locator('[data-world-pin][data-world-level]:not([data-world-level="none"])').evaluate_all("els => Object.fromEntries(els.map(e => [e.dataset.worldPin,e.dataset.worldLevel]))")
+        if sorted(alerts) != sorted(assessments) or sorted(regional) != ["EUR-01", "MOR-01"] or actual != confirmed:
             failures.append(prefix + " niveaux non validés, manquants ou doublons")
         if page.locator('[data-world-alert="AFR-01"] .ww-level-1').count() != 1:
             failures.append(prefix + " Code One Soudan absent ou dupliqué")
-        if "aucun niveau attribué" not in page.locator('#ww-AFR-02 .ww-state').inner_text():
-            failures.append(prefix + " niveau Soudan du Sud attribué sans validation")
+        if page.locator('#ww-MOR-01 .ww-level-2').count() != 1 or "Code One" not in page.locator('#ww-MOR-01 .ww-note').inner_text():
+            failures.append(prefix + " code propre à Israël–Palestine et code régional confondus")
+        for ident, a in assessments.items():
+            card = page.locator(f'#ww-{ident}')
+            panel = card.locator('.ww-assessment')
+            if card.locator(f'.ww-level-{a["level"]}').count()!=1 or panel.count()!=1 or panel.locator('a[href^="https://"]').count()<3 or panel.locator(".ww-level-history").count()!=1 or "Périmètre :" not in panel.text_content():
+                failures.append(prefix + " dossier validé sans code, périmètre, historique ou sources: "+ident)
         # La chronologie, les repères et l'analyse sont des panneaux distincts.
         for ident, minimum in (("AFR-01", 3), ("AFR-02", 2)):
             page.locator("#world-query").fill(ident)
@@ -406,13 +420,13 @@ def check_world_watch(browser, width, failures):
                 continue
             if assessment.locator('a[href^="https://"]').count() < minimum:
                 failures.append(prefix + f" sources insuffisantes : {ident}")
-            label = assessment.locator('summary .ww-summary-label')
+            label = assessment.locator(':scope > summary .ww-summary-label')
             if not label.is_visible() or label.evaluate("el => el.getBoundingClientRect().width < 125 || el.getBoundingClientRect().height > 90"):
                 failures.append(prefix + f" libellé accordéon trop étroit ou découpé : {ident}")
-            assessment.locator('summary').click()
+            assessment.locator(':scope > summary').click()
             if not assessment.locator('a[href^="https://"]').first.is_visible():
                 failures.append(prefix + f" sources non accessibles : {ident}")
-            assessment.locator('summary').click()
+            assessment.locator(':scope > summary').click()
         for slug in ("russie-ukraine-negociations-cessez-le-feu-et-risque-d-escalade","proche-orient-israel-palestine-iran-escalade-regionale"):
             if page.locator(f'main a.ww-link[href="/points-information/{slug}/"]').count() != 1:
                 failures.append(prefix + " suivi régional dupliqué")
@@ -529,7 +543,7 @@ def check_world_watch(browser, width, failures):
         if not palette_ok:
             failures.append(prefix + " couleurs de légende et repères divergentes")
         recent_count = page.locator('.ww-pin.ww-recent').count()
-        for level, expected in (("1", len(red)), ("2", 0), ("3", 0), ("none", total-len(red)), ("recent",recent_count), ("all",total)):
+        for level, expected in (("1", expected_levels["1"]), ("2", expected_levels["2"]), ("3", expected_levels["3"]), ("none", total-len(confirmed)), ("recent",recent_count), ("all",total)):
             control = page.locator(f'[data-ww-map-filter="{level}"]')
             control.click()
             if control.get_attribute("aria-pressed") != "true" or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != expected or cards.filter(visible=True).count() != min(6,expected):
