@@ -16,6 +16,43 @@ const regions=Array.from(document.querySelectorAll('.map-region'));
 const records=Array.from(document.querySelectorAll('.t-record'));
 const markers=Array.from(document.querySelectorAll('.t-map-marker'));
 const empty=document.getElementById('no-territory-records');
+const registry=document.getElementById('registre-territorial');
+const registryOpen=document.getElementById('registry-open');
+const registryClose=document.getElementById('registry-close');
+const filterReset=document.getElementById('filter-reset');
+const registryTitle=document.getElementById('registry-title');
+const registrySelection=document.getElementById('registry-selection');
+const pagination=document.getElementById('territory-pagination');
+const previous=document.getElementById('registry-prev');
+const next=document.getElementById('registry-next');
+const pageLabel=document.getElementById('registry-page');
+const registryLinks=Array.from(document.querySelectorAll('a[href="#registre-territorial"]'));
+const PAGE_SIZE=12;
+let matchingRecords=[];
+let currentPage=0;
+function showRegistry(){registry.hidden=false;registryLinks.forEach(link=>link.setAttribute('aria-expanded','true'));}
+function hideRegistry(){registry.hidden=true;registryLinks.forEach(link=>link.setAttribute('aria-expanded','false'));}
+function clearFilters(){select.value='';category.value='';edition.value='';filterRecords();}
+function renderRecordPage(){
+  const pages=Math.max(1,Math.ceil(matchingRecords.length/PAGE_SIZE));
+  currentPage=Math.max(0,Math.min(currentPage,pages-1));
+  const start=currentPage*PAGE_SIZE;
+  const displayed=new Set(matchingRecords.slice(start,start+PAGE_SIZE));
+  records.forEach(record=>record.toggleAttribute('hidden',!displayed.has(record)));
+  empty.hidden=matchingRecords.length!==0;
+  pagination.hidden=pages<=1;
+  previous.disabled=currentPage===0;
+  next.disabled=currentPage===pages-1;
+  pageLabel.textContent='Page '+(currentPage+1)+' sur '+pages;
+  const fields=[select.value?select.selectedOptions[0].textContent:'Tous les territoires',category.value?category.selectedOptions[0].textContent:'Toutes les catégories',edition.value?edition.selectedOptions[0].textContent:'Toutes les éditions'];
+  const count=matchingRecords.length;
+  registrySelection.textContent=fields.join(' · ')+' — '+(count?('fiches '+(start+1)+' à '+Math.min(start+PAGE_SIZE,count)+' sur '+count):'aucune fiche');
+  registrySelection.hidden=false;
+}
+function goToPage(index){
+  currentPage=index;renderRecordPage();
+  registryTitle.focus({preventScroll:true});registry.scrollIntoView({block:'start',behavior:'auto'});
+}
 const NS='http://www.w3.org/2000/svg';
 const national=[0,0,480,475];
 const coords=markers.map(marker=>{
@@ -114,11 +151,12 @@ function filterRecords(){
   const code=select.value;
   title.textContent=select.selectedOptions[0].textContent;
   const matches=d=> (!code||d.regionCode===code)&&(!category.value||d.category===category.value)&&(!edition.value||d.publicationDate===edition.value);
-  for(const node of records)node.toggleAttribute('hidden',!matches(node.dataset));
+  matchingRecords=records.filter(node=>matches(node.dataset));
+  currentPage=0;renderRecordPage();
   visiblePoints=coords.filter(p=>matches(p.marker.dataset));
-  const count=records.filter(node=>!node.hidden).length;
+  const count=matchingRecords.length;
+  filterReset.hidden=!(select.value||category.value||edition.value);
   message.textContent=count? count+' fiche'+(count===1?'':'s')+' documentée'+(count===1?'':'s')+' — cliquez sur un point ou consultez le registre.':'Aucune fiche pour cette sélection.';
-  empty.hidden=count!==0;
   updateMapView();
 }
 function setRegion(code){
@@ -132,27 +170,64 @@ regions.forEach(region=>{
   region.addEventListener('click',()=>setRegion(region.dataset.region));
   region.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();setRegion(region.dataset.region);}});
 });
-function openRecord(marker){
-  const record=document.getElementById('fiche-'+marker.dataset.entry);
-  if(!record||record.hidden)return;
+function revealRecord(record,updateHash=false){
+  if(!record||!record.classList.contains('t-record'))return;
+  if(!matchingRecords.includes(record))clearFilters();
+  currentPage=Math.floor(matchingRecords.indexOf(record)/PAGE_SIZE);
+  renderRecordPage();showRegistry();
   record.querySelector('details').open=true;
+  if(updateHash&&location.hash!=='#'+record.id){history.pushState(null,'','#'+record.id);updateNavigation();}
   record.focus({preventScroll:true});
   record.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 }
+function openRecord(marker){revealRecord(document.getElementById('fiche-'+marker.dataset.entry),true);}
 markers.forEach(marker=>{
   marker.addEventListener('click',event=>{event.stopPropagation();openRecord(marker);});
   marker.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openRecord(marker);}});
 });
+registryClose.hidden=false;
+registryLinks.forEach(link=>{
+  link.setAttribute('aria-controls',registry.id);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    if(link.hasAttribute('data-registry-all'))clearFilters();
+    if(link.dataset.registryCategory){
+      select.value='';edition.value='';category.value=link.dataset.registryCategory;filterRecords();
+    }
+    showRegistry();
+  });
+});
+registryClose.addEventListener('click',()=>{
+  hideRegistry();
+  history.replaceState(null,'','#explorer');updateNavigation();
+  registryOpen.focus({preventScroll:true});
+  registryOpen.scrollIntoView({block:'center',behavior:'auto'});
+});
+filterReset.addEventListener('click',()=>{clearFilters();select.focus({preventScroll:true});});
+previous.addEventListener('click',()=>goToPage(currentPage-1));
+next.addEventListener('click',()=>goToPage(currentPage+1));
+hideRegistry();
 filterRecords();
 if('ResizeObserver' in window)new ResizeObserver(renderClusters).observe(map);
 else window.addEventListener('resize',renderClusters);
 const navigation=Array.from(document.querySelectorAll('.t-nav a'));
 function updateNavigation(){
-  const hash=location.hash||'#accueil';
+  const hash=location.hash.startsWith('#fiche-')?'#registre-territorial':(location.hash||'#accueil');
   navigation.forEach(link=>{
     if(link.getAttribute('href')===hash)link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
   });
 }
-window.addEventListener('hashchange',updateNavigation);
-updateNavigation();
+function followHash(){
+  const hash=location.hash;
+  if(hash==='#registre-territorial'){
+    const wasHidden=registry.hidden;
+    showRegistry();
+    if(wasHidden)registry.scrollIntoView({block:'start',behavior:'auto'});
+  }else if(hash.startsWith('#fiche-')){
+    revealRecord(document.getElementById(hash.slice(1)));
+  }
+  updateNavigation();
+}
+window.addEventListener('hashchange',followHash);
+followHash();

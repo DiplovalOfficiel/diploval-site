@@ -17,8 +17,8 @@
   <meta property="og:url" content="https://diploval.fr/territoires/">
   <meta property="og:image" content="https://diploval.fr/assets/territoires/banniere.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/territoires/territoires.css?v=4">
-  <script src="/territoires/territoires.js?v=3" defer></script>
+  <link rel="stylesheet" href="/territoires/territoires.css?v=5">
+  <script src="/territoires/territoires.js?v=4" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Diploval — Territoires","url":"https://diploval.fr/territoires/","description":"Initiatives locales, parole aux élus, participation citoyenne et veille territoriale.","inLanguage":"fr","isPartOf":{"@type":"WebSite","name":"Diploval","url":"https://diploval.fr/"},"publisher":{"@type":"Organization","name":"Diploval","url":"https://diploval.fr/"}}</script>
 </head>
 <body>
@@ -34,7 +34,7 @@
       <a href="#initiatives">Initiatives locales</a>
       <a href="#elus">Parole aux élus</a>
       <a href="#participation">Participation citoyenne</a>
-      <a href="#veille">Veille territoriale</a>
+      <a href="#registre-territorial" data-registry-all>Veille territoriale</a>
     </div>
   </nav>
 </header>
@@ -56,7 +56,7 @@
       <a class="t-card" href="#initiatives"><img src="/assets/territoires/initiatives.webp" alt="Illustration d’un village français entouré de collines" width="334" height="165"><span>Initiatives locales <b aria-hidden="true">›</b></span></a>
       <a class="t-card" href="#elus"><img src="/assets/territoires/elus.webp" alt="Illustration d’une réunion d’élus municipaux" width="326" height="165"><span>La parole aux élus <b aria-hidden="true">›</b></span></a>
       <a class="t-card" href="#participation"><img src="/assets/territoires/participation.webp" alt="Illustration d’habitants cultivant un jardin partagé" width="333" height="165"><span>Participation citoyenne <b aria-hidden="true">›</b></span></a>
-      <a class="t-card" href="#veille"><img src="/assets/territoires/veille.webp" alt="Illustration d’un échange entre habitants" width="334" height="165"><span>Veille territoriale <b aria-hidden="true">›</b></span></a>
+      <a class="t-card" href="#registre-territorial" data-registry-all><img src="/assets/territoires/veille.webp" alt="Illustration d’un échange entre habitants" width="334" height="165"><span>Veille territoriale <b aria-hidden="true">›</b></span></a>
     </div>
   </section>
   <section class="t-explore" id="explorer" aria-labelledby="explore-title">
@@ -87,24 +87,26 @@
           <p class="t-filter-note">Ces couleurs désignent des catégories, pas des niveaux de vigilance.</p>
           <div class="t-report" id="region-result" role="status" aria-live="polite">
             <h4 id="region-title">Tous les territoires</h4>
-            <p id="region-message">Sélectionnez un point sur la carte ou consultez les fiches documentées ci-dessous.</p>
+            <p id="region-message">Sélectionnez un point sur la carte ou ouvrez le registre territorial.</p>
           </div>
-          <a class="t-button t-primary" href="#registre-territorial">Consulter les fiches territoriales</a>
+          <div class="t-registry-cta"><a class="t-button t-primary" id="registry-open" href="#registre-territorial">Consulter les fiches territoriales</a><button type="button" class="t-filter-reset" id="filter-reset" hidden>Réinitialiser les filtres</button></div>
           <noscript><p>Activez JavaScript pour sélectionner une région sur la carte. Les autres rubriques restent accessibles.</p></noscript>
         </div>
       </div>
     </div>
   </section>
   <section class="t-container t-section" id="registre-territorial" aria-labelledby="registry-title">
-    <h2 class="t-heading" id="registry-title">Le registre territorial</h2>
+    <div class="t-registry-header"><h2 class="t-heading" id="registry-title" tabindex="-1">Le registre territorial</h2><div class="t-registry-actions"><a class="t-text-link" href="#explorer">Modifier les filtres</a><button type="button" class="t-registry-close" id="registry-close" hidden>Replier les fiches <span aria-hidden="true">↑</span></button></div></div>
     <p class="t-registry-intro">Une veille quotidienne pour comprendre les réalités locales et partager des pistes de réflexion. Les fiches issues de sources publiques ne sont pas des contributions reçues par Diploval. Les collectivités non représentées sur la carte restent consultables par les filtres.</p>
     <p class="t-registry-date"><!--territory-date:start--><!--territory-date:end--></p>
+    <p id="registry-selection" class="t-registry-selection" role="status" hidden></p>
     <div id="territory-records" class="t-records"><!--territory-records:start--><!--territory-records:end--></div>
-    <p id="no-territory-records" class="t-note" hidden>Aucune fiche ne correspond à cette sélection. Essayez une autre région, catégorie ou édition.</p>
+    <p id="no-territory-records" class="t-note" hidden>Aucune fiche ne correspond à cette sélection. <a href="#explorer">Modifier les filtres</a>.</p>
+    <div class="t-pagination" id="territory-pagination" hidden><button type="button" id="registry-prev">← Précédent</button><span id="registry-page" aria-live="polite"></span><button type="button" id="registry-next">Suivant →</button></div>
   </section>
   <div class="t-container t-details" id="domaines">
     <section class="t-detail" aria-labelledby="initiatives" >
-      <div class="t-detail-copy"><h2 id="initiatives">Initiatives locales</h2><p>Mettre en lumière des actions concrètes, leurs résultats, leurs limites et les conditions permettant de les reproduire ailleurs. La priorité est de rendre visibles aussi bien les petites communes que les territoires urbains.</p><h3>Axes d’observation</h3><ul class="t-tags"><li>Eau et biodiversité</li><li>Services de proximité</li><li>Mobilité</li><li>Logement</li><li>Énergie</li><li>Agriculture</li><li>Patrimoine</li><li>Solidarités</li></ul><p class="t-note">Consultez les initiatives documentées dans le <a href="#registre-territorial">registre territorial</a>.</p><a class="t-text-link t-email-link" href="mailto:territoires@diploval.fr?subject=Initiative%20locale%20%E2%80%94%20Diploval%20Territoires">Signaler une initiative par courriel <span aria-hidden="true">→</span></a></div>
+      <div class="t-detail-copy"><h2 id="initiatives">Initiatives locales</h2><p>Mettre en lumière des actions concrètes, leurs résultats, leurs limites et les conditions permettant de les reproduire ailleurs. La priorité est de rendre visibles aussi bien les petites communes que les territoires urbains.</p><h3>Axes d’observation</h3><ul class="t-tags"><li>Eau et biodiversité</li><li>Services de proximité</li><li>Mobilité</li><li>Logement</li><li>Énergie</li><li>Agriculture</li><li>Patrimoine</li><li>Solidarités</li></ul><p class="t-note"><a href="#registre-territorial" data-registry-category="initiative">Consulter les initiatives locales documentées</a>.</p><a class="t-text-link t-email-link" href="mailto:territoires@diploval.fr?subject=Initiative%20locale%20%E2%80%94%20Diploval%20Territoires">Signaler une initiative par courriel <span aria-hidden="true">→</span></a></div>
       <img src="/assets/territoires/initiatives.webp" alt="" width="334" height="165" loading="lazy">
     </section>
     <section class="t-detail" aria-labelledby="elus">
@@ -116,7 +118,7 @@
       <img src="/assets/territoires/participation.webp" alt="" width="333" height="165" loading="lazy">
     </section>
     <section class="t-detail" aria-labelledby="veille">
-      <div class="t-detail-copy"><h2 id="veille">Veille territoriale</h2><p>Observer les décisions publiques, les évolutions nationales et leurs conséquences locales, avec des sources identifiées et une distinction entre faits établis et analyse.</p><h3>Une veille quotidienne</h3><p>Retrouvez les fiches sourcées dans le <a href="#registre-territorial">registre territorial</a>, par territoire, catégorie et date de publication. Les informations sont distinguées de l’analyse de Diploval et des contributions reçues.</p><a class="t-text-link" href="/points-information">Consulter les points d’information de Diploval <span aria-hidden="true">→</span></a></div>
+      <div class="t-detail-copy"><h2 id="veille">Veille territoriale</h2><p>Observer les décisions publiques, les évolutions nationales et leurs conséquences locales, avec des sources identifiées et une distinction entre faits établis et analyse.</p><h3>Une veille quotidienne</h3><p>Retrouvez les fiches sourcées dans le <a href="#registre-territorial" data-registry-all>registre territorial</a>, par territoire, catégorie et date de publication. Les informations sont distinguées de l’analyse de Diploval et des contributions reçues.</p><a class="t-text-link" href="#registre-territorial" data-registry-all>Consulter les fiches de la veille territoriale <span aria-hidden="true">→</span></a></div>
       <img src="/assets/territoires/veille.webp" alt="" width="334" height="165" loading="lazy">
     </section>
   </div>
