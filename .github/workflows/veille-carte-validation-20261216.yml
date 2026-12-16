@@ -1,0 +1,58 @@
+name: Validation carte veille mondiale
+on:
+  push:
+    branches:
+      - veille-carte-2026-12-16
+permissions:
+  contents: read
+jobs:
+  carte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests et génération du site
+        run: node --test tests/dialogue-model.test.mjs tests/dialogue-storage.test.mjs tests/dialogue-author-access.test.mjs tests/dialogue-encrypted-store.test.mjs tests/dialogue-b2-integration.test.mjs tests/dialogue-service-v03.test.mjs tests/site-notice-admin.test.mjs tests/dialogue-reference-recovery.test.mjs tests/dialogue-moderator-access.test.mjs tests/dialogue-contact-index.test.mjs tests/dialogue-moderation-queue.test.mjs tests/dialogue-appeals.test.mjs tests/dialogue-b5-service.test.mjs tests/dialogue-appeal-queue.test.mjs tests/dialogue-b5-preview.test.mjs tests/dialogue-followup.test.mjs tests/dialogue-contributor-responses.test.mjs tests/dialogue-b6-service.test.mjs tests/dialogue-b6-preview.test.mjs && node --test tests/dico.test.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
+      - name: Installer les navigateurs de contrôle
+        run: |
+          python -m pip install --disable-pip-version-check 'playwright>=1.55,<2'
+          python -m playwright install chromium firefox
+      - name: Carte interactive sur Chromium et Firefox
+        run: |
+          mkdir -p layout-screenshots
+          python -m http.server 8765 --bind 127.0.0.1 --directory Diploval_Site_Complet_v20_2_Inscription_Zoom > /tmp/ww-http.log 2>&1 &
+          sleep 2
+          python - <<'PY'
+          from runpy import run_path
+          from playwright.sync_api import sync_playwright
+          test = run_path("tests/check-responsive-layout.py")
+          failures = []
+          with sync_playwright() as pw:
+              for engine in (pw.chromium, pw.firefox):
+                  browser = engine.launch(headless=True)
+                  try:
+                      for width in (320, 390, 1280):
+                          test["check_world_watch"](browser, width, failures)
+                          print(engine.name, width, "checked", flush=True)
+                  finally:
+                      browser.close()
+          for f in failures:
+              print("ERROR:", f)
+          if failures:
+              raise SystemExit(1)
+          print("Six checks passed; map legend, markers, filter, nearby pin selection, pan and zoom on two browsers.")
+          PY
+      - name: Captures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: carte-controles
+          path: layout-screenshots/
+          retention-days: 5
+          if-no-files-found: ignore
