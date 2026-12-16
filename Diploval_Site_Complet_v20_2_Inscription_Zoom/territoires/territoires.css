@@ -252,3 +252,35 @@ body:has(dialog[open]){overflow:hidden}
 .t-brand img{width:232px;height:auto;max-height:132px;object-fit:contain;mix-blend-mode:multiply}
 .t-footer-brand img{max-width:275px}
 @media(max-width:520px){.t-top{min-height:88px;gap:12px;padding-block:5px}.t-brand{flex:0 1 174px;min-width:0}.t-brand img{width:100%;height:auto;max-height:100px}.t-back{font-size:clamp(12px,3.3vw,14px)}.t-footer-brand img{max-width:250px}}
+
+/* Couche documentée de vigilance : distincte des couleurs de catégories. */
+.t-vigilance{margin-top:22px;max-width:510px;border:1px solid #c8c3ad;border-left:3px solid #71816a;border-radius:5px;background:#fffdf7;padding:15px 16px;font:14px/1.5 var(--sans)}
+.t-vigilance h4{margin:0 0 9px;color:var(--navy);font:700 20px/1.25 var(--serif)}
+.t-vigilance .t-vigilance-toggle{display:flex;align-items:center;gap:8px;min-height:44px}
+.t-vigilance-toggle input{width:20px;height:20px;accent-color:#29483d;flex-shrink:0}
+.t-vigilance .t-vigilance-toggle label{margin:0;font:600 14px/1.4 var(--sans);cursor:pointer}
+.t-vigilance .t-vigilance-summary,.t-vigilance p{font:13px/1.5 var(--sans);margin:7px 0;color:#41574b}
+.t-vigilance summary{cursor:pointer;font-weight:700;color:#29483d;padding:8px 0}
+.t-vigilance-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 8px;list-style:none;padding:0;margin:6px 0 12px;font:12px/1.3 var(--sans)}
+.t-vigilance-legend li,.t-vigilance-card-head{display:flex;align-items:center;gap:7px}
+[data-alert-kind="eau"]{--alert-color:#336785}
+[data-alert-kind="air"]{--alert-color:#53675d}
+[data-alert-kind="autre"]{--alert-color:#805a30}
+[data-alert-kind="incendie"]{--alert-color:#a34c29}
+[data-alert-kind="catastrophe"]{--alert-color:#435a8b}
+[data-alert-kind="solidarite"]{--alert-color:#8a671f}
+.t-vigilance .t-vigilance-icon,.t-vigilance-cluster-icon .t-vigilance-icon{color:var(--alert-color);width:20px;height:20px;flex-shrink:0;display:block}
+.t-map-marker.t-vigilance-marker .t-vigilance-marker-disc{fill:#fffdf7;stroke:var(--alert-color);stroke-width:1.75;vector-effect:non-scaling-stroke}
+.t-vigilance-marker-symbol{color:var(--alert-color);pointer-events:none}
+.t-map-marker.t-vigilance-marker:focus-visible .t-vigilance-marker-disc,.t-map-marker.t-vigilance-marker:hover .t-vigilance-marker-disc{stroke:#123d32;stroke-width:3}
+.t-vigilance-card{border:1px solid #dad7cb;border-left:3px solid var(--alert-color);border-radius:4px;padding:11px 12px;margin:9px 0;background:#fff}
+.t-vigilance-card h5{font:700 17px/1.25 var(--serif);color:var(--navy);margin:6px 0}
+.t-vigilance-card-head{font:600 12px/1.35 var(--sans);color:var(--alert-color)}
+.t-vigilance-card .t-vigilance-state{font-size:11px;font-weight:600;color:#526357}
+.t-vigilance-card ul{margin:5px 0;padding-left:17px;font-size:12px;overflow-wrap:anywhere}
+.t-vigilance-card a{color:var(--gold-dark);text-underline-offset:2px}
+.t-vigilance-card:focus{outline:2px solid #71816a;outline-offset:2px}
+.t-vigilance-list{max-height:420px;overflow:auto;overscroll-behavior:contain}
+.t-vigilance .t-vigilance-disclaimer{border-top:1px solid #ddd7c8;padding-top:8px;font-size:11px}
+.t-vigilance [hidden]{display:none!important}
+@media(max-width:375px){.t-vigilance-legend{grid-template-columns:1fr}}

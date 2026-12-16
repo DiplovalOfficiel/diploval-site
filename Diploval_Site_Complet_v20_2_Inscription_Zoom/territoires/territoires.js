@@ -28,6 +28,48 @@ const next=document.getElementById('registry-next');
 const pageLabel=document.getElementById('registry-page');
 const registryLinks=Array.from(document.querySelectorAll('a[href="#registre-territorial"]'));
 const PAGE_SIZE=12;
+const vigilanceToggle=document.getElementById('vigilance-map-toggle');
+const vigilancePanel=document.getElementById('vigilance-panel');
+const vigilanceArchive=document.getElementById('vigilance-archive');
+const vigilanceList=document.getElementById('vigilance-list');
+const vigilanceArchiveList=document.getElementById('vigilance-archive-list');
+const vigilanceCards=Array.from(document.querySelectorAll('.t-vigilance-card'));
+function alertState(d,now=Date.now()){
+ if(d.alertStatus==='closed')return 'closed';
+ if(d.endsAt&&Date.parse(d.endsAt)<=now)return 'ended';
+ if(d.alertStatus!=='active'||!d.validUntil||Date.parse(d.validUntil)<=now)return 'unverified';
+ return 'active';
+}
+const stateText={active:'Information active lors de la dernière vérification',closed:'Clôture documentée',ended:'Échéance annoncée dépassée — vérifier auprès de la source',unverified:'À revérifier — statut actuel non confirmé'};
+function updateVigilance(){
+ const now=Date.now(),code=select.value;
+ let active=0,archived=0;
+ for(const card of vigilanceCards){
+  const state=alertState(card.dataset,now);const matching=!code||card.dataset.regionCode===code;
+  const host=state==='active'?vigilanceList:vigilanceArchiveList;
+  if(card.parentElement!==host)host.append(card);
+  card.hidden=!matching;card.dataset.displayState=state;
+  card.querySelector('.t-vigilance-state').textContent=stateText[state]+' · '+card.dataset.verifiedLabel;
+  if(matching){if(state==='active')active++;else archived++;}
+  // Ne pas encourager un appel dont la validité est échue.
+  const help=card.querySelector('.t-vigilance-help');if(help)help.hidden=state!=='active';
+ }
+ document.getElementById('vigilance-summary').textContent=active?active+' situation'+(active===1?'':'s')+' ou appel'+(active===1?'':'s')+' recensé'+(active===1?'':'s')+' actuellement.':'Aucune situation active recensée pour cette sélection.';
+ document.getElementById('vigilance-empty').hidden=active>0;
+ document.getElementById('vigilance-archive-summary').textContent='Historique et situations à revérifier ('+archived+')';
+ vigilanceArchive.hidden=archived===0;
+}
+function revealVigilance(card,updateHash=false){
+ if(!card)return;
+ if(select.value&&select.value!==card.dataset.regionCode)setRegion(card.dataset.regionCode);
+ updateVigilance();vigilancePanel.open=true;
+ if(card.dataset.displayState!=='active')vigilanceArchive.open=true;
+ card.querySelector('details').open=true;
+ if(updateHash&&location.hash!=='#'+card.id)history.pushState(null,'','#'+card.id);
+ card.focus({preventScroll:true});card.scrollIntoView({block:'nearest',behavior:'auto'});
+}
+vigilanceCards.forEach(card=>{card.dataset.verifiedLabel=card.querySelector('.t-vigilance-state').textContent});
+
 let matchingRecords=[];
 let currentPage=0;
 function showRegistry(){registry.hidden=false;registryLinks.forEach(link=>link.setAttribute('aria-expanded','true'));}
@@ -87,10 +129,10 @@ function showCluster(members,trigger){
   const points=members.filter(p=>visiblePoints.includes(p));
   if(!points.length)return;
   clusterList.replaceChildren();
-  clusterTitle.textContent=points.length+' fiches regroupées';
+  clusterTitle.textContent=points.length+' repères regroupés';
   for(const p of points){
     const button=document.createElement('button');button.type='button';button.className='t-cluster-record';
-    const dot=document.createElement('span');dot.className='t-dot';dot.dataset.category=p.marker.dataset.category;dot.setAttribute('aria-hidden','true');
+    const dot=document.createElement('span');dot.setAttribute('aria-hidden','true');if(p.marker.dataset.alertId){dot.className='t-vigilance-cluster-icon';const icon=p.marker.querySelector('.t-vigilance-marker-symbol path');const s=svgNode('svg',{viewBox:'0 0 24 24',class:'t-vigilance-icon','data-alert-kind':p.marker.dataset.alertKind});s.append(icon.cloneNode(true));dot.append(s);}else{dot.className='t-dot';dot.dataset.category=p.marker.dataset.category;}
     const label=document.createElement('span');label.textContent=p.marker.getAttribute('aria-label');
     button.append(dot,label);button.addEventListener('click',()=>openRecord(p.marker));clusterList.append(button);
   }
@@ -107,8 +149,8 @@ function renderClusters(){
     if(g.members.length===1){
       const p=g.members[0];p.marker.setAttribute('transform','translate('+p.x+' '+p.y+') scale('+unit+')');p.marker.removeAttribute('hidden');continue;
     }
-    const group=svgNode('g',{class:'t-map-cluster',role:'button',tabindex:'0','aria-label':g.members.length+' fiches proches, afficher les fiches',transform:'translate('+g.x+' '+g.y+') scale('+unit+')'});
-    const tip=svgNode('title',{});tip.textContent=g.members.length+' fiches proches';
+    const group=svgNode('g',{class:'t-map-cluster',role:'button',tabindex:'0','aria-label':g.members.length+' repères proches, afficher les informations',transform:'translate('+g.x+' '+g.y+') scale('+unit+')'});
+    const tip=svgNode('title',{});tip.textContent=g.members.length+' repères proches';
     const circle=svgNode('circle',{r:14,class:'t-cluster-circle'});
     const count=svgNode('text',{'text-anchor':'middle','dominant-baseline':'central',class:'t-cluster-count'});count.textContent=g.members.length>99?'99+':g.members.length;
     group.append(tip,circle,count);
@@ -153,7 +195,8 @@ function filterRecords(){
   const matches=d=> (!code||d.regionCode===code)&&(!category.value||d.category===category.value)&&(!edition.value||d.publicationDate===edition.value);
   matchingRecords=records.filter(node=>matches(node.dataset));
   currentPage=0;renderRecordPage();
-  visiblePoints=coords.filter(p=>matches(p.marker.dataset));
+  updateVigilance();
+  visiblePoints=coords.filter(p=>p.marker.dataset.alertId?vigilanceToggle.checked&&(!code||p.marker.dataset.regionCode===code)&&alertState(p.marker.dataset)==='active':matches(p.marker.dataset));
   const count=matchingRecords.length;
   filterReset.hidden=!(select.value||category.value||edition.value);
   message.textContent=count? count+' fiche'+(count===1?'':'s')+' documentée'+(count===1?'':'s')+' — cliquez sur un point ou consultez le registre.':'Aucune fiche pour cette sélection.';
@@ -163,7 +206,10 @@ function setRegion(code){
   if(!Array.from(select.options).some(o=>o.value===code))return;
   select.value=code;filterRecords();
 }
-for(const input of [select,category,edition])input.addEventListener('change',filterRecords);
+for(const input of [select,category,edition,vigilanceToggle])input.addEventListener('change',filterRecords);
+// Les échéances sont appliquées même sur une page déjà ouverte.
+let lastAlertStates='';function checkVigilanceExpiry(){const key=vigilanceCards.map(card=>alertState(card.dataset)).join('|');if(key!==lastAlertStates){lastAlertStates=key;filterRecords();}}
+setInterval(checkVigilanceExpiry,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVigilanceExpiry();});
 reset.addEventListener('click',()=>{setRegion('');select.focus({preventScroll:true});});
 clusterClose.addEventListener('click',()=>closeCluster(true));
 regions.forEach(region=>{
@@ -180,7 +226,7 @@ function revealRecord(record,updateHash=false){
   record.focus({preventScroll:true});
   record.scrollIntoView({block:'start',behavior:'auto'});
 }
-function openRecord(marker){revealRecord(document.getElementById('fiche-'+marker.dataset.entry),true);}
+function openRecord(marker){if(marker.dataset.alertId){revealVigilance(document.getElementById('vigilance-'+marker.dataset.alertId),true);return;}revealRecord(document.getElementById('fiche-'+marker.dataset.entry),true);}
 markers.forEach(marker=>{
   marker.addEventListener('click',event=>{event.stopPropagation();openRecord(marker);});
   marker.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openRecord(marker);}});
@@ -211,7 +257,7 @@ filterReset.addEventListener('click',()=>{clearFilters();select.focus({preventSc
 previous.addEventListener('click',()=>goToPage(currentPage-1));
 next.addEventListener('click',()=>goToPage(currentPage+1));
 hideRegistry();
-filterRecords();
+filterRecords();lastAlertStates=vigilanceCards.map(card=>alertState(card.dataset)).join('|');
 if('ResizeObserver' in window)new ResizeObserver(renderClusters).observe(map);
 else window.addEventListener('resize',renderClusters);
 const navigation=Array.from(document.querySelectorAll('.t-nav a'));
@@ -228,6 +274,9 @@ function followHash(){
     const wasHidden=registry.hidden;
     showRegistry();
     if(wasHidden)registry.scrollIntoView({block:'start',behavior:'auto'});
+  }else if(hash.startsWith('#vigilance-')&&hash!=='#vigilance-territoriale'){
+    revealVigilance(document.getElementById(hash.slice(1)));
+  }else if(hash==='#vigilance-territoriale'){vigilancePanel.open=true;
   }else if(hash.startsWith('#fiche-')){
     revealRecord(document.getElementById(hash.slice(1)));
   }

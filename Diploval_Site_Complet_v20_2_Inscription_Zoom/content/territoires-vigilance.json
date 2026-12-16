@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "annay-collecte-solidaire-decembre-2026",
+      "kind": "solidarite",
+      "status": "active",
+      "area": "Annay-sous-Lens · Pas-de-Calais",
+      "region_code": "32",
+      "title": "Collecte de produits de première nécessité",
+      "description": "La commune et l’association Brisons les silences, Osons organisent une collecte de denrées non périssables et de produits d’hygiène du 16 novembre au 18 décembre 2026 pour constituer des paniers destinés aux personnes en difficulté.",
+      "first_published": "2026-12-16",
+      "last_verified_at": "2026-12-16T11:46:00Z",
+      "valid_until": "2026-12-17T19:00:00Z",
+      "ends_at": "2026-12-18T16:00:00Z",
+      "sources": [
+        {
+          "label": "Mairie d’Annay-sous-Lens — Appel à la solidarité",
+          "url": "https://www.annaysouslens.fr/actualites/appel-a-la-solidarite/",
+          "consulted_date": "2026-12-16"
+        }
+      ],
+      "help": {
+        "text": "Remettre des produits d’hygiène ou des aliments non périssables au point de collecte de la mairie pendant ses heures d’ouverture. Vérifier les modalités avant le déplacement.",
+        "url": "https://www.annaysouslens.fr/actualites/appel-a-la-solidarite/"
+      },
+      "lat": 50.4628,
+      "lon": 2.8855,
+      "geo_url": "https://mapcarta.com/fr/18420774"
+    },
+    {
+      "id": "lyon-pollution-atmospherique-decembre-2026",
+      "kind": "air",
+      "status": "closed",
+      "area": "Lyon · Métropole de Lyon",
+      "region_code": "84",
+      "title": "Épisode de pollution atmosphérique : levée des restrictions de circulation",
+      "description": "Une alerte de pollution avait été déclenchée le 4 décembre. La Ville de Lyon a indiqué le 8 décembre que les restrictions temporaires de circulation seraient levées dès le lendemain.",
+      "first_published": "2026-12-16",
+      "source_date": "2026-12-08",
+      "last_verified_at": "2026-12-16T11:46:00Z",
+      "status_note": "Les mesures temporaires liées à cet épisode sont levées selon la communication municipale. Cette notice ne décrit pas la qualité actuelle de l’air.",
+      "sources": [
+        {
+          "label": "Ville de Lyon — Mise en place de la circulation différenciée, mise à jour du 8 décembre",
+          "url": "https://www.lyon.fr/actualite/mobilites/mise-en-place-de-la-circulation-differenciee",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
