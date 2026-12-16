@@ -1,0 +1,50 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const categories={initiative:'Initiative locale',elu:'Contribution d’un élu',proposition:'Proposition citoyenne',problematique:'Problématique territoriale'};
+const bounds={"11":[1.44645,48.12054,3.55851,49.24131],"24":[0.05297,46.34719,3.12857,48.94105],"27":[2.84519,46.15594,7.14346,48.39939],"28":[-1.94808,48.17989,1.80268,50.07203],"32":[1.38065,48.83944,4.2557,51.089],"44":[3.38336,47.42022,8.23334,50.16912],"52":[-2.62341,46.26651,0.91665,48.56799],"53":[-5.14026,47.2784,-1.01577,48.90064],"75":[-1.79235,42.77752,2.61157,47.17576],"76":[-0.32717,42.33305,4.84555,45.04669],"84":[2.06291,44.11538,7.18589,46.80401],"93":[4.23028,42.98181,7.71881,45.12685],"94":[8.53514,41.33363,9.55996,43.02766],"01":[-61.80958,15.8321,-61.00208,16.51429],"02":[-61.22927,14.38867,-60.80949,14.87878],"03":[-54.60155,2.11132,-51.61907,5.74816],"04":[55.21653,-21.38936,55.83668,-20.87174],"06":[45.01833,-13.00526,45.29999,-12.63659]};
+const overseas=['01','02','03','04','06'];
+const extra=['COM-BL','COM-MF','COM-PM','COM-PF','COM-WF','NC'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>d?d.split('-').reverse().join('/'):'date de publication non précisée';
+const iso=d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!Number.isNaN(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d;
+function url(s){const u=new URL(s);if(u.protocol!=='https:')throw Error('Source non HTTPS : '+s);return esc(u.href);}
+function point(e){
+  if(!bounds[e.region_code]||e.lat==null||e.lon==null)return null;
+  let x,y;
+  const i=overseas.indexOf(e.region_code);
+  if(i>=0){const [a,b,c,d]=bounds[e.region_code];const scale=Math.min(60/(c-a),30/(d-b));x=45+i*97+(e.lon-(a+c)/2)*scale;y=452-(e.lat-(b+d)/2)*scale;}
+  else{x=30+(e.lon+5.4)*28.3;y=12+(51.3-e.lat)*41;}
+  return [x,y];
+}
+function attrs(e){return ' data-region-code="'+esc(e.region_code)+'" data-category="'+esc(e.category)+'" data-publication-date="'+esc(e.publication_date)+'"';}
+function source(s){return '<li><a href="'+url(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a> · '+(s.date?fmt(s.date):'consulté le '+fmt(s.consulted_date))+'</li>';}
+function card(e){return '<article class="t-record" id="fiche-'+esc(e.id)+'" tabindex="-1"'+attrs(e)+'><div class="t-record-meta"><span class="t-dot"></span>'+esc(categories[e.category])+' · '+esc(e.origin)+' · '+fmt(e.publication_date)+'</div><p class="t-record-place">'+esc(e.commune)+' · '+esc(e.department)+(e.department===e.region?'':' · '+esc(e.region))+'</p><h3>'+esc(e.title)+'</h3><p class="t-record-status">'+esc(e.theme)+' — '+esc(e.status)+'</p><p>'+esc(e.facts)+'</p><details><summary>Analyse, suivi et sources</summary><h4>Lecture de Diploval</h4><p>'+esc(e.analysis)+'</p><h4>À suivre</h4><p>'+esc(e.followup)+'</p><h4>Sources publiques</h4><ul>'+e.sources.map(source).join('')+'</ul>'+(e.geo_url?'<p><a href="'+url(e.geo_url)+'" target="_blank" rel="noopener noreferrer">Repère géographique : commune</a></p>':'')+'</details></article>';}
+function replaceBlock(h,name,value){const start='<!--territory-'+name+':start-->',end='<!--territory-'+name+':end-->';const a=h.indexOf(start),b=h.indexOf(end);if(a<0||b<a)throw Error('Bloc territorial manquant : '+name);return h.slice(0,a+start.length)+value+h.slice(b);}
+export function generateTerritoires(root){
+  const data=JSON.parse(fs.readFileSync(path.join(root,'content/territoires.json'),'utf8'));
+  if(data.version!==1||!Array.isArray(data.entries))throw Error('Registre territorial invalide');
+  const ids=new Set();
+  for(const e of data.entries){
+    if(!/^[a-z0-9-]+$/.test(e.id)||ids.has(e.id)||!iso(e.publication_date)||!Object.hasOwn(categories,e.category)||(!Object.hasOwn(bounds,e.region_code)&&!extra.includes(e.region_code)))throw Error('Fiche territoriale invalide : '+e.id);
+    ids.add(e.id);
+    for(const k of ['commune','department','region','origin','theme','title','status','facts','analysis','followup'])if(typeof e[k]!=='string'||!e[k].trim())throw Error('Champ absent : '+e.id+' '+k);
+    if(!Array.isArray(e.sources)||!e.sources.length)throw Error('Source absente : '+e.id);
+    for(const s of e.sources){url(s.url);if(!s.label||!(s.date?iso(s.date):iso(s.consulted_date)))throw Error('Source invalide : '+e.id);}
+    if(e.geo_url)url(e.geo_url);
+    if(e.lat!=null||e.lon!=null){if(!Number.isFinite(e.lat)||!Number.isFinite(e.lon)||Math.abs(e.lat)>90||Math.abs(e.lon)>180||!e.geo_url)throw Error('Coordonnées invalides : '+e.id);const b=bounds[e.region_code];if(b&&(e.lon<b[0]-.05||e.lon>b[2]+.05||e.lat<b[1]-.05||e.lat>b[3]+.05))throw Error('Coordonnées hors région : '+e.id);}
+  }
+  const entries=[...data.entries].sort((a,b)=>b.publication_date.localeCompare(a.publication_date)||a.commune.localeCompare(b.commune,'fr'));
+  const dates=[...new Set(entries.map(e=>e.publication_date))];
+  const taken=[];
+  const markers=entries.map(e=>{const p=point(e);if(!p)return '';let [x,y]=p; // slight display separation for neighboring points, anchored at commune scale
+    for(let i=1;taken.some(([a,b])=>Math.hypot(a-x,b-y)<12)&&i<25;i++){const angle=i*2.39996323,r=4+3*Math.sqrt(i);x=p[0]+Math.cos(angle)*r;y=p[1]+Math.sin(angle)*r;} taken.push([x,y]);
+    const label=esc(e.commune+' — '+categories[e.category]+' — '+e.title);
+    return '<g class="t-map-marker" data-entry="'+esc(e.id)+'"'+attrs(e)+' role="button" tabindex="0" aria-label="'+label+'" transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><title>'+label+'</title><circle class="t-marker-hit" r="13"/><circle class="t-marker-dot" r="5.5"/></g>';}).join('');
+  const file=path.join(root,'territoires/index.html');let h=fs.readFileSync(file,'utf8');
+  h=replaceBlock(h,'markers',markers);
+  h=replaceBlock(h,'records',entries.map(card).join('\n'));
+  h=replaceBlock(h,'editions',dates.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join(''));
+  h=replaceBlock(h,'date',dates.length?'Dernière édition : '+fmt(dates[0])+' · '+entries.length+' fiche'+(entries.length===1?'':'s')+' au registre':'Aucune édition publiée.');
+  fs.writeFileSync(file,h);
+  console.log('Registre territorial : '+entries.length+' fiches, '+dates.length+' éditions.');
+}

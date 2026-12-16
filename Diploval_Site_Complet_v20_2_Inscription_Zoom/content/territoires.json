@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "martel-budget-participatif-2026",
+      "publication_date": "2026-12-16",
+      "commune": "Martel",
+      "department": "Lot",
+      "region": "Occitanie",
+      "region_code": "76",
+      "lat": 44.9367,
+      "lon": 1.6087,
+      "geo_url": "https://www.voldoiseau.com/commune/martel/",
+      "category": "initiative",
+      "origin": "Veille publique",
+      "theme": "Démocratie locale",
+      "title": "Un premier budget participatif pour les habitants",
+      "status": "Appel à idées en cours",
+      "facts": "La commune lance son budget participatif 2026–2027 : une enveloppe de 5 000 à 10 000 € TTC pour un ou deux projets, proposés par les habitants dès 16 ans. Les idées sont attendues jusqu’au 31 décembre 2026. L’examen de faisabilité, le vote et la sélection sont prévus en 2027.",
+      "analysis": "Cette démarche peut donner aux habitants une prise concrète sur des décisions locales, à condition que la sélection soit transparente et que les projets restent réalisables.",
+      "followup": "Suivre la participation, les critères de sélection et la réalisation des projets retenus. Les résultats ne sont pas encore connus.",
+      "sources": [
+        {
+          "label": "Mairie de Martel — Budget participatif",
+          "url": "https://www.martel.fr/budget-participatif",
+          "date": null,
+          "consulted_date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "agnin-chantiers-eau-biodiversite-2027",
+      "publication_date": "2026-12-16",
+      "commune": "Agnin",
+      "department": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "region_code": "84",
+      "lat": 45.341,
+      "lon": 4.8574,
+      "geo_url": "https://www.voldoiseau.com/commune/agnin/",
+      "category": "initiative",
+      "origin": "Veille publique",
+      "theme": "Eau et biodiversité",
+      "title": "Des chantiers participatifs pour l’eau et le vivant",
+      "status": "Chantier annoncé",
+      "facts": "Entre Bièvre et Rhône et PRELE annoncent des chantiers citoyens dans un programme d’hydrologie régénérative. À Agnin, une intervention est prévue le 16 janvier 2027, avec des plantations de haies et des aménagements favorisant l’infiltration de l’eau.",
+      "analysis": "Associer les habitants à des aménagements paysagers peut faciliter la compréhension des enjeux liés à l’eau et à la biodiversité, et favoriser le partage de méthodes entre communes.",
+      "followup": "Vérifier la tenue du chantier, les surfaces réellement aménagées et les effets observés dans la durée.",
+      "sources": [
+        {
+          "label": "Mairie de Vernioz — annonce des chantiers participatifs",
+          "url": "https://vernioz.fr/2026/11/03/chantiers-participatifs-de-plantation-mobilisons-nous-pour-leau-et-la-biodiversite/",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "id": "vouvant-acces-soins-2026",
+      "publication_date": "2026-12-16",
+      "commune": "Vouvant",
+      "department": "Vendée",
+      "region": "Pays de la Loire",
+      "region_code": "52",
+      "lat": 46.5724,
+      "lon": -0.7699,
+      "geo_url": "https://www.voldoiseau.com/commune/vouvant/",
+      "category": "problematique",
+      "origin": "Veille publique",
+      "theme": "Santé et services de proximité",
+      "title": "Accès aux soins : quelle coordination territoriale ?",
+      "status": "Décision rapportée ; ouverture progressive",
+      "facts": "Selon Ouest-France du 15 décembre, le conseil communautaire a voté le 14 décembre l’acquisition de la maison de santé de Vouvant pour 568 221 €. Des infirmiers s’y sont installés le 12 décembre selon le journal ; l’arrivée de deux médecins est annoncée, sans confirmation à ce stade. Par ailleurs, la chambre régionale des comptes recommande de définir une stratégie intercommunale de soutien aux soins de premier recours.",
+      "analysis": "Le cas illustre la nécessité d’articuler les investissements locaux et intercommunaux avec les besoins des habitants, notamment dans les petites communes.",
+      "followup": "Vérifier l’ouverture effective des consultations, l’accès aux soins et les modalités de coordination entre collectivités.",
+      "sources": [
+        {
+          "label": "Ouest-France — décision communautaire rapportée",
+          "url": "https://www.ouest-france.fr/sante/ne-nous-opposons-pas-sur-un-tel-sujet-en-vendee-le-rachat-dune-maison-de-sante-par-la-communaute-de-communes-suscite-lemoi-des-elus-adfdbaba-f861-11f1-8d3c-6c4c1e8f88a2",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Chambre régionale des comptes — rapport sur le Pays de Fontenay-Vendée",
+          "url": "https://www.ccomptes.fr/sites/default/files/2026-12/ROD%202026-234%20CC_Pays_Fontenay-Vendee.pdf#page=36",
+          "date": null,
+          "consulted_date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "sainte-suzanne-eau-bras-pistolet-2026",
+      "publication_date": "2026-12-16",
+      "commune": "Sainte-Suzanne",
+      "department": "La Réunion",
+      "region": "La Réunion",
+      "region_code": "04",
+      "lat": -20.9056,
+      "lon": 55.6075,
+      "geo_url": "https://www.voldoiseau.com/commune/sainte-suzanne-974/",
+      "category": "problematique",
+      "origin": "Veille publique",
+      "theme": "Eau et services essentiels",
+      "title": "Une enquête publique sur l’alimentation en eau potable",
+      "status": "Enquête publique en cours",
+      "facts": "Une enquête publique complémentaire sur les servitudes liées à un projet de canalisation d’eau potable dans le secteur de Bras-Pistolet est annoncée à Sainte-Suzanne, du 9 au 23 décembre 2026. Il s’agit d’une étape de procédure, non d’une confirmation de réalisation des travaux.",
+      "analysis": "L’accès à l’eau, les contraintes foncières et la participation du public doivent être examinés ensemble. Les solutions techniques peuvent avoir des effets différents selon les territoires.",
+      "followup": "Consulter les modalités officielles de participation et suivre la suite de l’enquête ainsi que les décisions sur le projet.",
+      "sources": [
+        {
+          "label": "Préfecture de La Réunion — avis d’enquête publique",
+          "url": "https://www.reunion.gouv.fr/Publications/Participation-du-public/Avis-d-ouverture-d-enquete-publique/Projet-de-realisation-d-une-canalisation-d-eau-potable-sur-le-secteur-Bras-Pistolet2",
+          "date": null,
+          "consulted_date": "2026-12-16"
+        },
+        {
+          "label": "Sooyoos — avis d’enquête reproduit",
+          "url": "https://sooyoos.org/enquete/414644",
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}

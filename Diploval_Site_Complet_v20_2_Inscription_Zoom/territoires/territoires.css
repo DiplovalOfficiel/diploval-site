@@ -104,3 +104,35 @@ img{display:block;max-width:100%;height:auto}
 .t-email-link{margin-block:3px}
 .t-email-link span{margin-left:7px}
 @media(max-width:520px){.t-contact-card{padding:14px 12px}.t-detail .t-contact-card h3{font-size:21px}.t-email-choices{grid-template-columns:1fr}.t-email-link.t-button{width:100%}}
+
+/* Registre territorial et filtres : les couleurs catégorisent, elles ne hiérarchisent pas. */
+[data-category="initiative"]{--category-color:#267348}
+[data-category="elu"]{--category-color:#2366aa}
+[data-category="proposition"]{--category-color:#ae7b19}
+[data-category="problematique"]{--category-color:#7a4796}
+.t-map-marker{cursor:pointer;outline:none}
+.t-map-marker .t-marker-hit{fill:transparent;pointer-events:all}
+.t-map-marker .t-marker-dot{fill:var(--category-color);stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.t-map-marker:hover .t-marker-dot,.t-map-marker:focus-visible .t-marker-dot{stroke:#0a2745;stroke-width:3}
+.t-map-marker[hidden],.t-record[hidden],[hidden]{display:none!important}
+.t-filter{margin-top:12px}
+.t-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;list-style:none;padding:0;margin:15px 0 7px;font:13px/1.35 var(--sans)}
+.t-legend li{display:flex;align-items:center;gap:7px}
+.t-dot{display:inline-block;width:11px;height:11px;flex-shrink:0;border-radius:50%;background:var(--category-color);box-shadow:0 0 0 1px #fff,0 0 0 2px var(--category-color)}
+.t-explore-copy .t-filter-note{font-size:12px;color:#516254;margin:5px 0}
+.t-registry-intro{max-width:85ch;font:16px/1.6 var(--sans)}
+.t-registry-date{color:#5d5c53;font:600 14px/1.4 var(--sans)}
+.t-records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.t-record{background:#fffdf8;border:1px solid var(--line);border-left:4px solid var(--category-color);border-radius:5px;padding:18px;scroll-margin-top:16px;min-width:0}
+.t-record:focus{outline:2px solid var(--category-color);outline-offset:3px}
+.t-record-meta{font:600 12px/1.5 var(--sans);color:#4b5c5b;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.t-record h3{margin:0 0 8px;font-size:23px;line-height:1.2;color:var(--navy)}
+.t-record .t-record-place{font:600 14px/1.4 var(--sans);margin:3px 0 6px}
+.t-record p{font:15px/1.55 var(--sans);margin:9px 0}
+.t-record .t-record-status{font:600 13px/1.4 var(--sans);color:#334a48;background:#f0f0e9;border-radius:3px;padding:6px 9px;display:inline-block;margin:3px 0}
+.t-record details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;font:14px/1.55 var(--sans)}
+.t-record summary{cursor:pointer;font-weight:700;color:var(--navy)}
+.t-record h4{font:700 14px/1.35 var(--sans);margin:15px 0 4px;color:var(--navy)}
+.t-record ul{margin:4px 0;padding-left:19px;overflow-wrap:anywhere}
+.t-record a{text-decoration:underline;text-underline-offset:2px;color:var(--navy)}
+@media(max-width:700px){.t-records{grid-template-columns:1fr}.t-record{padding:15px}.t-record h3{font-size:21px}}
