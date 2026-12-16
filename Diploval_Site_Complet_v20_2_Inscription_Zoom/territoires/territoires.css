@@ -245,3 +245,10 @@ body:has(dialog[open]){overflow:hidden}
 .t-footer-email:hover,.t-footer-legal button:hover{color:var(--gold-dark);text-decoration-thickness:2px}
 .t-mission .t-button.t-light{background:#faf8f3;color:#29483d;border-color:#faf8f3}
 .t-mission .t-button.t-light:hover{background:#e9e7d2;border-color:#e9e7d2}
+
+/* Identité propre à Diploval Territoires, avec le logo officiel décliné. */
+.t-top{min-height:112px;padding-block:6px}
+.t-brand{flex:0 1 232px;min-width:0}
+.t-brand img{width:232px;height:auto;max-height:132px;object-fit:contain;mix-blend-mode:multiply}
+.t-footer-brand img{max-width:275px}
+@media(max-width:520px){.t-top{min-height:88px;gap:12px;padding-block:5px}.t-brand{flex:0 1 174px;min-width:0}.t-brand img{width:100%;height:auto;max-height:100px}.t-back{font-size:clamp(12px,3.3vw,14px)}.t-footer-brand img{max-width:250px}}
