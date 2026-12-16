@@ -5,6 +5,7 @@ Run against the actual public homepage and its CSS/JS using local Chromium.
 """
 from pathlib import Path
 import os
+import json
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("DIPLOVAL_LAYOUT_URL", "http://127.0.0.1:8765/")
@@ -342,7 +343,7 @@ def check_world_watch(browser, width, failures):
                 failures.append(prefix + " emplacement systémique incorrect")
             disclosure = systemic.locator(".ww-systemic-case details").first
             disclosure.locator("summary").click()
-            if disclosure.locator(".ww-systemic-interaction").count() != 6 or not disclosure.locator(".ww-systemic-interaction").last.is_visible():
+            if disclosure.locator(".ww-systemic-interaction").count() != len(json.loads((Path(__file__).resolve().parents[1] / "Diploval_Site_Complet_v20_2_Inscription_Zoom/content/world-watch-systemic.json").read_text(encoding="utf-8"))["cases"][0]["interactions"]) or not disclosure.locator(".ww-systemic-interaction").last.is_visible():
                 failures.append(prefix + " interactions incomplètes")
             if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
                 failures.append(prefix + " débordement horizontal du panneau ouvert")
@@ -520,6 +521,41 @@ def check_world_watch(browser, width, failures):
         page.locator("#world-reset").click()
         if cards.filter(visible=True).count() != min(6,total) or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != total or svg.get_attribute("viewBox") != "0 0 720 360":
             failures.append(prefix + " vue initiale incorrecte")
+        # Map legend must describe the actual marker fills and support direct filtering.
+        palette_ok = page.evaluate("""() => [...document.querySelectorAll('[data-world-pin]')].every(p => {
+            const key = document.querySelector('[data-ww-map-filter="'+p.dataset.worldLevel+'"]');
+            return key && getComputedStyle(p.querySelector('.ww-dot')).fill === getComputedStyle(key,'::before').backgroundColor;
+        })""")
+        if not palette_ok:
+            failures.append(prefix + " couleurs de légende et repères divergentes")
+        recent_count = page.locator('.ww-pin.ww-recent').count()
+        for level, expected in (("1", len(red)), ("2", 0), ("3", 0), ("none", total-len(red)), ("recent",recent_count), ("all",total)):
+            control = page.locator(f'[data-ww-map-filter="{level}"]')
+            control.click()
+            if control.get_attribute("aria-pressed") != "true" or page.locator('[data-world-pin]:not(.ww-pin-hidden)').count() != expected or cards.filter(visible=True).count() != min(6,expected):
+                failures.append(prefix + " filtre de légende incorrect: " + level)
+        if page.locator('[data-ww-filter-count="all"]').inner_text() != str(total):
+            failures.append(prefix + " compteurs de légende incorrects")
+        # A map pin can be selected unambiguously even when nearby markers overlap.
+        near_id = svg.evaluate("""el => {
+            const pins=[...el.querySelectorAll('[data-world-pin]')], scale=Math.abs(el.getScreenCTM().a);
+            const p=pins.find(a=>pins.some(b=>a!==b&&Math.hypot(+a.dataset.x-+b.dataset.x,+a.dataset.y-+b.dataset.y)*scale<=26));
+            return p?.dataset.worldPin;
+        }""")
+        if near_id:
+            close_pin = page.locator(f'[data-world-pin="{near_id}"]')
+            close_pin.focus()
+            page.keyboard.press("Enter")
+            neighbors = page.locator("#ww-map-nearby-options button")
+            if not page.locator("#ww-map-nearby").is_visible() or neighbors.count() < 2:
+                failures.append(prefix + " accès aux repères proches absent")
+            else:
+                other = page.locator('#ww-map-nearby-options button[aria-pressed="false"]').first
+                other_id = other.get_attribute("data-nearby-pin")
+                other.click()
+                if page.locator("#ww-map-open").get_attribute("href") != "#ww-"+other_id:
+                    failures.append(prefix + " sélection d’un repère proche inopérante")
+        page.locator("#world-reset").click()
         entry_more = page.locator("#ww-entry-more")
         if entry_more.is_visible():
             entry_more.click()
@@ -546,8 +582,18 @@ def check_world_watch(browser, width, failures):
         q.fill("AFR-01")
         pin = page.locator('[data-world-pin="AFR-01"]')
         if pin.count() == 1:
+            baseline_fill = pin.locator(".ww-dot").evaluate("el => getComputedStyle(el).fill")
             pin.focus()
             page.keyboard.press("Enter")
+            if pin.locator(".ww-dot").evaluate("el => getComputedStyle(el).fill") != baseline_fill or pin.locator(".ww-selection-ring").evaluate("el => getComputedStyle(el).visibility") != "visible":
+                failures.append(prefix + " sélection qui efface la couleur du niveau")
+            if width > 650:
+                dot = pin.locator(".ww-dot")
+                dot.scroll_into_view_if_needed()
+                box = dot.bounding_box()
+                page.mouse.move(box["x"]+box["width"]/2, box["y"]+box["height"]/2)
+                if dot.evaluate("el => getComputedStyle(el).fill") != baseline_fill:
+                    failures.append(prefix + " changement de couleur au survol")
             if not page.locator('#ww-map-open').is_visible() or page.locator('#ww-map-open').get_attribute('href') != '#ww-AFR-01':
                 failures.append(prefix + " sélection clavier du repère inopérante")
             page.locator('#ww-map-open').click()
