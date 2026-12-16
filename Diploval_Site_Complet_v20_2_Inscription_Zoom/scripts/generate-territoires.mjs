@@ -35,9 +35,7 @@ export function generateTerritoires(root){
   }
   const entries=[...data.entries].sort((a,b)=>b.publication_date.localeCompare(a.publication_date)||a.commune.localeCompare(b.commune,'fr'));
   const dates=[...new Set(entries.map(e=>e.publication_date))];
-  const taken=[];
-  const markers=entries.map(e=>{const p=point(e);if(!p)return '';let [x,y]=p; // slight display separation for neighboring points, anchored at commune scale
-    for(let i=1;taken.some(([a,b])=>Math.hypot(a-x,b-y)<12)&&i<25;i++){const angle=i*2.39996323,r=4+3*Math.sqrt(i);x=p[0]+Math.cos(angle)*r;y=p[1]+Math.sin(angle)*r;} taken.push([x,y]);
+  const markers=entries.map(e=>{const p=point(e);if(!p)return '';const [x,y]=p;
     const label=esc(e.commune+' — '+categories[e.category]+' — '+e.title);
     return '<g class="t-map-marker" data-entry="'+esc(e.id)+'"'+attrs(e)+' role="button" tabindex="0" aria-label="'+label+'" transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><title>'+label+'</title><circle class="t-marker-hit" r="13"/><circle class="t-marker-dot" r="5.5"/></g>';}).join('');
   const file=path.join(root,'territoires/index.html');let h=fs.readFileSync(file,'utf8');

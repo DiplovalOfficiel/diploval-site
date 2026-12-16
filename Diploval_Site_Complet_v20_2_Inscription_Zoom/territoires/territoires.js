@@ -4,25 +4,130 @@ const category=document.getElementById('category-choice');
 const edition=document.getElementById('edition-choice');
 const title=document.getElementById('region-title');
 const message=document.getElementById('region-message');
+const map=document.getElementById('region-map');
+const viewLabel=document.getElementById('map-view-label');
+const reset=document.getElementById('map-reset');
+const clusterLayer=document.getElementById('territory-clusters');
+const clusterPanel=document.getElementById('cluster-panel');
+const clusterList=document.getElementById('cluster-list');
+const clusterTitle=document.getElementById('cluster-title');
+const clusterClose=document.getElementById('cluster-close');
 const regions=Array.from(document.querySelectorAll('.map-region'));
 const records=Array.from(document.querySelectorAll('.t-record'));
 const markers=Array.from(document.querySelectorAll('.t-map-marker'));
 const empty=document.getElementById('no-territory-records');
+const NS='http://www.w3.org/2000/svg';
+const national=[0,0,480,475];
+const coords=markers.map(marker=>{
+  const [x,y]=marker.getAttribute('transform').match(/translate\(([^ ]+) ([^)]+)\)/).slice(1).map(Number);
+  return {marker,x,y};
+});
+let mapView=national;
+let visiblePoints=[];
+let activeClusterTrigger=null;
+function svgNode(name,attrs){const node=document.createElementNS(NS,name);for(const [k,v] of Object.entries(attrs))node.setAttribute(k,String(v));return node;}
+// Keep centers separated by a screen-space distance, without moving any actual commune.
+function clusterPoints(points,distance){
+  const groups=[];
+  for(const p of points){
+    let best=null, nearest=distance;
+    for(const g of groups){const d=Math.hypot(p.x-g.x,p.y-g.y);if(d<nearest){best=g;nearest=d;}}
+    if(best)best.members.push(p);
+    else groups.push({x:p.x,y:p.y,members:[p]});
+  }
+  return groups;
+}
+function closeCluster(restoreFocus=false){
+  clusterPanel.hidden=true;clusterList.replaceChildren();
+  if(restoreFocus&&activeClusterTrigger?.isConnected)activeClusterTrigger.focus();
+  else if(restoreFocus)reset.focus();
+  activeClusterTrigger=null;
+}
+function showCluster(members,trigger){
+  const codes=new Set(members.map(p=>p.marker.dataset.regionCode));
+  activeClusterTrigger=trigger;
+  if(!select.value&&codes.size===1){const code=[...codes][0];setRegion(code);activeClusterTrigger=null;}
+  const points=members.filter(p=>visiblePoints.includes(p));
+  if(!points.length)return;
+  clusterList.replaceChildren();
+  clusterTitle.textContent=points.length+' fiches regroupées';
+  for(const p of points){
+    const button=document.createElement('button');button.type='button';button.className='t-cluster-record';
+    const dot=document.createElement('span');dot.className='t-dot';dot.dataset.category=p.marker.dataset.category;dot.setAttribute('aria-hidden','true');
+    const label=document.createElement('span');label.textContent=p.marker.getAttribute('aria-label');
+    button.append(dot,label);button.addEventListener('click',()=>openRecord(p.marker));clusterList.append(button);
+  }
+  clusterPanel.hidden=false;clusterList.querySelector('button').focus({preventScroll:true});
+  clusterPanel.scrollIntoView({block:'nearest',behavior:'auto'});
+}
+function renderClusters(){
+  const scale=Math.min(map.clientWidth/mapView[2],map.clientHeight/mapView[3]);
+  if(!Number.isFinite(scale)||scale<=0)return;
+  const unit=1/scale;
+  clusterLayer.replaceChildren();
+  for(const p of coords)p.marker.setAttribute('hidden','');
+  for(const g of clusterPoints(visiblePoints,32*unit)){
+    if(g.members.length===1){
+      const p=g.members[0];p.marker.setAttribute('transform','translate('+p.x+' '+p.y+') scale('+unit+')');p.marker.removeAttribute('hidden');continue;
+    }
+    const group=svgNode('g',{class:'t-map-cluster',role:'button',tabindex:'0','aria-label':g.members.length+' fiches proches, afficher les fiches',transform:'translate('+g.x+' '+g.y+') scale('+unit+')'});
+    const tip=svgNode('title',{});tip.textContent=g.members.length+' fiches proches';
+    const circle=svgNode('circle',{r:14,class:'t-cluster-circle'});
+    const count=svgNode('text',{'text-anchor':'middle','dominant-baseline':'central',class:'t-cluster-count'});count.textContent=g.members.length>99?'99+':g.members.length;
+    group.append(tip,circle,count);
+    group.addEventListener('click',()=>showCluster(g.members,group));
+    group.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();showCluster(g.members,group);}});
+    clusterLayer.append(group);
+  }
+}
+function updateMapView(){
+  const code=select.value;
+  const region=regions.find(r=>r.dataset.region===code);
+  // Measure the selected shape in the SVG's own coordinate system, independent of current zoom.
+  if(region){
+    const box=region.getBBox();
+    const matrix=map.getCTM().inverse().multiply(region.getCTM());
+    const corners=[new DOMPoint(box.x,box.y),new DOMPoint(box.x+box.width,box.y),new DOMPoint(box.x,box.y+box.height),new DOMPoint(box.x+box.width,box.y+box.height)].map(p=>p.matrixTransform(matrix));
+    const left=Math.min(...corners.map(p=>p.x)),right=Math.max(...corners.map(p=>p.x));
+    const top=Math.min(...corners.map(p=>p.y)),bottom=Math.max(...corners.map(p=>p.y));
+    const relevant=visiblePoints.filter(p=>p.marker.dataset.regionCode===code);
+    const x0=Math.min(left,...relevant.map(p=>p.x)),x1=Math.max(right,...relevant.map(p=>p.x));
+    const y0=Math.min(top,...relevant.map(p=>p.y)),y1=Math.max(bottom,...relevant.map(p=>p.y));
+    const width=x1-x0,height=y1-y0,pad=Math.max(9,Math.max(width,height)*.12);
+    const w=Math.max(width+2*pad,(height+2*pad)*480/475),h=w*475/480;
+    mapView=[(x0+x1-w)/2,(y0+y1-h)/2,w,h];
+  }else mapView=national;
+  map.setAttribute('viewBox',mapView.join(' '));
+  map.classList.toggle('is-regional',Boolean(region));
+  viewLabel.textContent=region?'Vue agrandie : '+select.selectedOptions[0].textContent:code?'Territoire hors carte — fiche(s) dans le registre':'France entière';
+  reset.disabled=!code;
+  for(const r of regions){
+    const selected=r.dataset.region===code;
+    r.setAttribute('aria-pressed',String(selected));
+    r.setAttribute('tabindex',region&&!selected?'-1':'0');
+    if(region&&!selected)r.setAttribute('aria-hidden','true');else r.removeAttribute('aria-hidden');
+  }
+  renderClusters();
+}
 function filterRecords(){
+  closeCluster();
   const code=select.value;
   title.textContent=select.selectedOptions[0].textContent;
   const matches=d=> (!code||d.regionCode===code)&&(!category.value||d.category===category.value)&&(!edition.value||d.publicationDate===edition.value);
-  for(const node of [...records,...markers])node.toggleAttribute('hidden',!matches(node.dataset));
+  for(const node of records)node.toggleAttribute('hidden',!matches(node.dataset));
+  visiblePoints=coords.filter(p=>matches(p.marker.dataset));
   const count=records.filter(node=>!node.hidden).length;
   message.textContent=count? count+' fiche'+(count===1?'':'s')+' documentée'+(count===1?'':'s')+' — cliquez sur un point ou consultez le registre.':'Aucune fiche pour cette sélection.';
   empty.hidden=count!==0;
-  regions.forEach(region=>region.setAttribute('aria-pressed',String(region.dataset.region===code)));
+  updateMapView();
 }
 function setRegion(code){
   if(!Array.from(select.options).some(o=>o.value===code))return;
   select.value=code;filterRecords();
 }
 for(const input of [select,category,edition])input.addEventListener('change',filterRecords);
+reset.addEventListener('click',()=>{setRegion('');select.focus({preventScroll:true});});
+clusterClose.addEventListener('click',()=>closeCluster(true));
 regions.forEach(region=>{
   region.addEventListener('click',()=>setRegion(region.dataset.region));
   region.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();setRegion(region.dataset.region);}});
@@ -39,6 +144,8 @@ markers.forEach(marker=>{
   marker.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openRecord(marker);}});
 });
 filterRecords();
+if('ResizeObserver' in window)new ResizeObserver(renderClusters).observe(map);
+else window.addEventListener('resize',renderClusters);
 const navigation=Array.from(document.querySelectorAll('.t-nav a'));
 function updateNavigation(){
   const hash=location.hash||'#accueil';
