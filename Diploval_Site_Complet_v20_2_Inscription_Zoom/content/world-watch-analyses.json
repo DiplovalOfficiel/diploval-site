@@ -1,15 +1,19 @@
 {
-  "schema_version": "0.3.10",
-  "date": "2026-11-27",
+  "schema_version": "0.3.11",
+  "date": "2026-12-16",
+  "editorial_note": "Réexamen du registre le 16 décembre 2026 ; attributions validées éditorialement sur vérification documentaire assistée ciblée. Les codes sont des appréciations Diploval, distinctes des classifications humanitaires externes. Le suivi régional Proche-Orient conserve son Code One distinct.",
   "analyses": [
     {
       "id": "AFR-01",
       "level": "1",
+      "scope": "Soudan, notamment les zones d’hostilités et d’insécurité alimentaire aiguë",
       "validated_on": "2026-11-27",
-      "summary": "Vigilance critique indépendante : poursuite du conflit armé, atteintes aux civils, désorganisation sanitaire et insécurité alimentaire extrême dans certaines zones.",
-      "living": "Médecins Sans Frontières documente la recrudescence des maladies évitables par vaccination au Darfour. Le rapport FAO–PAM du 27 novembre classe le Soudan parmi les foyers de préoccupation alimentaire maximale et signale un risque de famine dans certaines zones. Cela ne signifie pas que tout le pays est en famine.",
-      "peace": "Le 25 novembre, l’Union africaine a accueilli une proposition de médiation et rappelé la nécessité d’un dialogue inclusif conduit par les Soudanais. Les efforts de médiation ne constituent pas une cessation vérifiée des hostilités.",
-      "assessment": "La convergence des risques militaires, humanitaires et alimentaires justifie le Code One. Les informations sur les zones touchées et l’application des démarches de paix restent à actualiser. Il s’agit d’une appréciation Diploval et non d’une alerte officielle.",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Maintien du Code One : la poursuite du conflit, les difficultés d’accès aux services essentiels et les risques alimentaires convergent. Le rapport prospectif de l’IRC du 15 décembre renforce l’attention portée à ces facteurs.",
+      "living": "La protection des civils, des services de santé et des approvisionnements est prioritaire. Les risques de famine concernent des zones déterminées et ne constituent pas une déclaration de famine nationale.",
+      "peace": "Les efforts de médiation doivent être suivis à partir d’engagements réciproques, d’accès humanitaire effectif et d’une cessation vérifiable des hostilités.",
+      "assessment": "Maintien du seuil critique le 16 décembre. Une décrue exige des engagements vérifiés et une amélioration durable de la protection et de l’accès humanitaire.",
       "sources": [
         {
           "date": "2026-11-04",
@@ -30,26 +34,918 @@
           "date": "2026-11-27",
           "label": "FAO–PAM — Alerte précoce sur l’insécurité alimentaire",
           "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "label": "Associated Press — situation militaire du 15 décembre",
+          "url": "https://apnews.com/article/c1a1013a6eb0f48e6e70d7c9fe85d3e2",
+          "date": "2026-12-15"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-11-27",
+          "from": null,
+          "to": "1",
+          "reason": "La convergence des risques militaires, humanitaires et alimentaires justifie le Code One. Les informations sur les zones touchées et l’application des démarches de paix restent à actualiser. Il s’agit d’une appréciation Diploval et non d’une alerte officielle."
+        },
+        {
+          "date": "2026-12-16",
+          "from": "1",
+          "to": "1",
+          "reason": "Maintien du seuil critique le 16 décembre. Une décrue exige des engagements vérifiés et une amélioration durable de la protection et de l’accès humanitaire."
+        }
+      ],
+      "previous_assessments": [
+        {
+          "id": "AFR-01",
+          "level": "1",
+          "validated_on": "2026-11-27",
+          "summary": "Vigilance critique indépendante : poursuite du conflit armé, atteintes aux civils, désorganisation sanitaire et insécurité alimentaire extrême dans certaines zones.",
+          "living": "Médecins Sans Frontières documente la recrudescence des maladies évitables par vaccination au Darfour. Le rapport FAO–PAM du 27 novembre classe le Soudan parmi les foyers de préoccupation alimentaire maximale et signale un risque de famine dans certaines zones. Cela ne signifie pas que tout le pays est en famine.",
+          "peace": "Le 25 novembre, l’Union africaine a accueilli une proposition de médiation et rappelé la nécessité d’un dialogue inclusif conduit par les Soudanais. Les efforts de médiation ne constituent pas une cessation vérifiée des hostilités.",
+          "assessment": "La convergence des risques militaires, humanitaires et alimentaires justifie le Code One. Les informations sur les zones touchées et l’application des démarches de paix restent à actualiser. Il s’agit d’une appréciation Diploval et non d’une alerte officielle.",
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "label": "MSF — Rétablissement de la vaccination de routine au Darfour",
+              "url": "https://www.msf.org/sudan-routine-immunisation-must-be-restored-darfur"
+            },
+            {
+              "date": "2026-11-17",
+              "label": "ONU au Soudan — Conséquences des frappes pour les civils",
+              "url": "https://sudan.un.org/en/326318-un-report-details-deadly-civilian-impact-surge-drone-strikes"
+            },
+            {
+              "date": "2026-11-25",
+              "label": "Union africaine — Proposition de médiation",
+              "url": "https://www.au.int/en/pressreleases/20261125/statement-chairperson-au-commission-sudan-mediation-proposal"
+            },
+            {
+              "date": "2026-11-27",
+              "label": "FAO–PAM — Alerte précoce sur l’insécurité alimentaire",
+              "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+            }
+          ],
+          "archived_on": "2026-12-16"
         }
       ]
     },
     {
       "id": "AFR-02",
-      "level": null,
-      "summary": "Le rapport FAO–PAM du 27 novembre 2026 classe le Soudan du Sud parmi les foyers de préoccupation alimentaire maximale. Il rappelle une projection antérieure de risque de famine dans quatre comtés du Haut-Nil et du Jonglei jusqu’en juillet 2026, dans un scénario défavorable. Une nouvelle évaluation locale est nécessaire pour préciser le risque actuel. L’évaluation du niveau Diploval reste en cours.",
-      "living": "Les risques alimentaires doivent être appréciés à l’échelle des zones et des populations touchées, en distinguant les données observées, les projections et leur période de validité.",
-      "peace": "Le 27 novembre, l’Union africaine a annoncé l’inauguration du groupe de travail conjoint UA–IGAD–ONU et demandé le respect du cessez-le-feu ainsi que l’application des engagements de transition.",
-      "assessment": "Aucun nouveau code n’est attribué à ce stade.",
+      "level": "2",
+      "scope": "Soudan du Sud : transition, protection et insécurité alimentaire, notamment Jonglei et Grand Pibor",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "La mission UNMISS signale le 14 décembre une aggravation des violences communautaires et des déplacements. La fragilité politique et les perspectives alimentaires défavorables justifient un suivi renforcé.",
+      "living": "Les perspectives de la FAO et du PAM sont préoccupantes. La projection antérieure de risque de famine dans certains comtés avait une période limitée : une mesure locale actualisée demeure nécessaire.",
+      "peace": "Suivre la transition inclusive, le respect du cessez-le-feu et l’appel d’UNMISS à réduire les tensions entre communautés.",
+      "assessment": "Code 2 : convergence sécuritaire, politique et alimentaire. Réexaminer en Code One si l’extension des violences s’accompagne d’une rupture vérifiée de l’assistance ou d’une aggravation aiguë ; décrue si les mesures de paix et de protection deviennent effectives.",
       "sources": [
         {
           "date": "2026-11-27",
-          "label": "FAO–PAM — Alerte précoce sur l’insécurité alimentaire",
-          "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "UNMISS — appel à la désescalade à Jonglei et dans le Grand Pibor",
+          "url": "https://unmiss.unmissions.org/en/press-releases/press-release-unmiss-calls-for-de-escalation-amid-tensions-in-jonglei-state-and-the-greater-pibor-administrative-area"
+        },
+        {
+          "label": "UNMISS — intervention au RJMEC le 10 décembre",
+          "url": "https://unmiss.unmissions.org/en/press-releases/statement-by-anita-kiki-gbeho-srsg-and-head-of-unmiss-to-rjmec-5th-extraordinary-meeting-10-december-2026-as-delivered",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "RJMEC — compte rendu du 11 décembre",
+          "url": "https://www.jmecsouthsudan.org/index.php/media-center/news/item/841-rjmec-cautions-south-sudan-s-peace-remains-stable-but-fragile-calls-for-adherence-to-the-r-arcss-safeguards",
+          "date": "2026-12-11"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-11-27",
+          "from": null,
+          "to": null,
+          "reason": "Aucun nouveau code n’est attribué à ce stade."
+        },
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence sécuritaire, politique et alimentaire. Réexaminer en Code One si l’extension des violences s’accompagne d’une rupture vérifiée de l’assistance ou d’une aggravation aiguë ; décrue si les mesures de paix et de protection deviennent effectives."
+        }
+      ],
+      "previous_assessments": [
+        {
+          "id": "AFR-02",
+          "level": null,
+          "summary": "Le rapport FAO–PAM du 27 novembre 2026 classe le Soudan du Sud parmi les foyers de préoccupation alimentaire maximale. Il rappelle une projection antérieure de risque de famine dans quatre comtés du Haut-Nil et du Jonglei jusqu’en juillet 2026, dans un scénario défavorable. Une nouvelle évaluation locale est nécessaire pour préciser le risque actuel. L’évaluation du niveau Diploval reste en cours.",
+          "living": "Les risques alimentaires doivent être appréciés à l’échelle des zones et des populations touchées, en distinguant les données observées, les projections et leur période de validité.",
+          "peace": "Le 27 novembre, l’Union africaine a annoncé l’inauguration du groupe de travail conjoint UA–IGAD–ONU et demandé le respect du cessez-le-feu ainsi que l’application des engagements de transition.",
+          "assessment": "Aucun nouveau code n’est attribué à ce stade.",
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "label": "FAO–PAM — Alerte précoce sur l’insécurité alimentaire",
+              "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/"
+            },
+            {
+              "date": "2026-11-27",
+              "label": "Union africaine — Dialogue inclusif et transition au Soudan du Sud",
+              "url": "https://www.au.int/en/pressreleases/20261127/auc-chairperson-calls-commitment-advance-peace-southsudan"
+            }
+          ],
+          "archived_on": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "AFR-03",
+      "level": "1",
+      "scope": "Est de la RDC : Sud-Kivu, Nord-Kivu et Ituri ; risque de propagation dans les Grands Lacs sans extension automatique du code à toute la région",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Passage au Code One pour la situation documentée dans l’est de la RDC : OCHA signale de nouveaux déplacements et des perturbations de la réponse sanitaire ; la pause humanitaire annoncée au Sud-Kivu n’était pas effective selon la presse locale le 15 décembre.",
+      "living": "Les déplacements, la fermeture ou relocalisation de centres de santé et les risques liés à Ebola compromettent la protection et les soins. Le code concerne les zones identifiées, non tous les États des Grands Lacs.",
+      "peace": "Suivre la mise en œuvre du couloir humanitaire, la protection des civils, les engagements de paix et le mandat de la MONUSCO. Une annonce seule ne constitue pas un cessez-le-feu.",
+      "assessment": "La convergence des violences renouvelées, des déplacements et de la rupture de services essentiels justifie le seuil critique délimité. Réévaluer après une cessation vérifiée des combats et un rétablissement durable de l’assistance.",
+      "sources": [
+        {
+          "date": "2026-12-15",
+          "label": "OCHA — Situation en Afrique de l’Ouest et centrale du 8 au 14 décembre",
+          "url": "https://www.unocha.org/publications/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Actualité.cd — pause humanitaire non concrétisée au Sud-Kivu",
+          "url": "https://actualite.cd/index.php/2026/12/15/fizi-pas-encore-de-pause-humanitaire-les-combats-entre-frn-et-fardc-se-sont-poursuivis"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Conseil de l’Union européenne — mesures restrictives actualisées",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/"
         },
         {
           "date": "2026-11-27",
-          "label": "Union africaine — Dialogue inclusif et transition au Soudan du Sud",
-          "url": "https://www.au.int/en/pressreleases/20261127/auc-chairperson-calls-commitment-advance-peace-southsudan"
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "1",
+          "reason": "La convergence des violences renouvelées, des déplacements et de la rupture de services essentiels justifie le seuil critique délimité. Réévaluer après une cessation vérifiée des combats et un rétablissement durable de l’assistance."
+        }
+      ]
+    },
+    {
+      "id": "AFR-04",
+      "level": "2",
+      "scope": "Sahel central : Mali, Burkina Faso et Niger ; différences nationales conservées",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Les violences prolongées, les besoins de protection et les déplacements se combinent avec l’insécurité alimentaire. Les initiatives diplomatiques de décembre doivent être distinguées des mesures effectives de désescalade.",
+      "living": "Le HCR décrit une crise de protection régionale ; l’impact des aléas climatiques et l’accès à l’aide sont variables selon les pays et les zones.",
+      "peace": "Suivre les canaux CEDEAO–AES, les médiations et la protection des populations, sans déduire d’un rapprochement externe une intervention militaire.",
+      "assessment": "Code 2 à portée régionale : convergence des facteurs humanitaires et sécuritaires. Réexaminer si une extension des hostilités ou une rupture majeure de l’accès aux services est confirmée ; réduire si protection et dialogue s’améliorent durablement.",
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "label": "HCR — crise du Sahel, page consultée le 16 décembre (repères et projections)",
+          "url": "https://www.unhcr.org/emergencies/sahel-emergency"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "label": "AFP via NAMPA — 13 décembre",
+          "url": "https://www.nampa.org/text/23089576",
+          "date": "2026-12-13"
+        },
+        {
+          "label": "Associated Press — rencontre des quatre ministres à Niamey",
+          "url": "https://apnews.com/article/99310429f1ca42effe7cbc6b6ee48ee5",
+          "date": "2026-12-14"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 à portée régionale : convergence des facteurs humanitaires et sécuritaires. Réexaminer si une extension des hostilités ou une rupture majeure de l’accès aux services est confirmée ; réduire si protection et dialogue s’améliorent durablement."
+        }
+      ]
+    },
+    {
+      "id": "AFR-05",
+      "level": "2",
+      "scope": "Nord du Nigeria et bassin du lac Tchad ; appréciation géographique différenciée",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "L’IPC et la FAO–PAM signalent des risques alimentaires élevés dans le nord du Nigeria ; les violences, déplacements et difficultés d’accès aux activités agricoles s’additionnent.",
+      "living": "Les difficultés nutritionnelles et la protection des déplacés nécessitent des réponses localisées. Les arrivées rapportées depuis le Niger ne doivent pas être confondues avec tous les déplacements liés aux conflits.",
+      "peace": "Suivre les mécanismes de coordination transfrontalière et les garanties de protection des populations déplacées.",
+      "assessment": "Code 2 : convergence sécuritaire, nutritionnelle et humanitaire. Le niveau augmente si une rupture localisée de la protection ou de l’accès alimentaire est confirmée et diminue si les conditions s’améliorent durablement.",
+      "sources": [
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "OCHA — Situation en Afrique de l’Ouest et centrale du 8 au 14 décembre",
+          "url": "https://www.unocha.org/publications/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026"
+        },
+        {
+          "date": "2026-12-02",
+          "label": "IPC — malnutrition aiguë et projections pour le nord du Nigeria",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165497/"
+        },
+        {
+          "label": "Reuters — estimation des autorités nigérianes",
+          "url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/",
+          "date": "2026-12-15"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence sécuritaire, nutritionnelle et humanitaire. Le niveau augmente si une rupture localisée de la protection ou de l’accès alimentaire est confirmée et diminue si les conditions s’améliorent durablement."
+        }
+      ]
+    },
+    {
+      "id": "AFR-06",
+      "level": "2",
+      "scope": "Éthiopie : conflits internes, notamment nord du pays ; autres tensions bilatérales suivies séparément",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "L’OIM constate une détérioration de l’environnement humanitaire dans le nord depuis septembre. Des violences persistent et la capacité de réponse est fragilisée.",
+      "living": "Les déplacements prolongés, le manque d’accès à l’eau, à la santé et aux abris, ainsi que les aléas climatiques se cumulent.",
+      "peace": "Préserver les voies de dialogue et l’accès humanitaire ; les responsabilités alléguées dans les atteintes aux civils doivent être établies.",
+      "assessment": "Code 2 : facteurs convergents vérifiés. Réexaminer en cas d’extension rapide des hostilités ou de rupture des services ; décrue en cas d’amélioration durable et vérifiable.",
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "label": "OIM — Ethiopia Response and Recovery Plan 2027",
+          "url": "https://crisisresponse.iom.int/response/ethiopia-response-and-recovery-plan-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "label": "Human Rights Watch — enquête du 11 décembre",
+          "url": "https://www.hrw.org/fr/news/2026/12/11/ethiopie-des-bombardements-illegaux-ont-tue-des-civils-dans-le-sud-du-tigre",
+          "date": "2026-12-11"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : facteurs convergents vérifiés. Réexaminer en cas d’extension rapide des hostilités ou de rupture des services ; décrue en cas d’amélioration durable et vérifiable."
+        }
+      ]
+    },
+    {
+      "id": "AFR-08",
+      "level": "2",
+      "scope": "Somalie : tensions internes et déplacements, dont Baidoa",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Le HCR documente le 15 décembre un nouveau déplacement de population à Baidoa à la suite des affrontements. L’insécurité et les perspectives alimentaires convergent.",
+      "living": "Des familles déplacées nécessitent une protection et une assistance ; les risques de famine doivent être appréciés selon la zone et le scénario.",
+      "peace": "Suivre les démarches fédérales et régionales ainsi que les conditions de retour et d’accès à l’aide.",
+      "assessment": "Code 2 : les combats et besoins humanitaires s’additionnent. Réexaminer en Code One si les hostilités s’étendent ou que la capacité d’assistance se rompt ; décrue si l’accès et la protection s’améliorent.",
+      "sources": [
+        {
+          "date": "2026-12-15",
+          "label": "HCR — alerte sur les déplacements à Baidoa",
+          "url": "https://data.unhcr.org/en/documents/details/125244"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "label": "Associated Press — 13 décembre",
+          "url": "https://apnews.com/article/e8202cde70e97b2a58018542e0bf54c0",
+          "date": "2026-12-13"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : les combats et besoins humanitaires s’additionnent. Réexaminer en Code One si les hostilités s’étendent ou que la capacité d’assistance se rompt ; décrue si l’accès et la protection s’améliorent."
+        }
+      ]
+    },
+    {
+      "id": "AFR-10",
+      "level": "2",
+      "scope": "Nord du Mozambique, Cabo Delgado et zones voisines concernées",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "OCHA documente la reprise des violences et de nouveaux déplacements dans des districts du Cabo Delgado ; les prévisions agricoles et l’insécurité se cumulent.",
+      "living": "Les familles déplacées, dont de nombreux enfants, nécessitent protection, abris, eau et soins. Les difficultés alimentaires varient selon les districts.",
+      "peace": "Suivre les mesures de protection, l’accès humanitaire et les possibilités sûres de retour, sans considérer les annonces de contrôle territorial comme une stabilisation.",
+      "assessment": "Code 2 : convergence entre violence et déplacement. Réexaminer si les nouvelles attaques et l’accès contraint provoquent une rupture majeure ; décrue si la protection s’améliore durablement.",
+      "sources": [
+        {
+          "date": "2026-12-08",
+          "label": "OCHA — Mozambique, bulletin sur les déplacements à Cabo Delgado",
+          "url": "https://www.unocha.org/mozambique"
+        },
+        {
+          "date": "2026-12-02",
+          "label": "ACAPS — profil humanitaire et sécuritaire du Mozambique",
+          "url": "https://www.acaps.org/en/countries/mozambique"
+        },
+        {
+          "date": "2026-12-09",
+          "label": "ReliefWeb — bulletin FEWS NET et actualisations humanitaires",
+          "url": "https://response.reliefweb.int/mozambique/reports"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence entre violence et déplacement. Réexaminer si les nouvelles attaques et l’accès contraint provoquent une rupture majeure ; décrue si la protection s’améliore durablement."
+        }
+      ]
+    },
+    {
+      "id": "AFR-12",
+      "level": "3",
+      "scope": "Libye : processus politique, stabilité institutionnelle et interactions régionales",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "La MANUL a présenté le 15 décembre les progrès et difficultés du processus politique, avec la perspective d’options en février si le blocage persiste. Les relations diplomatiques extérieures constituent des repères distincts.",
+      "living": "Priorité à la sécurité des populations, à la continuité des services et à la protection des personnes vulnérables.",
+      "peace": "Suivre l’appropriation libyenne du dialogue, les garanties institutionnelles et les engagements effectifs de désescalade. Les interactions avec d’autres conflits restent étudiées dans la vigilance systémique.",
+      "assessment": "Code 3 : surveillance active d’un processus fragile sans démonstration d’une rupture majeure nouvelle. Renforcer si des blocages et des violences convergentes sont vérifiés.",
+      "sources": [
+        {
+          "label": "MANUL — compte rendu du 15 décembre",
+          "url": "https://unsmil.unmissions.org/en/news/libyas-political-process-gains-momentum-as-un-mission-chief-calls-for-unified-budget",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "LANA — options envisagées en cas de blocage",
+          "url": "https://lana.gov.ly/post.php?id=372289&lang=en",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Africanews (AFP/AP) — rencontre à Tripoli",
+          "url": "https://www.africanews.com/2026/12/14/irans-araghchi-denounces-us-pressure-in-visit-to-libya/",
+          "date": "2026-12-14"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "3",
+          "reason": "Code 3 : surveillance active d’un processus fragile sans démonstration d’une rupture majeure nouvelle. Renforcer si des blocages et des violences convergentes sont vérifiés."
+        }
+      ]
+    },
+    {
+      "id": "AFR-18",
+      "level": "3",
+      "scope": "Frontière Éthiopie–Soudan : risque transfrontalier distinct des conflits internes",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Le G7 et ses partenaires expriment le 16 décembre une préoccupation face aux signalements de renforcement militaire près de la frontière. Les accusations adverses de soutien armé sont contestées.",
+      "living": "Les déplacements transfrontaliers et l’accès humanitaire doivent être surveillés ; éviter toute généralisation à l’ensemble des populations des deux pays.",
+      "peace": "Suivre les appels à la retenue et au dialogue ainsi que les mécanismes de prévention des incidents. Des accusations non corroborées ne suffisent pas à établir une intervention.",
+      "assessment": "Code 3 : surveillance ciblée du risque de propagation, sans preuve suffisante d’une confrontation interétatique. Renforcer en cas de faits convergents et indépendamment documentés.",
+      "sources": [
+        {
+          "label": "Reuters — déclaration du G7 du 16 décembre",
+          "url": "https://www.reuters.com/world/africa/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-2026-12-16/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Al Jazeera — contexte régional et divergences, 16 décembre",
+          "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "EEPA — bulletin régional du 14 décembre",
+          "url": "https://www.eepa.be/situation-report-un-security-council-extends-darfur-arms-embargo-hrw-calls-for-indipendent-investigation-in-tigray-rsf-attacks-on-khartoum/",
+          "date": "2026-12-14"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "3",
+          "reason": "Code 3 : surveillance ciblée du risque de propagation, sans preuve suffisante d’une confrontation interétatique. Renforcer en cas de faits convergents et indépendamment documentés."
+        }
+      ]
+    },
+    {
+      "id": "AME-01",
+      "level": "2",
+      "scope": "Haïti : sécurité des civils, gouvernance et accès aux services",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Les violences de groupes armés, l’insécurité des civils et les déplacements s’accompagnent d’une crise alimentaire. Le 15 décembre le Haut-Commissaire de l’ONU a demandé que les conséquences d’opérations de sécurité soient examinées.",
+      "living": "La protection des personnes et l’accès à l’eau, à l’alimentation et aux soins sont prioritaires. Les projections alimentaires sont distinctes des chiffres observés.",
+      "peace": "Suivre les démarches de sécurité dans le respect des droits humains, le calendrier politique et les mécanismes indépendants d’enquête.",
+      "assessment": "Code 2 : convergence sécuritaire, politique et humanitaire. Un seuil critique serait réexaminé en cas de rupture majeure documentée de la protection, du fonctionnement institutionnel ou de l’accès à l’aide.",
+      "sources": [
+        {
+          "date": "2026-12-15",
+          "label": "ONU — point de presse et appel du Haut-Commissaire à la protection",
+          "url": "https://www.un.org/sg/fr/node/401528"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "ONU Genève — situation des déplacés présentée par l’OIM, 1er décembre",
+          "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing"
+        },
+        {
+          "label": "Associated Press — appel de Volker Türk et déplacements",
+          "url": "https://apnews.com/article/80f76b87f2bd1e1f6bac0a0206b719de",
+          "date": "2026-12-15"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence sécuritaire, politique et humanitaire. Un seuil critique serait réexaminé en cas de rupture majeure documentée de la protection, du fonctionnement institutionnel ou de l’accès à l’aide."
+        }
+      ]
+    },
+    {
+      "id": "ASI-01",
+      "level": "3",
+      "scope": "Détroit de Taïwan et relations Chine–Taïwan",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Des activités aériennes et maritimes sont signalées par Taïwan ; un forum municipal a parallèlement offert un canal de dialogue. Les relevés d’activité ne démontrent pas une décision de confrontation.",
+      "living": "Prévenir les incidents et préserver les échanges civils et la sécurité de la navigation.",
+      "peace": "Suivre les communications officielles et les contacts entre responsables ; distinguer dialogue municipal et accord politique.",
+      "assessment": "Code 3 : surveillance active des signaux documentés, sans convergence suffisante vers une rupture. Réexaminer en cas d’incidents confirmés et répétés ou de suspension durable des canaux de communication.",
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "label": "Ministère taïwanais de la Défense — relevé du 16 décembre",
+          "url": "https://air.mnd.gov.tw/en/News/News_Detail.aspx?CID=214&ID=59468"
+        },
+        {
+          "label": "Reuters — forum Taipei–Shanghai",
+          "url": "https://www.reuters.com/world/china/taipei-mayor-calls-less-confrontation-with-china-shanghai-forum-2026-12-16/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Taiwan News — relevé quotidien",
+          "url": "https://www.taiwannews.com.tw/news/6488726",
+          "date": "2026-12-15"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "3",
+          "reason": "Code 3 : surveillance active des signaux documentés, sans convergence suffisante vers une rupture. Réexaminer en cas d’incidents confirmés et répétés ou de suspension durable des canaux de communication."
+        }
+      ]
+    },
+    {
+      "id": "ASI-02",
+      "level": "3",
+      "scope": "Mer de Chine méridionale : différends maritimes, notamment Chine–Philippines",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Un incident impliquant des garde-côtes a été reconnu par Pékin et contesté par Manille ; les relevés d’activité du 16 décembre sont attribués aux autorités philippines. Une escalade générale n’est pas établie.",
+      "living": "Préserver la sécurité des équipages, des pêcheurs et de la navigation civile.",
+      "peace": "Suivre les échanges diplomatiques et les mesures de prévention des collisions ou incidents, sans trancher ici les différends de souveraineté.",
+      "assessment": "Code 3 : incidents documentés et besoin de surveillance ; réexaminer si plusieurs incidents vérifiés convergent vers une dégradation plus durable ou une confrontation directe.",
+      "sources": [
+        {
+          "label": "Reuters via Internazionale — 6 décembre",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
+          "date": "2026-12-06"
+        },
+        {
+          "label": "ABS-CBN News — 5 décembre, déclaration philippine",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/5/china-coast-guard-ship-carried-out-dangerous-maneuvers-vs-brp-teresa-magbanua-pcg-says-1819",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "GMA News — bilan des autorités philippines",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012782/afp-monitors-26-chinese-vessels-in-wps-over-past-week/story/",
+          "date": "2026-12-16"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "3",
+          "reason": "Code 3 : incidents documentés et besoin de surveillance ; réexaminer si plusieurs incidents vérifiés convergent vers une dégradation plus durable ou une confrontation directe."
+        }
+      ]
+    },
+    {
+      "id": "ASI-04",
+      "level": "2",
+      "scope": "Péninsule coréenne : tensions interétatiques et risques d’escalade",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Des tirs répétés sont signalés par les autorités sud-coréennes, parallèlement aux déclarations nord-coréennes relatives à leur posture nucléaire. Ces signaux ne constituent pas une preuve d’une décision de confrontation.",
+      "living": "La protection des populations et la prévention d’un incident de sécurité restent prioritaires.",
+      "peace": "Préserver les canaux de communication et les initiatives de désescalade ; distinguer déclarations, essais et décision opérationnelle.",
+      "assessment": "Code 2 : convergence de plusieurs signaux sécuritaires et déclarations. Réévaluer si une confrontation directe ou une rupture des mécanismes de communication est vérifiée ; décrue si les tensions diminuent durablement.",
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "label": "Yonhap — déclarations de l’état-major sud-coréen",
+          "url": "https://en.yna.co.kr/view/AEN20261209009151315?section=national%2Fdefense"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Associated Press — nouveaux tirs et contexte diplomatique",
+          "url": "https://apnews.com/article/df5b4b727c6615b3747783e354d2763b"
+        },
+        {
+          "label": "Reuters — déclarations nord-coréennes",
+          "url": "https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/",
+          "date": "2026-12-14"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence de plusieurs signaux sécuritaires et déclarations. Réévaluer si une confrontation directe ou une rupture des mécanismes de communication est vérifiée ; décrue si les tensions diminuent durablement."
+        }
+      ]
+    },
+    {
+      "id": "ASI-07",
+      "level": "2",
+      "scope": "Afghanistan–Pakistan : différend et violences transfrontalières ; sécurité intérieure distincte",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Les parties ont revendiqué de nouvelles frappes réciproques début décembre et contestent les déclarations adverses. Les retours transfrontaliers et la fragilité humanitaire renforcent les besoins de protection.",
+      "living": "Les mobilités et retours suivis ne signifient pas que tous les passages sont sûrs ou ouverts, ni que les mouvements sont tous forcés. L’assistance hivernale demeure fragile.",
+      "peace": "Suivre les appels à la retenue, les discussions frontalières et l’accès sûr aux populations. Les responsabilités et bilans revendiqués restent à vérifier.",
+      "assessment": "Code 2 : reprise des tensions armées et vulnérabilité humanitaire. Réexaminer si une extension vérifiée ou une fermeture majeure survient ; décrue si un mécanisme de désescalade et de protection fonctionne durablement.",
+      "sources": [
+        {
+          "label": "Reuters via Investing.com — 9 décembre",
+          "url": "https://www.investing.com/news/world-news/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes-5074542",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "OIM et HCR — bulletin conjoint, période du 29 novembre au 5 décembre",
+          "url": "https://dtm.iom.int/dtm_download_track/109371?amp%3Bid=71346&amp%3Btype=node&file=1#page=2",
+          "date": "2026-12-14"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "PAM — précarité humanitaire hivernale en Afghanistan",
+          "url": "https://www.wfp.org/news/millions-face-harsh-afghan-winter-funding-cuts-put-lives-risk"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : reprise des tensions armées et vulnérabilité humanitaire. Réexaminer si une extension vérifiée ou une fermeture majeure survient ; décrue si un mécanisme de désescalade et de protection fonctionne durablement."
+        }
+      ]
+    },
+    {
+      "id": "ASI-08",
+      "level": "2",
+      "scope": "Myanmar : conflits armés et accès aux populations, dont les régions particulièrement touchées",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Le plan humanitaire de l’ONU du 9 décembre décrit des besoins extrêmes, des déplacements répétés et des obstacles à l’assistance. Des propositions de dialogue ne constituent pas une cessation vérifiée des combats.",
+      "living": "L’accès aux soins, à l’eau, à l’alimentation et à une protection sûre reste une priorité. Les projections 2027 ne signifient pas une amélioration sur un périmètre comparable.",
+      "peace": "Suivre le caractère inclusif des négociations et leur mise en œuvre, ainsi que les démarches de responsabilité et de protection.",
+      "assessment": "Code 2 : convergence entre conflits, déplacements et accès restreint. Réexaminer si une aggravation aiguë ou rupture humanitaire est confirmée ; décrue après amélioration vérifiée et durable.",
+      "sources": [
+        {
+          "date": "2026-12-09",
+          "label": "ONU Myanmar — Plan de besoins et de réponse humanitaire 2027",
+          "url": "https://myanmar.un.org/en/327295-un-and-humanitarian-partners-appeal-us2-billion-assist-111-million-people-myanmar-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Mécanisme d’enquête indépendant — appel à documenter les atteintes aux civils",
+          "url": "https://myanmar.un.org/en/326978-myanmar-mechanism-calls-information-deadly-aerial-attacks-across-myanmar"
+        },
+        {
+          "label": "Reuters — enquête du 14 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels-2026-12-14/",
+          "date": "2026-12-14"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence entre conflits, déplacements et accès restreint. Réexaminer si une aggravation aiguë ou rupture humanitaire est confirmée ; décrue après amélioration vérifiée et durable."
+        }
+      ]
+    },
+    {
+      "id": "EUR-02",
+      "level": "2",
+      "scope": "Russie–OTAN et sécurité européenne : risques de débordement hors du conflit russo-ukrainien ; distinct du Code One historique",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "La Pologne a documenté une violation de son espace aérien en novembre et la réponse de l’OTAN. La Lituanie publie des comptes rendus d’interceptions et la coalition européenne de défense antiaérienne s’est réunie à Paris le 16 décembre. Ces éléments ne signifient pas une guerre Russie–OTAN.",
+      "living": "La sécurité des populations et infrastructures civiles ainsi que la prévention des incidents transfrontaliers sont centrales.",
+      "peace": "Suivre les mécanismes de communication, de prévention des incidents et de désescalade. La coalition européenne du 16 décembre n’est pas assimilable à une décision d’entrée en guerre de l’OTAN.",
+      "assessment": "Code 2 : convergence de signaux distincts concernant la sécurité européenne, sans transposer automatiquement le Code One Russie–Ukraine. Réexaminer si une confrontation directe et vérifiée ou une rupture majeure des dispositifs de prévention survient.",
+      "sources": [
+        {
+          "date": "2026-11-23",
+          "label": "Pologne auprès de l’OTAN — réunion du Conseil de l’Atlantique Nord",
+          "url": "https://www.gov.pl/web/nato-en/north-atlantic-council-emergency-meeting-initiated-by-poland"
+        },
+        {
+          "date": "2026-11-23",
+          "label": "Reuters — réaction de l’OTAN après l’incident en Pologne",
+          "url": "https://www.reuters.com/business/aerospace-defense/nato-send-early-warning-system-aircraft-poland-after-missiles-incident-2026-11-23/"
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Ministère lituanien de la Défense — interceptions du 30 novembre au 6 décembre",
+          "url": "https://kam.lt/en/data-on-interceptions-of-aircraft-completed-near-the-baltic-states-borders-on-november-30-december-6-2026/"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Élysée — réunion de la coalition antibalistique",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence de signaux distincts concernant la sécurité européenne, sans transposer automatiquement le Code One Russie–Ukraine. Réexaminer si une confrontation directe et vérifiée ou une rupture majeure des dispositifs de prévention survient."
+        }
+      ]
+    },
+    {
+      "id": "MOR-01",
+      "level": "2",
+      "scope": "Israël–Palestine : Gaza et Cisjordanie exclusivement ; distinct du Code One régional Proche-Orient",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Le rapport OCHA du 10 décembre documente des besoins humanitaires, des perturbations de soins et des dommages aux abris, malgré certaines améliorations temporaires de l’acheminement de l’aide. Les démarches de dialogue ne constituent pas un accord de paix.",
+      "living": "Préserver la protection des civils, les soins, les abris et l’accès humanitaire. Les conditions diffèrent entre Gaza et Cisjordanie.",
+      "peace": "Suivre les démarches de dialogue et les garanties effectives de protection et d’accès. Le suivi régional conserve son Code One distinct.",
+      "assessment": "Code 2 propre à la situation israélo-palestinienne, sans abaisser le Code One régional. Réexaminer en cas de rupture aiguë de l’accès ou de reprise généralisée des hostilités ; décrue après amélioration vérifiée et durable.",
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "label": "OCHA — rapport humanitaire du 10 décembre",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "date": "2026-12-12",
+          "label": "UNICEF — point de situation hivernale du 12 décembre",
+          "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 propre à la situation israélo-palestinienne, sans abaisser le Code One régional. Réexaminer en cas de rupture aiguë de l’accès ou de reprise généralisée des hostilités ; décrue après amélioration vérifiée et durable."
+        }
+      ]
+    },
+    {
+      "id": "MOR-02",
+      "level": "2",
+      "scope": "Israël–Liban : protection des civils, accord de cessation des hostilités et transition de la FINUL ; code régional distinct",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "La fragilité de la situation humanitaire coïncide avec les discussions sur les modalités du retrait prévu de la FINUL. Le projet de résolution du 16 décembre demeure non adopté à cette date.",
+      "living": "Les populations déplacées et les communautés affectées par les dommages aux infrastructures nécessitent un soutien durable.",
+      "peace": "Suivre le vote et les garanties de sécurité, le contrôle effectif des violations et les mécanismes de continuité du soutien international.",
+      "assessment": "Code 2 distinct du code régional : convergence entre risque sécuritaire, retrait institutionnel et vulnérabilité. Réexaminer en cas de rupture du dispositif de protection ou de reprise majeure des hostilités.",
+      "sources": [
+        {
+          "date": "2026-09-18",
+          "label": "ONU Liban — addendum du plan de réponse 2026, contexte septembre-décembre",
+          "url": "https://lebanon.un.org/en/323037-lebanon-response-plan-2026-addendum"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Reuters — projet français de résolution sur la FINUL",
+          "url": "https://www.reuters.com/world/china/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote-2026-12-16/"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Associated Press — projet et futur dispositif multilatéral",
+          "url": "https://apnews.com/article/89f2c73ad48299ba12294960d2521b6a"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 distinct du code régional : convergence entre risque sécuritaire, retrait institutionnel et vulnérabilité. Réexaminer en cas de rupture du dispositif de protection ou de reprise majeure des hostilités."
+        }
+      ]
+    },
+    {
+      "id": "MOR-03",
+      "level": "2",
+      "scope": "Iran–Israël–États-Unis : tensions propres et incidents maritimes d’Ormuz ; Code One régional distinct",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Des incidents impliquant la navigation commerciale sont signalés à Ormuz ; les déclarations des parties divergent sur les circonstances et responsabilités. Les dirigeants du G20 appellent à la sécurité de la navigation.",
+      "living": "La sécurité des équipages, des populations et des approvisionnements essentiels est en jeu ; les impacts économiques ne suffisent pas à eux seuls à caractériser une rupture.",
+      "peace": "Suivre les garanties de liberté de navigation, la protection des civils et les efforts de désescalade. Les revendications non vérifiées ne constituent pas des faits établis.",
+      "assessment": "Code 2 individuel sur la convergence d’incidents et tensions internationales. Réévaluer en Code One si une rupture maritime majeure ou une extension confirmée des hostilités se matérialise ; maintien distinct du Code One régional.",
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "label": "Financial Times — nouveaux incidents signalés par des sources maritimes",
+          "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Reuters — revendications et limites de vérification",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+        },
+        {
+          "label": "Déclaration de Doral — document publié par le gouvernement allemand",
+          "url": "https://www.bundesregierung.de/resource/blob/975228/2466782/b367a1e127b0d1a73e2ee72a98e79c15/2026-12-15-g20-doral-declaration-data.pdf?download=1#page=1",
+          "date": "2026-12-15"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 individuel sur la convergence d’incidents et tensions internationales. Réévaluer en Code One si une rupture maritime majeure ou une extension confirmée des hostilités se matérialise ; maintien distinct du Code One régional."
+        }
+      ]
+    },
+    {
+      "id": "MOR-06",
+      "level": "1",
+      "scope": "Yémen : hostilités et accès humanitaire ; mer Rouge et frontière saoudienne comme facteurs associés",
+      "validated_on": "2026-12-16",
+      "reviewed_on": "2026-12-16",
+      "independent_assessment": true,
+      "summary": "Passage au Code One : reprise des hostilités, déplacements importants et restriction de l’assistance humanitaire se renforcent mutuellement. L’OIM a documenté une nouvelle aggravation le 11 décembre.",
+      "living": "Les ménages déplacés peinent à accéder à l’eau, à la nourriture, aux soins et aux abris ; la projection alimentaire de la FAO et du PAM est distincte d’une mesure nationale de famine.",
+      "peace": "Suivre les démarches de désescalade de l’ONU et la reprise de l’accès humanitaire. Les incidents transfrontaliers attribués par les parties ne démontrent pas un nouvel accord ni sa rupture.",
+      "assessment": "La convergence entre reprise des combats, déplacement massif et capacité de secours réduite justifie le seuil critique. Réévaluer si les hostilités cessent effectivement, si l’accès humanitaire est durablement rétabli et si les besoins cessent de s’aggraver.",
+      "sources": [
+        {
+          "date": "2026-12-11",
+          "label": "OIM — déplacement et accès humanitaire au Yémen",
+          "url": "https://yemen.un.org/en/327584-iom-yemen-yemen-displacement-tops-400000-humanitarian-access-narrows"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "ONU et partenaires — appel à la désescalade et au soutien humanitaire",
+          "url": "https://yemen.un.org/en/326913-joint-statement-humanitarian-organizations"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "FAO–PAM — Perspectives d’insécurité alimentaire, décembre 2026 à mai 2027",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
+          "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "label": "Reuters — communiqué saoudien rapporté",
+          "url": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-cruise-missile-launched-by-yemens-houthis-towards-riyadh-2026-12-16/",
+          "date": "2026-12-16"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": "1",
+          "reason": "La convergence entre reprise des combats, déplacement massif et capacité de secours réduite justifie le seuil critique. Réévaluer si les hostilités cessent effectivement, si l’accès humanitaire est durablement rétabli et si les besoins cessent de s’aggraver."
         }
       ]
     }

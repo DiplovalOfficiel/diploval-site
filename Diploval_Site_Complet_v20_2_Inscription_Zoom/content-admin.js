@@ -121,15 +121,17 @@
     const regionalIds=new Map([['russie-ukraine-negociations-cessez-le-feu-et-risque-d-escalade','EUR-01'],['proche-orient-israel-palestine-iran-escalade-regionale','MOR-01']]);
     const latestById=new Map();
     for(const e of (Array.isArray(worldHistory?.events)?worldHistory.events:[])){if(e.type==='correction'||!e.dossier_id||typeof e.published_at!=='string')continue;const ms=Date.parse(e.published_at);if(!Number.isFinite(ms))continue;if(!latestById.has(e.dossier_id)||ms>latestById.get(e.dossier_id).ms)latestById.set(e.dossier_id,{ms,date:e.published_at})}
-    const individual=(Array.isArray(analyses?.analyses)?analyses.analyses:[]).filter(a=>hasPointLevel(a.level)&&a.validated_on&&byId.has(a.id)&&!byId.get(a.id).related_public_followup).map(a=>({title:byId.get(a.id).title,level:a.level,summary:a.summary,last_update:latestById.get(a.id)?.date||'',level_validated_on:a.validated_on,worldId:a.id}));
-    const list=[...(data.points||[]),...individual]
+    const individual=(Array.isArray(analyses?.analyses)?analyses.analyses:[]).filter(a=>hasPointLevel(a.level)&&a.validated_on&&byId.has(a.id)&&a.id!=='EUR-01'&&(!byId.get(a.id).related_public_followup||a.independent_assessment===true&&a.scope)).map(a=>({title:byId.get(a.id).title,level:a.level,summary:a.summary,last_update:latestById.get(a.id)?.date||'',level_validated_on:a.validated_on,worldId:a.id}));
+    const validated=[...(data.points||[]),...individual]
       .filter(p=>p.visible!==false&&p.show_home!==false&&!['clos','archive'].includes(p.status)&&hasPointLevel(p.level))
       .sort((a,b)=>(rank[String(b.level)]||0)-(rank[String(a.level)]||0)||String(b.last_update||b.opened_at||'').localeCompare(String(a.last_update||a.opened_at||'')))
-      .slice(0,3);
+      ;
+    const critical=validated.filter(p=>String(p.level)==='1');
+    const list=critical.length?critical:validated.slice(0,3);
     section.hidden=false;
     if(!list.length){host.innerHTML='';return}
     host.innerHTML=list.map(p=>{
-      const m=levelMeta(p.level),worldId=p.worldId||regionalIds.get(pointSlug(p)),href=worldId?'/points-information/monde#ww-'+encodeURIComponent(worldId):'/points-information/'+encodeURIComponent(pointSlug(p))+'/';
+      const m=levelMeta(p.level),worldId=p.worldId||regionalIds.get(pointSlug(p)),href=!p.worldId&&worldId==='MOR-01'?'/points-information/'+encodeURIComponent(pointSlug(p))+'/':worldId?'/points-information/monde#ww-'+encodeURIComponent(worldId):'/points-information/'+encodeURIComponent(pointSlug(p))+'/';
       const summary=String(p.summary||'').replace(/\s+/g,' ').trim();
       const short=summary.length>165?summary.slice(0,162).replace(/\s+\S*$/,'')+'…':summary;
       const displayDate=v=>{const m=String(v||'').match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?$/);if(m)return m[3]+'/'+m[2]+'/'+m[1]+(m[4]?' à '+m[4]+':'+m[5]:'');return formatDateTime(v)};
