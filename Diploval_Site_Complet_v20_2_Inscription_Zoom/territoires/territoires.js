@@ -178,7 +178,7 @@ function revealRecord(record,updateHash=false){
   record.querySelector('details').open=true;
   if(updateHash&&location.hash!=='#'+record.id){history.pushState(null,'','#'+record.id);updateNavigation();}
   record.focus({preventScroll:true});
-  record.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  record.scrollIntoView({block:'start',behavior:'auto'});
 }
 function openRecord(marker){revealRecord(document.getElementById('fiche-'+marker.dataset.entry),true);}
 markers.forEach(marker=>{
@@ -190,11 +190,15 @@ registryLinks.forEach(link=>{
   link.setAttribute('aria-controls',registry.id);
   link.addEventListener('click',event=>{
     if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
     if(link.hasAttribute('data-registry-all'))clearFilters();
     if(link.dataset.registryCategory){
       select.value='';edition.value='';category.value=link.dataset.registryCategory;filterRecords();
     }
     showRegistry();
+    if(location.hash!=='#registre-territorial')history.pushState(null,'','#registre-territorial');
+    updateNavigation();registryTitle.focus({preventScroll:true});
+    registry.scrollIntoView({block:'start',behavior:'auto'});
   });
 });
 registryClose.addEventListener('click',()=>{

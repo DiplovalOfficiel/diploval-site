@@ -170,3 +170,6 @@ img{display:block;max-width:100%;height:auto}
 .t-pagination{display:flex;justify-content:center;align-items:center;gap:14px;margin:20px 0 0;font:600 14px var(--sans)}
 .t-pagination button:disabled{color:#62665e;background:#eeeee9;border-color:#d6d7ce;cursor:default}
 @media(max-width:520px){.t-registry-cta{align-items:stretch;flex-direction:column}.t-registry-cta .t-button{text-align:center}.t-registry-actions{width:100%;justify-content:space-between}.t-pagination{gap:7px}.t-pagination button{font-size:12px;padding:7px 8px}}
+
+/* Avoid scroll animations competing with successive registry and filter actions. */
+html{scroll-behavior:auto}
