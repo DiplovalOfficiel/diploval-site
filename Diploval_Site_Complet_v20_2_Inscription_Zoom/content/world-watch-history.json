@@ -4662,6 +4662,10 @@
         {
           "label": "Élysée — position française sur les trêves proposées",
           "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting"
+        },
+        {
+          "label": "Reuters — conférence de presse de Sergueï Lavrov à la clôture du G20",
+          "url": "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/"
         }
       ]
     },
@@ -5181,8 +5185,8 @@
       "uid": "ww-g20-us-china-dialogue-20261216",
       "topic_title": "G20 — Diplomatie bilatérale",
       "event_date": "2026-12-15",
-      "title": "G20 — Échanges Trump–Xi sans nouvel accord vérifié sur les différends majeurs",
-      "summary": "Les présidents américain et chinois ont eu des échanges bilatéraux au sommet, dont un dîner. Associated Press relève le contraste entre la mise en scène de la proximité et le faible nombre de résultats publics précis. La rencontre est confirmée, mais aucun accord global sur les différends commerciaux ou la sécurité régionale n’est établi par les sources consultées. Les contacts russo-américains en marge du G20, documentés le 15, demeurent distincts de ces échanges.",
+      "title": "G20 — Échanges Trump–Xi et divergence russo-européenne sur l’Ukraine",
+      "summary": "Les présidents américain et chinois ont eu des échanges bilatéraux au sommet, dont un dîner. Associated Press relève le faible nombre de résultats publics précis. À la clôture du G20, Sergueï Lavrov a déclaré que Moscou et Washington avaient trouvé certains points de convergence sur l’Ukraine, tout en critiquant l’orientation européenne. Reuters rapporte que Vladimir Poutine est intervenu à distance et que Volodymyr Zelensky n’avait pas été invité au sommet. Les positions russes et les contacts avec les responsables américains ne constituent pas une acceptation d’un cadre de négociation commun par l’Ukraine et l’Europe. Aucun nouvel accord global sino-américain ni accord de paix russo-ukrainien n’est établi.",
       "type": "diplomatie",
       "sources": [
         {
@@ -5192,6 +5196,10 @@
         {
           "label": "Maison-Blanche — bilan officiel américain",
           "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
+        },
+        {
+          "label": "Reuters — conférence de presse de Sergueï Lavrov à la clôture du G20",
+          "url": "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/"
         }
       ],
       "published_at": "2026-12-16T19:21:33+01:00",

@@ -3,13 +3,13 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 16 décembre 2026. La deuxième phase de l’échange de prisonniers est confirmée, portant à plus de 2 000 les libérations en deux jours. À Paris, France et Ukraine ont participé à la réunion de la coalition européenne de défense antiaérienne. Le G20 a publié la déclaration de Doral, essentiellement économique, tandis que Washington revendique des avancées sur les pauses de Noël et du Nouvel An. Leur mise en œuvre réciproque reste à établir. Les hostilités et les risques humanitaires persistent. Code One inchangé.",
+      "summary": "Actualisation du 16 décembre 2026. La deuxième phase de l’échange de prisonniers est confirmée, portant à plus de 2 000 les libérations en deux jours. À Paris, France et Ukraine ont participé à la réunion de la coalition européenne de défense antiaérienne. Le G20 a publié la déclaration de Doral, essentiellement économique ; Lavrov évoque certaines convergences avec Washington mais critique l’orientation européenne, sans accord commun établi. Washington revendique des avancées sur les pauses de Noël et du Nouvel An. Leur mise en œuvre réciproque reste à établir. Les hostilités et les risques humanitaires persistent. Code One inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
         {
           "title": "Russie–Ukraine — Nouvelle phase de l’échange de prisonniers confirmée",
-          "body": "Selon Associated Press et les responsables cités, 502 prisonniers de chaque partie ont été échangés le 16 décembre, portant à plus de 2 000 le nombre de libérations sur deux jours. L’opération concrétise un accord négocié avec la médiation américaine. Les pauses de Noël et du Nouvel An restent des annonces à suivre et ne prouvent pas un cessez-le-feu général ou un règlement du conflit.",
+          "body": "Selon Associated Press et les responsables cités, 502 prisonniers de chaque partie ont été échangés le 16 décembre, portant à plus de 2 000 le nombre de libérations sur deux jours. L’opération concrétise un accord négocié avec la médiation américaine. Les pauses de Noël et du Nouvel An restent des annonces à suivre et ne prouvent pas un cessez-le-feu général ou un règlement du conflit. À la clôture du G20, Sergueï Lavrov a évoqué certaines convergences avec Washington tout en contestant la contribution européenne aux négociations ; il s’agit de la position de Moscou, non d’un accord signé.",
           "world_topic": "paix",
           "event_date": "2026-12-16",
           "event_label": "16 décembre 2026",
@@ -25,6 +25,12 @@
             {
               "label": "Élysée — position française sur les trêves proposées",
               "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée."
+            },
+            {
+              "label": "Reuters — conférence de presse de Sergueï Lavrov à la clôture du G20",
+              "url": "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/",
               "type": "Source documentaire",
               "note": "Informations attribuées à la source ; vérification documentaire assistée."
             }
@@ -1612,6 +1618,12 @@
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
       "sources": [
+        {
+          "label": "Reuters — conférence de presse de Sergueï Lavrov à la clôture du G20",
+          "url": "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/",
+          "type": "Source documentaire",
+          "note": "Vérification documentaire assistée du 16 décembre."
+        },
         {
           "label": "Associated Press — confirmation de la deuxième phase",
           "url": "https://apnews.com/article/34d78ab93323acf8ffc1656803792968",
