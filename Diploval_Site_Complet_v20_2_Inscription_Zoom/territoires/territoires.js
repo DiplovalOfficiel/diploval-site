@@ -235,3 +235,30 @@ function followHash(){
 }
 window.addEventListener('hashchange',followHash);
 followHash();
+
+/* Les mêmes informations institutionnelles que sur le site principal, sans activer de formulaires. */
+const territoryYear=document.getElementById('territory-year');
+if(territoryYear)territoryYear.textContent=new Date().getFullYear();
+const dialogTriggers=document.querySelectorAll('[data-territory-dialog]');
+for(const trigger of dialogTriggers){
+  const dialog=document.getElementById(trigger.dataset.territoryDialog);
+  if(!dialog)continue;
+  trigger.setAttribute('aria-haspopup','dialog');
+  trigger.setAttribute('aria-controls',dialog.id);
+  trigger.addEventListener('click',()=>{
+    if(dialog.open)return;
+    if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');
+  });
+  const close=()=>{if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');trigger.focus({preventScroll:true});};
+  dialog.querySelector('.dialog-close')?.addEventListener('click',close);
+  dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)close();});
+  dialog.addEventListener('close',()=>trigger.focus({preventScroll:true}));
+}
+for(const button of document.querySelectorAll('[data-share-record]')){
+  button.addEventListener('click',async()=>{
+    const url=new URL('/territoires/#fiche-'+encodeURIComponent(button.dataset.shareRecord),location.origin).href;
+    const status=button.parentElement.querySelector('.t-record-share-status');
+    try{await navigator.clipboard.writeText(url);status.textContent='Lien de la fiche copié.';}
+    catch{status.textContent='Lien à copier : '+url;}
+  });
+}

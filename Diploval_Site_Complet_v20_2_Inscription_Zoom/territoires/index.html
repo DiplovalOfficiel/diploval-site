@@ -17,8 +17,10 @@
   <meta property="og:url" content="https://diploval.fr/territoires/">
   <meta property="og:image" content="https://diploval.fr/assets/territoires/banniere.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/territoires/territoires.css?v=7">
-  <script src="/territoires/territoires.js?v=5" defer></script>
+  <link rel="stylesheet" href="/territoires/territoires.css?v=8">
+  <script src="/territoires/territoires.js?v=6" defer></script>
+  <script src="/dico-links.js?v=2" defer></script>
+  <script src="/share-page.js?v=3" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Diploval — Territoires","url":"https://diploval.fr/territoires/","description":"Initiatives locales, parole aux élus, participation citoyenne et veille territoriale.","inLanguage":"fr","isPartOf":{"@type":"WebSite","name":"Diploval","url":"https://diploval.fr/"},"publisher":{"@type":"Organization","name":"Diploval","url":"https://diploval.fr/"}}</script>
 </head>
 <body>
@@ -134,8 +136,32 @@
     </div>
   </section>
 </main>
-<footer class="t-site-end">
-  <div class="t-container"><span>© 2026 Diploval — Territoires</span><span>Illustrations de présentation générées ; elles ne représentent pas des communes ou des événements identifiés.</span><a href="/">Site principal de Diploval</a></div>
+<footer class="t-site-end" id="footer-territoires">
+  <div class="t-container t-footer-main">
+    <div class="t-footer-brand"><a href="/" aria-label="Retour au site principal de Diploval"><img src="/assets/diploval-logo-institutionnel-bleu-or.webp" alt="Diploval" width="280" height="140" loading="lazy" decoding="async"></a>
+      <h2>Diploval — Territoires</h2><p>Partir du local pour agir en global.</p><a class="t-footer-email" href="mailto:territoires@diploval.fr">territoires@diploval.fr</a>
+    </div>
+    <div class="t-footer-col"><h3>Explorer les territoires</h3><nav aria-label="Navigation territoriale de pied de page"><a href="#accueil">Accueil Territoires</a><a href="#explorer">Carte interactive</a><a href="#registre-territorial" data-registry-all>Veille territoriale</a><a href="#initiatives">Initiatives locales</a><a href="#elus">Parole aux élus</a><a href="#participation">Participation citoyenne</a><a href="#travaux-territoriaux">Travaux utiles aux territoires</a></nav></div>
+    <div class="t-footer-col t-footer-global"><h3>Retrouver Diploval</h3><!--territory-footer-nav:start--><!--territory-footer-nav:end--></div>
+  </div>
+  <div class="t-container t-footer-connect">
+    <div class="t-footer-social"><h3>Suivre Diploval</h3><div class="t-footer-social-links"><!--territory-social:start--><!--territory-social:end--></div></div>
+    <div class="t-footer-share" data-dv-share data-share-title="Diploval — Territoires" data-share-url="https://diploval.fr/territoires/"><h2>Partager Diploval Territoires</h2><a href="mailto:?subject=Diploval%20Territoires&amp;body=https%3A%2F%2Fdiploval.fr%2Fterritoires%2F">Partager par e-mail</a></div>
+  </div>
+  <div class="t-container t-footer-bottom">
+    <span>© <span id="territory-year">2026</span> Diploval — Territoires</span>
+    <div class="t-footer-legal"><button type="button" data-territory-dialog="legal-dialog">Mentions légales</button><button type="button" data-territory-dialog="privacy-dialog">Données personnelles</button><button type="button" data-territory-dialog="publication-dialog">Publications &amp; réutilisation</button><button type="button" data-territory-dialog="territory-use-dialog">Utilisation de Territoires</button></div>
+    <span>Au vivant qui nous unit.</span>
+  </div>
+  <div class="t-container t-footer-credit">Illustrations de présentation générées ; elles ne représentent pas des communes ou des événements identifiés.</div>
 </footer>
+<!--territory-dialogs:start--><!--territory-dialogs:end-->
+<dialog id="territory-use-dialog" class="legal-dialog" aria-labelledby="territory-use-title">
+  <button type="button" class="dialog-close" aria-label="Fermer">×</button>
+  <h2 id="territory-use-title">Utilisation de Territoires</h2>
+  <div class="dialog-section"><h3>Consulter les fiches</h3><p>La carte repère les communes à une échelle indicative. Les fiches de veille distinguent les faits documentés, les sources et la lecture de Diploval. Une fiche ne constitue pas une prise de position de la collectivité citée.</p></div>
+  <div class="dialog-section"><h3>Contribuer</h3><p>Les formulaires de contribution ne sont pas ouverts dans cet espace. Vous pouvez nous écrire à <a href="mailto:territoires@diploval.fr">territoires@diploval.fr</a> avec des observations générales, sans données personnelles sensibles ni renseignements confidentiels relatifs à des tiers. Aucun courriel n’est publié automatiquement.</p></div>
+  <div class="dialog-section"><h3>Partager et réutiliser</h3><p>Les liens de partage ouvrent le service choisi à votre initiative. Pour les règles communes de réutilisation et de confidentialité, consultez les rubriques « Publications &amp; réutilisation » et « Données personnelles » de Diploval.</p></div>
+</dialog>
 </body>
 </html>

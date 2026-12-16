@@ -19,7 +19,7 @@ function point(e){
 }
 function attrs(e){return ' data-region-code="'+esc(e.region_code)+'" data-category="'+esc(e.category)+'" data-publication-date="'+esc(e.publication_date)+'"';}
 function source(s){return '<li><a href="'+url(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a> · '+(s.date?fmt(s.date):'consulté le '+fmt(s.consulted_date))+'</li>';}
-function card(e){return '<article class="t-record" id="fiche-'+esc(e.id)+'" tabindex="-1"'+attrs(e)+'><div class="t-record-meta"><span class="t-dot"></span>'+esc(categories[e.category])+' · '+esc(e.origin)+' · '+fmt(e.publication_date)+'</div><p class="t-record-place">'+esc(e.commune)+' · '+esc(e.department)+(e.department===e.region?'':' · '+esc(e.region))+'</p><h3>'+esc(e.title)+'</h3><p class="t-record-status">'+esc(e.theme)+' — '+esc(e.status)+'</p><p>'+esc(e.facts)+'</p><details><summary>Analyse, suivi et sources</summary><h4>Lecture de Diploval</h4><p>'+esc(e.analysis)+'</p><h4>À suivre</h4><p>'+esc(e.followup)+'</p><h4>Sources publiques</h4><ul>'+e.sources.map(source).join('')+'</ul>'+(e.geo_url?'<p><a href="'+url(e.geo_url)+'" target="_blank" rel="noopener noreferrer">Repère géographique : commune</a></p>':'')+'</details></article>';}
+function card(e){return '<article class="t-record" data-dico-host id="fiche-'+esc(e.id)+'" tabindex="-1"'+attrs(e)+'><div class="t-record-meta"><span class="t-dot"></span>'+esc(categories[e.category])+' · '+esc(e.origin)+' · '+fmt(e.publication_date)+'</div><p class="t-record-place">'+esc(e.commune)+' · '+esc(e.department)+(e.department===e.region?'':' · '+esc(e.region))+'</p><h3>'+esc(e.title)+'</h3><p class="t-record-status">'+esc(e.theme)+' — '+esc(e.status)+'</p><p data-dico-text>'+esc(e.facts)+'</p><details><summary>Analyse, suivi et sources</summary><h4>Lecture de Diploval</h4><p data-dico-text>'+esc(e.analysis)+'</p><h4>À suivre</h4><p data-dico-text>'+esc(e.followup)+'</p><h4>Sources publiques</h4><ul>'+e.sources.map(source).join('')+'</ul>'+(e.geo_url?'<p><a href="'+url(e.geo_url)+'" target="_blank" rel="noopener noreferrer">Repère géographique : commune</a></p>':'')+'<div class="t-record-share-line"><button type="button" class="t-record-share" data-share-record="'+esc(e.id)+'">Copier le lien de cette fiche</button><span class="t-record-share-status" role="status"></span></div></details></article>';}
 function replaceBlock(h,name,value){const start='<!--territory-'+name+':start-->',end='<!--territory-'+name+':end-->';const a=h.indexOf(start),b=h.indexOf(end);if(a<0||b<a)throw Error('Bloc territorial manquant : '+name);return h.slice(0,a+start.length)+value+h.slice(b);}
 
 const territorialScopes=new Set(['local','departemental','regional','territorial']);
@@ -51,6 +51,26 @@ function resourcesMarkup(publications){
   if(list.length<=6)return grid(list);
   return grid(list.slice(0,6))+'<details class="t-resource-more"><summary>Consulter les '+(list.length-6)+' autres publications</summary>'+grid(list.slice(6))+'</details>';
 }
+
+function syncTerritoryFooter(root,h){
+  const templates=path.join(root,'scripts/templates');
+  const footer=fs.readFileSync(path.join(templates,'site-footer.template'),'utf8');
+  const nav=footer.match(/<nav\b[^>]*>\s*([\s\S]*?)<\/nav>/i);
+  if(!nav)throw Error('Navigation Diploval de pied de page introuvable');
+  const navContent=nav[1].replace(/<a\b[^>]*href=["']\/territoires\/["'][^>]*>[\s\S]*?<\/a>/i,'');
+  h=replaceBlock(h,'footer-nav','<nav aria-label="Navigation générale de Diploval">'+navContent+'</nav>');
+  const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  const social=[...home.matchAll(/<a\b[^>]*class="[^"]*\bsocial-card\b[^"]*"[^>]*>[\s\S]*?<\/a>/gi)].map(m=>{
+    const a=m[0],href=a.match(/\bhref="([^"]+)"/i)?.[1],label=a.match(/<small>([^<]+)<\/small>/i)?.[1];
+    if(!href||!label)return '';
+    try{return '<a href="'+url(href)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';}catch{return '';}
+  }).filter(Boolean);
+  h=replaceBlock(h,'social',social.length?social.join(''):'<a href="/#reseaux">Tous les réseaux Diploval</a>');
+  const dialogs=fs.readFileSync(path.join(templates,'site-dialogs.template'),'utf8').trim();
+  if(!['legal-dialog','privacy-dialog','publication-dialog'].every(id=>dialogs.includes('id="'+id+'"')))throw Error('Mentions communes Diploval manquantes');
+  h=replaceBlock(h,'dialogs',dialogs);
+  return h;
+}
 export function generateTerritoires(root){
   const data=JSON.parse(fs.readFileSync(path.join(root,'content/territoires.json'),'utf8'));
   if(data.version!==1||!Array.isArray(data.entries))throw Error('Registre territorial invalide');
@@ -77,6 +97,7 @@ export function generateTerritoires(root){
   const publicationData=JSON.parse(fs.readFileSync(path.join(root,'content/publications.json'),'utf8'));
   if(!Array.isArray(publicationData.publications))throw Error('Bibliothèque de publications invalide');
   h=replaceBlock(h,'publications',resourcesMarkup(publicationData.publications));
+  h=syncTerritoryFooter(root,h);
   fs.writeFileSync(file,h);
   console.log('Publications utiles aux territoires : '+territorialPublications(publicationData.publications).length);
   console.log('Registre territorial : '+entries.length+' fiches, '+dates.length+' éditions.');
