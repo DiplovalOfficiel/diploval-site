@@ -33,7 +33,7 @@ export function unifyPublicLayout(root){
     html=html.replace(/<link\b[^>]*href=["']\/institutional\.css[^"']*["'][^>]*>\s*/gi,'');
     if(!/href=["']\/styles\.css\b/.test(html))html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/styles.css?v=38">\n</head>');
     html=html.replace(/(["'])\/styles\.css(?:\?[^"']*)?\1/g,'"/styles.css?v=38"');
-    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/institutional.css?v=20">\n</head>');
+    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/institutional.css?v=21">\n</head>');
     // Charte publique, puis surcouche temporaire isolée par le calendrier.
     html=html.replace(/<link\b[^>]*href=["']\/charte-v21\.css[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/charte-v21.css?v=8">\n</head>');
