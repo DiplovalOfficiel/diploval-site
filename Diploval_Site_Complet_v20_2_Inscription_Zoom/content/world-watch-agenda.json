@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-15",
+  "checked_on": "2026-12-16",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -56,11 +56,11 @@
       "end": "2026-12-15",
       "title": "Session du Parlement panafricain",
       "where": "Midrand, Afrique du Sud",
-      "status": "en_cours",
-      "focus": "Clôture officielle programmée le 15 décembre ; une session de l’après-midi consacrée aux résolutions et à la clôture est référencée. Conclusions et textes adoptés non vérifiés.",
+      "status": "tenue",
+      "focus": "Clôture le 15 décembre confirmée par le compte rendu de Channel Africa ; appel du président du Parlement panafricain à l’unité et à la coordination. Textes finaux des résolutions et recommandations non examinés.",
       "source": {
-        "label": "Parlement panafricain — calendrier officiel de la session",
-        "url": "https://pap.au.int/en/news/press-releases/2026-11-18/public-notice-second-ordinary-session-seventh-legislature-pan-af"
+        "label": "Channel Africa — compte rendu de clôture",
+        "url": "https://www.channelafrica.co.za/channelafrica/news/pan-african-parliament-president-urges-unity-at-session-close/"
       },
       "dossiers": []
     },
@@ -413,11 +413,11 @@
       "end": "2026-12-15",
       "title": "UE — Conseil Agriculture et pêche",
       "where": "Bruxelles, Belgique",
-      "status": "en_cours",
-      "focus": "Résultats de la journée agricole du 14 décembre publiés, dont des conclusions sur les technologies au service de la santé des végétaux. Les négociations pour les stocks halieutiques 2027 et certaines échéances 2028–2029 restent à suivre : aucun accord définitif de pêche confirmé dans le compte rendu consulté.",
+      "status": "resultats",
+      "focus": "Accord politique annoncé le 16 décembre sur les possibilités de pêche en 2027 ; le suivi scientifique des stocks et l’application des mesures restent à suivre.",
       "source": {
-        "label": "Conseil de l’UE — résultats partiels et agenda",
-        "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/"
+        "label": "Conseil de l’UE — résultat officiel du 16 décembre",
+        "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/"
       },
       "dossiers": []
     },
@@ -441,11 +441,11 @@
       "end": "2026-12-15",
       "title": "Sommet du G20",
       "where": "Miami, États-Unis",
-      "status": "en_cours",
-      "focus": "Sommet des 14 et 15 décembre : poursuite des échanges sur la guerre en Ukraine, propositions allemandes de négociations structurées, contacts russo-américains, rencontres Chine–Europe et discussions sur l’économie, l’innovation et l’énergie. Déclaration TRIPP signée le 15 décembre en marge du sommet. Déclarations commerciales bilatérales États-Unis–Inde et États-Unis–Vietnam distinctes du texte collectif. La publication et l’adoption de la déclaration finale du G20 restent à vérifier ; le dîner Trump–Xi annoncé pour la soirée du 15 reste à suivre.",
+      "status": "resultats",
+      "focus": "Déclaration de Doral publiée à l’issue du sommet. Priorités économiques et sécurité maritime ; Washington revendique des résultats bilatéraux et des trêves russo-ukrainiennes annoncées, mais leur mise en œuvre n’est pas établie. La présidence américaine fait état d’un soutien très large au texte, sans établir ici l’unanimité. Le dîner Trump–Xi a bien eu lieu, aucun accord global sur les différends commerciaux confirmé.",
       "source": {
-        "label": "Conseil européen — programme et interventions du sommet",
-        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+        "label": "Gouvernement fédéral allemand — déclaration de Doral",
+        "url": "https://www.bundesregierung.de/resource/blob/975228/2466782/b367a1e127b0d1a73e2ee72a98e79c15/2026-12-15-g20-doral-declaration-data.pdf?download=1#page=1"
       },
       "dossiers": []
     },
@@ -455,11 +455,11 @@
       "end": "2026-12-15",
       "title": "ONU — Quatrième dialogue annuel avec la société civile sur la consolidation de la paix",
       "where": "Nairobi, Kenya",
-      "status": "annoncee",
-      "focus": "Dialogue programmé du 14 au 15 décembre, consacré aux partenariats, à la confiance et à la consolidation de la paix. Aucun compte rendu final repéré au moment du contrôle.",
+      "status": "tenue",
+      "focus": "La participation de jeunes acteurs de la paix au dialogue de Nairobi est évoquée dans l’intervention du 15 décembre au Conseil de sécurité. Le texte final des recommandations demeure à vérifier.",
       "source": {
-        "label": "ONU — programme du quatrième dialogue",
-        "url": "https://www.un.org/peacebuilding/en/cso-un-dialogue-2026"
+        "label": "Intervention au Conseil de sécurité reproduite par Humara",
+        "url": "https://humara.org/report/bd86bfdf-c7c1-4b93-b6b1-4407340d9292"
       },
       "dossiers": []
     },
@@ -519,11 +519,11 @@
       "end": "2026-12-15",
       "title": "Conseil de sécurité — Jeunesse, paix et sécurité",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Exposé du 15 décembre annoncé dans le calendrier officiel de l’ONU et document de cadrage S/2026/976 référencé. La réunion est prévue en fin de journée à New York ; conclusions à vérifier.",
+      "status": "tenue",
+      "focus": "Intervention prononcée sur la participation, la protection et le financement des initiatives de paix portées par des jeunes. Aucune nouvelle décision collective établie.",
       "source": {
-        "label": "ONU — calendrier et note conceptuelle de la séance",
-        "url": "https://www.un.org/en/media/accreditation/events.shtml"
+        "label": "Intervention au Conseil de sécurité reproduite par Humara",
+        "url": "https://humara.org/report/bd86bfdf-c7c1-4b93-b6b1-4407340d9292"
       },
       "dossiers": []
     },
@@ -533,11 +533,11 @@
       "end": "2026-12-16",
       "title": "Conseil européen",
       "where": "Bruxelles, Belgique",
-      "status": "annoncee",
-      "focus": "Le calendrier du 11 décembre ramène la réunion des dirigeants au 16 décembre. L’invitation du président Costa confirme l’Ukraine et l’approfondissement du marché unique parmi les sujets ; rencontre UE–Inde prévue. Conclusions et décisions à suivre.",
+      "status": "en_cours",
+      "focus": "Réunion programmée le 16 décembre : marché unique, direction de la BCE et soutien à l’Ukraine. Les conclusions officielles demeurent à vérifier ; aucune décision n’est anticipée.",
       "source": {
-        "label": "Conseil de l’UE — calendrier actualisé du 11 décembre",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+        "label": "Conseil européen — ordre du jour actualisé",
+        "url": "https://www.consilium.europa.eu/fr/meetings/european-council/2026/12/16/"
       },
       "dossiers": []
     },
@@ -547,11 +547,11 @@
       "end": "2026-12-16",
       "title": "Conseil de sécurité — Faire durer la paix",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Débat ouvert sur le leadership et les partenariats pour prévenir le retour des conflits. Les engagements et conclusions restent à vérifier.",
+      "status": "tenue",
+      "focus": "Débat confirmé par l’intervention prononcée de Rosemary DiCarlo : partenariats régionaux, compromis, participation des femmes et des jeunes, institutions de confiance. Résolution ou conclusions collectives non établies.",
       "source": {
-        "label": "Conseil de sécurité — calendrier du 16 décembre",
-        "url": "https://main.un.org/securitycouncil/en/events/2026/12/16/1000/maintenance-international-peace-and-security-making-peace-last-leadership"
+        "label": "DPPA — intervention du 16 décembre",
+        "url": "https://dppa.un.org/en/node/137992"
       },
       "dossiers": []
     },
@@ -638,7 +638,7 @@
       "title": "Ukraine–Russie — Pause de Noël occidental annoncée",
       "where": "Ukraine et Russie",
       "status": "annoncee",
-      "focus": "Période de 48 heures annoncée par le ministère russe de la Défense le 14 décembre ; réciprocité et mise en œuvre effective à vérifier. Il ne s’agit pas d’un accord de paix général.",
+      "focus": "Pause temporaire annoncée. La Maison-Blanche la présente comme une avancée issue des contacts diplomatiques, tandis que l’Élysée évoque des trêves proposées. Modalités réciproques, mise en œuvre et mécanisme de vérification à suivre ; aucun cessez-le-feu général établi.",
       "source": {
         "label": "Associated Press — les trois périodes annoncées et les positions des parties",
         "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
@@ -654,7 +654,7 @@
       "title": "Ukraine–Russie — Pause du Nouvel An annoncée",
       "where": "Ukraine et Russie",
       "status": "annoncee",
-      "focus": "Période de 48 heures annoncée par le ministère russe de la Défense le 14 décembre ; réciprocité et mise en œuvre effective à vérifier. Il ne s’agit pas d’un accord de paix général.",
+      "focus": "Pause temporaire annoncée. La Maison-Blanche la présente comme une avancée issue des contacts diplomatiques, tandis que l’Élysée évoque des trêves proposées. Modalités réciproques, mise en œuvre et mécanisme de vérification à suivre ; aucun cessez-le-feu général établi.",
       "source": {
         "label": "Associated Press — les trois périodes annoncées et les positions des parties",
         "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
@@ -670,7 +670,7 @@
       "title": "Ukraine–Russie — Pause de Noël orthodoxe annoncée",
       "where": "Ukraine et Russie",
       "status": "annoncee",
-      "focus": "Période de 48 heures annoncée par le ministère russe de la Défense le 14 décembre ; réciprocité et mise en œuvre effective à vérifier. Il ne s’agit pas d’un accord de paix général.",
+      "focus": "Pause temporaire annoncée. La Maison-Blanche la présente comme une avancée issue des contacts diplomatiques, tandis que l’Élysée évoque des trêves proposées. Modalités réciproques, mise en œuvre et mécanisme de vérification à suivre ; aucun cessez-le-feu général établi.",
       "source": {
         "label": "Associated Press — les trois périodes annoncées et les positions des parties",
         "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
@@ -735,11 +735,11 @@
       "end": "2026-12-16",
       "title": "Russie–Ukraine — Échange de prisonniers de guerre",
       "where": "Bélarus",
-      "status": "en_cours",
-      "focus": "Première phase confirmée le 15 décembre : 500 personnes libérées de chaque côté, selon les deux parties. La suite annoncée le 16 décembre et le total prévu restent à confirmer.",
+      "status": "resultats",
+      "focus": "La phase du 16 décembre est confirmée : 502 prisonniers de chaque côté, soit plus de 2 000 libérations en deux jours. Les échanges supplémentaires envisagés restent à vérifier.",
       "source": {
-        "label": "Associated Press — première phase confirmée",
-        "url": "https://apnews.com/article/80cd80e16240f05f9f13f17ba5768142"
+        "label": "Associated Press — deuxième phase confirmée",
+        "url": "https://apnews.com/article/34d78ab93323acf8ffc1656803792968"
       },
       "dossiers": [
         "EUR-01"
@@ -751,11 +751,11 @@
       "end": "2026-12-16",
       "title": "France — Réunion sur la défense antiaérienne ukrainienne",
       "where": "Paris, France",
-      "status": "annoncee",
-      "focus": "Réunion annoncée avec participation du président ukrainien ; décisions et portée des engagements à vérifier après la rencontre.",
+      "status": "tenue",
+      "focus": "Réunion confirmée par l’Élysée en présence du président ukrainien. Poursuite de la coopération européenne pour la défense antiaérienne ; la France souhaite que les pauses annoncées conduisent à un armistice. Aucun cessez-le-feu général n’est établi.",
       "source": {
-        "label": "Associated Press — préparation de la réunion",
-        "url": "https://apnews.com/article/9de3e5c13e5d27941cb69022f808f208"
+        "label": "Élysée — compte rendu du 16 décembre",
+        "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting"
       },
       "dossiers": [
         "EUR-01",
@@ -787,7 +787,7 @@
       "title": "FAO — Journée internationale de la montagne : pastoralisme et écosystèmes",
       "where": "New York, États-Unis",
       "status": "annoncee",
-      "focus": "Manifestation programmée à l’ONU le 15 décembre, après la Journée du 11 décembre. Savoirs locaux, moyens de subsistance, gestion durable des pâturages et biodiversité. Résultats à vérifier.",
+      "focus": "Date prévue échue : la manifestation figure au programme du 15 décembre, mais son déroulement et ses conclusions n’ont pas été confirmés par un compte rendu consulté.",
       "source": {
         "label": "FAO — programme du 15 décembre",
         "url": "https://www.fao.org/new-york/events/detail/international-mountain-day-2026-celebration--mountain-pastoralists--sustaining-rangelands--knowledge-and-livelihoods/en"
@@ -800,11 +800,11 @@
       "end": "2026-12-15",
       "title": "ONU — Dialogue sur les partenariats des petits États insulaires en développement",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Dialogue multipartite inscrit au programme du 15 décembre. Coopération, développement durable et résilience ; compte rendu final non disponible à cette heure.",
+      "status": "resultats",
+      "focus": "Dialogue tenu le 15 décembre ; appel du président de l’Assemblée générale au financement adapté aux vulnérabilités des États insulaires et remise du prix de partenariat SIDS. Aucun engagement financier supplémentaire général vérifié.",
       "source": {
-        "label": "ONU — séance et état de transcription",
-        "url": "https://transcripts.un.org/en/asset/k1l/k1lzofto4f"
+        "label": "ONU — discours prononcé lors du dialogue",
+        "url": "https://www.un.org/pga/81/documents/speeches/sids-partnership-dialogue-15-december-2026/"
       },
       "dossiers": [
         "STR-02"
@@ -816,11 +816,11 @@
       "end": "2026-12-15",
       "title": "ONU — Conférence de contributions au Fonds central d’intervention d’urgence (CERF) pour 2027",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Événement de haut niveau organisé par l’OCHA selon le programme de l’ONU. Montants des engagements et versements à confirmer séparément.",
+      "status": "resultats",
+      "focus": "L’OCHA annonce 275 millions de dollars de promesses de contributions pour 2027. Les versements effectifs seront à distinguer des engagements annoncés.",
       "source": {
-        "label": "ONU — calendrier officiel du 15 décembre",
-        "url": "https://www.un.org/en/media/accreditation/alert.shtml?cuff=3"
+        "label": "OCHA — résultat officiel de la conférence",
+        "url": "https://www.unocha.org/news/keeping-20-year-promise-donors-renew-their-support-uns-emergency-fund-2027"
       },
       "dossiers": []
     },
@@ -838,6 +838,22 @@
       },
       "dossiers": [
         "EUR-01"
+      ]
+    },
+    {
+      "id": "unsc-unifil-withdrawal-20261217",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "title": "Conseil de sécurité — Projet français relatif à la FINUL",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Vote possible le 17 décembre selon Reuters ; projet révisé sur les modalités du retrait et les responsabilités résiduelles. Date du vote et adoption à confirmer.",
+      "source": {
+        "label": "Reuters — projet français et vote possible",
+        "url": "https://www.reuters.com/world/china/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote-2026-12-16/"
+      },
+      "dossiers": [
+        "MOR-02"
       ]
     }
   ]

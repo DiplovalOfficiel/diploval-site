@@ -1,0 +1,39 @@
+name: Validation de la veille mondiale du 16 décembre
+on:
+  push:
+    branches:
+      - veille-mondiale-2026-12-16-soir
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests fonctionnels et construction Netlify
+        run: |
+          node --test tests/dialogue-model.test.mjs tests/dialogue-storage.test.mjs tests/dialogue-author-access.test.mjs tests/dialogue-encrypted-store.test.mjs tests/dialogue-b2-integration.test.mjs tests/dialogue-service-v03.test.mjs tests/site-notice-admin.test.mjs tests/dialogue-reference-recovery.test.mjs tests/dialogue-moderator-access.test.mjs tests/dialogue-contact-index.test.mjs tests/dialogue-moderation-queue.test.mjs tests/dialogue-appeals.test.mjs tests/dialogue-b5-service.test.mjs tests/dialogue-appeal-queue.test.mjs tests/dialogue-b5-preview.test.mjs tests/dialogue-followup.test.mjs tests/dialogue-contributor-responses.test.mjs tests/dialogue-b6-service.test.mjs tests/dialogue-b6-preview.test.mjs && node --test tests/dico.test.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
+      - name: Contrôler les données de l’édition
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const p='Diploval_Site_Complet_v20_2_Inscription_Zoom/content/';
+          const read=n=>JSON.parse(fs.readFileSync(p+n));
+          const h=read('world-watch-history.json'),w=read('world-watch.json'),a=read('world-watch-agenda.json'),s=read('world-watch-systemic.json');
+          assert.equal(w.dossiers.length,57);
+          assert.equal(h.reviews.length,57);
+          assert.equal(new Set(h.reviews.map(r=>r.dossier_id)).size,57);
+          assert.ok(h.reviews.every(r=>r.reviewed_on==='2026-12-16'));
+          assert.equal(h.reviews.filter(r=>r.outcome==='evolution_documentee').length,33);
+          assert.equal(h.thematic_events.filter(e=>e.validated_on==='2026-12-16').length,7);
+          assert.equal(a.checked_on,'2026-12-16');
+          assert.equal(s.reviewed_on,'2026-12-16');
+          assert.ok(s.cases.every(c=>c.risk_level===null));
+          console.log('57 dossiers, 33 évolutions territoriales, 7 actualités thématiques : cohérence vérifiée.');
+          JS
