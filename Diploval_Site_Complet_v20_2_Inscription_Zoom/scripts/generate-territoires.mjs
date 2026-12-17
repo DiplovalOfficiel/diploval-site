@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {isPublic,publicationId} from './consultations.mjs';
 const categories={initiative:'Initiative locale',elu:'Contribution d’un élu',proposition:'Proposition citoyenne',problematique:'Problématique territoriale'};
+const projectStates={"study":"À l’étude","planned":"Programmé / annoncé","ongoing":"En cours","difficulty":"En difficulté","suspended":"Suspendu","abandoned":"Abandonné","refused":"Refusé","restarted":"Relancé","completed":"Réalisé","unknown":"État actuel non confirmé"};
+const projectObstacles={"financial":"Financier","administrative":"Administratif","legal":"Juridique","technical":"Technique","human":"Humain et social","environmental":"Environnemental"};
 const bounds={"11":[1.44645,48.12054,3.55851,49.24131],"24":[0.05297,46.34719,3.12857,48.94105],"27":[2.84519,46.15594,7.14346,48.39939],"28":[-1.94808,48.17989,1.80268,50.07203],"32":[1.38065,48.83944,4.2557,51.089],"44":[3.38336,47.42022,8.23334,50.16912],"52":[-2.62341,46.26651,0.91665,48.56799],"53":[-5.14026,47.2784,-1.01577,48.90064],"75":[-1.79235,42.77752,2.61157,47.17576],"76":[-0.32717,42.33305,4.84555,45.04669],"84":[2.06291,44.11538,7.18589,46.80401],"93":[4.23028,42.98181,7.71881,45.12685],"94":[8.53514,41.33363,9.55996,43.02766],"01":[-61.80958,15.8321,-61.00208,16.51429],"02":[-61.22927,14.38867,-60.80949,14.87878],"03":[-54.60155,2.11132,-51.61907,5.74816],"04":[55.21653,-21.38936,55.83668,-20.87174],"06":[45.01833,-13.00526,45.29999,-12.63659]};
 const overseas=['01','02','03','04','06'];
 const extra=['COM-BL','COM-MF','COM-PM','COM-PF','COM-WF','NC'];
@@ -17,9 +19,22 @@ function point(e){
   else{x=30+(e.lon+5.4)*28.3;y=12+(51.3-e.lat)*41;}
   return [x,y];
 }
-function attrs(e){return ' data-region-code="'+esc(e.region_code)+'" data-category="'+esc(e.category)+'" data-publication-date="'+esc(e.publication_date)+'"';}
+function attrs(e){return ' data-region-code="'+esc(e.region_code)+'" data-category="'+esc(e.category)+'" data-publication-date="'+esc(e.publication_date)+'" data-project-state="'+esc(e.project?.state||'none')+'" data-project-obstacles="'+esc((e.project?.obstacles||[]).join(' '))+'"';}
 function source(s){return '<li><a href="'+url(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a> · '+(s.date?fmt(s.date):'consulté le '+fmt(s.consulted_date))+'</li>';}
-function card(e){return '<article class="t-record" data-dico-host id="fiche-'+esc(e.id)+'" tabindex="-1"'+attrs(e)+'><div class="t-record-meta"><span class="t-dot"></span>'+esc(categories[e.category])+' · '+esc(e.origin)+' · '+fmt(e.publication_date)+'</div><p class="t-record-place">'+esc(e.commune)+' · '+esc(e.department)+(e.department===e.region?'':' · '+esc(e.region))+'</p><h3>'+esc(e.title)+'</h3><p class="t-record-status">'+esc(e.theme)+' — '+esc(e.status)+'</p><p data-dico-text>'+esc(e.facts)+'</p><details><summary>Analyse, suivi et sources</summary><h4>Lecture de Diploval</h4><p data-dico-text>'+esc(e.analysis)+'</p><h4>À suivre</h4><p data-dico-text>'+esc(e.followup)+'</p><h4>Sources publiques</h4><ul>'+e.sources.map(source).join('')+'</ul>'+(e.geo_url?'<p><a href="'+url(e.geo_url)+'" target="_blank" rel="noopener noreferrer">Repère géographique : commune</a></p>':'')+'<div class="t-record-share-line"><button type="button" class="t-record-share" data-share-record="'+esc(e.id)+'">Copier le lien de cette fiche</button><span class="t-record-share-status" role="status"></span></div></details></article>';}
+function projectSummary(e){
+  const p=e.project;if(!p)return '';
+  return '<p class="t-record-status">Projet : '+esc(projectStates[p.state])+' · état documenté au '+fmt(p.as_of)+(p.historical?' · Dossier historique':'')+'</p>';
+}
+function projectDetails(e){
+  const p=e.project;if(!p)return '';
+  const fields={need:'Besoin territorial',history:'Historique documenté',constraints:'Difficultés documentées',funding:'Financement documenté',impacts:'Conséquences documentées'};
+  let out=p.obstacles?.length?'<h4>Nature des obstacles documentés</h4><p>'+p.obstacles.map(k=>esc(projectObstacles[k])).join(' · ')+'</p>':'';
+  for(const [k,label] of Object.entries(fields))if(p[k])out+='<h4>'+label+'</h4><p data-dico-text>'+esc(p[k])+'</p>';
+  if(p.alternatives)out+='<h4>Pistes à explorer — analyse de Diploval</h4><p data-dico-text>'+esc(p.alternatives)+'</p>';
+  if(p.previous_id)out+='<p><a href="#fiche-'+esc(p.previous_id)+'">Consulter le dossier précédent</a></p>';
+  return out;
+}
+function card(e){return '<article class="t-record" data-dico-host id="fiche-'+esc(e.id)+'" tabindex="-1"'+attrs(e)+'><div class="t-record-meta"><span class="t-dot"></span>'+esc(categories[e.category])+' · '+esc(e.origin)+' · '+fmt(e.publication_date)+'</div><p class="t-record-place">'+esc(e.commune)+' · '+esc(e.department)+(e.department===e.region?'':' · '+esc(e.region))+'</p><h3>'+esc(e.title)+'</h3><p class="t-record-status">'+esc(e.theme)+' — '+esc(e.status)+'</p>'+projectSummary(e)+'<p data-dico-text>'+esc(e.facts)+'</p><details><summary>Analyse, suivi et sources</summary>'+projectDetails(e)+'<h4>Lecture de Diploval</h4><p data-dico-text>'+esc(e.analysis)+'</p><h4>À suivre</h4><p data-dico-text>'+esc(e.followup)+'</p><h4>Sources publiques</h4><ul>'+e.sources.map(source).join('')+'</ul>'+(e.geo_url?'<p><a href="'+url(e.geo_url)+'" target="_blank" rel="noopener noreferrer">Repère géographique : commune</a></p>':'')+'<div class="t-record-share-line"><button type="button" class="t-record-share" data-share-record="'+esc(e.id)+'">Copier le lien de cette fiche</button><span class="t-record-share-status" role="status"></span></div></details></article>';}
 function replaceBlock(h,name,value){const start='<!--territory-'+name+':start-->',end='<!--territory-'+name+':end-->';const a=h.indexOf(start),b=h.indexOf(end);if(a<0||b<a)throw Error('Bloc territorial manquant : '+name);return h.slice(0,a+start.length)+value+h.slice(b);}
 
 const territorialScopes=new Set(['local','departemental','regional','territorial']);
@@ -125,6 +140,15 @@ export function generateTerritoires(root){
     for(const s of e.sources){url(s.url);if(!s.label||!(s.date?iso(s.date):iso(s.consulted_date)))throw Error('Source invalide : '+e.id);}
     if(e.geo_url)url(e.geo_url);
     if(e.lat!=null||e.lon!=null){if(!Number.isFinite(e.lat)||!Number.isFinite(e.lon)||Math.abs(e.lat)>90||Math.abs(e.lon)>180||!e.geo_url)throw Error('Coordonnées invalides : '+e.id);const b=bounds[e.region_code];if(b&&(e.lon<b[0]-.05||e.lon>b[2]+.05||e.lat<b[1]-.05||e.lat>b[3]+.05))throw Error('Coordonnées hors région : '+e.id);}
+  }
+  for(const e of data.entries){
+    const p=e.project;if(p===undefined)continue;
+    if(!p||typeof p!=='object'||Array.isArray(p)||!Object.hasOwn(projectStates,p.state)||!iso(p.as_of)||p.as_of>e.publication_date)throw Error('État de projet invalide : '+e.id);
+    if(p.historical!==undefined&&typeof p.historical!=='boolean')throw Error('Mention historique invalide : '+e.id);
+    if(p.obstacles!==undefined&&(!Array.isArray(p.obstacles)||new Set(p.obstacles).size!==p.obstacles.length||p.obstacles.some(k=>!Object.hasOwn(projectObstacles,k))))throw Error('Obstacles invalides : '+e.id);
+    for(const k of ['need','history','constraints','funding','impacts','alternatives'])if(p[k]!==undefined&&(typeof p[k]!=='string'||!p[k].trim()))throw Error('Champ projet invalide : '+e.id+' '+k);
+    if(p.obstacles?.length&&!p.constraints)throw Error('Obstacles sans explication documentée : '+e.id);
+    if(p.previous_id!==undefined&&!data.entries.some(previous=>previous.id===p.previous_id&&previous.publication_date<e.publication_date))throw Error('Dossier précédent absent ou non antérieur : '+e.id);
   }
   const entries=[...data.entries].sort((a,b)=>b.publication_date.localeCompare(a.publication_date)||a.commune.localeCompare(b.commune,'fr'));
   const dates=[...new Set(entries.map(e=>e.publication_date))];

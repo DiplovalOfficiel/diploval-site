@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://diploval.fr/assets/territoires/banniere.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/territoires/territoires.css?v=11">
-  <script src="/territoires/territoires.js?v=7" defer></script>
+  <script src="/territoires/territoires.js?v=8" defer></script>
   <script src="/dico-links.js?v=2" defer></script>
   <script src="/share-page.js?v=3" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Diploval — Territoires","url":"https://diploval.fr/territoires/","description":"Initiatives locales, parole aux élus, participation citoyenne et veille territoriale.","inLanguage":"fr","isPartOf":{"@type":"WebSite","name":"Diploval","url":"https://diploval.fr/"},"publisher":{"@type":"Organization","name":"Diploval","url":"https://diploval.fr/"}}</script>
@@ -86,6 +86,8 @@
           </select>
           <div class="t-filter"><label for="category-choice">Type de fiche</label><select id="category-choice"><option value="">Toutes les catégories</option><option value="initiative">Initiative locale</option><option value="elu">Contribution d’un élu</option><option value="proposition">Proposition citoyenne</option><option value="problematique">Problématique territoriale</option></select></div>
           <div class="t-filter"><label for="edition-choice">Édition de la veille</label><select id="edition-choice"><option value="">Toutes les éditions</option><!--territory-editions:start--><!--territory-editions:end--></select></div>
+          <div class="t-filter"><label for="project-state-choice">État du projet</label><select id="project-state-choice"><option value="">Tous les dossiers</option><option value="blocked">Projets en difficulté, suspendus, abandonnés ou refusés</option><option value="study">À l’étude</option><option value="planned">Programmé / annoncé</option><option value="ongoing">En cours</option><option value="difficulty">En difficulté</option><option value="suspended">Suspendu</option><option value="abandoned">Abandonné</option><option value="refused">Refusé</option><option value="restarted">Relancé</option><option value="completed">Réalisé</option><option value="unknown">État actuel non confirmé</option><option value="none">Fiches sans état de projet renseigné</option></select></div>
+          <div class="t-filter"><label for="project-obstacle-choice">Nature des obstacles</label><select id="project-obstacle-choice"><option value="">Tous les dossiers</option><option value="financial">Financier</option><option value="administrative">Administratif</option><option value="legal">Juridique</option><option value="technical">Technique</option><option value="human">Humain et social</option><option value="environmental">Environnemental</option></select></div>
           <ul class="t-legend" aria-label="Légende des catégories"><li><span class="t-dot" data-category="initiative"></span>Initiative locale</li><li><span class="t-dot" data-category="elu"></span>Contribution d’un élu</li><li><span class="t-dot" data-category="proposition"></span>Proposition citoyenne</li><li><span class="t-dot" data-category="problematique"></span>Problématique territoriale</li></ul>
           <p class="t-filter-note">Ces couleurs désignent les catégories des fiches. Les pictogrammes distincts correspondent aux situations et appels documentés.</p>
           <div class="t-report" id="region-result" role="status" aria-live="polite">
@@ -113,7 +115,7 @@
   </section>
   <section class="t-container t-section" id="registre-territorial" aria-labelledby="registry-title">
     <div class="t-registry-header"><h2 class="t-heading" id="registry-title" tabindex="-1">Le registre territorial</h2><div class="t-registry-actions"><a class="t-text-link" href="#explorer">Modifier les filtres</a><button type="button" class="t-registry-close" id="registry-close" hidden>Replier les fiches <span aria-hidden="true">↑</span></button></div></div>
-    <p class="t-registry-intro">Une veille quotidienne pour comprendre les réalités locales et partager des pistes de réflexion. Les fiches issues de sources publiques ne sont pas des contributions reçues par Diploval. Les collectivités non représentées sur la carte restent consultables par les filtres.</p>
+    <p class="t-registry-intro">Une veille quotidienne pour comprendre les réalités locales, les projets réalisés ou en devenir, mais aussi les difficultés, suspensions et abandons. Les états des projets correspondent à la date documentée, pas nécessairement à leur situation actuelle. Les fiches issues de sources publiques ne sont pas des contributions reçues par Diploval. Les collectivités non représentées sur la carte restent consultables par les filtres.</p>
     <p class="t-registry-date"><!--territory-date:start--><!--territory-date:end--></p>
     <p id="registry-selection" class="t-registry-selection" role="status" hidden></p>
     <div id="territory-records" class="t-records"><!--territory-records:start--><!--territory-records:end--></div>
@@ -134,7 +136,7 @@
       <img src="/assets/territoires/participation.webp" alt="" width="333" height="165" loading="lazy">
     </section>
     <section class="t-detail" aria-labelledby="veille">
-      <div class="t-detail-copy"><h2 id="veille">Veille territoriale</h2><p>Observer les décisions publiques, les évolutions nationales et leurs conséquences locales, avec des sources identifiées et une distinction entre faits établis et analyse.</p><h3>Une veille quotidienne</h3><p>Retrouvez les fiches sourcées dans le <a href="#registre-territorial" data-registry-all>registre territorial</a>, par territoire, catégorie et date de publication. Les informations sont distinguées de l’analyse de Diploval et des contributions reçues.</p><a class="t-text-link" href="#registre-territorial" data-registry-all>Consulter les fiches de la veille territoriale <span aria-hidden="true">→</span></a></div>
+      <div class="t-detail-copy"><h2 id="veille">Veille territoriale</h2><p>Observer les décisions publiques, les initiatives, les projets en difficulté ou abandonnés et leurs conséquences locales. Comprendre les obstacles et étudier les alternatives, en distinguant les faits documentés de l’analyse.</p><h3>Une veille quotidienne</h3><p>Retrouvez les fiches sourcées dans le <a href="#registre-territorial" data-registry-all>registre territorial</a>, par territoire, catégorie, édition, état du projet et nature des obstacles. Les informations sont distinguées de l’analyse de Diploval et des contributions reçues.</p><a class="t-text-link" href="#registre-territorial" data-registry-all>Consulter les fiches de la veille territoriale <span aria-hidden="true">→</span></a></div>
       <img src="/assets/territoires/veille.webp" alt="" width="334" height="165" loading="lazy">
     </section>
   </div>

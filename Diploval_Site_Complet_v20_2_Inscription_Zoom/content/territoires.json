@@ -52,7 +52,11 @@
           "url": "https://vernioz.fr/2026/11/03/chantiers-participatifs-de-plantation-mobilisons-nous-pour-leau-et-la-biodiversite/",
           "date": "2026-11-03"
         }
-      ]
+      ],
+      "project": {
+        "state": "planned",
+        "as_of": "2026-12-16"
+      }
     },
     {
       "id": "vouvant-acces-soins-2026",
@@ -116,7 +120,11 @@
           "url": "https://sooyoos.org/enquete/414644",
           "date": "2026-11-27"
         }
-      ]
+      ],
+      "project": {
+        "state": "study",
+        "as_of": "2026-12-16"
+      }
     },
     {
       "id": "bassens-navette-communale-2027",
@@ -142,7 +150,11 @@
           "consulted_date": "2026-12-17"
         }
       ],
-      "origin": "Veille publique"
+      "origin": "Veille publique",
+      "project": {
+        "state": "planned",
+        "as_of": "2026-12-17"
+      }
     },
     {
       "id": "correns-suivi-apres-incendie-2026",
@@ -194,7 +206,11 @@
           "date": "2026-11-16"
         }
       ],
-      "origin": "Veille publique"
+      "origin": "Veille publique",
+      "project": {
+        "state": "study",
+        "as_of": "2026-12-17"
+      }
     },
     {
       "id": "le-marigot-services-municipaux-dialogue-social-2026",

@@ -2,6 +2,9 @@
 const select=document.getElementById('region-choice');
 const category=document.getElementById('category-choice');
 const edition=document.getElementById('edition-choice');
+const projectState=document.getElementById('project-state-choice');
+const projectObstacle=document.getElementById('project-obstacle-choice');
+const blockedStates=new Set(['difficulty','suspended','abandoned','refused']);
 const title=document.getElementById('region-title');
 const message=document.getElementById('region-message');
 const map=document.getElementById('region-map');
@@ -74,7 +77,7 @@ let matchingRecords=[];
 let currentPage=0;
 function showRegistry(){registry.hidden=false;registryLinks.forEach(link=>link.setAttribute('aria-expanded','true'));}
 function hideRegistry(){registry.hidden=true;registryLinks.forEach(link=>link.setAttribute('aria-expanded','false'));}
-function clearFilters(){select.value='';category.value='';edition.value='';filterRecords();}
+function clearFilters(){select.value='';category.value='';edition.value='';projectState.value='';projectObstacle.value='';filterRecords();}
 function renderRecordPage(){
   const pages=Math.max(1,Math.ceil(matchingRecords.length/PAGE_SIZE));
   currentPage=Math.max(0,Math.min(currentPage,pages-1));
@@ -87,6 +90,8 @@ function renderRecordPage(){
   next.disabled=currentPage===pages-1;
   pageLabel.textContent='Page '+(currentPage+1)+' sur '+pages;
   const fields=[select.value?select.selectedOptions[0].textContent:'Tous les territoires',category.value?category.selectedOptions[0].textContent:'Toutes les catégories',edition.value?edition.selectedOptions[0].textContent:'Toutes les éditions'];
+  if(projectState.value)fields.push(projectState.selectedOptions[0].textContent);
+  if(projectObstacle.value)fields.push('Obstacle : '+projectObstacle.selectedOptions[0].textContent);
   const count=matchingRecords.length;
   registrySelection.textContent=fields.join(' · ')+' — '+(count?('fiches '+(start+1)+' à '+Math.min(start+PAGE_SIZE,count)+' sur '+count):'aucune fiche');
   registrySelection.hidden=false;
@@ -192,13 +197,13 @@ function filterRecords(){
   closeCluster();
   const code=select.value;
   title.textContent=select.selectedOptions[0].textContent;
-  const matches=d=> (!code||d.regionCode===code)&&(!category.value||d.category===category.value)&&(!edition.value||d.publicationDate===edition.value);
+  const matches=d=> (!code||d.regionCode===code)&&(!category.value||d.category===category.value)&&(!edition.value||d.publicationDate===edition.value)&&(!projectState.value||(projectState.value==='blocked'?blockedStates.has(d.projectState):d.projectState===projectState.value))&&(!projectObstacle.value||(d.projectObstacles||'').split(' ').includes(projectObstacle.value));
   matchingRecords=records.filter(node=>matches(node.dataset));
   currentPage=0;renderRecordPage();
   updateVigilance();
   visiblePoints=coords.filter(p=>p.marker.dataset.alertId?vigilanceToggle.checked&&(!code||p.marker.dataset.regionCode===code)&&alertState(p.marker.dataset)==='active':matches(p.marker.dataset));
   const count=matchingRecords.length;
-  filterReset.hidden=!(select.value||category.value||edition.value);
+  filterReset.hidden=!(select.value||category.value||edition.value||projectState.value||projectObstacle.value);
   message.textContent=count? count+' fiche'+(count===1?'':'s')+' documentée'+(count===1?'':'s')+' — cliquez sur un point ou consultez le registre.':'Aucune fiche pour cette sélection.';
   updateMapView();
 }
@@ -206,7 +211,7 @@ function setRegion(code){
   if(!Array.from(select.options).some(o=>o.value===code))return;
   select.value=code;filterRecords();
 }
-for(const input of [select,category,edition,vigilanceToggle])input.addEventListener('change',filterRecords);
+for(const input of [select,category,edition,projectState,projectObstacle,vigilanceToggle])input.addEventListener('change',filterRecords);
 // Les échéances sont appliquées même sur une page déjà ouverte.
 let lastAlertStates='';function checkVigilanceExpiry(){const key=vigilanceCards.map(card=>alertState(card.dataset)).join('|');if(key!==lastAlertStates){lastAlertStates=key;filterRecords();}}
 setInterval(checkVigilanceExpiry,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVigilanceExpiry();});
@@ -239,7 +244,7 @@ registryLinks.forEach(link=>{
     event.preventDefault();
     if(link.hasAttribute('data-registry-all'))clearFilters();
     if(link.dataset.registryCategory){
-      select.value='';edition.value='';category.value=link.dataset.registryCategory;filterRecords();
+      select.value='';edition.value='';projectState.value='';projectObstacle.value='';category.value=link.dataset.registryCategory;filterRecords();
     }
     showRegistry();
     if(location.hash!=='#registre-territorial')history.pushState(null,'','#registre-territorial');
