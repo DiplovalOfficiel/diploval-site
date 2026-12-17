@@ -117,6 +117,110 @@
           "date": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": "bassens-navette-communale-2027",
+      "publication_date": "2026-12-17",
+      "commune": "Bassens",
+      "department": "Savoie",
+      "region": "Auvergne-Rhône-Alpes",
+      "region_code": "84",
+      "lat": 45.5805,
+      "lon": 5.938,
+      "geo_url": "https://www.voldoiseau.com/commune/bassens-73/",
+      "category": "initiative",
+      "theme": "Mobilité et services de proximité",
+      "title": "La navette communale adaptée aux besoins des écoliers",
+      "status": "Nouveaux horaires annoncés pour le 4 janvier 2027",
+      "facts": "La mairie annonce une réorganisation de la navette après les retours des usagers et la consultation menée fin novembre et début décembre. Deux arrivées à l’école sont prévues le matin, à 8 h 01 et 8 h 21, à compter du 4 janvier 2027. La commune estime que la capacité offerte aux écoliers sur ces trajets sera doublée.",
+      "analysis": "Adapter un service de proximité à partir de l’expérience des habitants peut améliorer son accessibilité. Il importe toutefois de tenir compte des contraintes des familles, de l’attente avant les cours et des autres usagers.",
+      "followup": "Vérifier la mise en service des nouveaux horaires, la répartition des passagers et l’évolution des situations de saturation.",
+      "sources": [
+        {
+          "label": "Mairie de Bassens — nouveaux horaires de la navette communale",
+          "url": "https://www.bassens-savoie.fr/evolution-des-horaires-de-la-navette-communale-a-compter-du-4-janvier-2027/",
+          "consulted_date": "2026-12-17"
+        }
+      ],
+      "origin": "Veille publique"
+    },
+    {
+      "id": "correns-suivi-apres-incendie-2026",
+      "publication_date": "2026-12-17",
+      "commune": "Correns",
+      "department": "Var",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "region_code": "93",
+      "lat": 43.488,
+      "lon": 6.0797,
+      "geo_url": "https://www.voldoiseau.com/commune/correns/",
+      "category": "initiative",
+      "theme": "Résilience et transparence publique",
+      "title": "Un espace public pour suivre l’après-incendie",
+      "status": "Mise en ligne annoncée par la mairie",
+      "facts": "Le 16 décembre, la commune annonce l’ouverture d’un site consacré aux suites de l’incendie estival du Gros Bessillon. La mairie indique qu’il présente l’avancement des travaux, les actions sociales du CCAS auprès des foyers touchés et un état de l’utilisation des dons déjà reçus, assorti de justificatifs.",
+      "analysis": "Un suivi accessible après une catastrophe peut renforcer la confiance des habitants et faciliter le contrôle de l’emploi des ressources mobilisées. La distinction entre opérations réalisées, engagées et prévues est essentielle.",
+      "followup": "Suivre la mise à jour des informations municipales, l’avancement des mesures de remise en état et l’accompagnement des foyers. Cette fiche porte sur le suivi post-incendie, non sur un sinistre actuellement actif.",
+      "sources": [
+        {
+          "label": "Mairie de Correns — ouverture du suivi de l’après-incendie",
+          "url": "https://correns.fr/actualites/apres-l-incendie-suivez-l-action-de-la-commune-en-ligne/",
+          "date": "2026-12-16"
+        }
+      ],
+      "origin": "Veille publique"
+    },
+    {
+      "id": "mazerolles-enquete-photovoltaique-flottant-2026",
+      "publication_date": "2026-12-17",
+      "commune": "Mazerolles",
+      "department": "Landes",
+      "region": "Nouvelle-Aquitaine",
+      "region_code": "75",
+      "lat": 43.8753,
+      "lon": -0.437,
+      "geo_url": "https://www.voldoiseau.com/commune/mazerolles-40/",
+      "category": "problematique",
+      "theme": "Énergie, environnement et participation",
+      "title": "Une enquête publique sur un projet solaire flottant",
+      "status": "Enquête publique en cours selon l’arrêté",
+      "facts": "Un arrêté préfectoral du 16 novembre organise une enquête publique sur la demande de permis de construire d’une centrale photovoltaïque flottante à Mazerolles, du 11 décembre 2026 à 9 h au 11 janvier 2027 à 17 h. Le dossier, dont l’étude d’impact, est consultable en mairie et sur le site des services de l’État. Le projet n’est pas présenté comme autorisé ou réalisé.",
+      "analysis": "La participation du public permet d’examiner conjointement les objectifs énergétiques, les impacts sur le milieu aquatique et les contraintes locales. Ces enjeux doivent être appréciés à partir des données du dossier, sans préjuger de la décision.",
+      "followup": "Suivre les conclusions de l’enquête, la réponse aux observations formulées et la décision sur la demande de permis.",
+      "sources": [
+        {
+          "label": "Préfecture des Landes — arrêté d’ouverture de l’enquête publique",
+          "url": "https://www.landes.gouv.fr/sites/default/files/contenu/telechargement/43330/349545/file/Arr%C3%AAt%C3%A9%20ouverture%20EP%20MAZEROLLES..pdf#page=2",
+          "date": "2026-11-16"
+        }
+      ],
+      "origin": "Veille publique"
+    },
+    {
+      "id": "le-marigot-services-municipaux-dialogue-social-2026",
+      "publication_date": "2026-12-17",
+      "commune": "Le Marigot",
+      "department": "Martinique",
+      "region": "Martinique",
+      "region_code": "02",
+      "lat": 14.8215,
+      "lon": -61.0282,
+      "geo_url": "https://www.voldoiseau.com/commune/le-marigot/",
+      "category": "problematique",
+      "theme": "Services publics et dialogue social",
+      "title": "La continuité des services municipaux face à un mouvement social",
+      "status": "Grève annoncée ; perturbations à confirmer",
+      "facts": "Selon RCI Martinique, le 16 décembre, la CGTM-SOEM a annoncé la prise d’effet d’un préavis de grève au Marigot le 17 décembre, après une réunion sans accord. Les revendications concernent notamment les conditions de travail et les parcours professionnels des agents. Des perturbations des écoles, de la restauration scolaire et de l’administration municipale sont annoncées, mais leur ampleur effective n’est pas encore vérifiée.",
+      "analysis": "Dans une petite commune, la qualité du dialogue social et la continuité des services de proximité ont des conséquences directes sur la vie quotidienne. Informer les habitants des modalités de service et maintenir le dialogue constitue un enjeu commun.",
+      "followup": "Vérifier les perturbations effectives auprès de la commune, l’évolution des négociations et les éventuelles dispositions de continuité du service.",
+      "sources": [
+        {
+          "label": "RCI Martinique — annonce du mouvement social au Marigot",
+          "url": "https://rci.fm/martinique/infos/Social/Le-personnel-du-Marigot-en-greve-demain-ecoles-cantine-et-services-municipaux",
+          "date": "2026-12-16"
+        }
+      ],
+      "origin": "Veille publique"
     }
   ]
 }
