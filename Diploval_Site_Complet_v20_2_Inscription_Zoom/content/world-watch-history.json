@@ -4060,6 +4060,504 @@
       "published_at": "2026-12-16T19:21:33+01:00",
       "validated_on": "2026-12-16",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr-02-south-sudan-aid-plan-20261217",
+      "dossier_id": "AFR-02",
+      "event_date": "2026-12-16",
+      "title": "Soudan du Sud — L’ONU lance le plan humanitaire 2027",
+      "summary": "OCHA annonce le lancement du plan 2027, avec 11,7 millions de personnes dont les besoins d’assistance et de protection sont anticipés, contre 10 millions en 2026. L’UNICEF signale aussi des pressions sur les services essentiels et l’exposition des enfants. Ces estimations ne sont pas un bilan constaté de l’année 2027 ; les financements et l’accès restent déterminants.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "OCHA — lancement du plan",
+          "url": "https://www.unocha.org/publications/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027"
+        },
+        {
+          "label": "UNICEF — projections et besoins des enfants",
+          "url": "https://www.unicef.org/southsudan/media/14596/file/South%20Sudan%20Humanitarian%20Action%20for%20Children%20%20%202027%20.pdf#page=2"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr-03-ebola-peace-20261217",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-17",
+      "title": "Est de la RDC — La sécurité des populations conditionne la lutte contre Ebola",
+      "summary": "Denis Mukwege a souligné auprès de Reuters l’impossibilité de maîtriser l’épidémie sans protection et accès sanitaire, appelant à une action diplomatique envers les États de la région. L’OMS avait déjà identifié l’insécurité comme un obstacle majeur à la réponse. Il s’agit d’un appel, non d’une décision de cessation des hostilités ; le Code One reste limité à l’est de la RDC.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "Reuters — entretien avec Denis Mukwege",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fight-ebola-pressure-rwanda-uganda-end-congo-war-nobel-laureate-mukwege-says-2026-12-17/"
+        },
+        {
+          "label": "OMS — point officiel sur Ebola",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr-04-mali-hostages-20261217",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-12-13",
+      "title": "Mali — Libération de ressortissants chinois annoncée par les autorités",
+      "summary": "Les autorités maliennes ont annoncé les 16–17 décembre la libération de 18 travailleurs chinois enlevés sur des sites miniers ; les faits remontent au 13 décembre selon les déclarations concordantes. Cette annonce est un signal ponctuel de protection des personnes, pas une preuve de réduction générale de la violence au Sahel.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Associated Press — déclaration des autorités",
+          "url": "https://apnews.com/article/0f057efa1ad9cc556b13ec84d82989c6"
+        },
+        {
+          "label": "ACP — annonce du 16 décembre",
+          "url": "https://acp.cd/diplomatie/mali-larmee-annonce-la-liberation-de-18-otages-chinois/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr-06-tigray-hrw-20261217",
+      "dossier_id": "AFR-06",
+      "event_date": "2026-12-17",
+      "title": "Éthiopie — Human Rights Watch publie une nouvelle enquête au Tigré",
+      "summary": "Human Rights Watch publie le 17 décembre une enquête sur une attaque remontant au 30 octobre et appelle à une investigation sur de possibles violations du droit humanitaire. Les informations sont attribuées à l’organisation ; elles ne constituent pas une décision judiciaire. Un autre rapport de HRW avait déjà été relayé par Reuters le 11 décembre.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "HRW — enquête du 17 décembre",
+          "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+        },
+        {
+          "label": "Reuters — contexte distinct, 11 décembre",
+          "url": "https://www.reuters.com/world/africa/ethiopian-army-shelling-tigray-towns-should-be-investigated-war-crime-hrw-says-2026-12-11/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afr-08-baidoa-health-20261217",
+      "dossier_id": "AFR-08",
+      "event_date": "2026-12-17",
+      "title": "Somalie — Les autorités dénoncent le pillage de structures humanitaires à Baidoa",
+      "summary": "L’agence nationale de gestion des catastrophes et les autorités du Sud-Ouest dénoncent des pillages de structures humanitaires, notamment d’un centre de santé, attribués à Al-Shabaab. La presse locale relaie ces déclarations. Les bilans et responsabilités restent à vérifier indépendamment ; la continuité des soins et de l’aide est une priorité.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "SONNA — déclaration de SoDMA",
+          "url": "https://www.sonna.so/en/article/SoDMA-Condemns-Looting-of-Humanitarian-Facilities-and-Assets-in-Baidoa"
+        },
+        {
+          "label": "Shabelle Media Network — déclaration régionale rapportée",
+          "url": "https://shabellemedia.com/south-west-state-condemns-reported-looting-of-world-vision-facility-in-baidoa/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame-01-haiti-displacements-20261217",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-16",
+      "title": "Haïti — Les Nations unies signalent de nouveaux déplacements dans la capitale",
+      "summary": "Un compte rendu des Nations unies du 16 décembre fait état de plus de 30 000 personnes ayant fui les violences dans la zone de Port-au-Prince depuis le 30 novembre, selon des chiffres préliminaires. Le suivi de l’OIM pour Carrefour et Port-au-Prince publié auparavant porte sur un périmètre et une période propres ; ces chiffres ne doivent pas être additionnés. Protection, évacuations et accès à l’aide restent prioritaires.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "UN News — compte rendu reproduit par Global Issues",
+          "url": "https://www.globalissues.org/news/2026/12/16/44869"
+        },
+        {
+          "label": "OIM — suivi des déplacements du 1er au 13 décembre",
+          "url": "https://dtm.iom.int/reports/haiti-emergency-tracking-tool-1171-updates-partial-displacement-figures-following-armed"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame-03-fatf-mexico-20261217",
+      "dossier_id": "AME-03",
+      "event_date": "2026-12-17",
+      "title": "Mexique — Le GAFI demande de renforcer la lutte contre le blanchiment",
+      "summary": "Le GAFI et le GAFILAT publient leur rapport d’évaluation : le Mexique entre dans un suivi renforcé avec une feuille de route, notamment concernant les enquêtes, les poursuites et la transparence des structures juridiques. L’évaluation porte sur l’efficacité du dispositif financier et ne mesure pas directement l’évolution des violences.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "GAFI–GAFILAT — rapport officiel 2026",
+          "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html"
+        },
+        {
+          "label": "Reuters — compte rendu du rapport",
+          "url": "https://www.reuters.com/legal/government/mexico-must-beef-up-money-laundering-fight-says-global-finance-crime-watchdog-2026-12-17/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame-05-maduro-court-20261217",
+      "dossier_id": "AME-05",
+      "event_date": "2026-12-17",
+      "title": "Venezuela–États-Unis — La question de l’immunité de Nicolás Maduro devant la justice américaine",
+      "summary": "Nicolás Maduro conteste les poursuites engagées aux États-Unis en invoquant une immunité liée à son ancienne fonction, selon Reuters et le Washington Post. Cette contestation relève d’une procédure en cours : aucun jugement sur le fond ni issue diplomatique n’est présumé.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Reuters — procédure et argument d’immunité",
+          "url": "https://www.reuters.com/world/americas/venezuelas-maduro-due-court-argue-immunity-us-charges-2026-12-17/"
+        },
+        {
+          "label": "Washington Post — audience annoncée",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi-01-taiwan-g20-positions-20261217",
+      "dossier_id": "ASI-01",
+      "event_date": "2026-12-17",
+      "title": "Taïwan — Divergences d’interprétation après les entretiens du G20",
+      "summary": "Donald Trump affirme que Taïwan a été peu abordé lors de son entretien avec Xi Jinping ; Taipei conteste l’interprétation chinoise de la position américaine. Les déclarations sont attribuées aux parties. Aucun changement de statut ni engagement sécuritaire commun n’est établi par ces déclarations.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — déclaration de Donald Trump",
+          "url": "https://www.reuters.com/world/china/trump-says-taiwan-wasnt-discussed-much-his-meeting-with-chinas-xi-2026-12-17/"
+        },
+        {
+          "label": "The Guardian — position de Taipei",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi-03-china-japan-taiwan-20261217",
+      "dossier_id": "ASI-03",
+      "event_date": "2026-12-17",
+      "title": "Chine–Japon — Pékin proteste contre un accord économique de Tokyo avec Taipei",
+      "summary": "Le ministère chinois des Affaires étrangères a confirmé avoir protesté contre un accord économique signé entre Taipei et Tokyo. Cette démarche diplomatique survient malgré les échanges sino-japonais au G20. Aucun nouvel incident maritime direct n’est établi par ce seul événement.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Ministère chinois — conférence de presse du 17 décembre",
+          "url": "https://us.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm"
+        },
+        {
+          "label": "Reuters — protestation rapportée",
+          "url": "https://www.reuters.com/world/china-complains-japan-over-taiwan-economic-agreement-2026-12-17/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi-04-korea-command-20261217",
+      "dossier_id": "ASI-04",
+      "event_date": "2026-12-17",
+      "title": "Péninsule coréenne — Washington et Séoul poursuivent leurs discussions de défense",
+      "summary": "Une déclaration conjointe citée par Reuters évoque l’objectif d’annoncer en 2027 un calendrier de transfert du commandement opérationnel en temps de guerre. La rencontre Lee–Trump annoncée pour le 18 décembre reste à suivre ; les deux pays n’ont pas encore annoncé de date définitive de transfert. La démarche intervient après les tirs signalés le 16 décembre.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Reuters — déclaration conjointe",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-us-eye-2027-announcement-target-year-wartime-command-transfer-2026-12-16/"
+        },
+        {
+          "label": "Yonhap — annonce de la rencontre Lee–Trump",
+          "url": "https://en.yna.co.kr/view/AEN20261216002353315"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur-03-kosovo-dialogue-postponed-20261217",
+      "dossier_id": "EUR-03",
+      "event_date": "2026-12-15",
+      "title": "Serbie–Kosovo — Visite de l’envoyé européen reportée",
+      "summary": "Le représentant de l’UE pour le dialogue Belgrade–Pristina, Peter Sørensen, a reporté sa visite à Belgrade à la suite des événements du week-end. Les sources rapportent l’annulation de la rencontre parlementaire prévue, sans établir de rupture du dialogue ni de nouvelle date.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Kosovo Online — explication attribuée à l’UE",
+          "url": "https://www.kosovo-online.com/en/news/politics/eu-sorensen-postponed-his-visit-belgrade-due-events-over-past-weekend-16-12-2026"
+        },
+        {
+          "label": "Tanjug — annulation de la rencontre",
+          "url": "https://www.tanjug.rs/english/politics/306803/petrovics-meeting-with-sorensen-cancelled/vest"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur-02-romania-hybrid-20261217",
+      "dossier_id": "EUR-02",
+      "event_date": "2026-12-17",
+      "title": "Sécurité européenne — La Roumanie signale des tentatives de sabotage déjouées",
+      "summary": "Le ministère roumain de la Défense affirme avoir déjoué plusieurs actions de sabotage liées à la Russie. Il s’agit d’une attribution officielle roumaine et non d’une confirmation indépendante de responsabilité. L’OTAN et l’UE avaient déjà échangé sur les menaces hybrides le 15 décembre ; aucune confrontation armée directe entre la Russie et l’OTAN n’est établie par ces annonces.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — déclaration du ministère roumain",
+          "url": "https://www.reuters.com/business/aerospace-defense/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says-2026-12-17/"
+        },
+        {
+          "label": "OTAN — entretien OTAN–UE du 15 décembre",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/nato-and-eu-discuss-russias-hostile-actions?selectedLocale=ru"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur-05-moldova-osce-20261217",
+      "dossier_id": "EUR-05",
+      "event_date": "2026-12-17",
+      "title": "Moldavie–Transnistrie — Chişinău réaffirme ses positions à l’OSCE",
+      "summary": "Selon Moldpres, la Moldavie conteste les affirmations russes sur la Transnistrie et demande le retrait des forces présentes sur son territoire. Cette déclaration intervient après le scrutin transnistrien contesté. Les discussions et la sécurité énergétique restent à suivre ; aucun changement territorial ou accord n’est établi.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Moldpres — déclaration au Conseil permanent de l’OSCE",
+          "url": "https://www.moldpres.md/eng/politics/osce-permanent-council-moldova-rejects-russia-s-claims-concerning-transnistria-calls-for-withdrawal-of-military-forces-from-its-territory"
+        },
+        {
+          "label": "Reuters — contexte du scrutin du 14 décembre",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eur-06-armenia-constitutional-20261217",
+      "dossier_id": "EUR-06",
+      "event_date": "2026-12-17",
+      "title": "Arménie–Azerbaïdjan — La réforme constitutionnelle rencontre une opposition parlementaire",
+      "summary": "Des députés d’opposition arméniens ont annoncé vouloir bloquer le projet de référendum constitutionnel, selon les médias cités par Reuters et AnewZ. Cette réforme est présentée comme une étape importante du processus avec l’Azerbaïdjan. L’obstacle institutionnel ne signifie ni reprise des combats ni abandon du processus de paix.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Reuters — opposition parlementaire",
+          "url": "https://www.reuters.com/markets/commodities/armenian-opposition-vows-block-draft-constitution-key-azerbaijan-peace-deal-2026-12-17/"
+        },
+        {
+          "label": "AnewZ — déclaration des députés",
+          "url": "https://anewz.tv/region/south-caucasus/28244/armenian-opposition-vows-to-block-constitutional-referendum/news"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor-03-gulf-maritime-incidents-20261217",
+      "dossier_id": "MOR-03",
+      "event_date": "2026-12-17",
+      "title": "Golfe et Ormuz — Multiplication des incidents impliquant des navires civils",
+      "summary": "Reuters rapporte, sur la base de sources maritimes, une série d’attaques contre des pétroliers dans la région. Les autorités iraniennes ont également communiqué sur des incidents dans le détroit d’Ormuz ; un avis UKMTO confirme un incident distinct au large de l’Irak le 16 décembre. Les circonstances précises et les responsabilités ne sont pas toutes établies indépendamment. Priorité au suivi des équipages, des routes civiles et des conséquences environnementales.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — synthèse des incidents du 17 décembre",
+          "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+        },
+        {
+          "label": "Reuters — déclaration iranienne",
+          "url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+        },
+        {
+          "label": "UKMTO — avis de sécurité maritime, 16 décembre",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor-04-syria-un-framework-20261217",
+      "dossier_id": "MOR-04",
+      "event_date": "2026-12-16",
+      "title": "Syrie — Cadre de coopération ONU–Syrie 2027–2030, et appel à protéger les Casques bleus",
+      "summary": "Le gouvernement syrien et l’ONU ont signé un cadre de coopération pour 2027–2030, publié le 17 décembre, axé sur le développement durable et la stabilisation. Parallèlement, l’ONU confirme la mort de Casques bleus népalais touchés par des tirs israéliens le 16 décembre ; des représentants demandent le retrait israélien et une enquête. Ces deux éléments soulignent la distinction entre engagement institutionnel et protection effective.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "ONU en Syrie — communiqué conjoint",
+          "url": "https://syria.un.org/en/327686-government-syria-and-united-nations-sign-2027%E2%80%932030-cooperation-framework"
+        },
+        {
+          "label": "ONU — Opérations de paix, confirmation du 16 décembre",
+          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+        },
+        {
+          "label": "Reuters — démarches diplomatiques du 17 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria-2026-12-17/"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor-05-iraq-state-control-20261217",
+      "dossier_id": "MOR-05",
+      "event_date": "2026-12-17",
+      "title": "Irak — Mesures de contrôle de l’armement et nouvelles inquiétudes maritimes",
+      "summary": "Les autorités irakiennes annoncent une opération de saisie d’armements, après une décision visant à placer plusieurs formations armées sous le contrôle de l’État. Des incidents contre des pétroliers près de Bassora ont été rapportés ; UKMTO confirme une atteinte à un navire sans attribution certaine. L’application des mesures et la sécurité des civils et de la navigation restent à vérifier.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Reuters — annonce irakienne du 17 décembre",
+          "url": "https://www.reuters.com/world/middle-east/iraqi-forces-seize-181-drones-outskirts-baghdad-2026-12-17/"
+        },
+        {
+          "label": "Reuters — incidents près de Bassora",
+          "url": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/"
+        },
+        {
+          "label": "UKMTO — avis du 16 décembre",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1"
+        },
+        {
+          "label": "Al Jazeera — décision gouvernementale du 15 décembre",
+          "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mor-06-taiz-un-alert-20261217",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-17",
+      "title": "Yémen — Le Haut-Commissariat aux droits de l’homme alerte sur les civils de Taïz",
+      "summary": "Volker Türk appelle à protéger les civils, rouvrir les voies civiles et garantir l’accès aux secours dans et autour de Taïz. Le manque de biens essentiels et les risques pour les structures de soin sont au cœur de son alerte. La Banque mondiale signale parallèlement une détérioration économique liée au conflit. Le Code One est maintenu ; l’appel à la désescalade ne vaut pas trêve effective.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Reuters — alerte du Haut-Commissaire",
+          "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/"
+        },
+        {
+          "label": "OHCHR — déclaration reproduite par National Tribune",
+          "url": "https://www.nationaltribune.com.au/turk-raises-alarm-for-trapped-civilians-facing-catastrophic-plight-in-besieged-taiz-yemen/"
+        },
+        {
+          "label": "Banque mondiale — situation économique",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/16/renewed-conflict-deepens-economic-strain-in-yemen"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-str-02-pacific-el-nino-20261217",
+      "dossier_id": "STR-02",
+      "event_date": "2026-12-16",
+      "title": "Pacifique insulaire — El Niño accroît la pression sur l’eau et la santé",
+      "summary": "Mongabay documente la sécheresse, les incendies et la pression sur les ressources dans plusieurs États insulaires. L’OMS situe ces phénomènes dans une urgence de santé liée à El Niño et souligne les risques pour l’eau à Samoa. Les impacts sont hétérogènes selon les territoires et ne suffisent pas à établir un conflit géopolitique.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "Mongabay — reportage régional",
+          "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+        },
+        {
+          "label": "OMS — El Niño et la santé à Samoa",
+          "url": "https://www.who.int/guam/news/feature-stories/item/5-things-to-know-about-el-nino-and-health-in-samoa"
+        },
+        {
+          "label": "PAM — financement préarrangé des aléas",
+          "url": "https://www.wfp.org/news/pcric-and-wfp-put-pre-arranged-cyclone-finance-place-five-pacific-island-countries-el-nino"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ame-02-initial-code2-20261217",
+      "dossier_id": "AME-02",
+      "event_date": "2026-12-17",
+      "title": "Colombie — Attribution d’un Code 2 de vigilance renforcée",
+      "summary": "Les attaques renouvelées ces derniers jours et les atteintes à des civils dans le sud-ouest, documentées par plusieurs agences et condamnées par l’ONU, signalent une détérioration qui justifie un niveau renforcé. Code 2 : convergence d’attaques répétées touchant les civils et de tensions avec les groupes armés. Réexaminer en cas d’extension durable des violences et de rupture majeure de l’accès humanitaire ; baisse si protection et mécanismes de paix deviennent durablement effectifs.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "Reuters — violences dans le Cauca, 15 décembre",
+          "url": "https://www.reuters.com/world/americas/drone-attack-injures-more-than-50-people-southwest-colombia-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — confirmation, 15 décembre",
+          "url": "https://apnews.com/article/71981f37724a6e69514751263417425a"
+        },
+        {
+          "label": "EFE — condamnation de l’ONU et contexte, 16 décembre",
+          "url": "https://efe.com/english/latest-news/2026-12-16/colombia-faces-a-new-wave-of-violent-attacks-with-more-than-60-people-injured/"
+        },
+        {
+          "label": "Associated Press — violences antérieures, 13 décembre",
+          "url": "https://apnews.com/article/8492a13bcf271257b762f8cc0f430196"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-asi-11-initial-code2-20261217",
+      "dossier_id": "ASI-11",
+      "event_date": "2026-12-17",
+      "title": "Pakistan — conflits internes — Attribution d’un Code 2 de vigilance renforcée",
+      "summary": "Plusieurs sources documentent des violences récentes au Baloutchistan et une dégradation des conditions de protection des populations. Les accusations d’appui extérieur restent contestées et ne sont pas assimilées à un fait établi. Code 2 : attaques successives et conséquences civiles documentées. Réexaminer si une rupture durable de la protection ou une propagation majeure est confirmée ; baisse si les violences reculent durablement et que les garanties de protection sont effectives.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "Reuters — violences signalées le 16 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/"
+        },
+        {
+          "label": "Associated Press — confirmation indépendante",
+          "url": "https://apnews.com/article/73760c003f55aed2f4c22c0d48f7a90c"
+        },
+        {
+          "label": "Dawn — déclaration et contexte local",
+          "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": [
@@ -4922,6 +5420,962 @@
           "url": "https://www.scoop.co.nz/stories/WO2612/S00140/violent-clashes-as-indonesian-police-attend-west-papuan-demonstrations-in-jakarta.htm"
         }
       ]
+    },
+    {
+      "dossier_id": "AFR-01",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "La visite de l’envoyé personnel de l’ONU et les travaux précédents sur la médiation restent suivis ; aucune cessation vérifiée des hostilités ne ressort des sources examinées. Code One maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "ONU — point de presse du 15 décembre",
+          "url": "https://www.un.org/sg/es/node/401528"
+        },
+        {
+          "label": "DPPA — contexte des efforts de paix",
+          "url": "https://dppa.un.org/en/news/sudan-conflict-peace-efforts-resume-to-end-drone-war-fuelling-humanitarian-crisis"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-02",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Le nouveau plan humanitaire 2027 documente l’aggravation projetée des besoins. Code 2 maintenu : une projection n’est pas à elle seule une constatation de rupture critique effective.",
+      "event_uid": "ww-afr-02-south-sudan-aid-plan-20261217",
+      "sources": [
+        {
+          "label": "OCHA — lancement du plan",
+          "url": "https://www.unocha.org/publications/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027"
+        },
+        {
+          "label": "UNICEF — projections et besoins des enfants",
+          "url": "https://www.unicef.org/southsudan/media/14596/file/South%20Sudan%20Humanitarian%20Action%20for%20Children%20%20%202027%20.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-03",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Maintien du Code One : l’OMS et Denis Mukwege relient les difficultés d’accès sanitaire à l’insécurité, sans rétablissement durable vérifié de la protection.",
+      "event_uid": "ww-afr-03-ebola-peace-20261217",
+      "sources": [
+        {
+          "label": "Reuters — entretien avec Denis Mukwege",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fight-ebola-pressure-rwanda-uganda-end-congo-war-nobel-laureate-mukwege-says-2026-12-17/"
+        },
+        {
+          "label": "OMS — point officiel sur Ebola",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-04",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 maintenu : la libération annoncée de travailleurs ne démontre pas une réduction durable des risques au Sahel.",
+      "event_uid": "ww-afr-04-mali-hostages-20261217",
+      "sources": [
+        {
+          "label": "Associated Press — déclaration des autorités",
+          "url": "https://apnews.com/article/0f057efa1ad9cc556b13ec84d82989c6"
+        },
+        {
+          "label": "ACP — annonce du 16 décembre",
+          "url": "https://acp.cd/diplomatie/mali-larmee-annonce-la-liberation-de-18-otages-chinois/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-05",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Les expulsions et arrivées en provenance du Niger ont déjà été intégrées. Les reportages du 16 décembre les confirment sans nouvelle étape vérifiée ; Code 2 maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Associated Press — arrivées au Nigeria",
+          "url": "https://apnews.com/article/95ddf3ff15af6c038022887869ac37a5"
+        },
+        {
+          "label": "AFP — contexte des expulsions",
+          "url": "https://www.afp.com/en/destitute-arab-nomads-arrive-nigeria-uncertain-welcome"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-06",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 maintenu : nouvelle documentation d’une atteinte ancienne aux civils, sans confirmation indépendante d’une nouvelle extension opérationnelle majeure.",
+      "event_uid": "ww-afr-06-tigray-hrw-20261217",
+      "sources": [
+        {
+          "label": "HRW — enquête du 17 décembre",
+          "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+        },
+        {
+          "label": "Reuters — contexte distinct, 11 décembre",
+          "url": "https://www.reuters.com/world/africa/ethiopian-army-shelling-tigray-towns-should-be-investigated-war-crime-hrw-says-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-07",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "La Commission européenne a réitéré les termes du dialogue et de la désescalade le 16 décembre ; pas d’accord bilatéral neuf confirmé. Niveau individuel non attribué. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Commission européenne — conférence de presse",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-299693"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-08",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 maintenu : les pillages rapportés renforcent la surveillance de l’accès humanitaire ; confirmation indépendante de l’ampleur et des responsabilités nécessaire.",
+      "event_uid": "ww-afr-08-baidoa-health-20261217",
+      "sources": [
+        {
+          "label": "SONNA — déclaration de SoDMA",
+          "url": "https://www.sonna.so/en/article/SoDMA-Condemns-Looting-of-Humanitarian-Facilities-and-Assets-in-Baidoa"
+        },
+        {
+          "label": "Shabelle Media Network — déclaration régionale rapportée",
+          "url": "https://shabellemedia.com/south-west-state-condemns-reported-looting-of-world-vision-facility-in-baidoa/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-09",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Le renouvellement de MINUSCA avait déjà été enregistré en novembre ; la mise à disposition de la résolution dans le registre des mandats ne constitue pas un nouveau vote. Pas de nouvelle étape distincte établie. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "ONU — résolution 2836",
+          "url": "https://mandates.un.org/mandate/S/RES/2836%20%282026%29"
+        },
+        {
+          "label": "MINUSCA — communiqué conjoint",
+          "url": "https://minusca.unmissions.org/fr/node/137973"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-10",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le suivi des déplacements et de la couverture humanitaire demeure prioritaire ; pas de nouvelle donnée postérieure à la dernière évolution et suffisamment recoupée dans les résultats consultés. Code 2 maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "OCHA — réponse humanitaire",
+          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-2026-humanitarian-response-conflict-30-september-2026-enpt"
+        },
+        {
+          "label": "Associated Press — déplacements récents",
+          "url": "https://apnews.com/article/7319a2536522ea5575498dd250193882"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-11",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les dernières données OCHA portent sur juillet–septembre ; le bulletin de risque de décembre n’établit pas à lui seul une évolution du 17. Instruction maintenue. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "OCHA — situation Nord-Ouest/Sud-Ouest",
+          "url": "https://www.unocha.org/publications/report/cameroon/cameroon-north-west-and-south-west-situation-report-no87-july-september-2026"
+        },
+        {
+          "label": "Start Network — bulletin de risques décembre",
+          "url": "https://startnetwork.org/sites/default/files/webform/submit_content/_sid_/%28December%202026%29%20SF%20Risk%20Bulletin.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-12",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Le compte rendu de la MANUL du 15 décembre est déjà enregistré ; aucun nouveau résultat de négociation ni changement du mandat confirmé. Code 3 maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "MANUL — compte rendu du Conseil de sécurité",
+          "url": "https://unsmil.unmissions.org/en/node/137975"
+        },
+        {
+          "label": "MANUL — intervention de Hanna Tetteh",
+          "url": "https://unsmil.unmissions.org/en/speeches-and-statements/remarks-of-the-special-representative-of-the-secretary-general-for-libya-hanna-s-tetteh-to-the-security-council-on-the-situation-in-libya"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-13",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le retrait des observateurs a déjà été enregistré ; la fin du mandat et la poursuite des bons offices restent distinctes. Pas de nouveau règlement confirmé. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "MINURSO — déclaration sur la fin du mandat",
+          "url": "https://minurso.unmissions.org/en/node/137236"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-14",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le communiqué CEDEAO du sommet d’Abuja reste pertinent pour les États côtiers ; aucune évolution nationale distincte suffisamment étayée n’a été retenue aujourd’hui. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "CEDEAO — communiqué final du sommet",
+          "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-15",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "La reprise signalée de la coopération de défense avec la France était déjà enregistrée le 14 décembre ; pas de nouveau changement confirmé dans les sources examinées. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — coopération du 14 décembre",
+          "url": "https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/"
+        },
+        {
+          "label": "ONU — exposé régional Afrique centrale",
+          "url": "https://dppa.un.org/en/node/137905"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-16",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "La question du Nil reste distincte des accusations sécuritaires à la frontière Soudan–Éthiopie. Pas de nouvel accord contraignant sur les eaux vérifié. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Ahram Online — position égyptienne sur le GERD",
+          "url": "https://english.ahram.org.eg/newscontent/1/1234/583673/egypt/foreign-affairs/egypt-says-gerd-deal-must-be-legally-binding-as-et.aspx"
+        },
+        {
+          "label": "Reuters — contexte régional",
+          "url": "https://www.reuters.com/world/africa/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-17",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les synthèses régionales évoquent les relations Somaliland–Éthiopie, mais aucun nouvel accord substantiel sur l’accès à la mer n’est vérifié. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Berbera Times — revue diplomatique régionale",
+          "url": "https://berberatimes.com/weekly-diplomatic-briefing-somaliland-ethiopia-ties-djibouti-rivalry-and-regional-shifts-across-the-horn/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-18",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les alertes diplomatiques du G7 sont confirmées et déjà inscrites ; les articles du 17 ne démontrent pas à eux seuls une confrontation interétatique ou une nouvelle étape opérationnelle indépendamment vérifiée. Code 3 maintenu, surveillance prioritaire. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — déclaration du 16 décembre",
+          "url": "https://www.reuters.com/world/africa/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-2026-12-16/"
+        },
+        {
+          "label": "EEPA — situation du 17 décembre",
+          "url": "https://www.eepa.be/situation-report-reports-of-rsf-mobilising-along-ethiopia-sudan-border-hrw-documents-abuse-on-eastern-route-uk-bans-visitor-visas-for-eritreans/"
+        },
+        {
+          "label": "Ahram Online — contexte du 17 décembre",
+          "url": "https://english.ahram.org.eg/NewsContent/26/1259/586111/War-in-Sudan/War-in-Sudan/Military-buildup-along-SudanEthiopia-border-raises.aspx"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-01",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 maintenu, surveillance prioritaire : les nouveaux chiffres préliminaires de déplacement indiquent une pression importante, sans permettre à eux seuls d’établir une rupture majeure supplémentaire sur l’ensemble du périmètre.",
+      "event_uid": "ww-ame-01-haiti-displacements-20261217",
+      "sources": [
+        {
+          "label": "UN News — compte rendu reproduit par Global Issues",
+          "url": "https://www.globalissues.org/news/2026/12/16/44869"
+        },
+        {
+          "label": "OIM — suivi des déplacements du 1er au 13 décembre",
+          "url": "https://dtm.iom.int/reports/haiti-emergency-tracking-tool-1171-updates-partial-displacement-figures-following-armed"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-02",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 attribué sur périmètre délimité, après comparaison des faits récents et des critères de vigilance.",
+      "event_uid": "ww-ame-02-initial-code2-20261217",
+      "sources": [
+        {
+          "label": "Reuters — violences dans le Cauca, 15 décembre",
+          "url": "https://www.reuters.com/world/americas/drone-attack-injures-more-than-50-people-southwest-colombia-2026-12-15/"
+        },
+        {
+          "label": "Associated Press — confirmation, 15 décembre",
+          "url": "https://apnews.com/article/71981f37724a6e69514751263417425a"
+        },
+        {
+          "label": "EFE — condamnation de l’ONU et contexte, 16 décembre",
+          "url": "https://efe.com/english/latest-news/2026-12-16/colombia-faces-a-new-wave-of-violent-attacks-with-more-than-60-people-injured/"
+        },
+        {
+          "label": "Associated Press — violences antérieures, 13 décembre",
+          "url": "https://apnews.com/article/8492a13bcf271257b762f8cc0f430196"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-03",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-ame-03-fatf-mexico-20261217",
+      "sources": [
+        {
+          "label": "GAFI–GAFILAT — rapport officiel 2026",
+          "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html"
+        },
+        {
+          "label": "Reuters — compte rendu du rapport",
+          "url": "https://www.reuters.com/legal/government/mexico-must-beef-up-money-laundering-fight-says-global-finance-crime-watchdog-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-04",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les signalements d’opérations et d’arrestations n’ont pas été suffisamment recoupés pour publier une évolution distincte. L’enquête précédente reste en suivi. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — contexte d’une enquête récente",
+          "url": "https://www.reuters.com/world/americas/crocodiles-found-alleged-gang-property-ecuador-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-05",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-ame-05-maduro-court-20261217",
+      "sources": [
+        {
+          "label": "Reuters — procédure et argument d’immunité",
+          "url": "https://www.reuters.com/world/americas/venezuelas-maduro-due-court-argue-immunity-us-charges-2026-12-17/"
+        },
+        {
+          "label": "Washington Post — audience annoncée",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-06",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le différend de l’Essequibo et les contestations relatives aux activités pétrolières restent suivis ; aucun jugement ou nouvel accord intervenu le 17 confirmé. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — différend pétrolier du 9 décembre",
+          "url": "https://www.reuters.com/business/energy/venezuela-warns-guyana-against-resuming-exploration-offshore-oil-block-2026-12-09/"
+        },
+        {
+          "label": "Kiskadee Watch — déclaration sur le calendrier judiciaire",
+          "url": "https://kiskadeewatch.com/guyana/ali-expects-icj-ruling-on-border-case-in-2027/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-07",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le signalement de mesures exceptionnelles au Guatemala nécessite recoupement juridique et territorial avant une nouvelle entrée. Les violences à Haïti ne sont pas assimilées à un conflit en Amérique centrale. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "LatinNews — mesures au Guatemala",
+          "url": "https://www.latinnews.com/component/legacyk2/item/112620-guatemala-arevalo-declares-state-of-siege-amid-worsening-violence?catid=840782"
+        },
+        {
+          "label": "Publication juridique officielle guatémaltèque",
+          "url": "https://legal.dca.gob.gt/GestionDocumento/DescargarPDFDocumento?idDocumento=399536#page=1"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-08",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "L’inhumation du chef Raoni figure dans le volet vivant, sans assimilation à la criminalité organisée. Les sources examinées ne documentent pas de changement distinct du dossier de sécurité brésilien. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — hommage et continuité",
+          "url": "https://www.reuters.com/world/americas/brazilian-amazon-defender-raoni-laid-rest-family-pledges-continued-struggle-2026-12-16/"
+        },
+        {
+          "label": "Reuters — contexte autochtone et menaces",
+          "url": "https://www.reuters.com/world/americas/rare-images-isolated-indigenous-group-brazil-highlight-threats-2026-11-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-09",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "La Havane a écarté l’existence de négociations et la condition de tutelle ; ces positions étaient déjà enregistrées le 16 décembre. Aucune reprise effective des pourparlers vérifiée. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — absence de négociations déclarée",
+          "url": "https://www.reuters.com/world/americas/cuba-says-no-talks-happening-with-us-even-trump-administration-ramps-up-pressure-2026-12-16/"
+        },
+        {
+          "label": "Associated Press — position cubaine",
+          "url": "https://apnews.com/article/7f23eba42c46ab63f4d326654557dfd5"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-01",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 3 maintenu : divergences déclaratives après le G20, sans changement de statut ni confrontation directe établie.",
+      "event_uid": "ww-asi-01-taiwan-g20-positions-20261217",
+      "sources": [
+        {
+          "label": "Reuters — déclaration de Donald Trump",
+          "url": "https://www.reuters.com/world/china/trump-says-taiwan-wasnt-discussed-much-his-meeting-with-chinas-xi-2026-12-17/"
+        },
+        {
+          "label": "The Guardian — position de Taipei",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-02",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Les déclarations philippines du 16 décembre étaient déjà prises en compte. Les activités navales rapportées aujourd’hui ne suffisent pas à établir un nouvel affrontement direct dans la zone. Code 3 maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "GMA — déclaration des forces philippines",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012809/china-expands-military-ops-to-ph-rise-northern-islands-afp/story/?order=6&top_picks="
+        },
+        {
+          "label": "Reuters — activités navales rapportées",
+          "url": "https://www.reuters.com/world/china/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-far-sea-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-03",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-asi-03-china-japan-taiwan-20261217",
+      "sources": [
+        {
+          "label": "Ministère chinois — conférence de presse du 17 décembre",
+          "url": "https://us.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm"
+        },
+        {
+          "label": "Reuters — protestation rapportée",
+          "url": "https://www.reuters.com/world/china-complains-japan-over-taiwan-economic-agreement-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-04",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 maintenu : discussions de défense et absence de désescalade suffisamment vérifiée.",
+      "event_uid": "ww-asi-04-korea-command-20261217",
+      "sources": [
+        {
+          "label": "Reuters — déclaration conjointe",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-us-eye-2027-announcement-target-year-wartime-command-transfer-2026-12-16/"
+        },
+        {
+          "label": "Yonhap — annonce de la rencontre Lee–Trump",
+          "url": "https://en.yna.co.kr/view/AEN20261216002353315"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-05",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "La prolongation rapportée des restrictions aériennes doit être recoupée par un avis officiel ; les accusations pakistanaises concernant le Baloutchistan ne démontrent pas une implication indienne. Niveau non attribué. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Times of India — restriction aérienne rapportée",
+          "url": "https://timesofindia.indiatimes.com/india/20-months-and-counting-pakistan-extends-airspace-ban-on-india-by-another-month/articleshow/136826137.cms"
+        },
+        {
+          "label": "Reuters — accusations contestées",
+          "url": "https://www.reuters.com/world/asia-pacific/separatist-militants-kill-10-civilians-soldier-pakistan-days-after-barrick-mine-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-06",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les résultats commerciaux du G20 ne signifient pas une nouvelle évolution du différend frontalier sino-indien. Pas de nouveau communiqué conjoint suffisamment corroboré dans les sources examinées. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — pourparlers frontaliers antérieurs",
+          "url": "https://www.reuters.com/world/china/china-india-hold-border-talks-agree-continue-search-boundary-settlement-2026-08-25/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-07",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les accusations sur les groupes armés restent contestées ; aucune nouvelle étape bilatérale ou nouvelle rupture frontalière indépendamment vérifiée depuis le dernier point. Code 2 maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "UNAMA — rapport du Secrétaire général",
+          "url": "https://unama.unmissions.org/sites/default/files/2026-12/The%20situation%20in%20Afghanistan%20and%20its%20implications%20for%20international%20peace%20and%20security.pdf#page=1"
+        },
+        {
+          "label": "Associated Press — positions pakistanaises",
+          "url": "https://apnews.com/article/c9de2e90de84b307e095821f9d201e3d"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-08",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Le projet de plan de paix du 14 décembre reste une proposition ; aucun accord effectif ou amélioration humanitaire récente indépendante n’est établi. Code 2 maintenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — plan de paix en préparation",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels-2026-12-14/"
+        },
+        {
+          "label": "ONU Myanmar — besoins 2027",
+          "url": "https://myanmar.un.org/en/327295-un-and-humanitarian-partners-appeal-us2-billion-assist-111-million-people-myanmar-2027"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-09",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Le blocage des pourparlers et les déplacements ont déjà été pris en compte ; une fausse alerte relayée sur les réseaux a été démentie par Thai PBS. Aucun nouvel affrontement vérifiable n’est retenu. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Kampuchea Thmey — déclaration cambodgienne",
+          "url": "https://en.kampucheathmey.com/national/1153393/"
+        },
+        {
+          "label": "Thai PBS Verify — vérification d’une rumeur",
+          "url": "https://www.thaipbs.or.th/verify/en/content/19498"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-10",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le dernier rapport onusien confirme les fragilités structurelles, sans évolution distincte suffisamment documentée après la dernière entrée. Évaluation individuelle à approfondir. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "UNAMA — rapport du Secrétaire général",
+          "url": "https://unama.unmissions.org/sites/default/files/2026-12/The%20situation%20in%20Afghanistan%20and%20its%20implications%20for%20international%20peace%20and%20security.pdf#page=1"
+        },
+        {
+          "label": "KabulNow — contexte du rapport",
+          "url": "https://kabulnow.com/2026/12/un-warns-of-fragile-security-rising-opium-cultivation-and-worsening-humanitarian-crisis-in-afghanistan/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-11",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 attribué sur périmètre délimité, après comparaison des faits récents et des critères de vigilance.",
+      "event_uid": "ww-asi-11-initial-code2-20261217",
+      "sources": [
+        {
+          "label": "Reuters — violences signalées le 16 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/"
+        },
+        {
+          "label": "Associated Press — confirmation indépendante",
+          "url": "https://apnews.com/article/73760c003f55aed2f4c22c0d48f7a90c"
+        },
+        {
+          "label": "Dawn — déclaration et contexte local",
+          "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-12",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Le refus d’une trêve de Noël est déjà documenté ; les statistiques annoncées par les autorités ne démontrent pas une nouvelle évolution spécifique de la situation. Niveau non attribué. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "ABS-CBN — refus de la trêve",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/15/teodoro-rules-out-holiday-ceasefire-with-cpp-npa-1626"
+        },
+        {
+          "label": "Philippine News Agency — bilan officiel",
+          "url": "https://www.pna.gov.ph/article/afp-17k-npas-allies-neutralized-from-jan-1-to-dec-10"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-13",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Une décision judiciaire rapportée et les données de sécurité disponibles ne permettent pas de conclure à une nouvelle tendance pour l’ensemble des tensions intérieures. Instruction maintenue. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Times of India — décision judiciaire rapportée",
+          "url": "https://timesofindia.indiatimes.com/city/lucknow/arrested-in-2010-maoist-crackdown-3-cpi-maoist-members-sentenced-to-life-by-lucknow-court-after-16-year-trial/articleshow/136823489.cms"
+        },
+        {
+          "label": "SATP — point du 14 décembre",
+          "url": "https://satp.org/terrorism-update/14-12-2026"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-01",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "legacy-EUR-01-16rltnr",
+      "sources": [
+        {
+          "label": "Conseil européen — conclusions du 16 décembre",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+        },
+        {
+          "label": "Présidence ukrainienne — compte rendu du 17 décembre",
+          "url": "https://www.president.gov.ua/en/news/do-kincya-roku-vsi-peregovorni-klasteri-pro-vstup-ukrayini-d-107857"
+        },
+        {
+          "label": "Commission européenne — point presse",
+          "url": "https://audiovisual.ec.europa.eu/fr/media/video/I-299751"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-02",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 maintenu : attribution de tentatives de sabotage par les autorités roumaines, sans confrontation militaire directe établie.",
+      "event_uid": "ww-eur-02-romania-hybrid-20261217",
+      "sources": [
+        {
+          "label": "Reuters — déclaration du ministère roumain",
+          "url": "https://www.reuters.com/business/aerospace-defense/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says-2026-12-17/"
+        },
+        {
+          "label": "OTAN — entretien OTAN–UE du 15 décembre",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/nato-and-eu-discuss-russias-hostile-actions?selectedLocale=ru"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-03",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-eur-03-kosovo-dialogue-postponed-20261217",
+      "sources": [
+        {
+          "label": "Kosovo Online — explication attribuée à l’UE",
+          "url": "https://www.kosovo-online.com/en/news/politics/eu-sorensen-postponed-his-visit-belgrade-due-events-over-past-weekend-16-12-2026"
+        },
+        {
+          "label": "Tanjug — annulation de la rencontre",
+          "url": "https://www.tanjug.rs/english/politics/306803/petrovics-meeting-with-sorensen-cancelled/vest"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-04",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "La prise de fonction d’Igor Dodik et les contestations de la supervision internationale étaient déjà enregistrées. Aucune rupture institutionnelle nouvelle suffisamment vérifiée. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — prise de fonction",
+          "url": "https://www.reuters.com/world/bosnian-serb-leaders-son-takes-office-challenges-international-supervision-2026-12-16/"
+        },
+        {
+          "label": "Associated Press — contexte",
+          "url": "https://apnews.com/article/487a6e6e78e87d1f121db618170d1aac"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-05",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-eur-05-moldova-osce-20261217",
+      "sources": [
+        {
+          "label": "Moldpres — déclaration au Conseil permanent de l’OSCE",
+          "url": "https://www.moldpres.md/eng/politics/osce-permanent-council-moldova-rejects-russia-s-claims-concerning-transnistria-calls-for-withdrawal-of-military-forces-from-its-territory"
+        },
+        {
+          "label": "Reuters — contexte du scrutin du 14 décembre",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-06",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-eur-06-armenia-constitutional-20261217",
+      "sources": [
+        {
+          "label": "Reuters — opposition parlementaire",
+          "url": "https://www.reuters.com/markets/commodities/armenian-opposition-vows-block-draft-constitution-key-azerbaijan-peace-deal-2026-12-17/"
+        },
+        {
+          "label": "AnewZ — déclaration des députés",
+          "url": "https://anewz.tv/region/south-caucasus/28244/armenian-opposition-vows-to-block-constitutional-referendum/news"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-07",
+      "reviewed_on": "2026-12-17",
+      "outcome": "aucune_evolution",
+      "note": "Les engagements relatifs aux points de passage sont déjà inscrits ; le calendrier de mise en œuvre reste à vérifier. Pas de nouvel accord général confirmé. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "ONU — déclaration du 10 décembre",
+          "url": "https://uncyprustalks.unmissions.org/en/press-releases/secretary-generals-press-encounter-on-cyprus-10-12-2026"
+        },
+        {
+          "label": "Reuters — accord relatif aux points de passage",
+          "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-01",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "legacy-MOR-01-1iy511z",
+      "sources": [
+        {
+          "label": "Reuters — décision administrative rapportée",
+          "url": "https://www.reuters.com/world/middle-east/israel-approves-advancement-new-settlement-plans-occupied-west-bank-2026-12-16/"
+        },
+        {
+          "label": "Associated Press — contexte et réactions",
+          "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-02",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "La France indique le 17 qu’elle diffusera le projet final de résolution sur les modalités du retrait de la FINUL. À la clôture du balayage, aucune adoption n’est vérifiée ; le Code 2 individuel reste distinct du Code One régional. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — déclaration française du 17 décembre",
+          "url": "https://www.reuters.com/world/china/france-circulate-final-lebanon-resolution-thursday-un-2026-12-17/"
+        },
+        {
+          "label": "Al-Monitor — contexte du projet du 16 décembre",
+          "url": "https://www.al-monitor.com/originals/2026/12/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-03",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 individuel maintenu sous surveillance prioritaire : série d’incidents maritimes confirmée en partie et responsabilités encore discutées. Réexaminer immédiatement si une rupture maritime majeure supplémentaire, durable et corroborée ou une extension des hostilités se matérialise. Le Code One régional est distinct.",
+      "event_uid": "ww-mor-03-gulf-maritime-incidents-20261217",
+      "sources": [
+        {
+          "label": "Reuters — synthèse des incidents du 17 décembre",
+          "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+        },
+        {
+          "label": "Reuters — déclaration iranienne",
+          "url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+        },
+        {
+          "label": "UKMTO — avis de sécurité maritime, 16 décembre",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-04",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 attribué sur périmètre délimité, après comparaison des faits récents et des critères de vigilance.",
+      "event_uid": "ww-mor-04-syria-un-framework-20261217",
+      "sources": [
+        {
+          "label": "ONU en Syrie — communiqué conjoint",
+          "url": "https://syria.un.org/en/327686-government-syria-and-united-nations-sign-2027%E2%80%932030-cooperation-framework"
+        },
+        {
+          "label": "ONU — Opérations de paix, confirmation du 16 décembre",
+          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+        },
+        {
+          "label": "Reuters — démarches diplomatiques du 17 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-05",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code 2 attribué sur périmètre délimité, après comparaison des faits récents et des critères de vigilance.",
+      "event_uid": "ww-mor-05-iraq-state-control-20261217",
+      "sources": [
+        {
+          "label": "Reuters — annonce irakienne du 17 décembre",
+          "url": "https://www.reuters.com/world/middle-east/iraqi-forces-seize-181-drones-outskirts-baghdad-2026-12-17/"
+        },
+        {
+          "label": "Reuters — incidents près de Bassora",
+          "url": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/"
+        },
+        {
+          "label": "UKMTO — avis du 16 décembre",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1"
+        },
+        {
+          "label": "Al Jazeera — décision gouvernementale du 15 décembre",
+          "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-06",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Code One maintenu : l’alerte de Volker Türk et les données économiques confirment les risques critiques pour les civils et les services vitaux.",
+      "event_uid": "ww-mor-06-taiz-un-alert-20261217",
+      "sources": [
+        {
+          "label": "Reuters — alerte du Haut-Commissaire",
+          "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/"
+        },
+        {
+          "label": "OHCHR — déclaration reproduite par National Tribune",
+          "url": "https://www.nationaltribune.com.au/turk-raises-alarm-for-trapped-civilians-facing-catastrophic-plight-in-besieged-taiz-yemen/"
+        },
+        {
+          "label": "Banque mondiale — situation économique",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/16/renewed-conflict-deepens-economic-strain-in-yemen"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-07",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les décisions relatives à des élus locaux et le débat sur le désarmement restent suivis ; aucune nouvelle étape parlementaire ou accord de paix confirmé le 17. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — réintégration de maires",
+          "url": "https://www.reuters.com/world/middle-east/turkey-reinstates-two-pro-kurdish-mayors-previously-removed-office-2026-12-10/"
+        },
+        {
+          "label": "The Amargi — contexte du processus de désarmement",
+          "url": "https://www.theamargi.org/posts/turkey-prepares-to-verify-pkk-disarmament"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-01",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "La coopération de défense nordique rapportée par Reuters est un signal régional à suivre ; aucun nouvel engagement spécifiquement arctique ou incident direct suffisamment documenté ne justifie une évolution distincte. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — coopération nordique",
+          "url": "https://www.reuters.com/business/aerospace-defense/peacemakers-turned-preppers-nordics-unite-air-power-deter-russia-2026-12-17/"
+        },
+        {
+          "label": "Reuters — stratégie arctique européenne",
+          "url": "https://www.reuters.com/world/eu-unveils-new-arctic-strategy-with-focus-security-2026-10-20/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-02",
+      "reviewed_on": "2026-12-17",
+      "outcome": "evolution_documentee",
+      "note": "Balayage documentaire assisté du 17 décembre : évolution ou réévaluation documentée. Aucun changement de niveau sur cette seule base.",
+      "event_uid": "ww-str-02-pacific-el-nino-20261217",
+      "sources": [
+        {
+          "label": "Mongabay — reportage régional",
+          "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+        },
+        {
+          "label": "OMS — El Niño et la santé à Samoa",
+          "url": "https://www.who.int/guam/news/feature-stories/item/5-things-to-know-about-el-nino-and-health-in-samoa"
+        },
+        {
+          "label": "PAM — financement préarrangé des aléas",
+          "url": "https://www.wfp.org/news/pcric-and-wfp-put-pre-arranged-cyclone-finance-place-five-pacific-island-countries-el-nino"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-03",
+      "reviewed_on": "2026-12-17",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les manifestations et les visites officielles ont été rapprochées des entrées déjà publiées. Les déclarations nouvelles relatives à l’Europe nécessitent un recoupement ; aucune évolution distincte retenue. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Reuters — débat parlementaire",
+          "url": "https://www.reuters.com/world/asia-pacific/indonesian-parliamentarian-delivers-rare-rebuke-of-jakartas-militaristic-papua-2026-12-11/"
+        },
+        {
+          "label": "The Australian — visite à Wamena",
+          "url": "https://www.theaustralian.com.au/world/new-indonesian-vp-heads-to-papua-amid-questions-over-his-election/news-story/405ef7f3a4aa962dd75a90f7b616cd2b"
+        }
+      ]
     }
   ],
   "thematic_events": [
@@ -5313,6 +6767,48 @@
       ],
       "published_at": "2026-12-16T19:21:33+01:00",
       "validated_on": "2026-12-16",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-raoni-funeral-20261217",
+      "topic_title": "Le vivant — Peuples autochtones",
+      "event_date": "2026-12-16",
+      "title": "Raoni — Inhumation en Amazonie et continuité de la défense du vivant",
+      "summary": "Le chef Raoni Metuktire a été inhumé le 16 décembre à l’issue des cérémonies traditionnelles dans son territoire. Sa famille a réaffirmé sa volonté de poursuivre la défense des droits autochtones et de la forêt. Il convient de respecter les décisions des communautés sur la transmission et de ne pas présumer d’une succession individuelle.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "Reuters — cérémonies et déclaration de la famille",
+          "url": "https://www.reuters.com/world/americas/brazilian-amazon-defender-raoni-laid-rest-family-pledges-continued-struggle-2026-12-16/"
+        },
+        {
+          "label": "Associated Press — inhumation",
+          "url": "https://apnews.com/article/95e5650af1e282aeaa79d2d61fc2ed69"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-water-climate-20261217",
+      "topic_title": "Vivant — Coopération transfrontalière",
+      "event_date": "2026-12-17",
+      "title": "Genève — Le groupe de travail de l’ONU sur l’eau et le climat se réunit",
+      "summary": "La réunion des 17 et 18 décembre de la Convention sur l’eau porte sur l’adaptation des bassins transfrontaliers au changement climatique, les sécheresses et le dialogue de Bakou. Les séances sont documentées par l’ONU. Les conclusions et les éventuels engagements communs restent à vérifier à la clôture.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "ONU Web TV — séance du 17 décembre",
+          "url": "https://webtv.un.org/en/asset/k13/k13qjacmku"
+        },
+        {
+          "label": "PNUE — contribution au dialogue de Bakou",
+          "url": "https://www.unep.org/es/node/204477"
+        }
+      ],
+      "published_at": "2026-12-17T20:34:01Z",
+      "validated_on": "2026-12-17",
       "verification_mode": "assisted"
     }
   ]

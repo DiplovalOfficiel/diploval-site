@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-17",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -533,13 +533,17 @@
       "end": "2026-12-16",
       "title": "Conseil européen",
       "where": "Bruxelles, Belgique",
-      "status": "en_cours",
-      "focus": "Réunion programmée le 16 décembre : marché unique, direction de la BCE et soutien à l’Ukraine. Les conclusions officielles demeurent à vérifier ; aucune décision n’est anticipée.",
+      "status": "resultats",
+      "focus": "Conclusions publiées : soutien à l’Ukraine, garanties de sécurité, appel à une trêve énergétique et à la sécurité de navigation civile ; progression des négociations d’adhésion. Aucun accord avec la Russie n’est établi.",
       "source": {
-        "label": "Conseil européen — ordre du jour actualisé",
-        "url": "https://www.consilium.europa.eu/fr/meetings/european-council/2026/12/16/"
+        "label": "Conseil européen — conclusions et principaux résultats",
+        "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
       },
-      "dossiers": []
+      "dossiers": [
+        "EUR-01",
+        "EUR-02",
+        "EUR-05"
+      ]
     },
     {
       "id": "unsc-making-peace-last-20261216",
@@ -561,11 +565,11 @@
       "end": "2026-12-18",
       "title": "ONU — Groupe de travail sur l’eau et le climat",
       "where": "Genève, Suisse",
-      "status": "annoncee",
-      "focus": "Seizième réunion du groupe de travail relevant de la Convention sur les eaux transfrontalières : adaptation climatique, coopération entre États riverains et résilience hydrique. Conclusions à suivre.",
+      "status": "en_cours",
+      "focus": "Séances du 17 décembre documentées par ONU Web TV ; coopération hydrique transfrontalière et adaptation. Conclusions à vérifier le 18 décembre.",
       "source": {
-        "label": "CEE-ONU — calendrier de la Convention sur l’eau",
-        "url": "https://unece.org/info/events/unece-meetings-and-events/environmental-policy/water-convention"
+        "label": "ONU Web TV — séance du 17 décembre",
+        "url": "https://webtv.un.org/en/asset/k13/k13qjacmku"
       },
       "dossiers": []
     },
@@ -576,9 +580,9 @@
       "title": "Conseil de sécurité — MONUSCO",
       "where": "New York, États-Unis",
       "status": "annoncee",
-      "focus": "Séance annoncée concernant la mission de stabilisation en RDC, dont le mandat doit être examiné. Aucun renouvellement ni modification de mandat n’est encore établi.",
+      "focus": "Séance inscrite au calendrier officiel le 17 décembre ; résultat du vote ou texte adopté non confirmé à la clôture du balayage. Le mandat actuel et la protection des civils restent en suivi.",
       "source": {
-        "label": "Conseil de sécurité — calendrier du 17 décembre",
+        "label": "Conseil de sécurité — séance annoncée",
         "url": "https://main.un.org/securitycouncil/en/events/2026/12/17/1530/monusco"
       },
       "dossiers": [
@@ -638,10 +642,10 @@
       "title": "Ukraine–Russie — Pause de Noël occidental annoncée",
       "where": "Ukraine et Russie",
       "status": "annoncee",
-      "focus": "Pause temporaire annoncée. La Maison-Blanche la présente comme une avancée issue des contacts diplomatiques, tandis que l’Élysée évoque des trêves proposées. Modalités réciproques, mise en œuvre et mécanisme de vérification à suivre ; aucun cessez-le-feu général établi.",
+      "focus": "Pause temporaire annoncée. Le Kremlin a indiqué le 17 décembre qu’elle concernerait aussi la mer Noire, sous condition de réciprocité. Mise en œuvre, vérification et durée effective restent à établir.",
       "source": {
-        "label": "Associated Press — les trois périodes annoncées et les positions des parties",
-        "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+        "label": "Reuters — clarification du 17 décembre",
+        "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
       },
       "dossiers": [
         "EUR-01"
@@ -654,10 +658,10 @@
       "title": "Ukraine–Russie — Pause du Nouvel An annoncée",
       "where": "Ukraine et Russie",
       "status": "annoncee",
-      "focus": "Pause temporaire annoncée. La Maison-Blanche la présente comme une avancée issue des contacts diplomatiques, tandis que l’Élysée évoque des trêves proposées. Modalités réciproques, mise en œuvre et mécanisme de vérification à suivre ; aucun cessez-le-feu général établi.",
+      "focus": "Pause temporaire annoncée. Le Kremlin a indiqué le 17 décembre qu’elle concernerait aussi la mer Noire, sous condition de réciprocité. Mise en œuvre, vérification et durée effective restent à établir.",
       "source": {
-        "label": "Associated Press — les trois périodes annoncées et les positions des parties",
-        "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+        "label": "Reuters — clarification du 17 décembre",
+        "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
       },
       "dossiers": [
         "EUR-01"
@@ -670,10 +674,10 @@
       "title": "Ukraine–Russie — Pause de Noël orthodoxe annoncée",
       "where": "Ukraine et Russie",
       "status": "annoncee",
-      "focus": "Pause temporaire annoncée. La Maison-Blanche la présente comme une avancée issue des contacts diplomatiques, tandis que l’Élysée évoque des trêves proposées. Modalités réciproques, mise en œuvre et mécanisme de vérification à suivre ; aucun cessez-le-feu général établi.",
+      "focus": "Pause temporaire annoncée. Le Kremlin a indiqué le 17 décembre qu’elle concernerait aussi la mer Noire, sous condition de réciprocité. Mise en œuvre, vérification et durée effective restent à établir.",
       "source": {
-        "label": "Associated Press — les trois périodes annoncées et les positions des parties",
-        "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+        "label": "Reuters — clarification du 17 décembre",
+        "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
       },
       "dossiers": [
         "EUR-01"
@@ -769,8 +773,8 @@
       "end": "2026-12-17",
       "title": "Soudan du Sud — Recours sur le calendrier électoral",
       "where": "Djouba, Soudan du Sud",
-      "status": "annoncee",
-      "focus": "Audience ajournée au 17 décembre selon Access Radio. Aucun jugement sur le fond ni modification du calendrier annoncée.",
+      "status": "a_confirmer",
+      "focus": "Audience prévue le 17 ; résultat judiciaire et modification éventuelle du calendrier non confirmés dans les sources examinées.",
       "source": {
         "label": "Access Radio — ajournement de l’audience",
         "url": "https://radioyei.org/news/courts-and-legal/juba-supreme-court-delays-electoral-timeline-case-to-17th-december-2026/"
@@ -786,8 +790,8 @@
       "end": "2026-12-15",
       "title": "FAO — Journée internationale de la montagne : pastoralisme et écosystèmes",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Date prévue échue : la manifestation figure au programme du 15 décembre, mais son déroulement et ses conclusions n’ont pas été confirmés par un compte rendu consulté.",
+      "status": "a_confirmer",
+      "focus": "Événement annoncé pour le 15 décembre ; compte rendu final non vérifié au 17 décembre. Ne pas assimiler le programme annoncé à la tenue effective.",
       "source": {
         "label": "FAO — programme du 15 décembre",
         "url": "https://www.fao.org/new-york/events/detail/international-mountain-day-2026-celebration--mountain-pastoralists--sustaining-rangelands--knowledge-and-livelihoods/en"
@@ -830,11 +834,11 @@
       "end": "2026-12-17",
       "title": "UE–Ukraine — Rencontre Costa, von der Leyen et Zelensky",
       "where": "Bruxelles, Belgique",
-      "status": "annoncee",
-      "focus": "Rencontre inscrite au calendrier du président du Conseil européen. Les décisions et engagements éventuels restent à vérifier après la réunion.",
+      "status": "tenue",
+      "focus": "Rencontre confirmée par la présidence ukrainienne et la Commission. Objectif annoncé d’ouverture des derniers groupes de négociations avant fin décembre ; aucune adhésion actée.",
       "source": {
-        "label": "Conseil européen — agenda officiel du 11 décembre",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/"
+        "label": "Présidence ukrainienne — compte rendu",
+        "url": "https://www.president.gov.ua/en/news/do-kincya-roku-vsi-peregovorni-klasteri-pro-vstup-ukrayini-d-107857"
       },
       "dossiers": [
         "EUR-01"
@@ -846,14 +850,30 @@
       "end": "2026-12-17",
       "title": "Conseil de sécurité — Projet français relatif à la FINUL",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Vote possible le 17 décembre selon Reuters ; projet révisé sur les modalités du retrait et les responsabilités résiduelles. Date du vote et adoption à confirmer.",
+      "status": "a_confirmer",
+      "focus": "La France a annoncé le 17 la diffusion du projet final. Aucune adoption vérifiée à la clôture ; date et issue du vote restent à confirmer.",
       "source": {
-        "label": "Reuters — projet français et vote possible",
-        "url": "https://www.reuters.com/world/china/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote-2026-12-16/"
+        "label": "Reuters — déclaration française du 17 décembre",
+        "url": "https://www.reuters.com/world/china/france-circulate-final-lebanon-resolution-thursday-un-2026-12-17/"
       },
       "dossiers": [
         "MOR-02"
+      ]
+    },
+    {
+      "id": "korea-us-summit-20261218",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "États-Unis–Corée du Sud — Rencontre Trump–Lee",
+      "where": "Floride, États-Unis",
+      "status": "annoncee",
+      "focus": "Rencontre annoncée par la présidence sud-coréenne. Les discussions de sécurité, de coopération et les positions relatives à la péninsule doivent être suivies ; aucun engagement final anticipé.",
+      "source": {
+        "label": "Yonhap — annonce du sommet",
+        "url": "https://en.yna.co.kr/view/AEN20261216002353315"
+      },
+      "dossiers": [
+        "ASI-04"
       ]
     }
   ]

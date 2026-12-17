@@ -1,7 +1,7 @@
 {
   "schema_version": "0.3.11",
-  "date": "2026-12-16",
-  "editorial_note": "Réexamen du registre le 16 décembre 2026 ; attributions validées éditorialement sur vérification documentaire assistée ciblée. Les codes sont des appréciations Diploval, distinctes des classifications humanitaires externes. Le suivi régional Proche-Orient conserve son Code One distinct.",
+  "date": "2026-12-17",
+  "editorial_note": "Réexamen documentaire assisté du 17 décembre 2026. Quatre nouveaux Codes 2 sur des périmètres explicitement définis (Colombie, Pakistan – conflits internes, Syrie, Irak). Les autres niveaux demeurent inchangés. Aucun niveau n’est une alerte officielle ni une prédiction ; les dossiers non classés restent à instruire, et les niveaux historiques distincts sont préservés.",
   "analyses": [
     {
       "id": "AFR-01",
@@ -105,12 +105,12 @@
       "level": "2",
       "scope": "Soudan du Sud : transition, protection et insécurité alimentaire, notamment Jonglei et Grand Pibor",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "La mission UNMISS signale le 14 décembre une aggravation des violences communautaires et des déplacements. La fragilité politique et les perspectives alimentaires défavorables justifient un suivi renforcé.",
       "living": "Les perspectives de la FAO et du PAM sont préoccupantes. La projection antérieure de risque de famine dans certains comtés avait une période limitée : une mesure locale actualisée demeure nécessaire.",
       "peace": "Suivre la transition inclusive, le respect du cessez-le-feu et l’appel d’UNMISS à réduire les tensions entre communautés.",
-      "assessment": "Code 2 : convergence sécuritaire, politique et alimentaire. Réexaminer en Code One si l’extension des violences s’accompagne d’une rupture vérifiée de l’assistance ou d’une aggravation aiguë ; décrue si les mesures de paix et de protection deviennent effectives.",
+      "assessment": "Code 2 : convergence sécuritaire, politique et alimentaire. Réexaminer en Code One si l’extension des violences s’accompagne d’une rupture vérifiée de l’assistance ou d’une aggravation aiguë ; décrue si les mesures de paix et de protection deviennent effectives. Réexamen du 17 décembre : Le nouveau plan humanitaire 2027 documente l’aggravation projetée des besoins. Code 2 maintenu : une projection n’est pas à elle seule une constatation de rupture critique effective.",
       "sources": [
         {
           "date": "2026-11-27",
@@ -136,6 +136,16 @@
           "label": "RJMEC — compte rendu du 11 décembre",
           "url": "https://www.jmecsouthsudan.org/index.php/media-center/news/item/841-rjmec-cautions-south-sudan-s-peace-remains-stable-but-fragile-calls-for-adherence-to-the-r-arcss-safeguards",
           "date": "2026-12-11"
+        },
+        {
+          "label": "OCHA — lancement du plan",
+          "url": "https://www.unocha.org/publications/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "UNICEF — projections et besoins des enfants",
+          "url": "https://www.unicef.org/southsudan/media/14596/file/South%20Sudan%20Humanitarian%20Action%20for%20Children%20%20%202027%20.pdf#page=2",
+          "date": "2026-12-17"
         }
       ],
       "level_revisions": [
@@ -150,6 +160,12 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 : convergence sécuritaire, politique et alimentaire. Réexaminer en Code One si l’extension des violences s’accompagne d’une rupture vérifiée de l’assistance ou d’une aggravation aiguë ; décrue si les mesures de paix et de protection deviennent effectives."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Le nouveau plan humanitaire 2027 documente l’aggravation projetée des besoins. Code 2 maintenu : une projection n’est pas à elle seule une constatation de rupture critique effective."
         }
       ],
       "previous_assessments": [
@@ -181,12 +197,12 @@
       "level": "1",
       "scope": "Est de la RDC : Sud-Kivu, Nord-Kivu et Ituri ; risque de propagation dans les Grands Lacs sans extension automatique du code à toute la région",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Passage au Code One pour la situation documentée dans l’est de la RDC : OCHA signale de nouveaux déplacements et des perturbations de la réponse sanitaire ; la pause humanitaire annoncée au Sud-Kivu n’était pas effective selon la presse locale le 15 décembre.",
       "living": "Les déplacements, la fermeture ou relocalisation de centres de santé et les risques liés à Ebola compromettent la protection et les soins. Le code concerne les zones identifiées, non tous les États des Grands Lacs.",
       "peace": "Suivre la mise en œuvre du couloir humanitaire, la protection des civils, les engagements de paix et le mandat de la MONUSCO. Une annonce seule ne constitue pas un cessez-le-feu.",
-      "assessment": "La convergence des violences renouvelées, des déplacements et de la rupture de services essentiels justifie le seuil critique délimité. Réévaluer après une cessation vérifiée des combats et un rétablissement durable de l’assistance.",
+      "assessment": "La convergence des violences renouvelées, des déplacements et de la rupture de services essentiels justifie le seuil critique délimité. Réévaluer après une cessation vérifiée des combats et un rétablissement durable de l’assistance. Réexamen du 17 décembre : Maintien du Code One : l’OMS et Denis Mukwege relient les difficultés d’accès sanitaire à l’insécurité, sans rétablissement durable vérifié de la protection.",
       "sources": [
         {
           "date": "2026-12-15",
@@ -212,6 +228,16 @@
           "date": "2026-12-15",
           "label": "IRC — Emergency Watchlist 2027, évaluation prospective",
           "url": "https://www.rescue.org/10-worst-crises"
+        },
+        {
+          "label": "Reuters — entretien avec Denis Mukwege",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fight-ebola-pressure-rwanda-uganda-end-congo-war-nobel-laureate-mukwege-says-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "OMS — point officiel sur Ebola",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026",
+          "date": "2026-12-14"
         }
       ],
       "level_revisions": [
@@ -220,6 +246,12 @@
           "from": null,
           "to": "1",
           "reason": "La convergence des violences renouvelées, des déplacements et de la rupture de services essentiels justifie le seuil critique délimité. Réévaluer après une cessation vérifiée des combats et un rétablissement durable de l’assistance."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "1",
+          "to": "1",
+          "reason": "Maintien du Code One : l’OMS et Denis Mukwege relient les difficultés d’accès sanitaire à l’insécurité, sans rétablissement durable vérifié de la protection."
         }
       ]
     },
@@ -228,12 +260,12 @@
       "level": "2",
       "scope": "Sahel central : Mali, Burkina Faso et Niger ; différences nationales conservées",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Les violences prolongées, les besoins de protection et les déplacements se combinent avec l’insécurité alimentaire. Les initiatives diplomatiques de décembre doivent être distinguées des mesures effectives de désescalade.",
       "living": "Le HCR décrit une crise de protection régionale ; l’impact des aléas climatiques et l’accès à l’aide sont variables selon les pays et les zones.",
       "peace": "Suivre les canaux CEDEAO–AES, les médiations et la protection des populations, sans déduire d’un rapprochement externe une intervention militaire.",
-      "assessment": "Code 2 à portée régionale : convergence des facteurs humanitaires et sécuritaires. Réexaminer si une extension des hostilités ou une rupture majeure de l’accès aux services est confirmée ; réduire si protection et dialogue s’améliorent durablement.",
+      "assessment": "Code 2 à portée régionale : convergence des facteurs humanitaires et sécuritaires. Réexaminer si une extension des hostilités ou une rupture majeure de l’accès aux services est confirmée ; réduire si protection et dialogue s’améliorent durablement. Réexamen du 17 décembre : Code 2 maintenu : la libération annoncée de travailleurs ne démontre pas une réduction durable des risques au Sahel.",
       "sources": [
         {
           "date": "2026-12-16",
@@ -259,6 +291,16 @@
           "label": "Associated Press — rencontre des quatre ministres à Niamey",
           "url": "https://apnews.com/article/99310429f1ca42effe7cbc6b6ee48ee5",
           "date": "2026-12-14"
+        },
+        {
+          "label": "Associated Press — déclaration des autorités",
+          "url": "https://apnews.com/article/0f057efa1ad9cc556b13ec84d82989c6",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ACP — annonce du 16 décembre",
+          "url": "https://acp.cd/diplomatie/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+          "date": "2026-12-16"
         }
       ],
       "level_revisions": [
@@ -267,6 +309,12 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 à portée régionale : convergence des facteurs humanitaires et sécuritaires. Réexaminer si une extension des hostilités ou une rupture majeure de l’accès aux services est confirmée ; réduire si protection et dialogue s’améliorent durablement."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 maintenu : la libération annoncée de travailleurs ne démontre pas une réduction durable des risques au Sahel."
         }
       ]
     },
@@ -317,12 +365,12 @@
       "level": "2",
       "scope": "Éthiopie : conflits internes, notamment nord du pays ; autres tensions bilatérales suivies séparément",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "L’OIM constate une détérioration de l’environnement humanitaire dans le nord depuis septembre. Des violences persistent et la capacité de réponse est fragilisée.",
       "living": "Les déplacements prolongés, le manque d’accès à l’eau, à la santé et aux abris, ainsi que les aléas climatiques se cumulent.",
       "peace": "Préserver les voies de dialogue et l’accès humanitaire ; les responsabilités alléguées dans les atteintes aux civils doivent être établies.",
-      "assessment": "Code 2 : facteurs convergents vérifiés. Réexaminer en cas d’extension rapide des hostilités ou de rupture des services ; décrue en cas d’amélioration durable et vérifiable.",
+      "assessment": "Code 2 : facteurs convergents vérifiés. Réexaminer en cas d’extension rapide des hostilités ou de rupture des services ; décrue en cas d’amélioration durable et vérifiable. Réexamen du 17 décembre : Code 2 maintenu : nouvelle documentation d’une atteinte ancienne aux civils, sans confirmation indépendante d’une nouvelle extension opérationnelle majeure.",
       "sources": [
         {
           "date": "2026-12-10",
@@ -338,6 +386,16 @@
           "label": "Human Rights Watch — enquête du 11 décembre",
           "url": "https://www.hrw.org/fr/news/2026/12/11/ethiopie-des-bombardements-illegaux-ont-tue-des-civils-dans-le-sud-du-tigre",
           "date": "2026-12-11"
+        },
+        {
+          "label": "HRW — enquête du 17 décembre",
+          "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Reuters — contexte distinct, 11 décembre",
+          "url": "https://www.reuters.com/world/africa/ethiopian-army-shelling-tigray-towns-should-be-investigated-war-crime-hrw-says-2026-12-11/",
+          "date": "2026-12-11"
         }
       ],
       "level_revisions": [
@@ -346,6 +404,12 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 : facteurs convergents vérifiés. Réexaminer en cas d’extension rapide des hostilités ou de rupture des services ; décrue en cas d’amélioration durable et vérifiable."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 maintenu : nouvelle documentation d’une atteinte ancienne aux civils, sans confirmation indépendante d’une nouvelle extension opérationnelle majeure."
         }
       ]
     },
@@ -354,12 +418,12 @@
       "level": "2",
       "scope": "Somalie : tensions internes et déplacements, dont Baidoa",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Le HCR documente le 15 décembre un nouveau déplacement de population à Baidoa à la suite des affrontements. L’insécurité et les perspectives alimentaires convergent.",
       "living": "Des familles déplacées nécessitent une protection et une assistance ; les risques de famine doivent être appréciés selon la zone et le scénario.",
       "peace": "Suivre les démarches fédérales et régionales ainsi que les conditions de retour et d’accès à l’aide.",
-      "assessment": "Code 2 : les combats et besoins humanitaires s’additionnent. Réexaminer en Code One si les hostilités s’étendent ou que la capacité d’assistance se rompt ; décrue si l’accès et la protection s’améliorent.",
+      "assessment": "Code 2 : les combats et besoins humanitaires s’additionnent. Réexaminer en Code One si les hostilités s’étendent ou que la capacité d’assistance se rompt ; décrue si l’accès et la protection s’améliorent. Réexamen du 17 décembre : Code 2 maintenu : les pillages rapportés renforcent la surveillance de l’accès humanitaire ; confirmation indépendante de l’ampleur et des responsabilités nécessaire.",
       "sources": [
         {
           "date": "2026-12-15",
@@ -380,6 +444,16 @@
           "label": "Associated Press — 13 décembre",
           "url": "https://apnews.com/article/e8202cde70e97b2a58018542e0bf54c0",
           "date": "2026-12-13"
+        },
+        {
+          "label": "SONNA — déclaration de SoDMA",
+          "url": "https://www.sonna.so/en/article/SoDMA-Condemns-Looting-of-Humanitarian-Facilities-and-Assets-in-Baidoa",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Shabelle Media Network — déclaration régionale rapportée",
+          "url": "https://shabellemedia.com/south-west-state-condemns-reported-looting-of-world-vision-facility-in-baidoa/",
+          "date": "2026-12-17"
         }
       ],
       "level_revisions": [
@@ -388,6 +462,12 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 : les combats et besoins humanitaires s’additionnent. Réexaminer en Code One si les hostilités s’étendent ou que la capacité d’assistance se rompt ; décrue si l’accès et la protection s’améliorent."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 maintenu : les pillages rapportés renforcent la surveillance de l’accès humanitaire ; confirmation indépendante de l’ampleur et des responsabilités nécessaire."
         }
       ]
     },
@@ -512,12 +592,12 @@
       "level": "2",
       "scope": "Haïti : sécurité des civils, gouvernance et accès aux services",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Les violences de groupes armés, l’insécurité des civils et les déplacements s’accompagnent d’une crise alimentaire. Le 15 décembre le Haut-Commissaire de l’ONU a demandé que les conséquences d’opérations de sécurité soient examinées.",
       "living": "La protection des personnes et l’accès à l’eau, à l’alimentation et aux soins sont prioritaires. Les projections alimentaires sont distinctes des chiffres observés.",
       "peace": "Suivre les démarches de sécurité dans le respect des droits humains, le calendrier politique et les mécanismes indépendants d’enquête.",
-      "assessment": "Code 2 : convergence sécuritaire, politique et humanitaire. Un seuil critique serait réexaminé en cas de rupture majeure documentée de la protection, du fonctionnement institutionnel ou de l’accès à l’aide.",
+      "assessment": "Code 2 : convergence sécuritaire, politique et humanitaire. Un seuil critique serait réexaminé en cas de rupture majeure documentée de la protection, du fonctionnement institutionnel ou de l’accès à l’aide. Réexamen du 17 décembre : Code 2 maintenu, surveillance prioritaire : les nouveaux chiffres préliminaires de déplacement indiquent une pression importante, sans permettre à eux seuls d’établir une rupture majeure supplémentaire sur l’ensemble du périmètre.",
       "sources": [
         {
           "date": "2026-12-15",
@@ -543,6 +623,16 @@
           "label": "Associated Press — appel de Volker Türk et déplacements",
           "url": "https://apnews.com/article/80f76b87f2bd1e1f6bac0a0206b719de",
           "date": "2026-12-15"
+        },
+        {
+          "label": "UN News — compte rendu reproduit par Global Issues",
+          "url": "https://www.globalissues.org/news/2026/12/16/44869",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "OIM — suivi des déplacements du 1er au 13 décembre",
+          "url": "https://dtm.iom.int/reports/haiti-emergency-tracking-tool-1171-updates-partial-displacement-figures-following-armed",
+          "date": "2026-12-13"
         }
       ],
       "level_revisions": [
@@ -551,6 +641,54 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 : convergence sécuritaire, politique et humanitaire. Un seuil critique serait réexaminé en cas de rupture majeure documentée de la protection, du fonctionnement institutionnel ou de l’accès à l’aide."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 maintenu, surveillance prioritaire : les nouveaux chiffres préliminaires de déplacement indiquent une pression importante, sans permettre à eux seuls d’établir une rupture majeure supplémentaire sur l’ensemble du périmètre."
+        }
+      ]
+    },
+    {
+      "id": "AME-02",
+      "level": "2",
+      "scope": "Colombie : zones de conflit du sud-ouest, notamment Cauca et Valle del Cauca, et suivi des violences contre les civils ; pas de généralisation à tout le pays",
+      "validated_on": "2026-12-17",
+      "reviewed_on": "2026-12-17",
+      "independent_assessment": true,
+      "summary": "Les attaques renouvelées ces derniers jours et les atteintes à des civils dans le sud-ouest, documentées par plusieurs agences et condamnées par l’ONU, signalent une détérioration qui justifie un niveau renforcé.",
+      "living": "Les violences perturbent la vie civile, les services et l’accès aux moyens de subsistance ; les conséquences territoriales devront être mesurées.",
+      "peace": "Suivre la protection des civils, les enquêtes, les mécanismes de paix et la reprise de canaux de dialogue.",
+      "assessment": "Code 2 : convergence d’attaques répétées touchant les civils et de tensions avec les groupes armés. Réexaminer en cas d’extension durable des violences et de rupture majeure de l’accès humanitaire ; baisse si protection et mécanismes de paix deviennent durablement effectifs.",
+      "sources": [
+        {
+          "label": "Reuters — violences dans le Cauca, 15 décembre",
+          "url": "https://www.reuters.com/world/americas/drone-attack-injures-more-than-50-people-southwest-colombia-2026-12-15/",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Associated Press — confirmation, 15 décembre",
+          "url": "https://apnews.com/article/71981f37724a6e69514751263417425a",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "EFE — condamnation de l’ONU et contexte, 16 décembre",
+          "url": "https://efe.com/english/latest-news/2026-12-16/colombia-faces-a-new-wave-of-violent-attacks-with-more-than-60-people-injured/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Associated Press — violences antérieures, 13 décembre",
+          "url": "https://apnews.com/article/8492a13bcf271257b762f8cc0f430196",
+          "date": "2026-12-13"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-17",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : convergence d’attaques répétées touchant les civils et de tensions avec les groupes armés. Réexaminer en cas d’extension durable des violences et de rupture majeure de l’accès humanitaire ; baisse si protection et mécanismes de paix deviennent durablement effectifs."
         }
       ]
     },
@@ -559,12 +697,12 @@
       "level": "3",
       "scope": "Détroit de Taïwan et relations Chine–Taïwan",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Des activités aériennes et maritimes sont signalées par Taïwan ; un forum municipal a parallèlement offert un canal de dialogue. Les relevés d’activité ne démontrent pas une décision de confrontation.",
       "living": "Prévenir les incidents et préserver les échanges civils et la sécurité de la navigation.",
       "peace": "Suivre les communications officielles et les contacts entre responsables ; distinguer dialogue municipal et accord politique.",
-      "assessment": "Code 3 : surveillance active des signaux documentés, sans convergence suffisante vers une rupture. Réexaminer en cas d’incidents confirmés et répétés ou de suspension durable des canaux de communication.",
+      "assessment": "Code 3 : surveillance active des signaux documentés, sans convergence suffisante vers une rupture. Réexaminer en cas d’incidents confirmés et répétés ou de suspension durable des canaux de communication. Réexamen du 17 décembre : Code 3 maintenu : divergences déclaratives après le G20, sans changement de statut ni confrontation directe établie.",
       "sources": [
         {
           "date": "2026-12-16",
@@ -580,6 +718,16 @@
           "label": "Taiwan News — relevé quotidien",
           "url": "https://www.taiwannews.com.tw/news/6488726",
           "date": "2026-12-15"
+        },
+        {
+          "label": "Reuters — déclaration de Donald Trump",
+          "url": "https://www.reuters.com/world/china/trump-says-taiwan-wasnt-discussed-much-his-meeting-with-chinas-xi-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "The Guardian — position de Taipei",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+          "date": "2026-12-17"
         }
       ],
       "level_revisions": [
@@ -588,6 +736,12 @@
           "from": null,
           "to": "3",
           "reason": "Code 3 : surveillance active des signaux documentés, sans convergence suffisante vers une rupture. Réexaminer en cas d’incidents confirmés et répétés ou de suspension durable des canaux de communication."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "3",
+          "to": "3",
+          "reason": "Code 3 maintenu : divergences déclaratives après le G20, sans changement de statut ni confrontation directe établie."
         }
       ]
     },
@@ -633,12 +787,12 @@
       "level": "2",
       "scope": "Péninsule coréenne : tensions interétatiques et risques d’escalade",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Des tirs répétés sont signalés par les autorités sud-coréennes, parallèlement aux déclarations nord-coréennes relatives à leur posture nucléaire. Ces signaux ne constituent pas une preuve d’une décision de confrontation.",
       "living": "La protection des populations et la prévention d’un incident de sécurité restent prioritaires.",
       "peace": "Préserver les canaux de communication et les initiatives de désescalade ; distinguer déclarations, essais et décision opérationnelle.",
-      "assessment": "Code 2 : convergence de plusieurs signaux sécuritaires et déclarations. Réévaluer si une confrontation directe ou une rupture des mécanismes de communication est vérifiée ; décrue si les tensions diminuent durablement.",
+      "assessment": "Code 2 : convergence de plusieurs signaux sécuritaires et déclarations. Réévaluer si une confrontation directe ou une rupture des mécanismes de communication est vérifiée ; décrue si les tensions diminuent durablement. Réexamen du 17 décembre : Code 2 maintenu : discussions de défense et absence de désescalade suffisamment vérifiée.",
       "sources": [
         {
           "date": "2026-12-16",
@@ -654,6 +808,16 @@
           "label": "Reuters — déclarations nord-coréennes",
           "url": "https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/",
           "date": "2026-12-14"
+        },
+        {
+          "label": "Reuters — déclaration conjointe",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-us-eye-2027-announcement-target-year-wartime-command-transfer-2026-12-16/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Yonhap — annonce de la rencontre Lee–Trump",
+          "url": "https://en.yna.co.kr/view/AEN20261216002353315",
+          "date": "2026-12-16"
         }
       ],
       "level_revisions": [
@@ -662,6 +826,12 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 : convergence de plusieurs signaux sécuritaires et déclarations. Réévaluer si une confrontation directe ou une rupture des mécanismes de communication est vérifiée ; décrue si les tensions diminuent durablement."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 maintenu : discussions de défense et absence de désescalade suffisamment vérifiée."
         }
       ]
     },
@@ -745,16 +915,53 @@
       ]
     },
     {
+      "id": "ASI-11",
+      "level": "2",
+      "scope": "Pakistan : violence interne au Baloutchistan, sans extension automatique au différend avec l’Afghanistan ou à l’Inde",
+      "validated_on": "2026-12-17",
+      "reviewed_on": "2026-12-17",
+      "independent_assessment": true,
+      "summary": "Plusieurs sources documentent des violences récentes au Baloutchistan et une dégradation des conditions de protection des populations. Les accusations d’appui extérieur restent contestées et ne sont pas assimilées à un fait établi.",
+      "living": "Les attaques contre les civils perturbent les déplacements ordinaires, le travail et la sécurité des communautés locales.",
+      "peace": "Suivre les enquêtes, la protection des civils, les réponses institutionnelles et les possibilités de désescalade.",
+      "assessment": "Code 2 : attaques successives et conséquences civiles documentées. Réexaminer si une rupture durable de la protection ou une propagation majeure est confirmée ; baisse si les violences reculent durablement et que les garanties de protection sont effectives.",
+      "sources": [
+        {
+          "label": "Reuters — violences signalées le 16 décembre",
+          "url": "https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Associated Press — confirmation indépendante",
+          "url": "https://apnews.com/article/73760c003f55aed2f4c22c0d48f7a90c",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Dawn — déclaration et contexte local",
+          "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr",
+          "date": "2026-12-15"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-17",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : attaques successives et conséquences civiles documentées. Réexaminer si une rupture durable de la protection ou une propagation majeure est confirmée ; baisse si les violences reculent durablement et que les garanties de protection sont effectives."
+        }
+      ]
+    },
+    {
       "id": "EUR-02",
       "level": "2",
       "scope": "Russie–OTAN et sécurité européenne : risques de débordement hors du conflit russo-ukrainien ; distinct du Code One historique",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "La Pologne a documenté une violation de son espace aérien en novembre et la réponse de l’OTAN. La Lituanie publie des comptes rendus d’interceptions et la coalition européenne de défense antiaérienne s’est réunie à Paris le 16 décembre. Ces éléments ne signifient pas une guerre Russie–OTAN.",
       "living": "La sécurité des populations et infrastructures civiles ainsi que la prévention des incidents transfrontaliers sont centrales.",
       "peace": "Suivre les mécanismes de communication, de prévention des incidents et de désescalade. La coalition européenne du 16 décembre n’est pas assimilable à une décision d’entrée en guerre de l’OTAN.",
-      "assessment": "Code 2 : convergence de signaux distincts concernant la sécurité européenne, sans transposer automatiquement le Code One Russie–Ukraine. Réexaminer si une confrontation directe et vérifiée ou une rupture majeure des dispositifs de prévention survient.",
+      "assessment": "Code 2 : convergence de signaux distincts concernant la sécurité européenne, sans transposer automatiquement le Code One Russie–Ukraine. Réexaminer si une confrontation directe et vérifiée ou une rupture majeure des dispositifs de prévention survient. Réexamen du 17 décembre : Code 2 maintenu : attribution de tentatives de sabotage par les autorités roumaines, sans confrontation militaire directe établie.",
       "sources": [
         {
           "date": "2026-11-23",
@@ -775,6 +982,16 @@
           "date": "2026-12-16",
           "label": "Élysée — réunion de la coalition antibalistique",
           "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique"
+        },
+        {
+          "label": "Reuters — déclaration du ministère roumain",
+          "url": "https://www.reuters.com/business/aerospace-defense/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "OTAN — entretien OTAN–UE du 15 décembre",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/nato-and-eu-discuss-russias-hostile-actions?selectedLocale=ru",
+          "date": "2026-12-15"
         }
       ],
       "level_revisions": [
@@ -783,6 +1000,12 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 : convergence de signaux distincts concernant la sécurité européenne, sans transposer automatiquement le Code One Russie–Ukraine. Réexaminer si une confrontation directe et vérifiée ou une rupture majeure des dispositifs de prévention survient."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 maintenu : attribution de tentatives de sabotage par les autorités roumaines, sans confrontation militaire directe établie."
         }
       ]
     },
@@ -870,12 +1093,12 @@
       "level": "2",
       "scope": "Iran–Israël–États-Unis : tensions propres et incidents maritimes d’Ormuz ; Code One régional distinct",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Des incidents impliquant la navigation commerciale sont signalés à Ormuz ; les déclarations des parties divergent sur les circonstances et responsabilités. Les dirigeants du G20 appellent à la sécurité de la navigation.",
       "living": "La sécurité des équipages, des populations et des approvisionnements essentiels est en jeu ; les impacts économiques ne suffisent pas à eux seuls à caractériser une rupture.",
       "peace": "Suivre les garanties de liberté de navigation, la protection des civils et les efforts de désescalade. Les revendications non vérifiées ne constituent pas des faits établis.",
-      "assessment": "Code 2 individuel sur la convergence d’incidents et tensions internationales. Réévaluer en Code One si une rupture maritime majeure ou une extension confirmée des hostilités se matérialise ; maintien distinct du Code One régional.",
+      "assessment": "Code 2 individuel sur la convergence d’incidents et tensions internationales. Réévaluer en Code One si une rupture maritime majeure ou une extension confirmée des hostilités se matérialise ; maintien distinct du Code One régional. Réexamen du 17 décembre : Code 2 individuel maintenu sous surveillance prioritaire : série d’incidents maritimes confirmée en partie et responsabilités encore discutées. Réexaminer immédiatement si une rupture maritime majeure supplémentaire, durable et corroborée ou une extension des hostilités se matérialise. Le Code One régional est distinct.",
       "sources": [
         {
           "date": "2026-12-16",
@@ -891,6 +1114,21 @@
           "label": "Déclaration de Doral — document publié par le gouvernement allemand",
           "url": "https://www.bundesregierung.de/resource/blob/975228/2466782/b367a1e127b0d1a73e2ee72a98e79c15/2026-12-15-g20-doral-declaration-data.pdf?download=1#page=1",
           "date": "2026-12-15"
+        },
+        {
+          "label": "Reuters — synthèse des incidents du 17 décembre",
+          "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Reuters — déclaration iranienne",
+          "url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "UKMTO — avis de sécurité maritime, 16 décembre",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1",
+          "date": "2026-12-16"
         }
       ],
       "level_revisions": [
@@ -899,6 +1137,91 @@
           "from": null,
           "to": "2",
           "reason": "Code 2 individuel sur la convergence d’incidents et tensions internationales. Réévaluer en Code One si une rupture maritime majeure ou une extension confirmée des hostilités se matérialise ; maintien distinct du Code One régional."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "2",
+          "to": "2",
+          "reason": "Code 2 individuel maintenu sous surveillance prioritaire : série d’incidents maritimes confirmée en partie et responsabilités encore discutées. Réexaminer immédiatement si une rupture maritime majeure supplémentaire, durable et corroborée ou une extension des hostilités se matérialise. Le Code One régional est distinct."
+        }
+      ]
+    },
+    {
+      "id": "MOR-04",
+      "level": "2",
+      "scope": "Syrie : stabilité de la transition, protection des civils et personnel international, notamment dans le sud ; distinct du Code One régional",
+      "validated_on": "2026-12-17",
+      "reviewed_on": "2026-12-17",
+      "independent_assessment": true,
+      "summary": "Un incident confirmé par l’ONU a touché son personnel dans le sud, tandis que le gouvernement et les Nations unies ont signé un cadre de coopération. Ces éléments témoignent d’un contraste entre engagement institutionnel et sécurité effective.",
+      "living": "La protection de la population, des personnes déplacées, des personnels internationaux et des services essentiels reste une condition de stabilisation.",
+      "peace": "Suivre l’enquête, la désescalade et les engagements ONU–Syrie ; vérifier l’application concrète des mesures.",
+      "assessment": "Code 2 : tension sécuritaire confirmée et risques pour la stabilisation, sans conclusion de nouvelle guerre généralisée. Renforcer si des atteintes répétées aux civils et aux opérations de paix s’étendent ou que la transition s’effondre ; baisse si la protection et la coopération sont durablement effectives.",
+      "sources": [
+        {
+          "label": "ONU — Opérations de paix",
+          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "ONU en Syrie — cadre de coopération",
+          "url": "https://syria.un.org/en/327686-government-syria-and-united-nations-sign-2027%E2%80%932030-cooperation-framework",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Reuters — réactions diplomatiques",
+          "url": "https://www.reuters.com/world/asia-pacific/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria-2026-12-17/",
+          "date": "2026-12-17"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-17",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : tension sécuritaire confirmée et risques pour la stabilisation, sans conclusion de nouvelle guerre généralisée. Renforcer si des atteintes répétées aux civils et aux opérations de paix s’étendent ou que la transition s’effondre ; baisse si la protection et la coopération sont durablement effectives."
+        }
+      ]
+    },
+    {
+      "id": "MOR-05",
+      "level": "2",
+      "scope": "Irak : cohésion institutionnelle, contrôle étatique des formations armées et sécurité des populations et de la navigation autour de Bassora ; distinct du Code One régional",
+      "validated_on": "2026-12-17",
+      "reviewed_on": "2026-12-17",
+      "independent_assessment": true,
+      "summary": "Les incidents maritimes confirmés en eaux irakiennes et les décisions du gouvernement concernant des formations armées constituent des signaux convergents de tension. Ils n’établissent pas une attribution commune des incidents.",
+      "living": "La sécurité des équipages civils et des services essentiels, ainsi que le risque de pollution marine, nécessitent une vigilance renforcée.",
+      "peace": "Suivre l’application effective des décisions de Bagdad, la protection civile et les démarches de sécurisation des routes commerciales.",
+      "assessment": "Code 2 : risques internes et maritimes documentés. Réexaminer si les incidents se généralisent, si des services essentiels sont durablement compromis ou si les affrontements internes s’étendent ; baisse si la protection et la désescalade sont vérifiées.",
+      "sources": [
+        {
+          "label": "UKMTO — incident maritime du 16 décembre",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Reuters — réactions des autorités du 17 décembre",
+          "url": "https://www.reuters.com/world/middle-east/iraqi-forces-seize-181-drones-outskirts-baghdad-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Al Jazeera — décision gouvernementale",
+          "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "Reuters — incidents de Bassora",
+          "url": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/",
+          "date": "2026-12-16"
+        }
+      ],
+      "level_revisions": [
+        {
+          "date": "2026-12-17",
+          "from": null,
+          "to": "2",
+          "reason": "Code 2 : risques internes et maritimes documentés. Réexaminer si les incidents se généralisent, si des services essentiels sont durablement compromis ou si les affrontements internes s’étendent ; baisse si la protection et la désescalade sont vérifiées."
         }
       ]
     },
@@ -907,12 +1230,12 @@
       "level": "1",
       "scope": "Yémen : hostilités et accès humanitaire ; mer Rouge et frontière saoudienne comme facteurs associés",
       "validated_on": "2026-12-16",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-17",
       "independent_assessment": true,
       "summary": "Passage au Code One : reprise des hostilités, déplacements importants et restriction de l’assistance humanitaire se renforcent mutuellement. L’OIM a documenté une nouvelle aggravation le 11 décembre.",
       "living": "Les ménages déplacés peinent à accéder à l’eau, à la nourriture, aux soins et aux abris ; la projection alimentaire de la FAO et du PAM est distincte d’une mesure nationale de famine.",
       "peace": "Suivre les démarches de désescalade de l’ONU et la reprise de l’accès humanitaire. Les incidents transfrontaliers attribués par les parties ne démontrent pas un nouvel accord ni sa rupture.",
-      "assessment": "La convergence entre reprise des combats, déplacement massif et capacité de secours réduite justifie le seuil critique. Réévaluer si les hostilités cessent effectivement, si l’accès humanitaire est durablement rétabli et si les besoins cessent de s’aggraver.",
+      "assessment": "La convergence entre reprise des combats, déplacement massif et capacité de secours réduite justifie le seuil critique. Réévaluer si les hostilités cessent effectivement, si l’accès humanitaire est durablement rétabli et si les besoins cessent de s’aggraver. Réexamen du 17 décembre : Code One maintenu : l’alerte de Volker Türk et les données économiques confirment les risques critiques pour les civils et les services vitaux.",
       "sources": [
         {
           "date": "2026-12-11",
@@ -938,6 +1261,21 @@
           "label": "Reuters — communiqué saoudien rapporté",
           "url": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-cruise-missile-launched-by-yemens-houthis-towards-riyadh-2026-12-16/",
           "date": "2026-12-16"
+        },
+        {
+          "label": "Reuters — alerte du Haut-Commissaire",
+          "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "OHCHR — déclaration reproduite par National Tribune",
+          "url": "https://www.nationaltribune.com.au/turk-raises-alarm-for-trapped-civilians-facing-catastrophic-plight-in-besieged-taiz-yemen/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Banque mondiale — situation économique",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/16/renewed-conflict-deepens-economic-strain-in-yemen",
+          "date": "2026-12-16"
         }
       ],
       "level_revisions": [
@@ -946,6 +1284,12 @@
           "from": null,
           "to": "1",
           "reason": "La convergence entre reprise des combats, déplacement massif et capacité de secours réduite justifie le seuil critique. Réévaluer si les hostilités cessent effectivement, si l’accès humanitaire est durablement rétabli et si les besoins cessent de s’aggraver."
+        },
+        {
+          "date": "2026-12-17",
+          "from": "1",
+          "to": "1",
+          "reason": "Code One maintenu : l’alerte de Volker Türk et les données économiques confirment les risques critiques pour les civils et les services vitaux."
         }
       ]
     }

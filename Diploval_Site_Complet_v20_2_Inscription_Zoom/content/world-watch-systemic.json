@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "reviewed_on": "2026-12-16",
+  "reviewed_on": "2026-12-17",
   "cases": [
     {
       "id": "DIP-VS-001",
@@ -149,14 +149,15 @@
         },
         {
           "id": "VS-001-06",
-          "title": "Iran / Yémen / Arabie saoudite / sécurité maritime",
+          "title": "Iran / Yémen / Arabie saoudite / Irak / sécurité maritime",
           "qualification": "documentee",
           "dossiers": [
             "MOR-03",
-            "MOR-06"
+            "MOR-06",
+            "MOR-05"
           ],
-          "observed": "Les informations publiées le 15 décembre décrivent des incidents maritimes dans le détroit d’Ormuz et une nouvelle aggravation des tensions entre l’Arabie saoudite et les Houthis dans le contexte des hostilités impliquant l’Iran, les États-Unis et Israël. Reuters rapporte le rattachement de l’escalade saoudo-houthie à ce contexte régional.",
-          "limits": "Le lien documenté réside dans l’extension régionale rapportée et les prises de position des acteurs. La responsabilité précise des incidents maritimes n’est pas établie pour chacun d’eux. Aucune chaîne causale vers la Méditerranée, la Libye, le Sahel ou l’Ukraine n’est démontrée ; aucun effet économique ou environnemental quantifié n’est déduit.",
+          "observed": "Les informations publiées le 15 décembre décrivent des incidents maritimes dans le détroit d’Ormuz et une nouvelle aggravation des tensions entre l’Arabie saoudite et les Houthis dans le contexte des hostilités impliquant l’Iran, les États-Unis et Israël. Reuters rapporte le rattachement de l’escalade saoudo-houthie à ce contexte régional. Le 17 décembre, Reuters rapporte une série d’incidents impliquant des pétroliers dans la région ; UKMTO confirme un incident distinct au large de l’Irak le 16. L’ONU alerte aussi sur la protection des civils à Taïz.",
+          "limits": "Le lien documenté réside dans l’extension régionale rapportée et les prises de position des acteurs. La responsabilité précise des incidents maritimes n’est pas établie pour chacun d’eux. Aucune chaîne causale vers la Méditerranée, la Libye, le Sahel ou l’Ukraine n’est démontrée ; aucun effet économique ou environnemental quantifié n’est déduit. Les attributions de la série d’incidents restent à confirmer individuellement et aucun lien causal entre les hostilités au Yémen et les incidents irakiens ne peut être déduit de leur simultanéité.",
           "mechanism": "Propagation régionale et risque de perturbation des échanges maritimes ; conséquences possibles sur l’accès à l’aide, les approvisionnements et les écosystèmes, à documenter.",
           "deescalation": "Protection des civils et équipages, dialogue avec les États riverains, médiation et maintien des canaux humanitaires.",
           "sources": [
@@ -174,6 +175,21 @@
               "date": "2026-12-15",
               "label": "Associated Press — chronologie régionale et protection des civils",
               "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+            },
+            {
+              "label": "Reuters — bilan maritime du 17 décembre",
+              "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+              "date": "2026-12-17"
+            },
+            {
+              "label": "UKMTO — incident du 16 décembre",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf#page=1",
+              "date": "2026-12-16"
+            },
+            {
+              "label": "Reuters — alerte de l’ONU sur Taïz",
+              "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -242,6 +258,10 @@
     {
       "date": "2026-12-16",
       "note": "Ajout de l’interaction Soudan–Éthiopie–Corne de l’Afrique : alerte diplomatique du G7 et réunion du Caire documentées, accusations transfrontalières contestées. Actualisation des tensions maritimes sans chaîne causale générale établie. Aucun niveau systémique attribué."
+    },
+    {
+      "date": "2026-12-17",
+      "note": "Actualisation de l’interaction Iran–Yémen–Arabie saoudite–Irak et sécurité maritime : multiplication des incidents maritimes, confirmation UKMTO d’un incident distinct et alerte humanitaire sur Taïz. L’interaction Soudan–Éthiopie demeure sous surveillance : aucune nouvelle confrontation interétatique indépendamment confirmée. Aucun niveau systémique attribué."
     }
   ]
 }
