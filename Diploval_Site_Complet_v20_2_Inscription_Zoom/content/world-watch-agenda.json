@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-17",
+  "checked_on": "2026-12-18",
   "meetings": [
     {
       "id": "tpnw-review-2026",
@@ -565,29 +565,30 @@
       "end": "2026-12-18",
       "title": "ONU — Groupe de travail sur l’eau et le climat",
       "where": "Genève, Suisse",
-      "status": "en_cours",
-      "focus": "Séances du 17 décembre documentées par ONU Web TV ; coopération hydrique transfrontalière et adaptation. Conclusions à vérifier le 18 décembre.",
+      "status": "tenue",
+      "focus": "Séances des 17 et 18 décembre documentées par ONU Web TV, dont la troisième séance du 18 décembre. Les conclusions et engagements communs restent à vérifier.",
       "source": {
-        "label": "ONU Web TV — séance du 17 décembre",
-        "url": "https://webtv.un.org/en/asset/k13/k13qjacmku"
+        "label": "3rd Session, 16th Meeting of the Task Force on Water and Climate",
+        "url": "https://webtv.un.org/en/asset/k11/k11400l4pm"
       },
       "dossiers": []
     },
     {
       "id": "unsc-monusco-20261217",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
       "title": "Conseil de sécurité — MONUSCO",
       "where": "New York, États-Unis",
-      "status": "annoncee",
-      "focus": "Séance inscrite au calendrier officiel le 17 décembre ; résultat du vote ou texte adopté non confirmé à la clôture du balayage. Le mandat actuel et la protection des civils restent en suivi.",
+      "status": "a_confirmer",
+      "focus": "Séance initialement annoncée le 17 décembre ; Security Council Report et Actualité.cd annoncent le vote le 18 décembre sur le renouvellement jusqu’au 20 décembre 2027. Résultat non confirmé au moment du réexamen.",
       "source": {
-        "label": "Conseil de sécurité — séance annoncée",
-        "url": "https://main.un.org/securitycouncil/en/events/2026/12/17/1530/monusco"
+        "label": "Democratic Republic of the Congo: Vote on MONUSCO Mandate Renewal : What's In Blue : Security Council Report",
+        "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-vote-on-monusco-mandate-renewal-4.php"
       },
       "dossiers": [
         "AFR-03"
-      ]
+      ],
+      "event_uid": "ww-monusco-vote-reprogramme-20261218"
     },
     {
       "id": "car-outstanding-elections-20261220",
@@ -596,10 +597,10 @@
       "title": "Centrafrique — Élections résiduelles",
       "where": "République centrafricaine",
       "status": "annoncee",
-      "focus": "Scrutins municipaux, régionaux et législatifs résiduels annoncés ; la MINUSCA appuie le dispositif national de préparation et de sécurisation. Leur tenue et leurs résultats restent à vérifier.",
+      "focus": "Scrutins résiduels annoncés le 20 décembre dans 24 circonscriptions. La MINUSCA a participé à une réunion de préparation le 16 ; tenue et résultats à vérifier.",
       "source": {
-        "label": "MINUSCA — préparatifs du 9 décembre",
-        "url": "https://minusca.unmissions.org/fr/press-releases/elections-residuelles-du-20-decembre-une-appropriation-nationale-renforcee-et-un-appui-soutenu-de-la-minusca-pour-parachever-le-cycle-electoral"
+        "label": "Scrutin résiduel en RCA : derniers réglages sécuritaires avant le 20 décembre",
+        "url": "https://minusca.unmissions.org/fr/news/scrutin-residuel-en-rca-derniers-reglages-securitaires-avant-le-20-decembre"
       },
       "dossiers": [
         "AFR-09"
@@ -774,10 +775,10 @@
       "title": "Soudan du Sud — Recours sur le calendrier électoral",
       "where": "Djouba, Soudan du Sud",
       "status": "a_confirmer",
-      "focus": "Audience prévue le 17 ; résultat judiciaire et modification éventuelle du calendrier non confirmés dans les sources examinées.",
+      "focus": "La Cour suprême avait demandé une réponse de la Commission électorale pour le 17 décembre. Aucune décision finale confirmée le 18 ; la présidence maintient son engagement pour février 2027.",
       "source": {
-        "label": "Access Radio — ajournement de l’audience",
-        "url": "https://radioyei.org/news/courts-and-legal/juba-supreme-court-delays-electoral-timeline-case-to-17th-december-2026/"
+        "label": "Supreme Court gives elections commission until Thursday to respond to election petition",
+        "url": "https://eyeradio.org/supreme-court-gives-elections-commission-until-thursday-to-respond-to-election-petition/"
       },
       "dossiers": [
         "AFR-02"
@@ -846,19 +847,20 @@
     },
     {
       "id": "unsc-unifil-withdrawal-20261217",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "title": "Conseil de sécurité — Projet français relatif à la FINUL",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "Conseil de sécurité — Cadre du retrait progressif de la FINUL",
       "where": "New York, États-Unis",
-      "status": "a_confirmer",
-      "focus": "La France a annoncé le 17 la diffusion du projet final. Aucune adoption vérifiée à la clôture ; date et issue du vote restent à confirmer.",
+      "status": "resultats",
+      "focus": "Adoption rapportée le 18 décembre par Reuters et AP, après discussions sur le projet français. Mandat ordinaire jusqu’au 31 décembre 2026 et retrait progressif pendant 2027, avec fonctions limitées. Texte définitif et mise en œuvre à suivre.",
       "source": {
-        "label": "Reuters — déclaration française du 17 décembre",
-        "url": "https://www.reuters.com/world/china/france-circulate-final-lebanon-resolution-thursday-un-2026-12-17/"
+        "label": "UN Security Council backs phased UNIFIL exit from Lebanon",
+        "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/"
       },
       "dossiers": [
         "MOR-02"
-      ]
+      ],
+      "event_uid": "ww-finul-retrait-adopte-20261218"
     },
     {
       "id": "korea-us-summit-20261218",
@@ -867,14 +869,64 @@
       "title": "États-Unis–Corée du Sud — Rencontre Trump–Lee",
       "where": "Floride, États-Unis",
       "status": "annoncee",
-      "focus": "Rencontre annoncée par la présidence sud-coréenne. Les discussions de sécurité, de coopération et les positions relatives à la péninsule doivent être suivies ; aucun engagement final anticipé.",
+      "focus": "Rencontre annoncée le vendredi 18 décembre en heure locale (19 décembre en Corée du Sud). Le déplacement du président Lee est documenté. Aucun résultat de la rencontre vérifié à la clôture du balayage.",
       "source": {
-        "label": "Yonhap — annonce du sommet",
+        "label": "(3rd LD) Lee, Trump to hold summit in Miami on Friday",
         "url": "https://en.yna.co.kr/view/AEN20261216002353315"
       },
       "dossiers": [
         "ASI-04"
       ]
+    },
+    {
+      "id": "e4-r4-berlin-20261218",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "E4–R4 — Réunion ministérielle sur la sécurité maritime et régionale",
+      "where": "Berlin, Allemagne",
+      "status": "resultats",
+      "focus": "Huit ministres se sont réunis ; les déclarations appellent à la sécurité de la navigation civile et au dialogue régional. Aucun accord opérationnel de cessation des hostilités établi.",
+      "source": {
+        "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin",
+        "url": "https://mofa.gov.pk/press-releases/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin"
+      },
+      "dossiers": [
+        "MOR-03",
+        "MOR-06",
+        "MOR-02",
+        "EUR-01"
+      ]
+    },
+    {
+      "id": "aes-sommet-20261223",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "title": "AES — Troisième session ordinaire du Collège des chefs d’État",
+      "where": "Ouagadougou, Burkina Faso",
+      "status": "annoncee",
+      "focus": "Le sommet est annoncé pour le 23 décembre, précédé de travaux préparatoires du 16 au 18 décembre. Le programme définitif, la tenue et les résultats restent à vérifier.",
+      "source": {
+        "label": "AES : sommet le 23 décembre à Ouagadougou | APAnews",
+        "url": "https://fr.apanews.net/diplomacy/aes-sommet-le-23-decembre-a-ouagadougou/"
+      },
+      "dossiers": [
+        "AFR-04"
+      ],
+      "event_uid": "ww-aes-conseils-20261218"
+    },
+    {
+      "id": "journee-migrants-20261218",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "ONU — Journée internationale des migrants",
+      "where": "International",
+      "status": "tenue",
+      "focus": "Message du Secrétaire général publié le 18 décembre ; appels à la protection des droits et à la coopération. Pas de nouveau traité annoncé.",
+      "source": {
+        "label": "UN Secretary-General Message for International Migrants Day 2026",
+        "url": "https://iran.un.org/en/327680-un-secretary-general-message-international-migrants-day-2026"
+      },
+      "dossiers": []
     }
   ]
 }

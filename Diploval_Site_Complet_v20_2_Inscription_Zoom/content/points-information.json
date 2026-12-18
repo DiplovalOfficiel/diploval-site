@@ -3,10 +3,39 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 17 décembre 2026. Le Kremlin clarifie que les trois trêves temporaires annoncées couvriraient aussi la mer Noire sous condition de réciprocité ; leur entrée en vigueur reste à vérifier. Les conclusions du Conseil européen réaffirment le soutien à l’Ukraine, les garanties de sécurité et l’appel à la trêve énergétique. La rencontre UE–Ukraine du 17 confirme la poursuite des négociations d’adhésion, distinctes d’un accord de paix. L’échange de prisonniers des 15–16 décembre constitue une avancée tangible. Code One inchangé.",
+      "summary": "Actualisation du 18 décembre 2026. Kyiv propose une reprise des négociations à Abou Dhabi après les fêtes sous réserve d’un accord américain, et souhaite prolonger les pauses annoncées. Les trois trêves conditionnelles ne sont pas encore entrées en vigueur ; aucun cessez-le-feu général n’est confirmé. Le Code One demeure inchangé.",
       "social_image": "/assets/uploads/diploval-_-enjeux-russie–ukraine.png",
       "opened_at": "2026-11-19T11:50",
       "updates": [
+        {
+          "title": "Ukraine — Kyiv propose des négociations à Abou Dhabi après les fêtes",
+          "body": "Le 18 décembre, Volodymyr Zelensky a indiqué que l’Ukraine proposait de reprendre les pourparlers trilatéraux avec les États-Unis et la Russie à Abou Dhabi après les fêtes, sous réserve de l’accord américain. Il souhaite prolonger les pauses au-delà du 8 janvier et poursuivre les efforts de soutien à la protection des populations. La date n’est pas fixée, la partie russe n’a pas confirmé cette reprise dans les sources examinées, et les trêves annoncées ne sont pas encore entrées en vigueur. Maintien du Code One.",
+          "world_topic": "paix",
+          "event_date": "2026-12-18",
+          "event_label": "18/12/2026",
+          "datetime": "2026-12-18T21:03",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Ukraine's Zelenskiy says he'll keep pressing US for more support",
+              "url": "https://www.reuters.com/world/us/ukraines-zelenskiy-says-he-will-continue-push-us-support-2026-12-18/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée du 18 décembre."
+            },
+            {
+              "label": "Ukraine strikes Crimea's Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+              "url": "https://apnews.com/article/67b475736dba82ecbfade32f78d77e52",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée du 18 décembre."
+            },
+            {
+              "label": "Zelenskyy: Trilateral meeting in Abu Dhabi possible after holidays if USA wants it – Zelenskyy",
+              "url": "https://en.interfax.com.ua/news/general/1254763.html",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée du 18 décembre."
+            }
+          ]
+        },
         {
           "title": "Ukraine — Réunion avec les dirigeants européens, négociations d’adhésion et appui à une paix durable",
           "body": "Le Conseil européen du 16 décembre a publié ses conclusions, réaffirmant son soutien à l’Ukraine et demandant une trêve énergétique et la sécurité de navigation civile. Le 17 décembre, Volodymyr Zelensky a rencontré António Costa et Ursula von der Leyen ; Kyiv annonce l’objectif d’ouvrir les derniers groupes de négociations d’adhésion d’ici la fin de l’année. Il ne s’agit pas d’une adhésion actée, ni d’un accord de paix.",
@@ -1671,7 +1700,7 @@
         "Stabilisation durable des négociations avec mécanismes de contrôle opérationnels.",
         "Réduction vérifiable du risque transfrontalier, clarification des règles d’engagement et mécanismes de prévention des incidents entre la Russie et les États alliés."
       ],
-      "last_update": "2026-12-17T21:34",
+      "last_update": "2026-12-18T21:03",
       "status": "suivi",
       "related_publication": "accord-cadre-ukraine-russie-v01",
       "title": "Russie–Ukraine : négociations, cessez-le-feu et risque d’escalade",
@@ -2158,10 +2187,39 @@
     {
       "show_home": true,
       "level": "1",
-      "summary": "Actualisation du 17 décembre 2026. Un accord de formation de police civile pour Gaza avec l’Égypte est annoncé, et l’avancement de projets de colonies en Cisjordanie est rapporté. L’ONU alerte sur les civils à Taïz ; les incidents maritimes dans le Golfe se multiplient. Le projet français sur la FINUL reste en discussion ; la protection des civils et des personnels internationaux demeure prioritaire. Code One régional inchangé, distinct des évaluations individuelles.",
+      "summary": "Actualisation du 18 décembre 2026. Le Conseil de sécurité a approuvé le cadre du retrait progressif de la FINUL. À Berlin, huit ministres appellent à la protection de la navigation civile ; les incidents à Ormuz et les besoins humanitaires au Yémen et à Gaza demeurent préoccupants. Code One régional maintenu, distinct des évaluations individuelles.",
       "social_image": "/assets/uploads/diploval-_-tensions-au-proche-orient.png",
       "opened_at": "2026-11-19T22:08",
       "updates": [
+        {
+          "title": "Gaza — L’ONU documente les besoins liés aux intempéries et la persistance des obstacles à l’aide",
+          "body": "Le rapport humanitaire d’OCHA publié le 18 décembre relève que près de 1,4 million de personnes vivent encore dans des tentes ou abris improvisés et que les intempéries aggravent les besoins. UNICEF avait alerté sur les conditions hivernales le 12 décembre. Reuters rapporte le 18 décembre les préoccupations des organisations humanitaires quant aux restrictions de l’accès. Les changements politiques et les annonces de coopération ne constituent pas une preuve d’amélioration durable. Code One régional maintenu.",
+          "world_topic": "humanitaire",
+          "event_date": "2026-12-18",
+          "event_label": "18/12/2026",
+          "datetime": "2026-12-18T21:03",
+          "correction": false,
+          "sources": [
+            {
+              "label": "Humanitarian Situation Report | 17 December 2026 | United Nations Office for the Coordination of Humanitarian Affairs",
+              "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée du 18 décembre."
+            },
+            {
+              "label": "Gaza Strip and West Bank Winter Situation Update and Humanitarian Response",
+              "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée du 18 décembre."
+            },
+            {
+              "label": "Aid groups say Gaza aid curbs persist under new Israeli government",
+              "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+              "type": "Source documentaire",
+              "note": "Informations attribuées à la source ; vérification documentaire assistée du 18 décembre."
+            }
+          ]
+        },
         {
           "title": "Cisjordanie — Avancement de projets de colonies rapporté",
           "body": "Reuters et Associated Press rapportent une décision de faire progresser de nouveaux projets de logements dans les colonies en Cisjordanie occupée. Des inquiétudes subsistent quant à la protection des civils, à la continuité territoriale et aux perspectives de négociation. Cette étape administrative ne préjuge pas de la réalisation des constructions.",
@@ -3371,7 +3429,7 @@
         "Sécurisation durable des routes maritimes et des infrastructures essentielles.",
         "Avancées diplomatiques appliquées sur le terrain, avec mécanismes de vérification."
       ],
-      "last_update": "2026-12-17T21:34",
+      "last_update": "2026-12-18T21:03",
       "status": "suivi",
       "title": "Proche-Orient : Israël–Palestine, Iran et escalade régionale",
       "sources": [

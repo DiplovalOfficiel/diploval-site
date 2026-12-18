@@ -4558,6 +4558,532 @@
       "published_at": "2026-12-17T20:34:01Z",
       "validated_on": "2026-12-17",
       "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-sudan-chad-border-20261218",
+      "dossier_id": "AFR-01",
+      "event_date": "2026-12-17",
+      "title": "Soudan — Incident frontalier au Darfour occidental",
+      "summary": "Des témoins et une organisation de défense des droits cités par Sudan Tribune signalent une frappe sur une zone de marché proche de la frontière tchadienne le 17 décembre. Le bilan et la responsabilité nécessitent un recoupement indépendant. La proximité de la frontière appelle une vigilance sur les populations et les routes d’assistance ; aucun affrontement interétatique n’est établi.",
+      "type": "securite",
+      "sources": [
+        {
+          "label": "Sudanese army drone strike hits Chad border market in Darfur",
+          "url": "https://sudantribune.com/article/322485"
+        },
+        {
+          "label": "Drone Attack Targets the Adikong Border Crossing in West Darfur, With Conflicting Accounts of the Victims",
+          "url": "https://jubaglobal.com/article/drone-attack-targets-the-adikong-border-crossing-in-west-darfur-with-conflicting-accounts-of-the-victims"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-monusco-vote-reprogramme-20261218",
+      "dossier_id": "AFR-03",
+      "event_date": "2026-12-18",
+      "title": "RDC — Renouvellement de la MONUSCO soumis au Conseil de sécurité",
+      "summary": "Le projet français de renouvellement du mandat pour une année supplémentaire est annoncé pour le vote du 18 décembre, après des négociations entre membres du Conseil. Les sources consultées ne confirment pas encore l’adoption. Les combats dans l’est et les besoins de protection des civils demeurent prioritaires ; les allégations des parties ne prouvent pas à elles seules une nouvelle extension transfrontalière.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Democratic Republic of the Congo: Vote on MONUSCO Mandate Renewal : What's In Blue : Security Council Report",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-vote-on-monusco-mandate-renewal-4.php"
+        },
+        {
+          "label": "MONUSCO: le Conseil de sécurité examine ce vendredi le renouvellement du mandat dans un contexte sécuritaire toujours préoccupant dans l’Est de la RDC",
+          "url": "https://actualite.cd/index.php/2026/12/18/monusco-le-conseil-de-securite-examine-ce-vendredi-le-renouvellement-du-mandat-dans-un"
+        },
+        {
+          "label": "Renouvellement du mandat de la MONUSCO: Félix Tshisekedi veut notamment une «mission recentrée sur la protection des civils et l’appui à la mise en œuvre des engagements ",
+          "url": "https://actualite.cd/2026/12/15/renouvellement-du-mandat-de-la-monusco-felix-tshisekedi-veut-notamment-une-mission"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-aes-conseils-20261218",
+      "dossier_id": "AFR-04",
+      "event_date": "2026-12-18",
+      "title": "Sahel — Préparation du sommet de la Confédération AES à Ouagadougou",
+      "summary": "Les travaux préparatoires du Burkina Faso, du Mali et du Niger se déroulent du 16 au 18 décembre. Les autorités maliennes annoncent la préparation des instances confédérales et la troisième session des chefs d’État, prévue le 23 décembre. Les orientations définitives restent à vérifier après le sommet.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Préparation des instances confédérales de l’AES : Ouagadougou accueille le Conseil des Ministres, en prélude à la 3ème Session du Collège des Chefs d’État – Information G",
+          "url": "https://gouvernement.ml/preparation-des-instances-confederales-de-laes-ouagadougou-accueille-le-conseil-des-ministres-en-prelude-a-la-3eme-session-du-college-des-chefs-detat/"
+        },
+        {
+          "label": "AES : sommet le 23 décembre à Ouagadougou | APAnews",
+          "url": "https://fr.apanews.net/diplomacy/aes-sommet-le-23-decembre-a-ouagadougou/"
+        },
+        {
+          "label": "AES : les priorités de l'An III en discussion à Ouagadougou | APAnews",
+          "url": "https://fr.apanews.net/diplomacy/aes-les-priorites-de-lan-iii-en-discussion-a-ouagadougou/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mnjtf-renouvellement-20261218",
+      "dossier_id": "AFR-05",
+      "event_date": "2026-12-10",
+      "title": "Bassin du lac Tchad — L’Union africaine renouvelle le mandat de la Force multinationale mixte",
+      "summary": "Le communiqué du Conseil de paix et de sécurité de l’Union africaine, actualisé le 17 décembre, confirme le renouvellement du mandat de la force multinationale mixte contre Boko Haram pour une année, du 1er février 2027 au 31 janvier 2028. L’Union africaine appelle notamment à des capacités, un financement durable et une assistance aux populations affectées. Le renouvellement ne démontre pas une amélioration effective de la protection.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Communiqué of the 1382nd meeting of the PSC held on 10 December 2026, on the Consideration of the Activities and Renewal of the Mandate of the Multinational Joint Task Fo",
+          "url": "https://server.peaceau.org/en/article/communique-of-the-1382nd-meeting-of-the-psc-held-on-10-december-2026-on-the-consideration-of-the-activities-and-renewal-of-the-mandate-of-the-multinational-joint-task-force-mnjtf-against-boko-haram"
+        },
+        {
+          "label": "African Union Renews Lake Chad Task Force Mandate for One Year",
+          "url": "https://www.okaynews.com/african-union-renews-lake-chad-task-force-mandate-2027/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-mozambique-deplacements-20261218",
+      "dossier_id": "AFR-10",
+      "event_date": "2026-12-18",
+      "title": "Nord du Mozambique — Aggravation des déplacements, passage au Code One",
+      "summary": "L’OIM recense 67 792 arrivées de personnes déplacées entre le 26 novembre et le 11 décembre dans les provinces du Cabo Delgado, du Niassa et de Nampula. Le Norwegian Refugee Council alerte le 18 décembre sur les violences répétées, les destructions et les besoins de secours, déjà documentés par OCHA le 8 décembre. Le chiffre ne s’additionne pas aux estimations antérieures. Le Code One concerne le nord touché, non l’ensemble du pays.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "Internal displacement",
+          "url": "https://dtm.iom.int/domain/displacementiomint?page=1"
+        },
+        {
+          "label": "Mozambique – Escalating violence and new displacement in Cabo Delgado: Flash Update No. 2, as of 08 December 2026",
+          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-new-displacement-cabo-delgado-flash-update-no-2-30-november-2026"
+        },
+        {
+          "label": "Northern Mozambique: 10,000s of people flee escalating violence",
+          "url": "https://www.nrc.no/news/2026/Northern-Mozambique-people-flee-escalating-violence"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-cameroun-ali-20261218",
+      "dossier_id": "AFR-11",
+      "event_date": "2026-12-17",
+      "title": "Cameroun — Décision judiciaire signalée concernant un militant pacifiste anglophone",
+      "summary": "Deux médias rapportent, en se fondant sur les déclarations de son avocat, l’annulation de la condamnation à perpétuité d’Abdul Karim Ali par le tribunal militaire de Yaoundé. La portée de la décision, les suites de procédure et la situation de détention restent à confirmer par un texte judiciaire. Aucune conclusion sur l’ensemble du conflit anglophone ne peut en être tirée.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "Abdul Karim Ali’s life sentence cancelled, lawyer says",
+          "url": "https://app.japap.net/article/abdul-karim-alis-life-sentence-cancelled-lawyer-says"
+        },
+        {
+          "label": "Yaounde Military Court Overturns Abdulkarim Ali’s Life Sentence",
+          "url": "https://www.bareta.news/yaounde-military-court-overturns-abdulkarim-alis-life-sentence/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-cedeao-dialogue-20261218",
+      "dossier_id": "AFR-14",
+      "event_date": "2026-12-13",
+      "title": "Afrique de l’Ouest — La CEDEAO privilégie le dialogue avec les États de l’AES",
+      "summary": "Le compte rendu officiel publié le 17 décembre de la conférence des chefs d’État de la CEDEAO tenue à Abuja le 13 décembre rappelle les priorités régionales et la coopération. Des déclarations rapportées par Voice of Nigeria soutiennent la poursuite du dialogue avec les États sahéliens. Il ne s’agit pas d’une réintégration de ces États ni d’une garantie de sécurité aux frontières.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "LA 70e SESSION ORDINAIRE DE LA CONFÉRENCE DES CHEFS D’ÉTAT ET DE GOUVERNEMENT DE LA CEDEAO SE TIENT À ABUJA ; LE GÉNÉRAL BIRAME DIOP PRÊTE SERMENT EN QUALITÉ DE PRÉSIDENT",
+          "url": "https://www.ecowas.int/la-70e-session-ordinaire-de-la-conference-des-chefs-detat-et-de-gouvernement-de-la-cedeao-se-tient-a-abuja-le-general-birame-diop-prete-serment-en-qualite-de-president-de-la-commission-de-l/?lang=fr"
+        },
+        {
+          "label": "1. La soixante-dixième session ordinaire de la Conférence des Chefs d’État et de Gouvernement de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) s’est",
+          "url": "https://www.ecowas.int/wp-content/uploads/2026/12/FR_-Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50.pdf#page=2"
+        },
+        {
+          "label": "West African Leaders Endorse Talks With Sahel States",
+          "url": "https://von.gov.ng/west-african-leaders-endorse-talks-with-sahel-states/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-colombie-appel-onu-20261218",
+      "dossier_id": "AME-02",
+      "event_date": "2026-12-17",
+      "title": "Colombie — Appel de l’ONU à protéger les civils et garantir leur accès humanitaire",
+      "summary": "L’office de l’ONU pour les droits de l’homme en Colombie s’associe à un appel de la Conférence épiscopale demandant aux groupes armés de respecter la vie des civils et de permettre l’accès humanitaire. Des incidents restent rapportés dans le Cauca et le Valle del Cauca ; les responsabilités précises ne sont pas toutes établies. Maintien du Code 2 dans le périmètre concerné.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "ONU Derechos Humanos exhorta a los grupos armados no estatales a respetar sin condiciones la vida y la integridad de la población civil | ONU-DH COLOMBIA",
+          "url": "https://www.hchr.org.co/historias_destacadas/onu-derechos-humanos-exhorta-a-los-grupos-armados-no-estatales-a-respetar-sin-condiciones-la-vida-y-la-integridad-de-la-poblacion-civil/"
+        },
+        {
+          "label": "Autoridades señalan al Eln como presunto responsable de ataque contra patrulla en Yumbo",
+          "url": "https://www.elespectador.com/judicial/autoridades-senalan-al-eln-como-presunto-responsable-de-ataque-contra-patrulla-en-yumbo/"
+        },
+        {
+          "label": "Ataque armado contra estación de Policía en Mercaderes, Cauca: esto se sabe",
+          "url": "https://www.noticiascaracol.com/colombia/ataque-armado-contra-estacion-de-policia-en-mercaderes-cauca-esto-se-sabe-rg10"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ecuador-cooperation-20261218",
+      "dossier_id": "AME-04",
+      "event_date": "2026-12-17",
+      "title": "Équateur — Coopération judiciaire renforcée avec les États-Unis",
+      "summary": "L’ambassade des États-Unis annonce la visite d’une délégation de procureurs à Quito et des échanges avec les institutions judiciaires et de sécurité équatoriennes autour de la criminalité transnationale. La concrétisation des mesures et les garanties de procédure et de droits fondamentaux restent à suivre.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Delegation of top U.S. prosecutors visited Quito to expand cooperation with Ecuador in the fight against foreign terrorist organizations",
+          "url": "https://ec.usembassy.gov/delegation-of-top-u-s-prosecutors-visited-quito-to-expand-cooperation-with-ecuador-in-the-fight-against-foreign-terrorist-organizations/"
+        },
+        {
+          "label": "Ecuador y Estados Unidos amplían cooperación contra crimen organizado",
+          "url": "https://www.primicias.ec/politica/estados-unidos-ecuador-cooperacion-fiscales-crimen-organizado-inmobiliar-139742/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-cuba-vigilance-20261218",
+      "dossier_id": "AME-09",
+      "event_date": "2026-12-17",
+      "title": "Cuba–États-Unis — Tensions durables et surveillance active",
+      "summary": "La Havane déclare avoir révisé ses dispositions de défense face à la pression américaine ; son représentant diplomatique avait indiqué le 16 décembre qu’aucune négociation n’était en cours. Les informations sur les intentions américaines ne démontrent pas une décision d’attaque. Attribution d’un Code 3, limité à la surveillance des relations bilatérales et au risque pour la population.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "Cuba bolsters defenses as US military surveillance intensifies",
+          "url": "https://www.reuters.com/world/americas/cuba-bolsters-defenses-us-military-surveillance-intensifies-2026-12-17/"
+        },
+        {
+          "label": "Cuba says no talks happening with US even as Trump administration ramps up pressure",
+          "url": "https://www.reuters.com/world/americas/cuba-says-no-talks-happening-with-us-even-trump-administration-ramps-up-pressure-2026-12-16/"
+        },
+        {
+          "label": "Cuba rejects US 'tutelage' as a condition for talks on Washington’s energy blockade",
+          "url": "https://www.washingtonpost.com/world/2026/12/16/cuba-us-sanctions-energy-blockade/dc6a1af2-f973-11f1-bec4-04625276562d_story.html"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-taiwan-g20-clarification-20261218",
+      "dossier_id": "ASI-01",
+      "event_date": "2026-12-18",
+      "title": "Taïwan — Washington conteste l’interprétation chinoise des propos de Donald Trump au G20",
+      "summary": "Le département d’État américain conteste la présentation par Pékin des propos du président des États-Unis sur Taïwan. Les versions divergentes ne constituent pas une modification vérifiée du statut ni une décision de confrontation. Les canaux diplomatiques et la sécurité civile du détroit restent à surveiller.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "US State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+          "url": "https://apnews.com/article/c42ac54fca202e2cbcd396376d0d84ff"
+        },
+        {
+          "label": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales – Radio Free Asia",
+          "url": "https://tealium.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-japon-strategie-20261218",
+      "dossier_id": "ASI-03",
+      "event_date": "2026-12-18",
+      "title": "Chine–Japon — Tokyo révise ses documents stratégiques, Pékin proteste",
+      "summary": "Le gouvernement japonais approuve trois documents stratégiques révisés le 18 décembre. Le ministère chinois des Affaires étrangères exprime son opposition, tandis que Tokyo présente la réforme comme une réponse à l’évolution de son environnement de sécurité. Attribution du Code 3 à la relation bilatérale et à la mer de Chine orientale : tension stratégique documentée, pas de confrontation directe établie.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "Formulation of the Three Strategic Documents Including the “National Security Strategy (NSS)” (Message from Foreign Minister MOTEGI Toshimitsu)",
+          "url": "https://www.mofa.go.jp/fp/nsp/pageite_000001_01999.html"
+        },
+        {
+          "label": "Foreign Ministry Spokesperson’s Remarks on the Japanese Government’s Adoption of the Revised Three Security Documents_Ministry of Foreign Affairs of the People's Republic",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261218_12082713.html"
+        },
+        {
+          "label": "Japan adopts security strategy to boost the country's defense capability and weapons industry",
+          "url": "https://apnews.com/article/21a2c3c076ff168d44835b94b8f86406"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-inde-pakistan-espace-aerien-20261218",
+      "dossier_id": "ASI-05",
+      "event_date": "2026-12-17",
+      "title": "Inde–Pakistan — Prolongation de la restriction de l’espace aérien pakistanais",
+      "summary": "Des médias pakistanais et indiens rapportent la prolongation de la restriction visant les aéronefs immatriculés ou exploités en Inde jusqu’à la fin janvier 2027, d’après un avis aéronautique. Les sources divergent sur le jour exact d’échéance ; le texte de l’avis doit prévaloir. Aucune reprise d’hostilités n’est établie par cette mesure.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Airspace ban on Indian aircraft extended till Jan 24 - Newspaper",
+          "url": "https://www.dawn.com/news/2052048/airspace-ban-on-indian-aircraft-extended-till-jan-24"
+        },
+        {
+          "label": "Pakistan extends airspace ban on Indian aircraft by another month | Pakistan",
+          "url": "https://www.geo.tv/latest/695447-pakistan-extends-airspace-ban-on-indian-aircraft-by-another-month"
+        },
+        {
+          "label": "Pakistan extends airspace ban on Indian aircraft till January 24 | India News",
+          "url": "https://www.news9live.com/india/pakistan-extends-airspace-ban-on-indian-aircraft-till-january-24-3034092"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-afghanistan-rapport-onu-20261218",
+      "dossier_id": "ASI-10",
+      "event_date": "2026-12-04",
+      "title": "Afghanistan — Le rapport de l’ONU décrit une stabilité fragile",
+      "summary": "Le rapport périodique A/81/521–S/2026/960, daté du 4 décembre, est repris dans la presse les 17 et 18 décembre. Il porte sur la période du 9 septembre au 3 décembre et souligne les menaces persistantes, la situation humanitaire et les atteintes aux droits. Il ne constate pas de conflit armé de grande ampleur sur cette période. La situation intérieure est suivie séparément du différend frontalier avec le Pakistan.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "United Nations",
+          "url": "https://unama.unmissions.org/sites/default/files/2026-12/The%20situation%20in%20Afghanistan%20and%20its%20implications%20for%20international%20peace%20and%20security.pdf#page=1"
+        },
+        {
+          "label": "Report of the Secretary-General: The situation in Afghanistan and its implications for international peace and security",
+          "url": "https://unama.unmissions.org/en/news/report-of-the-secretary-general-the-situation-in-afghanistan-and-its-implications-for-international-peace-and-security"
+        },
+        {
+          "label": "UN report highlights humanitarian needs, security concerns and human rights challenges in Afghanistan | Ariana News",
+          "url": "https://www.ariananews.af/un-report-highlights-humanitarian-needs-security-concerns-and-human-rights-challenges-in-afghanistan/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-finul-retrait-adopte-20261218",
+      "dossier_id": "MOR-02",
+      "event_date": "2026-12-18",
+      "title": "Liban — Le Conseil de sécurité approuve le cadre du retrait progressif de la FINUL",
+      "summary": "Reuters et Associated Press confirment l’adoption, le 18 décembre, d’un texte organisant le retrait progressif du dispositif pendant 2027, après l’échéance du mandat au 31 décembre 2026. La France salue l’adoption. Les activités limitées autorisées durant le retrait ne constituent pas une prolongation du mandat ordinaire. Le texte définitif et sa mise en œuvre doivent être suivis, notamment pour la protection des civils.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/"
+        },
+        {
+          "label": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+          "url": "https://apnews.com/article/762e1fe6b3b99f9b93eb2a7f7686ba4a"
+        },
+        {
+          "label": "France expects orderly withdrawal of UNIFIL forces from Lebanon",
+          "url": "https://www.reuters.com/world/middle-east/france-expects-orderly-withdrawal-unifil-forces-lebanon-2026-12-18/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-ormuz-critique-20261218",
+      "dossier_id": "MOR-03",
+      "event_date": "2026-12-18",
+      "title": "Golfe et Ormuz — Passage au Code One pour la sécurité maritime civile",
+      "summary": "Des sources maritimes et la presse documentent des attaques répétées contre des navires civils et une circulation commerciale fortement réduite. Les responsabilités et certains décomptes restent contestés. La réunion E4–R4 de Berlin souligne les perturbations des voies maritimes et les conséquences sur les approvisionnements. Le niveau critique s’applique à ce périmètre maritime et à ses interactions documentées, sans assimiler toute la région à une nouvelle guerre généralisée.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "# 2. Operational Summary – Last 96 Hours",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455#page=3"
+        },
+        {
+          "label": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+        },
+        {
+          "label": "Shipping slows through Strait of Hormuz after tanker attacks",
+          "url": "https://www.gulf-times.com/article/731298/shipping-slows-through-strait-of-hormuz-after-tanker-attacks"
+        },
+        {
+          "label": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+          "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/"
+        },
+        {
+          "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin",
+          "url": "https://mofa.gov.pk/press-releases/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-irak-desarmement-20261218",
+      "dossier_id": "MOR-05",
+      "event_date": "2026-12-18",
+      "title": "Irak — Le Premier ministre réaffirme le contrôle étatique des formations armées",
+      "summary": "Le Premier ministre Ali al-Zaidi a réaffirmé le 18 décembre que les formations armées doivent relever du commandement de l’État. Reuters rapporte sa visite dans une zone historiquement contrôlée par une milice. Les annonces de désarmement et d’intégration doivent être vérifiées sur le terrain ; elles ne suffisent pas à établir une pacification durable.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Iraqi leader visits militia stronghold after ordering fighters to disarm",
+          "url": "https://www.reuters.com/world/middle-east/iraqi-security-forces-deploy-militia-bastion-ahead-deadline-fighters-disarm-2026-12-18/"
+        },
+        {
+          "label": "Arab News | Can Al-Zaidi disarm Kataeb Hezbollah without tipping Iraq into armed confrontation?",
+          "url": "https://www.arabnews.com/middle-east/can-al-zaidi-disarm-kataeb-hezbollah-without-tipping-iraq-into-armed-confrontation-3016683"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-yemen-mediation-iran-20261218",
+      "dossier_id": "MOR-06",
+      "event_date": "2026-12-17",
+      "title": "Yémen — L’Envoyé spécial de l’ONU sollicite un appui à la désescalade",
+      "summary": "Hans Grundberg a plaidé auprès d’interlocuteurs iraniens pour éviter une aggravation des hostilités et reprendre un processus politique. Les consultations régionales de Berlin du 18 décembre incluent également le Yémen. Les appels diplomatiques ne démontrent ni cessation des hostilités ni accès humanitaire effectif. Maintien du Code One.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/un-yemen-envoy-seeks-irans-support-to-avert-further-escalation-revive-peace-talks-3016868"
+        },
+        {
+          "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin / Republic of Türkiye Ministry of Foreign Affairs",
+          "url": "https://www.mfa.gov.tr/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin.en.mfa"
+        },
+        {
+          "label": "UN human rights chief warns of humanitarian catastrophe in Yemen's besieged Taiz",
+          "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-pacifique-partenariat-20261218",
+      "dossier_id": "STR-02",
+      "event_date": "2026-12-17",
+      "title": "Pacifique — Le Forum des îles précise le suivi de ses partenariats",
+      "summary": "Le secrétaire général du Forum des îles du Pacifique défend la décision collective de partenariat avec Israël ; la relation doit faire l’objet d’un examen formel. Les débats régionaux sur les partenariats et le climat restent distincts des conflits au Moyen-Orient.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Pacific Islands Forum stands by partnership with Israel, Waqa says",
+          "url": "https://pmn.co.nz/read/political/pacific-islands-forum-stands-by-partnership-with-israel-waqa-says"
+        },
+        {
+          "label": "Israel partnership defended as collective Pacific decision",
+          "url": "https://islandsbusiness.com/news-break/israel-partnership-defended-as-collective-pacific-decision/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-papouasie-vigilance-20261218",
+      "dossier_id": "STR-03",
+      "event_date": "2026-12-17",
+      "title": "Papouasie occidentale — Droits des populations et surveillance active",
+      "summary": "Human Rights Watch publie une nouvelle analyse le 17 décembre et appelle à protéger le droit de manifester pacifiquement ainsi qu’à enquêter sur les violences. Des affrontements lors de manifestations à Jakarta ont aussi été rapportés par UCA News. Code 3 ciblé sur les conditions de protection et de dialogue ; les informations disponibles ne permettent pas une qualification uniforme de toute la Papouasie.",
+      "type": "vigilance",
+      "sources": [
+        {
+          "label": "Violence in Indonesia’s Papua Provinces Sparks Unrest",
+          "url": "https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest"
+        },
+        {
+          "label": "Clashes erupt as Papuans protest outside UN office in Indonesian capital",
+          "url": "https://www.ucanews.com/news/clashes-erupt-as-papuans-protest-outside-un-office-in-indonesian-capital/116707"
+        },
+        {
+          "label": "Papua unrest sparks protest in Indonesian parliament",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesian-parliamentarian-delivers-rare-rebuke-of-jakartas-militaristic-papua-policy"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-kiir-unmiss-20261218",
+      "dossier_id": "AFR-02",
+      "event_date": "2026-12-17",
+      "title": "Soudan du Sud — Jean-Pierre Lacroix appelle à avancer sur la paix et l’accès humanitaire",
+      "summary": "Le chef des opérations de paix de l’ONU a rencontré les autorités sud-soudanaises. La présidence réaffirme son engagement pour les élections de février 2027 ; l’UNMISS insiste sur les engagements de paix restant à mettre en œuvre et l’accès sans entrave de l’aide. L’issue du recours électoral reste non confirmée.",
+      "type": "paix",
+      "sources": [
+        {
+          "label": "President Kiir Reaffirms Commitment to Peace Process and February 2027 Elections in Meeting with UN Peace Chief",
+          "url": "https://www.op.gov.ss/president-kiir-reaffirms-commitment-to-peace-process-and-february-2027-elections-in-meeting-with-un-peace-chief"
+        },
+        {
+          "label": "Under-Secretary-General for Peace Operations advocates for progress in peace process and unimpeded delivery of humanitarian aid",
+          "url": "https://unmiss.unmissions.org/en/news/under-secretary-general-for-peace-operations-advocates-for-progress-in-peace-process-and-unimpeded-delivery-of-humanitarian-aid"
+        },
+        {
+          "label": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+          "url": "https://www.globalissues.org/news/2026/12/17/44875"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-haiti-droits-20261218",
+      "dossier_id": "AME-01",
+      "event_date": "2026-12-17",
+      "title": "Haïti — La police annonce des avancées, la protection des civils reste préoccupante",
+      "summary": "La police haïtienne déclare vouloir maintenir son contrôle dans des quartiers repris aux groupes armés. Associated Press rapporte des préoccupations relatives aux droits humains et à de nouveaux déplacements, déjà signalés par les Nations unies. Les progrès revendiqués ne démontrent pas le retour durable de la sécurité ; le décompte des déplacés n’est pas additionné aux données de la veille précédente.",
+      "type": "humanitaire",
+      "sources": [
+        {
+          "label": "Police in Haiti tout victories against gangs as human rights concerns escalate",
+          "url": "https://apnews.com/article/f85d7419ffd2e2f662321d52f8c75c98"
+        },
+        {
+          "label": "Haiti violence displaces more than 30,000 in two weeks, UN says",
+          "url": "https://www.cananews.com/haiti-violence-displaces-more-than-30000-in-two-weeks-un-says/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
     }
   ],
   "reviews": [
@@ -6376,6 +6902,1102 @@
           "url": "https://www.theaustralian.com.au/world/new-indonesian-vp-heads-to-papua-amid-questions-over-his-election/news-story/405ef7f3a4aa962dd75a90f7b616cd2b"
         }
       ]
+    },
+    {
+      "dossier_id": "AFR-01",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Soudan — Incident frontalier au Darfour occidental. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Sudanese army drone strike hits Chad border market in Darfur",
+          "url": "https://sudantribune.com/article/322485"
+        },
+        {
+          "label": "Drone Attack Targets the Adikong Border Crossing in West Darfur, With Conflicting Accounts of the Victims",
+          "url": "https://jubaglobal.com/article/drone-attack-targets-the-adikong-border-crossing-in-west-darfur-with-conflicting-accounts-of-the-victims"
+        }
+      ],
+      "event_uid": "ww-sudan-chad-border-20261218"
+    },
+    {
+      "dossier_id": "AFR-02",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Soudan du Sud — Jean-Pierre Lacroix appelle à avancer sur la paix et l’accès humanitaire. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "President Kiir Reaffirms Commitment to Peace Process and February 2027 Elections in Meeting with UN Peace Chief",
+          "url": "https://www.op.gov.ss/president-kiir-reaffirms-commitment-to-peace-process-and-february-2027-elections-in-meeting-with-un-peace-chief"
+        },
+        {
+          "label": "Under-Secretary-General for Peace Operations advocates for progress in peace process and unimpeded delivery of humanitarian aid",
+          "url": "https://unmiss.unmissions.org/en/news/under-secretary-general-for-peace-operations-advocates-for-progress-in-peace-process-and-unimpeded-delivery-of-humanitarian-aid"
+        },
+        {
+          "label": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+          "url": "https://www.globalissues.org/news/2026/12/17/44875"
+        }
+      ],
+      "event_uid": "ww-kiir-unmiss-20261218"
+    },
+    {
+      "dossier_id": "AFR-03",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : RDC — Renouvellement de la MONUSCO soumis au Conseil de sécurité. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Democratic Republic of the Congo: Vote on MONUSCO Mandate Renewal : What's In Blue : Security Council Report",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-vote-on-monusco-mandate-renewal-4.php"
+        },
+        {
+          "label": "MONUSCO: le Conseil de sécurité examine ce vendredi le renouvellement du mandat dans un contexte sécuritaire toujours préoccupant dans l’Est de la RDC",
+          "url": "https://actualite.cd/index.php/2026/12/18/monusco-le-conseil-de-securite-examine-ce-vendredi-le-renouvellement-du-mandat-dans-un"
+        },
+        {
+          "label": "Renouvellement du mandat de la MONUSCO: Félix Tshisekedi veut notamment une «mission recentrée sur la protection des civils et l’appui à la mise en œuvre des engagements ",
+          "url": "https://actualite.cd/2026/12/15/renouvellement-du-mandat-de-la-monusco-felix-tshisekedi-veut-notamment-une-mission"
+        }
+      ],
+      "event_uid": "ww-monusco-vote-reprogramme-20261218"
+    },
+    {
+      "dossier_id": "AFR-04",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Sahel — Préparation du sommet de la Confédération AES à Ouagadougou. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Préparation des instances confédérales de l’AES : Ouagadougou accueille le Conseil des Ministres, en prélude à la 3ème Session du Collège des Chefs d’État – Information G",
+          "url": "https://gouvernement.ml/preparation-des-instances-confederales-de-laes-ouagadougou-accueille-le-conseil-des-ministres-en-prelude-a-la-3eme-session-du-college-des-chefs-detat/"
+        },
+        {
+          "label": "AES : sommet le 23 décembre à Ouagadougou | APAnews",
+          "url": "https://fr.apanews.net/diplomacy/aes-sommet-le-23-decembre-a-ouagadougou/"
+        },
+        {
+          "label": "AES : les priorités de l'An III en discussion à Ouagadougou | APAnews",
+          "url": "https://fr.apanews.net/diplomacy/aes-les-priorites-de-lan-iii-en-discussion-a-ouagadougou/"
+        }
+      ],
+      "event_uid": "ww-aes-conseils-20261218"
+    },
+    {
+      "dossier_id": "AFR-05",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Bassin du lac Tchad — L’Union africaine renouvelle le mandat de la Force multinationale mixte. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Communiqué of the 1382nd meeting of the PSC held on 10 December 2026, on the Consideration of the Activities and Renewal of the Mandate of the Multinational Joint Task Fo",
+          "url": "https://server.peaceau.org/en/article/communique-of-the-1382nd-meeting-of-the-psc-held-on-10-december-2026-on-the-consideration-of-the-activities-and-renewal-of-the-mandate-of-the-multinational-joint-task-force-mnjtf-against-boko-haram"
+        },
+        {
+          "label": "African Union Renews Lake Chad Task Force Mandate for One Year",
+          "url": "https://www.okaynews.com/african-union-renews-lake-chad-task-force-mandate-2027/"
+        }
+      ],
+      "event_uid": "ww-mnjtf-renouvellement-20261218"
+    },
+    {
+      "dossier_id": "AFR-06",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "L’enquête HRW sur le Tigré déjà intégrée le 17 est revue ; aucune nouvelle évolution suffisamment distincte repérée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Ethiopia: Drone Strike in Tigray Kills Civilians",
+          "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+        },
+        {
+          "label": "Conflict in Ethiopia",
+          "url": "https://epo.acleddata.com/expert-comment/ethiopia-conflict-alert-tplf-move-critical-sites-after-heading-new-alliance-new"
+        },
+        {
+          "label": "Conflict in Ethiopia",
+          "url": "https://acleddata.com/country/conflict-ethiopia?page=32"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-07",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "La déclaration du SEAE sur l’accord d’Alger reste la référence récente ; aucun accord bilatéral nouveau confirmé. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Ethiopia/Eritrea: Statement by the Spokesperson on the 26th anniversary of the Algiers Agreement",
+          "url": "https://www.eeas.europa.eu/eeas/ethiopiaeritrea-statement-spokesperson-26th-anniversary-algiers-agreement_en"
+        },
+        {
+          "label": "Audiovisual Service",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-299693"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-08",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Les informations relatives au pillage à Baidoa et aux opérations de sécurité restent en suivi ; pas de nouvelle évolution distincte suffisamment étayée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Somali intelligence operations kill at least 6 al-Shabaab terrorists in Hiran",
+          "url": "https://www.aa.com.tr/en/africa/somali-intelligence-operations-kill-at-least-6-al-shabaab-terrorists-in-hiran/4162955"
+        },
+        {
+          "label": "SoDMA Condemns Looting of Humanitarian Facilities and Assets in Baidoa",
+          "url": "https://sonna.so/en/article/SoDMA-Condemns-Looting-of-Humanitarian-Facilities-and-Assets-in-Baidoa"
+        },
+        {
+          "label": "Council of Ministers commends the armed forces and hears security briefing on Baidoa",
+          "url": "https://sonna.so/en/article/Council-of-Ministers-commends-the-armed-forces-and-hears-security-briefing-on-Baidoa"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-09",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Préparatifs du scrutin résiduel du 20 décembre confirmés par la MINUSCA ; aucun résultat électoral anticipé. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Security Council resolution 2836 (2026) [on extension of the mandate of the UN Multidimensional Integrated Stabilization Mission in the Central African Republic (MINUSCA)",
+          "url": "https://mandates.un.org/mandate/S/RES/2836%20%282026%29"
+        },
+        {
+          "label": "Justice et lutte contre l’impunité : un engagement commun renouvelé",
+          "url": "https://minusca.unmissions.org/fr/news/justice-et-lutte-contre-limpunite-un-engagement-commun-renouvele"
+        },
+        {
+          "label": "Ag Ayoya réaffirme au Chef de l’Etat centrafricain l’engagement de la MINUSCA à consolider les acquis",
+          "url": "https://minusca.unmissions.org/fr/news/ag-ayoya-reaffirme-au-chef-de-letat-centrafricain-lengagement-de-la-minusca-a-consolider-les-acquis"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-10",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Nord du Mozambique — Aggravation des déplacements, passage au Code One. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Internal displacement",
+          "url": "https://dtm.iom.int/domain/displacementiomint?page=1"
+        },
+        {
+          "label": "Mozambique – Escalating violence and new displacement in Cabo Delgado: Flash Update No. 2, as of 08 December 2026",
+          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-new-displacement-cabo-delgado-flash-update-no-2-30-november-2026"
+        },
+        {
+          "label": "Northern Mozambique: 10,000s of people flee escalating violence",
+          "url": "https://www.nrc.no/news/2026/Northern-Mozambique-people-flee-escalating-violence"
+        }
+      ],
+      "event_uid": "ww-mozambique-deplacements-20261218"
+    },
+    {
+      "dossier_id": "AFR-11",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Cameroun — Décision judiciaire signalée concernant un militant pacifiste anglophone. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Abdul Karim Ali’s life sentence cancelled, lawyer says",
+          "url": "https://app.japap.net/article/abdul-karim-alis-life-sentence-cancelled-lawyer-says"
+        },
+        {
+          "label": "Yaounde Military Court Overturns Abdulkarim Ali’s Life Sentence",
+          "url": "https://www.bareta.news/yaounde-military-court-overturns-abdulkarim-alis-life-sentence/"
+        }
+      ],
+      "event_uid": "ww-cameroun-ali-20261218"
+    },
+    {
+      "dossier_id": "AFR-12",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Le bilan de la MANUL au Conseil du 15 décembre est déjà au registre ; aucun accord politique nouveau confirmé. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Libya’s Political Process gains momentum as UN Mission chief calls for unified budget",
+          "url": "https://unsmil.unmissions.org/en/news/libyas-political-process-gains-momentum-as-un-mission-chief-calls-for-unified-budget"
+        },
+        {
+          "label": "Remarks of the Special Representative of the Secretary-General for Libya, Hanna S. Tetteh, to the Security Council on the situation in Libya",
+          "url": "https://unsmil.unmissions.org/en/speeches-and-statements/remarks-of-the-special-representative-of-the-secretary-general-for-libya-hanna-s-tetteh-to-the-security-council-on-the-situation-in-libya"
+        },
+        {
+          "label": "Libyan News Agency",
+          "url": "https://lana.gov.ly/post.php?id=372289&lang=en"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-13",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Les réponses britanniques au Parlement et la documentation de l’ONU confirment le suivi après la fin de la MINURSO ; aucun accord sur le statut démontré. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "UN Geneva - Multimedia Newsroom : UN Geneva Press Briefing",
+          "url": "https://www.unognewsroom.org/teleprompter/en/3363/un-geneva-press-briefing-15-december-2026"
+        },
+        {
+          "label": "UN GENEVA PRESS BRIEFING",
+          "url": "https://www.ungeneva.org/ar/news-media/press-briefing/2026/12/un-geneva-press-briefing-3"
+        },
+        {
+          "label": "UN Withdraws Last Observers From Western Sahara, MINURSO Liquidation Advances",
+          "url": "https://www.moroccoworldnews.com/2026/12/351212/un-withdraws-last-observers-from-western-sahara-minurso-liquidation-advances/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-14",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Afrique de l’Ouest — La CEDEAO privilégie le dialogue avec les États de l’AES. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "LA 70e SESSION ORDINAIRE DE LA CONFÉRENCE DES CHEFS D’ÉTAT ET DE GOUVERNEMENT DE LA CEDEAO SE TIENT À ABUJA ; LE GÉNÉRAL BIRAME DIOP PRÊTE SERMENT EN QUALITÉ DE PRÉSIDENT",
+          "url": "https://www.ecowas.int/la-70e-session-ordinaire-de-la-conference-des-chefs-detat-et-de-gouvernement-de-la-cedeao-se-tient-a-abuja-le-general-birame-diop-prete-serment-en-qualite-de-president-de-la-commission-de-l/?lang=fr"
+        },
+        {
+          "label": "1. La soixante-dixième session ordinaire de la Conférence des Chefs d’État et de Gouvernement de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) s’est",
+          "url": "https://www.ecowas.int/wp-content/uploads/2026/12/FR_-Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50.pdf#page=2"
+        },
+        {
+          "label": "West African Leaders Endorse Talks With Sahel States",
+          "url": "https://von.gov.ng/west-african-leaders-endorse-talks-with-sahel-states/"
+        }
+      ],
+      "event_uid": "ww-cedeao-dialogue-20261218"
+    },
+    {
+      "dossier_id": "AFR-15",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "L’incident au Darfour occidental proche du Tchad ne démontre pas une extension des hostilités au territoire tchadien ; documentation intérieure insuffisante. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Sudanese army drone strike hits Chad border market in Darfur",
+          "url": "https://sudantribune.com/article/322485"
+        },
+        {
+          "label": "Reuters — coopération du 14 décembre",
+          "url": "https://www.reuters.com/business/aerospace-defense/around-50-french-troops-arrive-chad-defence-cooperation-ramps-up-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-16",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les déclarations rapportées de l’envoyé américain sur le barrage et le rôle du Caire sont suivies ; aucune entente tripartite sur le Nil vérifiée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "US envoy urges Ethiopia to honour dam pledges, highlights Cairo’s regional role across Gaza and Sudan - Foreign Affairs - Egypt",
+          "url": "https://english.ahram.org.eg/NewsContentP/1/586149/Egypt/US-envoy-urges-Ethiopia-to-honour-dam-pledges%2C-hig.aspx"
+        },
+        {
+          "label": "Ahram Online — position égyptienne sur le GERD",
+          "url": "https://english.ahram.org.eg/newscontent/1/1234/583673/egypt/foreign-affairs/egypt-says-gerd-deal-must-be-legally-binding-as-et.aspx"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-17",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "La presse locale évoque les relations entre le Somaliland et l’Éthiopie ; pas de nouvel accord d’accès à la mer corroboré. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Weekly Diplomatic Briefing: Somaliland-Ethiopia Ties, Djibouti Rivalry, and Regional Shifts Across the Horn - Berbera Times",
+          "url": "https://berberatimes.com/weekly-diplomatic-briefing-somaliland-ethiopia-ties-djibouti-rivalry-and-regional-shifts-across-the-horn/"
+        },
+        {
+          "label": "UAE envoy to Hargeisa is null and void, Somalia says",
+          "url": "https://africa.dailynewsegypt.com/uae-envoy-hargeisa-somalia/"
+        },
+        {
+          "label": "UAE Deepens Somaliland Ties as Diplomatic Rift With Somalia Widens",
+          "url": "https://hornglobe.news/uae-deepens-somaliland-ties-as-diplomatic-rift-with-somalia-widens/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AFR-18",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Le G7 appelle à la retenue ; les allégations d’incidents transfrontaliers restent contestées et ne justifient pas un changement du Code 3. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "G7 nations concerned by reported military build-up along Sudan-Ethiopia border",
+          "url": "https://www.reuters.com/world/africa/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-2026-12-16/"
+        },
+        {
+          "label": "G7 countries concerned by reported military build-up along Sudan-Ethiopia border By Reuters",
+          "url": "https://www.investing.com/news/world-news/g7-countries-concerned-by-reported-military-buildup-along-sudanethiopia-border-5090258"
+        },
+        {
+          "label": "G7 and partners warn of military buildup on Ethiopia-Sudan border",
+          "url": "https://sudantribune.com/article/322441"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-01",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Haïti — La police annonce des avancées, la protection des civils reste préoccupante. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Police in Haiti tout victories against gangs as human rights concerns escalate",
+          "url": "https://apnews.com/article/f85d7419ffd2e2f662321d52f8c75c98"
+        },
+        {
+          "label": "Haiti violence displaces more than 30,000 in two weeks, UN says",
+          "url": "https://www.cananews.com/haiti-violence-displaces-more-than-30000-in-two-weeks-un-says/"
+        }
+      ],
+      "event_uid": "ww-haiti-droits-20261218"
+    },
+    {
+      "dossier_id": "AME-02",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Colombie — Appel de l’ONU à protéger les civils et garantir leur accès humanitaire. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "ONU Derechos Humanos exhorta a los grupos armados no estatales a respetar sin condiciones la vida y la integridad de la población civil | ONU-DH COLOMBIA",
+          "url": "https://www.hchr.org.co/historias_destacadas/onu-derechos-humanos-exhorta-a-los-grupos-armados-no-estatales-a-respetar-sin-condiciones-la-vida-y-la-integridad-de-la-poblacion-civil/"
+        },
+        {
+          "label": "Autoridades señalan al Eln como presunto responsable de ataque contra patrulla en Yumbo",
+          "url": "https://www.elespectador.com/judicial/autoridades-senalan-al-eln-como-presunto-responsable-de-ataque-contra-patrulla-en-yumbo/"
+        },
+        {
+          "label": "Ataque armado contra estación de Policía en Mercaderes, Cauca: esto se sabe",
+          "url": "https://www.noticiascaracol.com/colombia/ataque-armado-contra-estacion-de-policia-en-mercaderes-cauca-esto-se-sabe-rg10"
+        }
+      ],
+      "event_uid": "ww-colombie-appel-onu-20261218"
+    },
+    {
+      "dossier_id": "AME-03",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Les recommandations du GAFI et les rapprochements commerciaux déjà documentés restent pertinents ; pas d’évolution distincte supplémentaire. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Mexico must beef up money laundering fight, says global finance crime watchdog",
+          "url": "https://www.reuters.com/legal/government/mexico-must-beef-up-money-laundering-fight-says-global-finance-crime-watchdog-2026-12-17/"
+        },
+        {
+          "label": "Brazil, Canada and Mexico agree to deepen trade ties and fight organized crime",
+          "url": "https://apnews.com/article/7c1c2acc7410681e06c0b61f8d4d3a77"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-04",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Équateur — Coopération judiciaire renforcée avec les États-Unis. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Delegation of top U.S. prosecutors visited Quito to expand cooperation with Ecuador in the fight against foreign terrorist organizations",
+          "url": "https://ec.usembassy.gov/delegation-of-top-u-s-prosecutors-visited-quito-to-expand-cooperation-with-ecuador-in-the-fight-against-foreign-terrorist-organizations/"
+        },
+        {
+          "label": "Ecuador y Estados Unidos amplían cooperación contra crimen organizado",
+          "url": "https://www.primicias.ec/politica/estados-unidos-ecuador-cooperacion-fiscales-crimen-organizado-inmobiliar-139742/"
+        }
+      ],
+      "event_uid": "ww-ecuador-cooperation-20261218"
+    },
+    {
+      "dossier_id": "AME-05",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le recours relatif à l’immunité de Nicolás Maduro est déjà au registre ; aucune décision judiciaire nouvelle vérifiée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+          "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+        },
+        {
+          "label": "Reuters — procédure et argument d’immunité",
+          "url": "https://www.reuters.com/world/americas/venezuelas-maduro-due-court-argue-immunity-us-charges-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-06",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les attentes guyanaises concernant un arrêt en 2027 ne valent pas fixation d’une date par la CIJ ni décision au fond. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Situation in Venezuela I: ICC judges unseal arrest warrants against Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala",
+          "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko"
+        },
+        {
+          "label": "Guyana s’attend à une décision précoce de la CIJ sur le différend frontalier d’Essequibo au début de 2027",
+          "url": "https://www.radiotelevisioncaraibes.com/guyana-sattend-a-une-decision-precoce-de-la-cij-sur-le-differend-frontalier-dessequibo-au-debut-de-2027/"
+        },
+        {
+          "label": "Ali expects ICJ ruling on  border case in 2027",
+          "url": "https://kiskadeewatch.com/guyana/ali-expects-icj-ruling-on-border-case-in-2027/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-07",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Les procédures pénales en Amérique centrale sont suivies ; les dossiers judiciaires locaux ne justifient pas une alerte régionale uniforme. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Inician alegatos finales en el juicio contra cabecillas del Barrio 18",
+          "url": "https://www.laprensagrafica.com/elsalvador/inician-alegatos-finales-en-el-juicio-contra-cabecillas-del-barrio-18-20261217-0060.html"
+        },
+        {
+          "label": "Dictan auto de formal procesamiento contra dos pandilleros de la 18 capturados por DAET en Tegucigalpa",
+          "url": "https://policianacional.gob.hn/dictan-auto-de-formal-procesamiento-contra-dos-pandilleros-de-la-18-capturados-por-daet-en-tegucigalpa/"
+        },
+        {
+          "label": "La Fiscalía salvadoreña pide cadena perpetua para 563 líderes de pandilla Barrio 18",
+          "url": "https://proceso.hn/la-fiscalia-salvadorena-pide-cadena-perpetua-para-563-lideres-de-pandilla-barrio-18/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-08",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Des opérations policières locales sont rapportées par les autorités ; données insuffisantes pour une évolution régionale substantielle. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "FICCO cumpre mandado de busca e apreensão em Natal — Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-cumpre-mandado-de-busca-e-apreensao-em-natal"
+        },
+        {
+          "label": "RONDESPs RMS e Litoral Norte, além da 53ª CIPM apreendem fuzis com traficante baiano ligado a facção carioca | SSP",
+          "url": "https://www.ba.gov.br/ssp/noticias/2026-12/90884/rondesps-rms-e-litoral-norte-alem-da-53a-cipm-apreendem-fuzis-com-traficante"
+        },
+        {
+          "label": "FICCO/GO participa de operação deflagrada pela PCGO contra organização criminosa — Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-go-participa-de-operacao-deflagrada-pela-pcgo-contra-organizacao-criminosa"
+        }
+      ]
+    },
+    {
+      "dossier_id": "AME-09",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Cuba–États-Unis — Tensions durables et surveillance active. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Cuba bolsters defenses as US military surveillance intensifies",
+          "url": "https://www.reuters.com/world/americas/cuba-bolsters-defenses-us-military-surveillance-intensifies-2026-12-17/"
+        },
+        {
+          "label": "Cuba says no talks happening with US even as Trump administration ramps up pressure",
+          "url": "https://www.reuters.com/world/americas/cuba-says-no-talks-happening-with-us-even-trump-administration-ramps-up-pressure-2026-12-16/"
+        },
+        {
+          "label": "Cuba rejects US 'tutelage' as a condition for talks on Washington’s energy blockade",
+          "url": "https://www.washingtonpost.com/world/2026/12/16/cuba-us-sanctions-energy-blockade/dc6a1af2-f973-11f1-bec4-04625276562d_story.html"
+        }
+      ],
+      "event_uid": "ww-cuba-vigilance-20261218"
+    },
+    {
+      "dossier_id": "ASI-01",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Taïwan — Washington conteste l’interprétation chinoise des propos de Donald Trump au G20. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "US State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+          "url": "https://apnews.com/article/c42ac54fca202e2cbcd396376d0d84ff"
+        },
+        {
+          "label": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales – Radio Free Asia",
+          "url": "https://tealium.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+        }
+      ],
+      "event_uid": "ww-taiwan-g20-clarification-20261218"
+    },
+    {
+      "dossier_id": "ASI-02",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Les déclarations philippines sur les activités chinoises sont suivies. Aucun nouveau changement du Code 3 justifié par les sources accessibles. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "AFP sees wider, more integrated Chinese military activities in PH waters | ABS-CBN News",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/16/afp-sees-wider-more-integrated-chinese-military-activities-in-ph-waters-1554"
+        },
+        {
+          "label": "China expands military ops to PH Rise, northern islands — AFP",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012809/china-expands-military-ops-to-ph-rise-northern-islands-afp/story/?order=6&top_picks="
+        },
+        {
+          "label": "China expands operations beyond WPS",
+          "url": "https://businessmirror.com.ph/2026/12/16/china-expands-operations-beyond-wps/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-03",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Chine–Japon — Tokyo révise ses documents stratégiques, Pékin proteste. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Formulation of the Three Strategic Documents Including the “National Security Strategy (NSS)” (Message from Foreign Minister MOTEGI Toshimitsu)",
+          "url": "https://www.mofa.go.jp/fp/nsp/pageite_000001_01999.html"
+        },
+        {
+          "label": "Foreign Ministry Spokesperson’s Remarks on the Japanese Government’s Adoption of the Revised Three Security Documents_Ministry of Foreign Affairs of the People's Republic",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261218_12082713.html"
+        },
+        {
+          "label": "Japan adopts security strategy to boost the country's defense capability and weapons industry",
+          "url": "https://apnews.com/article/21a2c3c076ff168d44835b94b8f86406"
+        }
+      ],
+      "event_uid": "ww-japon-strategie-20261218"
+    },
+    {
+      "dossier_id": "ASI-04",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Sommet Trump–Lee annoncé le 18 en heure américaine ; aucune décision ou issue vérifiée, Code 2 inchangé. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Lee arrives in U.S. for summit with Trump",
+          "url": "https://en.yna.co.kr/view/AEN20261218000700315"
+        },
+        {
+          "label": "President Lee to Hold Fourth Summit with Trump at Mar-a-Lago on the 19th, Focus on Shipbuilding Cooperation (Comprehensive)",
+          "url": "https://www.asiae.co.kr/en/article/2026121610202171721"
+        },
+        {
+          "label": "South Korea's Lee, Trump to hold summit at Mar-a-Lago on Friday",
+          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-lee-hold-summit-with-trump-friday-blue-house-says-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-05",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Inde–Pakistan — Prolongation de la restriction de l’espace aérien pakistanais. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Airspace ban on Indian aircraft extended till Jan 24 - Newspaper",
+          "url": "https://www.dawn.com/news/2052048/airspace-ban-on-indian-aircraft-extended-till-jan-24"
+        },
+        {
+          "label": "Pakistan extends airspace ban on Indian aircraft by another month | Pakistan",
+          "url": "https://www.geo.tv/latest/695447-pakistan-extends-airspace-ban-on-indian-aircraft-by-another-month"
+        },
+        {
+          "label": "Pakistan extends airspace ban on Indian aircraft till January 24 | India News",
+          "url": "https://www.news9live.com/india/pakistan-extends-airspace-ban-on-indian-aircraft-till-january-24-3034092"
+        }
+      ],
+      "event_uid": "ww-inde-pakistan-espace-aerien-20261218"
+    },
+    {
+      "dossier_id": "ASI-06",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Des informations secondaires évoquent des échanges frontaliers Inde–Chine ; confirmation primaire et portée nouvelles insuffisantes. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Patanjali Civil Services Academy",
+          "url": "https://pcsacademy.org/currentAffair/170"
+        },
+        {
+          "label": "India and China Hold 24th Round of Border Talks in News",
+          "url": "https://technewer.com/artificial-intelligence/india-china-border-talks-new-delhi-december-16-2026/"
+        },
+        {
+          "label": "India and China Hold 24th Round of Border Talks in News",
+          "url": "https://www.modernnewsmedia.com/blog/india-china-border-talks-new-delhi-december-16-2026/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-07",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "La fermeture frontalière et les conditions de réouverture restent suivies ; aucun accord bilatéral nouveau confirmé. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Afghan border to stay closed until security improves - Newspaper",
+          "url": "https://www.dawn.com/news/2050671/afghan-border-to-stay-closed-until-security-improves"
+        },
+        {
+          "label": "UNAMA — rapport du Secrétaire général",
+          "url": "https://unama.unmissions.org/sites/default/files/2026-12/The%20situation%20in%20Afghanistan%20and%20its%20implications%20for%20international%20peace%20and%20security.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-08",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Le projet de négociation annoncé et les difficultés humanitaires restent suivis ; aucune cessation effective nouvelle documentée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Myanmar's military-backed government prepares new peace plan to engage rebels",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels-2026-12-14/"
+        },
+        {
+          "label": "Myanmar Military Preparing New Peace Negotiation Framework, Report Claims – The Diplomat",
+          "url": "https://thediplomat.com/2026/12/myanmar-military-preparing-new-peace-negotiation-framework-report-claims/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-09",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "L’appel cambodgien à un règlement pacifique prolonge les déclarations précédentes ; réouverture des pourparlers et conditions des retours non confirmées. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Cambodian FM Visits Frontline Troops, Stresses Peaceful Border Resolution with Thailand",
+          "url": "https://akp.gov.kh/index.php/post/detail/389992"
+        },
+        {
+          "label": "Thailand Yet to Resume Border Talks as 20,000 Cambodians Remain Displaced – Kampucheathmey Daily",
+          "url": "https://en.kampucheathmey.com/national/1153393/"
+        },
+        {
+          "label": "Cambodia Urges Thailand to Pursue Dialogue as 20,000 Remain Displaced – Kampucheathmey Daily",
+          "url": "https://en.kampucheathmey.com/national/1153594/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-10",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Afghanistan — Le rapport de l’ONU décrit une stabilité fragile. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "United Nations",
+          "url": "https://unama.unmissions.org/sites/default/files/2026-12/The%20situation%20in%20Afghanistan%20and%20its%20implications%20for%20international%20peace%20and%20security.pdf#page=1"
+        },
+        {
+          "label": "Report of the Secretary-General: The situation in Afghanistan and its implications for international peace and security",
+          "url": "https://unama.unmissions.org/en/news/report-of-the-secretary-general-the-situation-in-afghanistan-and-its-implications-for-international-peace-and-security"
+        },
+        {
+          "label": "UN report highlights humanitarian needs, security concerns and human rights challenges in Afghanistan | Ariana News",
+          "url": "https://www.ariananews.af/un-report-highlights-humanitarian-needs-security-concerns-and-human-rights-challenges-in-afghanistan/"
+        }
+      ],
+      "event_uid": "ww-afghanistan-rapport-onu-20261218"
+    },
+    {
+      "dossier_id": "ASI-11",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Les rapports sur le Baloutchistan recoupent les faits déjà intégrés le 17 ; Code 2 maintenu sans nouveau bilan additionné. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Militants launch deadly attack in Pakistan days after killing an Australian",
+          "url": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552"
+        },
+        {
+          "label": "Reko Diq to Pasni, restive Balochistan saw 47% more terror in 1st 10 months of 2026 than all of 2025",
+          "url": "https://theprint.in/diplomacy/reko-diq-to-pasni-restive-balochistan-saw-47-more-terror-in-1st-10-months-of-2026-than-all-of-2025/3129091/"
+        },
+        {
+          "label": "Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians",
+          "url": "https://apnews.com/article/73760c003f55aed2f4c22c0d48f7a90c"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-12",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Les déclarations sur l’absence de trêve de fin d’année sont suivies ; aucune mise en œuvre d’un processus de paix nouveau vérifiée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Teodoro rules out holiday ceasefire with CPP-NPA | ABS-CBN News",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/15/teodoro-rules-out-holiday-ceasefire-with-cpp-npa-1626"
+        },
+        {
+          "label": "Philippine News Agency — bilan officiel",
+          "url": "https://www.pna.gov.ph/article/afp-17k-npas-allies-neutralized-from-jan-1-to-dec-10"
+        }
+      ]
+    },
+    {
+      "dossier_id": "ASI-13",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Mobilisations et procédures locales au Manipur signalées ; insuffisant pour extrapoler un changement du niveau régional. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "NIA probes Myanmar national arrested with AK-47s, grenades near border in Manipur",
+          "url": "https://www.hindustantimes.com/india-news/nia-probes-myanmar-national-arrested-with-ak-47s-grenades-near-border-in-manipur-101797572300795-amp.html"
+        },
+        {
+          "label": "Kuki-Zo community holds rallies in 4 hill districts of Manipur seeking expedited settlement, separate UT",
+          "url": "https://www.hindustantimes.com/india-news/kukizo-community-holds-rallies-in-4-hill-districts-of-manipur-seeking-expedited-settlement-separate-ut-101797496787563.html"
+        },
+        {
+          "label": "Manipur Police Arrest Two Suspected PREPAK and KCP (PWG) Cadres in Separate Operations",
+          "url": "https://www.sentinelassam.com/north-east-india-news/manipur/manipur-police-arrest-two-suspected-prepak-and-kcp-pwg-cadres-in-separate-operations"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-01",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Ukraine — Kyiv propose des négociations à Abou Dhabi après les fêtes. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Ukraine's Zelenskiy says he'll keep pressing US for more support",
+          "url": "https://www.reuters.com/world/us/ukraines-zelenskiy-says-he-will-continue-push-us-support-2026-12-18/"
+        },
+        {
+          "label": "Ukraine strikes Crimea's Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+          "url": "https://apnews.com/article/67b475736dba82ecbfade32f78d77e52"
+        },
+        {
+          "label": "Zelenskyy: Trilateral meeting in Abu Dhabi possible after holidays if USA wants it – Zelenskyy",
+          "url": "https://en.interfax.com.ua/news/general/1254763.html"
+        }
+      ],
+      "event_uid": "legacy-EUR-01-44orkz"
+    },
+    {
+      "dossier_id": "EUR-02",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Conclusions du Conseil européen et inquiétudes danoises sur les actions hybrides examinées ; Code 2 maintenu sans anticipation d’affrontement. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "# Conclusions – 16 December 2026",
+          "url": "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf#page=6"
+        },
+        {
+          "label": "Reuters — déclaration du ministère roumain",
+          "url": "https://www.reuters.com/business/aerospace-defense/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-03",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Le report de visite de l’envoyé européen est déjà publié ; aucune nouvelle date confirmée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "EU: Sørensen Postponed His Visit to Belgrade Due to Events Over the Past Weekend",
+          "url": "https://www.kosovo-online.com/en/news/politics/eu-sorensen-postponed-his-visit-belgrade-due-events-over-past-weekend-16-12-2026"
+        },
+        {
+          "label": "Meeting Between Chair of Serbian Parliamentary Committee on Kosovo and Metohija and Peter Sørensen Cancelled",
+          "url": "https://www.kosovo-online.com/en/news/politics/meeting-between-chair-serbian-parliamentary-committee-kosovo-and-metohija-and-peter"
+        },
+        {
+          "label": "Petrovic's meeting with Sorensen cancelled",
+          "url": "https://www.tanjug.rs/english/politics/306803/petrovics-meeting-with-sorensen-cancelled/vest"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-04",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Formation du gouvernement de la Republika Srpska déjà documentée le 16 ; pas de rupture institutionnelle nouvelle vérifiée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Igor Dodik, son of the former president, elected to lead Bosnia's Serb-majority region",
+          "url": "https://apnews.com/article/487a6e6e78e87d1f121db618170d1aac"
+        },
+        {
+          "label": "Bosnia and Herzegovina: Government Formation Outlook",
+          "url": "https://areterapa.com/bosnia-and-herzegovina-government-formation-outlook/"
+        },
+        {
+          "label": "Mazalica: Budžet realan, iduće godine o sukobu interesa",
+          "url": "https://lat.rtrs.tv/vijesti/vijest.php?id=671762"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-05",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Positions moldaves sur la Transnistrie déjà documentées ; échanges de la commission de contrôle suivis sans rupture nouvelle confirmée. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "OSCE Permanent Council: Moldova rejects Russia’s claims concerning Transnistria, calls for withdrawal of military forces from its territory",
+          "url": "https://www.moldpres.md/eng/politics/osce-permanent-council-moldova-rejects-russia-s-claims-concerning-transnistria-calls-for-withdrawal-of-military-forces-from-its-territory"
+        },
+        {
+          "label": "Speaker: Situation on left bank of Dniester under control. There is no cause for concern",
+          "url": "https://www.moldpres.md/eng/politics/speaker-situation-on-left-bank-of-dniester-under-control-there-is-no-cause-for-concern"
+        },
+        {
+          "label": "Joint Control Commission holds meeting in Bender",
+          "url": "https://www.moldpres.md/eng/official/subiectele-discutate-la-bender-de-comisia-unificata-de-control--eng"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-06",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "La déclaration de coopération et les divergences constitutionnelles déjà documentées restent à suivre ; aucun traité de paix nouveau vérifié. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "The Trump Route for International Peace and Prosperity Accords Declaration – The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+        },
+        {
+          "label": "With the Accords Declaration of “Trump Route for International Peace and Prosperity”, we are becoming a very important part of international communication routes։ Prime M",
+          "url": "https://www.primeminister.am/en/press-release/item/2026/12/17/Cabinet-meeting/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "EUR-07",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le Conseil national chypriote examine les suites du dialogue ; résultats non vérifiés, ne pas annoncer un accord. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Cyprus talks: doubt over whether Guterres will table convergences in New York",
+          "url": "https://en.philenews.com/politics/un-cyprus-convergences-record-guterres-new-york-meeting/"
+        },
+        {
+          "label": "President of the Republic of Cyprus –Council of Ministers",
+          "url": "https://www.gov.cy/en/event/president-of-the-republic-of-cyprus-council-of-ministers-85/"
+        },
+        {
+          "label": "Cyprus trilateral likely for 7-13 December, five-party meeting recedes",
+          "url": "https://en.philenews.com/politics/guterres-trilateral-christodoulides-erhurman-second-week-december/"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-01",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Gaza — L’ONU documente les besoins liés aux intempéries et la persistance des obstacles à l’aide. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Humanitarian Situation Report | 17 December 2026 | United Nations Office for the Coordination of Humanitarian Affairs",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+        },
+        {
+          "label": "Gaza Strip and West Bank Winter Situation Update and Humanitarian Response",
+          "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0"
+        },
+        {
+          "label": "Aid groups say Gaza aid curbs persist under new Israeli government",
+          "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/"
+        }
+      ],
+      "event_uid": "legacy-MOR-01-1cfnz8t"
+    },
+    {
+      "dossier_id": "MOR-02",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Liban — Le Conseil de sécurité approuve le cadre du retrait progressif de la FINUL. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/"
+        },
+        {
+          "label": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+          "url": "https://apnews.com/article/762e1fe6b3b99f9b93eb2a7f7686ba4a"
+        },
+        {
+          "label": "France expects orderly withdrawal of UNIFIL forces from Lebanon",
+          "url": "https://www.reuters.com/world/middle-east/france-expects-orderly-withdrawal-unifil-forces-lebanon-2026-12-18/"
+        }
+      ],
+      "event_uid": "ww-finul-retrait-adopte-20261218"
+    },
+    {
+      "dossier_id": "MOR-03",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Golfe et Ormuz — Passage au Code One pour la sécurité maritime civile. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "# 2. Operational Summary – Last 96 Hours",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455#page=3"
+        },
+        {
+          "label": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+        },
+        {
+          "label": "Shipping slows through Strait of Hormuz after tanker attacks",
+          "url": "https://www.gulf-times.com/article/731298/shipping-slows-through-strait-of-hormuz-after-tanker-attacks"
+        },
+        {
+          "label": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+          "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/"
+        },
+        {
+          "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin",
+          "url": "https://mofa.gov.pk/press-releases/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin"
+        }
+      ],
+      "event_uid": "ww-ormuz-critique-20261218"
+    },
+    {
+      "dossier_id": "MOR-04",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le cadre de coopération ONU–Syrie 2027–2030 déjà publié le 17 reste à suivre ; pas de fait nouveau suffisamment distinct. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "The Government of Syria and the United Nations sign the 2027–2030 Cooperation Framework",
+          "url": "https://syria.un.org/en/327686-government-syria-and-united-nations-sign-2027%E2%80%932030-cooperation-framework"
+        },
+        {
+          "label": "ONU — Opérations de paix, confirmation du 16 décembre",
+          "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+        }
+      ]
+    },
+    {
+      "dossier_id": "MOR-05",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Irak — Le Premier ministre réaffirme le contrôle étatique des formations armées. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Iraqi leader visits militia stronghold after ordering fighters to disarm",
+          "url": "https://www.reuters.com/world/middle-east/iraqi-security-forces-deploy-militia-bastion-ahead-deadline-fighters-disarm-2026-12-18/"
+        },
+        {
+          "label": "Arab News | Can Al-Zaidi disarm Kataeb Hezbollah without tipping Iraq into armed confrontation?",
+          "url": "https://www.arabnews.com/middle-east/can-al-zaidi-disarm-kataeb-hezbollah-without-tipping-iraq-into-armed-confrontation-3016683"
+        }
+      ],
+      "event_uid": "ww-irak-desarmement-20261218"
+    },
+    {
+      "dossier_id": "MOR-06",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Yémen — L’Envoyé spécial de l’ONU sollicite un appui à la désescalade. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/un-yemen-envoy-seeks-irans-support-to-avert-further-escalation-revive-peace-talks-3016868"
+        },
+        {
+          "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin / Republic of Türkiye Ministry of Foreign Affairs",
+          "url": "https://www.mfa.gov.tr/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin.en.mfa"
+        },
+        {
+          "label": "UN human rights chief warns of humanitarian catastrophe in Yemen's besieged Taiz",
+          "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/"
+        }
+      ],
+      "event_uid": "ww-yemen-mediation-iran-20261218"
+    },
+    {
+      "dossier_id": "MOR-07",
+      "reviewed_on": "2026-12-18",
+      "outcome": "donnees_insuffisantes",
+      "note": "Le processus concernant le PKK et les débats sur son application restent suivis ; aucun accord nouveau officiellement confirmé. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Between Disarmament and Democratisation: The Ongoing Peace Process between Turkey and the PKK",
+          "url": "https://www.okc.albanova.se/english/divisions/institute-for-turkish-studies/suits-policy-briefs/between-disarmament-and-democratisation-the-ongoing-peace-process-between-turkey-and-the-pkk"
+        },
+        {
+          "label": "TÜRKİYE BÜYÜK MİLLET MECLİSİ",
+          "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/3270cca3-ed00-434b-aa64-019fd1c2dd00"
+        },
+        {
+          "label": "Turkey looks to end Kurdish PKK conflict as regional instability grows",
+          "url": "https://menatoday.info/news/turkey-looks-to-end-kurdish-pkk-conflict-as-regional-instability-grows"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-01",
+      "reviewed_on": "2026-12-18",
+      "outcome": "aucune_evolution",
+      "note": "Des analyses et auditions relatives à l’Arctique et aux risques hybrides sont examinées ; ne pas assimiler évaluations prospectives à un incident avéré. Balayage des sources accessibles, non exhaustif ; aucune stabilité déduite de l’absence de nouvelle publication.",
+      "sources": [
+        {
+          "label": "Danish intelligence warns Russia's hybrid attacks 'set to intensify'",
+          "url": "https://www.thelocal.dk/20261217/danish-intelligence-warns-russias-hybrid-attacks-set-to-intensify"
+        },
+        {
+          "label": "Cold Front: Deterring Russia in the Arctic and Defending NATO’s Northern Flank",
+          "url": "https://www.csce.gov/briefings/cold-front-deterring-russia-in-the-arctic-and-defending-nato-s-northern-flank"
+        },
+        {
+          "label": "Danish intelligence warns of increasing threat from Russia",
+          "url": "https://t.co/xbcNwrEJRS"
+        }
+      ]
+    },
+    {
+      "dossier_id": "STR-02",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Pacifique — Le Forum des îles précise le suivi de ses partenariats. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Pacific Islands Forum stands by partnership with Israel, Waqa says",
+          "url": "https://pmn.co.nz/read/political/pacific-islands-forum-stands-by-partnership-with-israel-waqa-says"
+        },
+        {
+          "label": "Israel partnership defended as collective Pacific decision",
+          "url": "https://islandsbusiness.com/news-break/israel-partnership-defended-as-collective-pacific-decision/"
+        }
+      ],
+      "event_uid": "ww-pacifique-partenariat-20261218"
+    },
+    {
+      "dossier_id": "STR-03",
+      "reviewed_on": "2026-12-18",
+      "outcome": "evolution_documentee",
+      "note": "Évolution documentée : Papouasie occidentale — Droits des populations et surveillance active. Périmètre et réserves indiqués dans la fiche. Balayage des sources accessibles, non exhaustif.",
+      "sources": [
+        {
+          "label": "Violence in Indonesia’s Papua Provinces Sparks Unrest",
+          "url": "https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest"
+        },
+        {
+          "label": "Clashes erupt as Papuans protest outside UN office in Indonesian capital",
+          "url": "https://www.ucanews.com/news/clashes-erupt-as-papuans-protest-outside-un-office-in-indonesian-capital/116707"
+        },
+        {
+          "label": "Papua unrest sparks protest in Indonesian parliament",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesian-parliamentarian-delivers-rare-rebuke-of-jakartas-militaristic-papua-policy"
+        }
+      ],
+      "event_uid": "ww-papouasie-vigilance-20261218"
     }
   ],
   "thematic_events": [
@@ -6809,6 +8431,73 @@
       ],
       "published_at": "2026-12-17T20:34:01Z",
       "validated_on": "2026-12-17",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-berlin-e4-r4-20261218",
+      "topic_title": "Diplomatie — Sécurité maritime et coopération",
+      "event_date": "2026-12-18",
+      "title": "Berlin — Huit ministres demandent la protection de la navigation civile",
+      "summary": "Les ministres de France, d’Allemagne, d’Italie et du Royaume-Uni (E4), ainsi que d’Égypte, du Pakistan, d’Arabie saoudite et de Türkiye (R4), se sont réunis à Berlin. Les déclarations portent sur les tensions régionales et la sécurité des voies maritimes, notamment la mer Noire, Ormuz et la mer Rouge. Les ministres appellent à mettre fin aux attaques contre les navires commerciaux et attirent l’attention sur les conséquences pour les populations, l’énergie, l’alimentation et les engrais. Il s’agit d’un appel diplomatique, non d’un accord opérationnel de cessation des hostilités.",
+      "type": "diplomatie",
+      "sources": [
+        {
+          "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin",
+          "url": "https://mofa.gov.pk/press-releases/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin"
+        },
+        {
+          "label": "Statement von Außenminister Dr. Johann Wadephul vor dem E4-R4-Treffen im Auswärtigen Amt am 18.12.2026",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2815812-2815812"
+        },
+        {
+          "label": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+          "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-migrants-2026-20261218",
+      "topic_title": "Droits du vivant — Dignité et migrations",
+      "event_date": "2026-12-18",
+      "title": "Journée internationale des migrants — Appel à la protection et à la coopération",
+      "summary": "Le Secrétaire général des Nations unies appelle à protéger la dignité et les droits des personnes migrantes et à promouvoir une migration sûre et bien gouvernée. À l’occasion de cette journée, l’OIT appelle aussi à renforcer la protection des droits des travailleurs migrants du Myanmar. Ces démarches rappellent la nécessité de voies sûres, de coopération et de protection contre l’exploitation.",
+      "type": "droit",
+      "sources": [
+        {
+          "label": "UN Secretary-General Message for International Migrants Day 2026",
+          "url": "https://iran.un.org/en/327680-un-secretary-general-message-international-migrants-day-2026"
+        },
+        {
+          "label": "ILO calls for stronger protection of Myanmar migrant workers’ rights on International Migrants Day",
+          "url": "https://myanmar.un.org/en/327720-ilo-calls-stronger-protection-myanmar-migrant-workers%E2%80%99-rights-international-migrants-day"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted"
+    },
+    {
+      "uid": "ww-eau-climat-session-20261218",
+      "topic_title": "Vivant — Coopération transfrontalière",
+      "event_date": "2026-12-18",
+      "title": "Genève — Poursuite des travaux de l’ONU sur l’eau et le climat",
+      "summary": "La troisième session du groupe de travail sur l’eau et le climat est documentée par ONU Web TV le 18 décembre. Les échanges des 17 et 18 décembre concernent la coopération des bassins transfrontaliers et l’adaptation au changement climatique, notamment le dialogue de Bakou. Le compte rendu final et les engagements éventuellement adoptés n’ont pas été vérifiés.",
+      "type": "vivant",
+      "sources": [
+        {
+          "label": "3rd Session, 16th Meeting of the Task Force on Water and Climate",
+          "url": "https://webtv.un.org/en/asset/k11/k11400l4pm"
+        },
+        {
+          "label": "Baku Dialogue on Water for Climate Action | UNEP",
+          "url": "https://www.unep.org/en/what-we-do/fresh-water/water-resources-management/baku-dialogue-water-climate-action"
+        }
+      ],
+      "published_at": "2026-12-18T20:03:17Z",
+      "validated_on": "2026-12-18",
       "verification_mode": "assisted"
     }
   ]

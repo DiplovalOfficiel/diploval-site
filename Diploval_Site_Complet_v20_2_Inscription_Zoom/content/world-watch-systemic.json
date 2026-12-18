@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "reviewed_on": "2026-12-17",
+  "reviewed_on": "2026-12-18",
   "cases": [
     {
       "id": "DIP-VS-001",
@@ -156,8 +156,8 @@
             "MOR-06",
             "MOR-05"
           ],
-          "observed": "Les informations publiées le 15 décembre décrivent des incidents maritimes dans le détroit d’Ormuz et une nouvelle aggravation des tensions entre l’Arabie saoudite et les Houthis dans le contexte des hostilités impliquant l’Iran, les États-Unis et Israël. Reuters rapporte le rattachement de l’escalade saoudo-houthie à ce contexte régional. Le 17 décembre, Reuters rapporte une série d’incidents impliquant des pétroliers dans la région ; UKMTO confirme un incident distinct au large de l’Irak le 16. L’ONU alerte aussi sur la protection des civils à Taïz.",
-          "limits": "Le lien documenté réside dans l’extension régionale rapportée et les prises de position des acteurs. La responsabilité précise des incidents maritimes n’est pas établie pour chacun d’eux. Aucune chaîne causale vers la Méditerranée, la Libye, le Sahel ou l’Ukraine n’est démontrée ; aucun effet économique ou environnemental quantifié n’est déduit. Les attributions de la série d’incidents restent à confirmer individuellement et aucun lien causal entre les hostilités au Yémen et les incidents irakiens ne peut être déduit de leur simultanéité.",
+          "observed": "Les informations publiées le 15 décembre décrivent des incidents maritimes dans le détroit d’Ormuz et une nouvelle aggravation des tensions entre l’Arabie saoudite et les Houthis dans le contexte des hostilités impliquant l’Iran, les États-Unis et Israël. Reuters rapporte le rattachement de l’escalade saoudo-houthie à ce contexte régional. Le 17 décembre, Reuters rapporte une série d’incidents impliquant des pétroliers dans la région ; UKMTO confirme un incident distinct au large de l’Irak le 16. L’ONU alerte aussi sur la protection des civils à Taïz. Le 18 décembre, la réunion E4–R4 à Berlin traite des voies maritimes et des crises du Moyen-Orient ; les ministres évoquent les chaînes d’approvisionnement, l’énergie, les engrais et l’alimentation. La réunion est un lien diplomatique documenté, non une preuve de coordination des hostilités. Le trafic d’Ormuz demeure fortement perturbé.",
+          "limits": "Le lien documenté réside dans l’extension régionale rapportée et les prises de position des acteurs. La responsabilité précise des incidents maritimes n’est pas établie pour chacun d’eux. Aucune chaîne causale vers la Méditerranée, la Libye, le Sahel ou l’Ukraine n’est démontrée ; aucun effet économique ou environnemental quantifié n’est déduit. Les attributions de la série d’incidents restent à confirmer individuellement et aucun lien causal entre les hostilités au Yémen et les incidents irakiens ne peut être déduit de leur simultanéité. L’appel de Berlin ne démontre ni causalité entre les conflits de la mer Noire, d’Ormuz et de la mer Rouge, ni un accord opérationnel.",
           "mechanism": "Propagation régionale et risque de perturbation des échanges maritimes ; conséquences possibles sur l’accès à l’aide, les approvisionnements et les écosystèmes, à documenter.",
           "deescalation": "Protection des civils et équipages, dialogue avec les États riverains, médiation et maintien des canaux humanitaires.",
           "sources": [
@@ -190,6 +190,21 @@
               "label": "Reuters — alerte de l’ONU sur Taïz",
               "url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-warns-humanitarian-catastrophe-yemens-besieged-taiz-2026-12-17/",
               "date": "2026-12-17"
+            },
+            {
+              "label": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin",
+              "url": "https://mofa.gov.pk/press-releases/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin",
+              "date": "2026-12-18"
+            },
+            {
+              "label": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+              "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+              "date": "2026-12-18"
+            },
+            {
+              "label": "Shipping slows through Strait of Hormuz after tanker attacks",
+              "url": "https://www.gulf-times.com/article/731298/shipping-slows-through-strait-of-hormuz-after-tanker-attacks",
+              "date": "2026-12-18"
             }
           ]
         },
@@ -262,6 +277,10 @@
     {
       "date": "2026-12-17",
       "note": "Actualisation de l’interaction Iran–Yémen–Arabie saoudite–Irak et sécurité maritime : multiplication des incidents maritimes, confirmation UKMTO d’un incident distinct et alerte humanitaire sur Taïz. L’interaction Soudan–Éthiopie demeure sous surveillance : aucune nouvelle confrontation interétatique indépendamment confirmée. Aucun niveau systémique attribué."
+    },
+    {
+      "date": "2026-12-18",
+      "note": "Réunion E4–R4 à Berlin : mise à jour des liens diplomatiques et des risques de perturbation maritime. Aggravation humanitaire au nord du Mozambique examinée séparément ; aucune causalité interconflits inférée. Aucun niveau systémique attribué."
     }
   ]
 }
