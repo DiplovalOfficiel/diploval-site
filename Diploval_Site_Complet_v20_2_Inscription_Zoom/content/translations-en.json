@@ -149,63 +149,90 @@
       "title": "A first participatory budget",
       "summary": "Martel launched a €5,000–10,000 budget for one or two projects proposed by residents aged 16 and above. Ideas are due by 31 December 2026; feasibility review, voting and selection are scheduled for 2027.",
       "status": "Call for proposals",
-      "followup": "Monitor participation, selection and implementation; results are not yet known."
+      "followup": "Monitor participation, selection criteria and delivery of the chosen projects. Results are not yet known.",
+      "full_facts": "The municipality is launching its 2026–2027 participatory budget: €5,000 to €10,000 including tax for one or two projects proposed by residents aged 16 and over. Ideas are due by 31 December 2026. A feasibility review, vote and selection are scheduled for 2027.",
+      "analysis": "This approach can give residents a practical role in local decisions, provided selection is transparent and projects remain feasible.",
+      "analysis_source": "Cette démarche peut donner aux habitants une prise concrète sur des décisions locales, à condition que la sélection soit transparente et que les projets restent réalisables."
     },
     "agnin-chantiers-eau-biodiversite-2027": {
       "source": "963ad249",
       "title": "Community work for water and biodiversity",
       "summary": "Entre Bièvre et Rhône and PRELE announced a regenerative hydrology workday in Agnin on 16 January 2027, including hedges and measures to improve water infiltration.",
       "status": "Announced",
-      "followup": "Verify that the work takes place and monitor its effects over time."
+      "followup": "Verify that the work takes place, the actual areas improved and the effects observed over time.",
+      "full_facts": "Entre Bièvre et Rhône and PRELE have announced community work as part of a regenerative hydrology programme. An intervention in Agnin is planned for 16 January 2027, including hedge planting and structures that encourage water infiltration.",
+      "analysis": "Involving residents in landscape improvement can help them understand water and biodiversity issues and share methods between municipalities.",
+      "analysis_source": "Associer les habitants à des aménagements paysagers peut faciliter la compréhension des enjeux liés à l’eau et à la biodiversité, et favoriser le partage de méthodes entre communes."
     },
     "vouvant-acces-soins-2026": {
       "source": "3236a7c6",
       "title": "Access to local healthcare",
       "summary": "The local council voted on acquiring a healthcare centre on 14 December; nursing services were reported and two doctors announced, not yet confirmed.",
       "status": "Reported developments",
-      "followup": "Verify actual consultations and the intermunicipal strategy."
+      "followup": "Verify the actual opening of consultations, access to care and coordination between local authorities.",
+      "full_facts": "According to Ouest-France on 15 December, the community council voted on 14 December to purchase the Vouvant health centre for €568,221. The newspaper reports that nurses moved in on 12 December; the arrival of two doctors was announced but has not yet been confirmed. The regional audit chamber also recommends an intermunicipal strategy to support primary care.",
+      "analysis": "This case illustrates the need to align local and intermunicipal investment with residents’ needs, particularly in small municipalities.",
+      "analysis_source": "Le cas illustre la nécessité d’articuler les investissements locaux et intercommunaux avec les besoins des habitants, notamment dans les petites communes."
     },
     "sainte-suzanne-eau-bras-pistolet-2026": {
       "source": "5cbfc9d1",
       "title": "Water infrastructure public inquiry",
       "summary": "A supplementary public inquiry from 9 to 23 December concerns easements for the Bras-Pistolet water pipeline, not confirmation of completed works.",
       "status": "Public inquiry",
-      "followup": "Follow the inquiry outcome and subsequent decisions."
+      "followup": "Consult official participation arrangements and follow the outcome of the inquiry and decisions on the project.",
+      "full_facts": "A supplementary public inquiry relating to easements for a drinking water pipeline in the Bras-Pistolet area was announced in Sainte-Suzanne from 9 to 23 December 2026. This is a procedural step, not confirmation that the works have been carried out.",
+      "analysis": "Water access, land constraints and public participation should be examined together. Technical solutions may have different effects in different territories.",
+      "analysis_source": "L’accès à l’eau, les contraintes foncières et la participation du public doivent être examinés ensemble. Les solutions techniques peuvent avoir des effets différents selon les territoires."
     },
     "bassens-navette-communale-2027": {
       "source": "b1948560",
       "title": "Municipal school shuttle",
       "summary": "After consultation, a morning school shuttle with two departures is planned from 4 January 2027. The municipality expects increased capacity.",
       "status": "Announced",
-      "followup": "Verify operation and actual capacity."
+      "followup": "Verify implementation of the new timetable, passenger distribution and changes in overcrowding.",
+      "full_facts": "The municipality announced a shuttle reorganisation after user feedback and consultation in late November and early December. Two morning school arrivals, at 8:01 and 8:21, are planned from 4 January 2027. The municipality estimates that capacity for schoolchildren on these journeys will double.",
+      "analysis": "Adapting local services based on residents’ experience can improve access. Family constraints, waiting time before classes and other users should also be considered.",
+      "analysis_source": "Adapter un service de proximité à partir de l’expérience des habitants peut améliorer son accessibilité. Il importe toutefois de tenir compte des contraintes des familles, de l’attente avant les cours et des autres usagers."
     },
     "correns-suivi-apres-incendie-2026": {
       "source": "c67a02e7",
       "title": "Follow-up after a wildfire",
       "summary": "The municipality reported recovery work and social support after the Gros Bessillon fire. Planned and completed actions must be distinguished.",
       "status": "Recovery",
-      "followup": "Monitor implementation and assistance; this is not an active-fire alert."
+      "followup": "Monitor updates to municipal information, recovery measures and household support. This record concerns post-fire monitoring, not a currently active fire.",
+      "full_facts": "On 16 December, the municipality announced a website dedicated to the aftermath of the summer Gros Bessillon fire. The municipality says it describes work progress, social support from the communal welfare centre for affected households, and how donations already received have been used, with supporting documents.",
+      "analysis": "Accessible post-disaster monitoring can strengthen residents’ trust and make it easier to scrutinise the use of resources. It is essential to distinguish completed, ongoing and planned operations.",
+      "analysis_source": "Un suivi accessible après une catastrophe peut renforcer la confiance des habitants et faciliter le contrôle de l’emploi des ressources mobilisées. La distinction entre opérations réalisées, engagées et prévues est essentielle."
     },
     "mazerolles-enquete-photovoltaique-flottant-2026": {
       "source": "f7d45af2",
       "title": "Floating solar project: public inquiry",
       "summary": "A public inquiry on a floating photovoltaic project runs from 11 December 2026 to 11 January 2027. It concerns a permit application and impact assessment, not an approved or completed installation.",
       "status": "Public inquiry",
-      "followup": "Follow the inquiry conclusions and permit decision."
+      "followup": "Follow the inquiry findings, responses to observations and the permit decision.",
+      "full_facts": "A prefectural order dated 16 November arranges a public inquiry on an application for a building permit for a floating solar power plant in Mazerolles, from 9 am on 11 December 2026 to 5 pm on 11 January 2027. The file, including the impact study, is available at the town hall and on the state services website. The project is not presented as approved or completed.",
+      "analysis": "Public participation enables energy objectives, impacts on the aquatic environment and local constraints to be examined together. These issues must be assessed using the file’s data without prejudging the decision.",
+      "analysis_source": "La participation du public permet d’examiner conjointement les objectifs énergétiques, les impacts sur le milieu aquatique et les contraintes locales. Ces enjeux doivent être appréciés à partir des données du dossier, sans préjuger de la décision."
     },
     "le-marigot-services-municipaux-dialogue-social-2026": {
       "source": "6cf90b45",
       "title": "Municipal services and social dialogue",
       "summary": "RCI reported a strike notice effective 17 December after unsuccessful talks concerning staff working conditions and careers. Disruptions were announced, not independently confirmed.",
       "status": "Strike notice",
-      "followup": "Follow dialogue and actual service impacts."
+      "followup": "Verify actual disruptions with the municipality, negotiations and any service continuity arrangements.",
+      "full_facts": "According to RCI Martinique on 16 December, CGTM-SOEM announced that a strike notice in Le Marigot would take effect on 17 December after a meeting without agreement. Demands concern staff working conditions and careers. Disruption to schools, school meals and municipal administration was announced, but its actual extent has not yet been verified.",
+      "analysis": "In a small municipality, social dialogue and continuity of local services directly affect daily life. Informing residents about service arrangements and maintaining dialogue are shared priorities.",
+      "analysis_source": "Dans une petite commune, la qualité du dialogue social et la continuité des services de proximité ont des conséquences directes sur la vie quotidienne. Informer les habitants des modalités de service et maintenir le dialogue constitue un enjeu commun."
     },
     "luzille-cour-ecole-redimensionnement-2026": {
       "source": "cfac02b4",
       "title": "Schoolyard project revised",
       "summary": "The original schoolyard project was abandoned in May 2026 and a reduced programme subsequently considered, including removal of prefabricated structures and asbestos-related work.",
       "status": "Revised project",
-      "followup": "Follow contracts and completion; decisions are not evidence of finished works."
+      "followup": "Last documented works decision in the minutes consulted: 28 August 2026. Verify acceptance of the works, actual improvements, grant payments and any future courtyard project. The overall status in December is not confirmed.",
+      "full_facts": "On 22 May 2026 the council abandoned the initial schoolyard project, estimated at €151,914.02 excluding VAT, due to funding difficulties recorded in its minutes. On 19 June it approved a reduced programme focusing on asbestos removal and demolition of a prefabricated unit and repairs to a low wall, to preserve a notified departmental grant of €14,447. The 28 August record refers to a decision to demolish and remove the unit and a fuel tank with asbestos removal for €34,687.26 including VAT. It does not prove that the work was completed. This is a historical review, not a new December decision.",
+      "analysis": "This case shows how a small municipality can distinguish priority works from full development when the original financing plan is no longer viable. Reducing the project is an option, but effects on school use, environmental quality and future costs must be checked. Neither restoration of the original project nor lasting satisfaction of the need should be presumed from immediate savings.",
+      "analysis_source": "Ce dossier montre comment une petite commune peut distinguer les travaux prioritaires de l’aménagement complet lorsque le plan de financement initial ne tient plus. Le redimensionnement constitue une option, mais il convient de vérifier ses effets sur les usages scolaires, la qualité environnementale et les coûts futurs. Il ne faut ni présumer que le projet initial doit être rétabli, ni confondre une économie immédiate avec la satisfaction durable du besoin."
     }
   }
 }
