@@ -3,29 +3,55 @@ import path from 'node:path';
 import {isPublic,publicationId} from './consultations.mjs';
 const SITE='https://diploval.fr';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const decode=v=>String(v).replace(/&(?:amp|nbsp|quot|apos|lt|gt|#39|#160|#x27);/gi,x=>({'&amp;':'&','&nbsp;':' ','&quot;':'"','&apos;':"'",'&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#x27;':"'"})[x.toLowerCase()]??x);
+const key=v=>decode(v).replace(/\s+/g,' ').trim();
 const slug=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,100);
 const sig=x=>{let h=2166136261;for(const ch of JSON.stringify(x))h=Math.imul(h^ch.charCodeAt(0),16777619);return (h>>>0).toString(16)};
-const valid=(t,fields)=>t&&t.source===sig(fields);
 const alternate=(fr,en)=>'<link rel="alternate" hreflang="fr" href="'+SITE+fr+'"><link rel="alternate" hreflang="en" href="'+SITE+en+'"><link rel="alternate" hreflang="x-default" href="'+SITE+fr+'">';
-function shell({title,description,fr,en,territory=false,body}){
-return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+'</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+SITE+en+'">'+alternate(fr,en)+'<meta property="og:locale" content="en_GB"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+SITE+en+'"><link rel="icon" href="/assets/diploval-embleme-v2.webp"><link rel="stylesheet" href="/english.css?v=1"><script src="/english.js?v=1" defer></script></head><body class="en-site'+(territory?' en-territory':'')+'"><a class="en-skip" href="#main">Skip to content</a><header class="en-header"><div class="en-wrap en-top"><a class="en-brand" href="/en/"><img src="/assets/diploval-embleme-bleu-or.webp" width="56" height="56" alt=""><span>DIPLOVAL</span></a><a class="dv-language" href="'+fr+'" hreflang="fr" lang="fr">FR · Français</a></div><nav class="en-wrap en-nav" aria-label="Main navigation"><a href="/en/"'+(!territory?' aria-current="page"':'')+'>Portal</a><a href="/en/territoires/"'+(territory?' aria-current="page"':'')+'>Territories</a><a href="/diplomatie/en.html">Diplomatic Space</a><a href="#contact">Contact</a></nav></header><main id="main" class="en-wrap">'+body+'</main><footer class="en-end"><div class="en-wrap"><strong>Diploval</strong><p>Institutional intelligence in the service of life.</p><a href="'+fr+'" lang="fr">Version française</a> · <a href="/">Official French portal</a></div></footer></body></html>';
+const cleanAlt=h=>h.replace(/<link[^>]*hreflang="(?:fr|en|x-default)"[^>]*>\s*/gi,'');
+const translateHref=v=>v==='/en/'?'/':v==='/en/territoires/'?'/territoires/':v==='/'?'/en/':v.startsWith('/#')?'/en/'+v.slice(1):v==='/territoires/'?'/en/territoires/':v.startsWith('/territoires/#')?'/en'+v:v==='/diplomatie/'?'/diplomatie/en.html':v;
+function translateMarkup(html,dict){
+  return html.split(/(<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>)/gi).map((part,i)=>{
+    if(i%2)return part;
+    return part.replace(/<(?:"[^"]*"|'[^']*'|[^'">])*?>|[^<]+/g,s=>{
+      if(s.startsWith('<')){
+        // Only human-facing attributes; never translate IDs, names, data attributes or submitted values.
+        s=s.replace(/(\s(?:aria-label|title|placeholder|alt)=)(["'])(.*?)\2/gi,(m,p,q,v)=>{const t=dict[key(v)];return t?p+q+esc(t)+q:m});
+        if(/^<a\b/i.test(s)&&!/\bdv-language\b/.test(s))s=s.replace(/(\shref=)(["'])(.*?)\2/i,(m,p,q,v)=>p+q+translateHref(v)+q);
+        return s;
+      }
+      const t=dict[key(s)];return t===undefined?s:s.replace(/\S(?:[\s\S]*\S)?/,esc(t));
+    });
+  }).join('');
 }
-function catalog(id,label,items){return '<section id="'+id+'" class="en-section"><h2>'+esc(label)+'</h2><div class="en-list" data-en-list><label class="en-search" hidden>Search '+esc(label.toLowerCase())+' <input type="search" placeholder="Search by keyword"></label><div class="en-grid">'+items.join('')+'</div><p role="status" class="en-count"></p><button class="en-more" type="button" hidden>Show more</button></div></section>'}
-function item({title, summary, translated, url, status, extra=''}){return '<article class="en-card" data-en-item><p class="en-tag">'+esc(status||'')+'</p><h3'+(translated?'':' lang="fr"')+'>'+esc(title)+'</h3><p'+(translated?'':' lang="fr"')+'>'+esc(summary)+'</p>'+extra+'<a href="'+esc(url)+'" hreflang="fr">Read full record (French)</a></article>'}
+function addBefore(h,tag,value){return h.replace(tag,value+tag)}
 export function generateEnglish(root,{addMap}){
-const read=f=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
-const tr=read('content/translations-en.json');
-const pubs=read('content/publications.json').publications.filter(isPublic);
-const statements=read('content/communiques.json').communiques.filter(x=>x.visible!==false&&x.status!=='Brouillon');
-const territories=read('content/territoires.json').entries;
-const pc=pubs.map(x=>{const id=publicationId(x),t=tr.publications[id],ok=valid(t,[x.title,x.short_summary||x.summary]);return item({title:ok?t.title:x.title,summary:ok?t.summary:x.short_summary||x.summary,translated:ok,url:'/publications/'+encodeURIComponent(id)+'/',status:x.status==='Publié'?'Published':x.status==='Document de travail'?'Working document':x.status==='En consolidation'?'Under consolidation':'Public record'})});
-const sc=statements.map(x=>{const id=x.id||slug(x.title),t=tr.communiques[id],ok=valid(t,[x.title,x.summary]);return item({title:ok?t.title:x.title,summary:ok?t.summary:x.summary,translated:ok,url:'/communiques/'+encodeURIComponent(id)+'/',status:'Statement · '+(x.date||'')})});
-const tc=territories.map(x=>{const t=tr.territoires[x.id],ok=valid(t,[x.title,x.facts,x.status,x.followup]);return item({title:ok?t.title:x.title,summary:ok?t.summary:x.facts,translated:ok,url:'/territoires/#fiche-'+encodeURIComponent(x.id),status:[x.commune,x.region,x.publication_date].filter(Boolean).join(' · '),extra:ok?'<p><strong>'+esc(t.status)+'</strong> — '+esc(t.followup)+'</p>':''})});
-const contact=(email,copy)=>'<section id="contact" class="en-section en-contact"><h2>Contact</h2><p>'+copy+'</p><a class="en-button" href="mailto:'+email+'">'+email+'</a></section>';
-const portal='<section class="en-hero"><p class="en-kicker">DIPLOVAL</p><h1>Institutional intelligence in the service of life</h1><p>Independent analysis, dialogue and proposals connecting institutions, citizens and the living world.</p><a class="en-button" href="#publications">Explore publications</a></section><section class="en-section"><h2>Our spaces</h2><div class="en-spaces"><a class="en-space en-green" href="/en/territoires/"><img src="/assets/territoires/banniere.webp" alt="" width="720" height="300"><div><h3>Diploval Territories</h3><p>Local initiatives, civic participation and territorial monitoring.</p></div></a><a class="en-space" href="/diplomatie/en.html"><div><h3>Diploval Diplomatic Space</h3><p>Institutional diplomacy and diplomacy of the living world, each with its own dedicated space.</p></div></a></div></section><section class="en-section"><h2>Information and participation</h2><div class="en-links"><a href="/points-information">World monitoring (French)</a><a href="/dico/">Diplomatic glossary (French)</a><a href="/propositions-contributions">Proposals and contributions (French)</a><a href="/#services">Services (French)</a></div><p>English summaries are available where prepared and current. Original documents and untranslated sections remain in French.</p><p><a href="/diplomatie/en.html">Find the current Ukraine–Russia framework agreement in the Diplomatic Space.</a></p></section>'+catalog('publications','Publications',pc)+catalog('statements','Statements',sc)+contact('contact@diploval.fr','For general enquiries, proposals and institutional dialogue.');
-const territory='<section class="en-hero"><p class="en-kicker">DIPLOVAL TERRITORIES</p><h1>From local action to global impact</h1><p>A space for municipalities, elected representatives and citizens, with documented local initiatives and territorial monitoring.</p><a class="en-button" href="#records">Browse territorial records</a></section><section class="en-section"><h2>Explore the territorial space</h2><div class="en-links"><a href="/territoires/#registre-territorial">Interactive map and territorial register (French)</a><a href="/territoires/#dt-observatoire">Municipal project observatory (French)</a><a href="/territoires/#elus">Elected representatives (French)</a><a href="/territoires/#participation">Citizen participation (French)</a></div><p>Live vigilance and full source documentation remain available in the French territorial register. This English catalogue follows the same public records; where no current English summary exists, the original is shown.</p></section>'+catalog('records','Territorial records',tc)+contact('territoires@diploval.fr','Share general observations or documented initiatives. Please do not include sensitive personal information or confidential third-party details.');
-for(const [en,fr,title,description,body,territoryFlag] of [['/en/','/','Diploval | Institutional intelligence in the service of life','Independent analysis, public proposals, territories and diplomatic dialogue.',portal,false],['/en/territoires/','/territoires/','Diploval Territories | From local action to global impact','Local initiatives, civic participation and territorial monitoring.',territory,true]]){
- const target=path.join(root,en,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,shell({title,description,en,fr,body,territory:territoryFlag}));addMap(SITE+en);
- const french=path.join(root,fr,'index.html');const html=fs.readFileSync(french,'utf8').replace(/<link[^>]*hreflang="(?:fr|en|x-default)"[^>]*>\s*/g,'');fs.writeFileSync(french,html.replace('</head>',alternate(fr,en)+'</head>'));
-}
+ const read=f=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
+ const base=read('content/ui-en.json'),tr=read('content/translations-en.json'),dict=Object.fromEntries(Object.entries(base).map(([k,v])=>[key(k),v]));
+ const put=(f,e)=>{if(f&&e)dict[key(f)]=e};
+ const pubs=read('content/publications.json').publications.filter(isPublic);
+ const comms=read('content/communiques.json').communiques.filter(x=>x.visible!==false&&x.status!=='Brouillon');
+ const records=read('content/territoires.json').entries;
+ for(const x of pubs){const t=tr.publications[publicationId(x)],ok=t?.source===sig([x.title,x.short_summary||x.summary]);if(x.translation_ready===true&&x.title_en&&x.summary_en){put(x.title,x.title_en);put(x.short_summary||x.summary,x.summary_en);put(x.summary,x.summary_en)}else if(ok){put(x.title,t.title);put(x.short_summary||x.summary,t.summary);if(!x.short_summary)put(x.summary,t.summary)}}
+ for(const x of comms){const t=tr.communiques[x.id||slug(x.title)],ok=t?.source===sig([x.title,x.summary]);if(x.translation_ready===true&&x.title_en&&x.summary_en){put(x.title,x.title_en);put(x.summary,x.summary_en)}else if(ok){put(x.title,t.title);put(x.summary,t.summary)}}
+ for(const x of records){const t=tr.territoires[x.id],ok=t?.source===sig([x.title,x.facts,x.status,x.followup]);if(x.translation_ready===true&&x.title_en&&x.facts_en){put(x.title,x.title_en);put(x.facts,x.facts_en);put(x.analysis,x.analysis_en);put(x.followup,x.followup_en);put(x.status,x.status_en)}else if(ok){put(x.title,t.title);put(x.facts,t.summary);put(x.followup,t.followup)}}
+ // One copy of the authoritative public data; translation lookup includes only authorised content.
+ fs.writeFileSync(path.join(root,'en-ui-data.js'),'window.DIPLOVAL_EN='+JSON.stringify(dict).replace(/</g,'\\u003c')+';\n');
+ for(const [rel,fr,en,title,desc] of [
+ ['index.html','/','/en/','Diploval — Analysis, decision support and institutional engineering','Independent analysis, decision support, institutional dialogue and work for the living world.'],
+ ['territoires/index.html','/territoires/','/en/territoires/','Diploval Territories — From local action to global impact','Local initiatives, territorial monitoring, municipal projects and civic participation.']]){
+  const source=path.join(root,rel);let h=cleanAlt(fs.readFileSync(source,'utf8')).replace(/<script[^>]+src="\/language-nav\.js[^"]*"[^>]*><\/script>/g,'');
+  h=addBefore(h,'</head>',alternate(fr,en)+'<script src="/language-nav.js?v=2" defer></script>');fs.writeFileSync(source,h);
+  let english=h.replace(/<html\b[^>]*\blang="fr"/i,m=>m.replace('lang="fr"','lang="en"'));
+  english=english.replace(/<title>[\s\S]*?<\/title>/i,'<title>'+esc(title)+'</title>');
+  english=english.replace(/<link\b(?=[^>]*\brel="canonical")[^>]*>/i,'<link rel="canonical" href="'+SITE+en+'">');
+  english=english.replace(/<meta\b(?=[^>]*\bname="description")[^>]*>/i,'<meta name="description" content="'+esc(desc)+'">');
+  english=english.replace(/<meta\b(?=[^>]*\bproperty="og:(?:title|description|locale|url)")[^>]*>/gi,m=>{const p=m.match(/property="([^"]+)"/)[1],v={'og:title':title,'og:description':desc,'og:locale':'en_GB','og:url':SITE+en}[p];return '<meta property="'+p+'" content="'+esc(v)+'">'});
+  // French alternate remains the corresponding French page. All section IDs and interaction hooks are unchanged.
+  english=translateMarkup(english,dict);
+  english=english.replace(/<a\b(?=[^>]*\bclass="[^"]*\bdv-language\b)[^>]*>[\s\S]*?<\/a>/i,'<a class="dv-language" href="'+fr+'" hreflang="fr" lang="fr" aria-label="Version française">FR</a>');
+  english=english.replace('</header>','</header><p class="dv-translation-note" role="note">English edition · Some detailed records and original documents remain in French.</p>');
+  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=1"></script><script src="/language-mirror.js?v=1" defer></script>');
+  const target=path.join(root,en,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,english);addMap(SITE+en);
+ }
 }

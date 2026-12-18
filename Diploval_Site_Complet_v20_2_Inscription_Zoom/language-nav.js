@@ -1,0 +1,1 @@
+(()=>{const a=document.querySelector('a.dv-language');if(!a)return;const base=a.getAttribute('href');const update=()=>{a.setAttribute('href',base+(location.search||'')+(location.hash||''))};update();window.addEventListener('hashchange',update);a.addEventListener('click',update)})();
