@@ -822,6 +822,32 @@ def check_raoni_tribute(browser, width, failures):
     finally:
         page.close()
 
+def check_diplomatic_reader(browser, width, failures):
+    page = browser.new_page(viewport={"width":width,"height":850}, device_scale_factor=1)
+    prefix = f"{browser.browser_type.name} {width}px diplomatie: "
+    try:
+        for route, label, count, next_label, close_label in (
+            ("/diplomatie/#paix", "Lire l’accord-cadre V0.7.1 (PDF)", 100, "Page suivante", "Fermer le lecteur"),
+            ("/diplomatie/en.html#paix", "Read framework agreement V0.7.1 (PDF)", 95, "Next page", "Close reader")
+        ):
+            page.goto(BASE.rstrip("/") + route, wait_until="domcontentloaded", timeout=30000)
+            page.get_by_role("link", name=label, exact=True).click()
+            page.wait_for_function("(count) => document.querySelector('.dpv-info')?.textContent === 'Page 1 / ' + count && !!document.querySelector('.dpv-sheet canvas')", arg=count, timeout=30000)
+            if page.locator(".dpv").bounding_box()["width"] > width + 2:
+                failures.append(prefix + "lecteur PDF hors écran")
+            if page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth + 2"):
+                failures.append(prefix + "débordement horizontal")
+            page.get_by_role("button", name=next_label, exact=True).click()
+            page.wait_for_function("(count) => document.querySelector('.dpv-info')?.textContent === 'Page 2 / ' + count", arg=count, timeout=30000)
+            page.get_by_role("button", name=close_label, exact=True).click()
+            if page.locator(".dpv").is_visible():
+                failures.append(prefix + "fermeture du lecteur impossible")
+        print(prefix + "lecteur FR/EN, navigation, fermeture et largeur contrôlés")
+    except Exception as exc:
+        failures.append(prefix + str(exc))
+    finally:
+        page.close()
+
 def main():
     failures=[]
     Path("layout-screenshots").mkdir(exist_ok=True)
@@ -857,6 +883,8 @@ def main():
                     check_opening(browser,width,failures)
                     check_raoni_tribute(browser,width,failures)
                 check_world_watch(browser,320,failures)
+                for width in (344, 768, 1280):
+                    check_diplomatic_reader(browser,width,failures)
             finally:
                 browser.close()
     if failures:
