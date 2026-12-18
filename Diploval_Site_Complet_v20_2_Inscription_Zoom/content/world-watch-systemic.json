@@ -247,6 +247,62 @@
         "status": "En préparation",
         "url": null
       }
+    },
+    {
+      "id": "DIP-VS-002",
+      "title": "ONU — Succession du secrétaire général et résilience institutionnelle",
+      "scope": "Gouvernance mondiale · Indépendance du Secrétariat · Médiation · Protection du vivant",
+      "risk_level": null,
+      "status": "Suivi institutionnel prioritaire — sans code territorial",
+      "assessment": "La fin annoncée du mandat le 31 décembre et l’absence d’accord rapportée après le scrutin du 16 décembre constituent une épreuve de gouvernance. L’article 97 organise la nomination ; les articles 98 à 100 éclairent les fonctions, l’initiative en matière de paix et l’indépendance du Secrétariat. Une nomination avant l’échéance, une transition provisoire ou une impasse prolongée restent des scénarios distincts. Aucune suspension générale des missions n’est établie. Ce suivi prolonge la réflexion Diploval « Pouvoir face au droit ».",
+      "interactions": [
+        {
+          "id": "VS-002-01",
+          "title": "Succession et capacité de médiation internationale",
+          "qualification": "plausible",
+          "dossiers": [
+            "EUR-01",
+            "AFR-01",
+            "MOR-02"
+          ],
+          "observed": "La fin du mandat est prévue le 31 décembre, et AP rapporte un échec du onzième scrutin le 16 décembre. Le 17 décembre, le Conseil de sécurité a rendu hommage à Guterres. La nomination relève de l’Assemblée générale sur recommandation du Conseil de sécurité.",
+          "limits": "Le déroulement et les compétences d’une éventuelle direction provisoire restent à déterminer. Aucune interruption spécifique des médiations, opérations de paix ou programmes humanitaires dans les dossiers associés n’est démontrée par ces sources.",
+          "mechanism": "Un retard de nomination ou des attributions provisoires limitées pourraient peser sur les nouvelles initiatives et la médiation politique ; la continuité opérationnelle doit être évaluée séparément.",
+          "deescalation": "Recommandation et nomination conformes à la Charte, clarification publique du dispositif transitoire, continuité des mandats et protection des populations. Réexaminer aux échéances du 31 décembre et du 1er janvier, et dès toute décision officielle.",
+          "sources": [
+            {
+              "label": "ONU — Bilan du mandat, 14 décembre 2026",
+              "url": "https://www.un.org/fr/desa/imperfect-yes-but-indispensable-guterres-reflects-on-a-decade-leading-the-un",
+              "date": "2026-12-14"
+            },
+            {
+              "label": "Associated Press — Onzième scrutin informel, 16 décembre",
+              "url": "https://apnews.com/article/un-secretary-general-guterres-us-russia-china-c99b2dee827c08803284a4cc6e8f31fc",
+              "date": "2026-12-16"
+            },
+            {
+              "label": "ONU — Hommage du Conseil de sécurité, 17 décembre",
+              "url": "https://www.un.org/fr/l%E2%80%99adieu-du-conseil-de-s%C3%A9curit%C3%A9-%C3%A0-guterres-un-rare-moment-d%E2%80%99unit%C3%A9",
+              "date": "2026-12-17"
+            },
+            {
+              "label": "ONU — Charte, chapitre XV, articles 97 à 100",
+              "url": "https://www.un.org/fr/about-us/un-charter/chapter-15",
+              "date": "2026-12-18"
+            },
+            {
+              "label": "ONU — Processus officiel de sélection et de nomination",
+              "url": "https://www.un.org/en/sg-selection-and-appointment",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "publication": {
+        "title": "ONU — Succession du secrétaire général et résilience institutionnelle",
+        "status": "Suivi thématique et instruction documentaire",
+        "url": null
+      }
     }
   ],
   "revisions": [
@@ -281,6 +337,10 @@
     {
       "date": "2026-12-18",
       "note": "Réunion E4–R4 à Berlin : mise à jour des liens diplomatiques et des risques de perturbation maritime. Aggravation humanitaire au nord du Mozambique examinée séparément ; aucune causalité interconflits inférée. Aucun niveau systémique attribué."
+    },
+    {
+      "date": "2026-12-18",
+      "note": "Ouverture de DIP-VS-002 sur la succession du Secrétaire général. Les conséquences éventuelles sur les médiations demeurent hypothétiques ; aucun code de conflit ni niveau systémique ajouté."
     }
   ]
 }
