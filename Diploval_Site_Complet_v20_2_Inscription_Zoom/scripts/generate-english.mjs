@@ -5,6 +5,8 @@ const SITE='https://diploval.fr';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const decode=v=>String(v).replace(/&(?:amp|nbsp|quot|apos|lt|gt|#39|#160|#x27);/gi,x=>({'&amp;':'&','&nbsp;':' ','&quot;':'"','&apos;':"'",'&lt;':'<','&gt;':'>','&#39;':"'",'&#160;':' ','&#x27;':"'"})[x.toLowerCase()]??x);
 const key=v=>decode(v).replace(/\s+/g,' ').trim();
+const months={'janvier':'January','février':'February','mars':'March','avril':'April','mai':'May','juin':'June','juillet':'July','août':'August','septembre':'September','octobre':'October','novembre':'November','décembre':'December'};
+const metaEnglish=(v,dict)=>String(v).split(' · ').map(s=>dict[key(s)]||s.replace(/\b(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/gi,m=>months[m.toLowerCase()]).replace(/Publication :/g,'Publication:').replace(/Rapport intégral/g,'Full report').replace(/\bpages?\b/g,'pages')).join(' · ');
 const slug=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,100);
 const sig=x=>{let h=2166136261;for(const ch of JSON.stringify(x))h=Math.imul(h^ch.charCodeAt(0),16777619);return (h>>>0).toString(16)};
 const alternate=(fr,en)=>'<link rel="alternate" hreflang="fr" href="'+SITE+fr+'"><link rel="alternate" hreflang="en" href="'+SITE+en+'"><link rel="alternate" hreflang="x-default" href="'+SITE+fr+'">';
@@ -40,7 +42,11 @@ export function generateEnglish(root,{addMap}){
   if(!edited&&!ok)return;
   const title=edited?x.title_en:t.title,summary=edited?x.summary_en:t.summary;
   if(!title||!summary)return;
-  put(x.title,title);put(collection==='publications'?x.short_summary||x.summary:x.summary,summary);
+  put(x.title,title);
+  for(const field of ['date_label','format','scope','status','version'])if(x[field])put(x[field],metaEnglish(x[field],dict));
+  const parts=[x.status,x.version,x.date_label,x.scope,x.format].filter(Boolean).join(' · ');if(parts)put(parts,metaEnglish(parts,dict));
+  if(x.date&&/^\d{4}-\d{2}-\d{2}/.test(x.date)){const d=new Date(x.date.slice(0,10)+'T12:00:00Z');if(!Number.isNaN(+d))put(new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'UTC'}).format(d),new Intl.DateTimeFormat('en-GB',{dateStyle:'long',timeZone:'UTC'}).format(d));}
+  put(collection==='publications'?x.short_summary||x.summary:x.summary,summary);
   const fr='/'+collection+'/'+encodeURIComponent(id)+'/',en='/en'+fr,rel=collection+'/'+id+'/index.html';
   if(!fs.existsSync(path.join(root,rel)))return;
   routes[fr]=en;
@@ -57,7 +63,7 @@ export function generateEnglish(root,{addMap}){
  ['territoires/index.html','/territoires/','/en/territoires/',seo.territories.title_en,seo.territories.description_en],...pages]){
   const source=path.join(root,rel);let h=cleanAlt(fs.readFileSync(source,'utf8')).replace(/<script[^>]+src="\/language-nav\.js[^"]*"[^>]*><\/script>/g,'');
   h=h.replace(/<a\b(?=[^>]*\bclass="[^"]*\bdv-language\b)[^>]*>[\s\S]*?<\/a>/i,'<a class="dv-language" href="'+en+'" hreflang="en" lang="en" aria-label="English version">EN</a>');
-  h=addBefore(h,'</head>',alternate(fr,en)+'<script src="/language-nav.js?v=2" defer></script>');fs.writeFileSync(source,h);
+  h=addBefore(h,'</head>',alternate(fr,en)+'<script src="/language-nav.js?v=3" defer></script>');fs.writeFileSync(source,h);
   let english=h.replace(/<html\b[^>]*\blang="fr"/i,m=>m.replace('lang="fr"','lang="en"'));
   english=english.replace(/<title>[\s\S]*?<\/title>/i,'<title>'+esc(title)+'</title>');
   english=english.replace(/<link\b(?=[^>]*\brel="canonical")[^>]*>/i,'<link rel="canonical" href="'+SITE+en+'">');
@@ -71,13 +77,18 @@ export function generateEnglish(root,{addMap}){
    english=english.replace('<article class="seo-detail-body">','<article class="seo-detail-body"><p class="dv-translation-note"><strong>Original text and document:</strong> French. The English title and overview above are provided for reference.</p>');
    // The original statement remains French unless a full translation has been authorised.
    english=english.replace('class="article-prose communique-prose"','class="article-prose communique-prose" lang="fr"');
+   if(detail.collection==='publications')english=english.replace(/(<h2 id="resume-publication">[\s\S]*?<\/h2>)(<p>)([\s\S]*?<\/p>)/,(m,h,tag,body)=>h+(key(body)===key(detail.summary)?'<p>':'<p lang="fr">')+body);
   }
   const graph={'@context':'https://schema.org','@type':'WebPage','@id':SITE+en+'#webpage',url:SITE+en,name:title,description:desc,inLanguage:'en',isBasedOn:SITE+fr,isPartOf:{'@id':SITE+'/#website'}};
   english=english.replace(/<script\b(?=[^>]*type="application\/ld\+json")[^>]*>[\s\S]*?<\/script>/gi,'');
   english=addBefore(english,'</head>','<script type="application/ld+json" id="seo-jsonld">'+JSON.stringify(graph).replace(/</g,'\\u003c')+'</script>');
   english=english.replace(/<a\b(?=[^>]*\bclass="[^"]*\bdv-language\b)[^>]*>[\s\S]*?<\/a>/i,'<a class="dv-language" href="'+fr+'" hreflang="fr" lang="fr" aria-label="Version française">FR</a>');
   english=english.replace('</header>','</header><p class="dv-translation-note" role="note">English edition · Some detailed records and original documents remain in French.</p>');
-  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=95"></script><script src="/language-mirror.js?v=95" defer></script>');
+  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=96"></script><script src="/language-mirror.js?v=96" defer></script>');
+  if(detail)english=english.replace(/data-share-title="[^"]*"/g,'data-share-title="'+esc(detail.title)+'"');
+  english=english.replace(/(data-share-url=")https:\/\/diploval\.fr[^"]*"/g,'$1'+SITE+en+'"');
+  english=english.replace(/<a\b([^>]*href="\/(?!en\/)(?:dico|points-information|communiques(?:\.html)?|propositions-contributions|actualites)(?:[\/#?][^"]*)?"[^>]*)>/gi,(m)=>/hreflang=/.test(m)?m:m.replace(/>$/,' hreflang="fr">'));
   const target=path.join(root,en,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,english);addMap(SITE+en);
  }
 }
+

@@ -1,3 +1,4 @@
+import {checkBilingual} from './check-bilingual.mjs';
 import {isPublic,state,publicationId} from './consultations.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -287,6 +288,9 @@ try {
   }
 }catch(e){errors.push('Contrôle accueil mobile impossible : '+e.message)}
 
+try{checkBilingual(root)}catch(e){errors.push(e.message)}
+
 if(warnings.length){console.warn('Site check warnings:');warnings.forEach(x=>console.warn(' - '+x))}
 if(errors.length){console.error('Site check FAILED:');errors.forEach(x=>console.error(' - '+x));process.exit(2)}
 console.log(`Site check OK: ${htmlFiles.length} pages HTML, ${linkCount} liens et ${resourceCount} ressources contrôlés, JSON et JavaScript valides.`);
+

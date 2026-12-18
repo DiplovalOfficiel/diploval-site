@@ -27,7 +27,9 @@
       "project_en": "Citizen ecological transition committee",
       "status_en": "Actions underway",
       "facts_en": "Supported bicycle rental and hitchhiking points.",
-      "need_en": "Local mobility and lower consumption."
+      "need_en": "Local mobility and lower consumption.",
+      "basis_en": "Annual cycling expenditure, not the overall budget",
+      "participationNote_en": "Consultative committee involving volunteer residents and elected representatives: proposals and implementation; final decision by the municipal council."
     },
     {
       "id": "DT-002",
@@ -49,7 +51,8 @@
       "project_en": "Bois des Gaulois experimental woodland",
       "status_en": "Forest planted; experimental monitoring",
       "facts_en": "Plots testing tree species’ adaptation to climate.",
-      "need_en": "Technical monitoring and participatory funding organised."
+      "need_en": "Technical monitoring and participatory funding organised.",
+      "basis_en": "Sponsorship: €30 for four trees; total not recorded"
     },
     {
       "id": "DT-003",
@@ -77,7 +80,9 @@
       "project_en": "Saint-Charles brownfield converted into a community space",
       "status_en": "Funding arrangements",
       "facts_en": "Redevelopment of a 7,500 m² site.",
-      "need_en": "Seek additional funding and prepare applications."
+      "need_en": "Seek additional funding and prepare applications.",
+      "basis_en": "Programme appropriation adjusted on 06/07/2026; not the final actual cost.",
+      "participationNote_en": "Participatory design of the third place with residents, associations and elected representatives; shared governance planned for the project spaces, not the whole municipality."
     },
     {
       "id": "DT-004",
@@ -99,7 +104,8 @@
       "project_en": "Guyotat block redevelopment",
       "status_en": "Partner sought",
       "facts_en": "Mixed housing, public services and retail project.",
-      "need_en": "Private partner sought to support delivery and financial balance."
+      "need_en": "Private partner sought to support delivery and financial balance.",
+      "basis_en": "Total cost not recorded"
     },
     {
       "id": "DT-005",
@@ -121,7 +127,8 @@
       "project_en": "Town hall, museum and infrastructure renovation",
       "status_en": "Funding announced",
       "facts_en": "Energy renovation, sanitation and drinking water.",
-      "need_en": "Modernise networks and reduce consumption."
+      "need_en": "Modernise networks and reduce consumption.",
+      "basis_en": "Sum of the three announced works: €805,000 + €165,000 + €592,500"
     },
     {
       "id": "DT-006",
@@ -143,7 +150,8 @@
       "project_en": "Local woodchip supply chain",
       "status_en": "Boiler installed",
       "facts_en": "Municipal heating and local wood supply chain.",
-      "need_en": "Local sourcing and operating costs."
+      "need_en": "Local sourcing and operating costs.",
+      "basis_en": "Overall cost; municipality €161,899, region €105,412, department €25,441"
     },
     {
       "id": "DT-007",
@@ -165,7 +173,8 @@
       "project_en": "Mill and local wheat-to-bread supply chain",
       "status_en": "Completed as of source date",
       "facts_en": "Mill restored and local grain valorised.",
-      "need_en": "Develop local processing."
+      "need_en": "Develop local processing.",
+      "basis_en": "Reported municipal cost, 80% in grants"
     },
     {
       "id": "DT-008",
@@ -192,7 +201,9 @@
       "project_en": "Participatory social housing",
       "status_en": "Two phases completed in 2017",
       "facts_en": "Six houses in a chestnut grove.",
-      "need_en": "Initially no social landlord; departmental guarantee secured."
+      "need_en": "Initially no social landlord; departmental guarantee secured.",
+      "basis_en": "Initial order of magnitude, nearly €1 million",
+      "participationNote_en": "Housing project co-designed by residents, the municipality and architects; documented in 2018."
     },
     {
       "id": "DT-009",
@@ -218,7 +229,9 @@
       "project_en": "Public space designed with residents",
       "status_en": "Completed development",
       "facts_en": "Collective work bringing existing and new residents together.",
-      "need_en": "Build social connections with limited municipal means."
+      "need_en": "Build social connections with limited municipal means.",
+      "basis_en": "Total budget; €31,750 in grants and donations",
+      "participationNote_en": "Public-space design and work with residents; documented in 2018, without assuming shared municipal governance."
     },
     {
       "id": "DT-010",
@@ -240,7 +253,8 @@
       "project_en": "Territorial revitalisation programme",
       "status_en": "Programme described in 2023",
       "facts_en": "Action on retail and deteriorating old housing.",
-      "need_en": "Rehabilitate poor-quality housing and revitalise the town centre."
+      "need_en": "Rehabilitate poor-quality housing and revitalise the town centre.",
+      "basis_en": "Not recorded"
     },
     {
       "id": "DT-011",
@@ -262,7 +276,8 @@
       "project_en": "Protecting agricultural land through a loan-for-use arrangement",
       "status_en": "Approach implemented",
       "facts_en": "Reclassification of building land to favour local agriculture.",
-      "need_en": "Land pressure and establishment of farmers."
+      "need_en": "Land pressure and establishment of farmers.",
+      "basis_en": "Not recorded"
     },
     {
       "id": "DT-012",
@@ -289,7 +304,9 @@
       "project_en": "Revitalisation and land cooperative",
       "status_en": "2022–2026 programme",
       "facts_en": "Partnership with Villages Vivants.",
-      "need_en": "Engineering and land mobilisation; €51,000 BDT support announced."
+      "need_en": "Engineering and land mobilisation; €51,000 BDT support announced.",
+      "basis_en": "2022–2026 PVD allocation; €2.9m each from municipality and intermunicipal authority",
+      "participationNote_en": "Intermunicipal housing partnership and municipal participation in a land cooperative, documented in 2023."
     },
     {
       "id": "DT-013",
@@ -311,7 +328,8 @@
       "project_en": "Carcaixent brownfield: housing project abandoned, healthcare alternative",
       "status_en": "Initial abandonment reported by the press",
       "facts_en": "Health facility and medical centre considered as alternatives.",
-      "need_en": "Investors and financial partners sought."
+      "need_en": "Investors and financial partners sought.",
+      "basis_en": "Over €13m: alternative estimate, not the abandoned project"
     },
     {
       "id": "DT-014",
@@ -333,7 +351,8 @@
       "project_en": "Abandonment of Mas Lombard development zone",
       "status_en": "Abandonment confirmed by the council",
       "facts_en": "Decision not to develop 36 ha of agricultural land in a flood zone.",
-      "need_en": "Land protection and flood risk."
+      "need_en": "Land protection and flood risk.",
+      "basis_en": "Not recorded"
     },
     {
       "id": "DT-015",
@@ -355,7 +374,8 @@
       "project_en": "District heating and energy transition",
       "status_en": "Network operating as of source date",
       "facts_en": "Wood boiler, extension and building renovation.",
-      "need_en": "Reduce fossil fuel use and costs."
+      "need_en": "Reduce fossil fuel use and costs.",
+      "basis_en": "Network including extensions; 50% in grants"
     },
     {
       "id": "DT-016",
@@ -377,7 +397,8 @@
       "project_en": "Collective solar self-consumption",
       "status_en": "Installation inaugurated April 2024",
       "facts_en": "Panels on a hangar for municipal buildings.",
-      "need_en": "Technical skills and heritage permission; historical obstacles."
+      "need_en": "Technical skills and heritage permission; historical obstacles.",
+      "basis_en": "Investment excluding VAT; 60% in aid"
     },
     {
       "id": "DT-017",
@@ -399,7 +420,8 @@
       "project_en": "Red Clover gardens",
       "status_en": "Completed as of source date",
       "facts_en": "Social-inclusion market gardening on land made available.",
-      "need_en": "Access to land and local food."
+      "need_en": "Access to land and local food.",
+      "basis_en": "Agricultural lease buyback in 2010; not the programme cost"
     },
     {
       "id": "DT-018",
@@ -421,7 +443,8 @@
       "project_en": "Ti Rouffs storage shed",
       "status_en": "Shed abandoned as of source date",
       "facts_en": "The solidarity farming site operates; only the separate shed was abandoned.",
-      "need_en": "Funding and delivery of the shed; irrigation adaptation."
+      "need_en": "Funding and delivery of the shed; irrigation adaptation.",
+      "basis_en": "Shed cost not stated; separately, site fitted out for €50–100k"
     },
     {
       "id": "DT-019",
@@ -443,7 +466,8 @@
       "project_en": "District heating supplied by hedgerows",
       "status_en": "Network in operation",
       "facts_en": "Use of hedge wood in cooperation with farmers.",
-      "need_en": "Supply-chain organisation and hedgerow management."
+      "need_en": "Supply-chain organisation and hedgerow management.",
+      "basis_en": "Overall budget; €225,000 aid, €275,000 self-financing"
     },
     {
       "id": "DT-020",
@@ -465,7 +489,8 @@
       "project_en": "Geothermal district heating",
       "status_en": "Network created in 2023",
       "facts_en": "Three renovated municipal buildings heated by geothermal energy.",
-      "need_en": "€120,000 bridge loan; administrative barriers reported."
+      "need_en": "€120,000 bridge loan; administrative barriers reported.",
+      "basis_en": "Overall project; heating around €200,000, 80% aid expected"
     },
     {
       "id": "DT-021",
@@ -487,7 +512,8 @@
       "project_en": "Brownfield transformed into a village centre",
       "status_en": "Development completed",
       "facts_en": "Housing, media library, municipal hall, brewery and park.",
-      "need_en": "Mixed housing and quality public spaces."
+      "need_en": "Mixed housing and quality public spaces.",
+      "basis_en": "Cost excluding VAT for the 66 homes only; other facilities are separate"
     },
     {
       "id": "DT-022",
@@ -509,7 +535,8 @@
       "project_en": "Self-service grocery store",
       "status_en": "Open for three years according to source",
       "facts_en": "Autonomous grocery and local services.",
-      "need_en": "Restore local retail."
+      "need_en": "Restore local retail.",
+      "basis_en": "Municipal expenditure including VAT (earthworks and meter), not total cost"
     },
     {
       "id": "DT-023",
@@ -531,7 +558,8 @@
       "project_en": "Former school converted into social housing",
       "status_en": "Housing completed",
       "facts_en": "Reuse of a municipal building, ecological housing and shared garden.",
-      "need_en": "Affordable housing and multi-partner funding."
+      "need_en": "Affordable housing and multi-partner funding.",
+      "basis_en": "Overall budget; project owner Foncière Chenelet"
     },
     {
       "id": "DT-024",
@@ -553,7 +581,8 @@
       "project_en": "Brownfield redevelopment in the town centre",
       "status_en": "Rehabilitation completed",
       "facts_en": "Brownfield sites reused for services, employment and social economy.",
-      "need_en": "Land reuse and mobilisation of several funders."
+      "need_en": "Land reuse and mobilisation of several funders.",
+      "basis_en": "Phase 2 only; maximum outstanding local contribution fixed at €75,000"
     },
     {
       "id": "DT-025",
@@ -575,7 +604,8 @@
       "project_en": "Regenerative hydrology in the village",
       "status_en": "Pilot inaugurated on 16 October 2026",
       "facts_en": "Hedgerows, ponds and restoration of the water cycle.",
-      "need_en": "Adapt soil and landscapes to drought; monitor work."
+      "need_en": "Adapt soil and landscapes to drought; monitor work.",
+      "basis_en": "AMRF estimate July 2026; initial estimate €435,000 excluding VAT"
     },
     {
       "id": "DT-026",
@@ -597,7 +627,8 @@
       "project_en": "School dining hall built with municipal timber",
       "status_en": "Completed according to project designer",
       "facts_en": "Bioclimatic building using wood from the municipal forest.",
-      "need_en": "Replace an outdated canteen and use local wood."
+      "need_en": "Replace an outdated canteen and use local wood.",
+      "basis_en": "Amount excluding VAT according to the architect"
     },
     {
       "id": "DT-027",
@@ -624,7 +655,9 @@
       "project_en": "2026–2027 participatory budget",
       "status_en": "Ideas due by 31 December 2026",
       "facts_en": "Residents aged 16+ propose public-interest projects.",
-      "need_en": "Eligibility, feasibility, voting and implementation."
+      "need_en": "Eligibility, feasibility, voting and implementation.",
+      "basis_en": "€5,000–10,000 allocation including VAT (stated maximum)",
+      "participationNote_en": "Call for ideas open to residents aged 16 and over; results and vote not yet known."
     },
     {
       "id": "DT-028",
@@ -651,7 +684,9 @@
       "project_en": "Citizen regenerative hydrology workday",
       "status_en": "Workday announced for 16 January 2027",
       "facts_en": "Hedgerow planting and infiltration structures; intermunicipal lead.",
-      "need_en": "Mobilise residents and farmers."
+      "need_en": "Mobilise residents and farmers.",
+      "basis_en": "Not published in the announcement",
+      "participationNote_en": "Worksite open to residents and farmers, coordinated by the intermunicipal authority; participation in implementation, not documented sharing of municipal authority."
     },
     {
       "id": "DT-029",
@@ -677,7 +712,9 @@
       "project_en": "Bras-Pistolet drinking water pipeline",
       "status_en": "Inquiry 9–23 December 2026",
       "facts_en": "Supplementary inquiry before establishing easements.",
-      "need_en": "Water access and easements over private land."
+      "need_en": "Water access and easements over private land.",
+      "basis_en": "Not published in the notice",
+      "participationNote_en": "Complementary public inquiry into easements: statutory consultation, not shared governance."
     },
     {
       "id": "DT-030",
@@ -699,7 +736,8 @@
       "project_en": "Schoolyard: initial version abandoned",
       "status_en": "Original version abandoned; reduced programme followed",
       "facts_en": "Reduced scope following difficulties funding the initial project.",
-      "need_en": "Fragile financing plan; retain departmental grant."
+      "need_en": "Fragile financing plan; retain departmental grant.",
+      "basis_en": "Initial budget excluding VAT; not the amount of the reduced project"
     }
   ]
 }
