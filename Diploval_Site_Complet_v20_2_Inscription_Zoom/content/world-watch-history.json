@@ -8499,6 +8499,64 @@
       "published_at": "2026-12-18T20:03:17Z",
       "validated_on": "2026-12-18",
       "verification_mode": "assisted"
+    },
+    {
+      "topic_title": "ONU — Succession du secrétaire général et résilience institutionnelle",
+      "type": "droit",
+      "published_at": "2026-12-18T21:53:33+01:00",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted",
+      "uid": "ww-onu-succession-20261216",
+      "event_date": "2026-12-16",
+      "title": "ONU — La succession d’António Guterres demeure dans l’impasse",
+      "summary": "Le second mandat d’António Guterres prend fin le 31 décembre 2026 : il ne s’agit pas d’une démission anticipée. L’Assemblée générale lui a rendu hommage le 14 décembre. Le 16 décembre, un onzième scrutin informel au Conseil de sécurité n’a pas permis, selon AP et DW, de dégager un accord. Au 18 décembre, aucune nomination n’a été confirmée dans les sources examinées. En vertu de l’article 97 de la Charte, l’Assemblée générale nomme le Secrétaire général sur recommandation du Conseil de sécurité. Guterres a évoqué une direction provisoire si l’accord fait défaut ; sa désignation et ses pouvoirs ne sont pas établis. Diploval suit la continuité de la médiation, de la protection du vivant et de la coopération multilatérale, sans présumer d’une paralysie de l’Organisation.",
+      "sources": [
+        {
+          "label": "ONU — Bilan du mandat, 14 décembre 2026",
+          "url": "https://www.un.org/fr/desa/imperfect-yes-but-indispensable-guterres-reflects-on-a-decade-leading-the-un"
+        },
+        {
+          "label": "Associated Press — Onzième scrutin informel, 16 décembre",
+          "url": "https://apnews.com/article/un-secretary-general-guterres-us-russia-china-c99b2dee827c08803284a4cc6e8f31fc"
+        },
+        {
+          "label": "Deutsche Welle — Impasse de la succession, 17 décembre",
+          "url": "https://amp.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496"
+        },
+        {
+          "label": "ONU — Charte, chapitre XV, articles 97 à 100",
+          "url": "https://www.un.org/fr/about-us/un-charter/chapter-15"
+        },
+        {
+          "label": "ONU — Processus officiel de sélection et de nomination",
+          "url": "https://www.un.org/en/sg-selection-and-appointment"
+        }
+      ]
+    },
+    {
+      "topic_title": "ONU — Succession du secrétaire général et résilience institutionnelle",
+      "type": "droit",
+      "published_at": "2026-12-18T21:53:33+01:00",
+      "validated_on": "2026-12-18",
+      "verification_mode": "assisted",
+      "uid": "ww-onu-hommage-conseil-20261217",
+      "event_date": "2026-12-17",
+      "title": "Conseil de sécurité — Hommage unanime à António Guterres",
+      "summary": "Le Conseil de sécurité a adopté par acclamation le 17 décembre un hommage au Secrétaire général sortant. Cette unité sur le bilan de son mandat ne constitue pas un accord sur sa succession. Le contraste entre hommage et difficulté de nomination invite à examiner la résilience institutionnelle et le rapport entre pouvoir et droit, sans déduire une rupture effective des missions de l’ONU.",
+      "sources": [
+        {
+          "label": "ONU — Hommage du Conseil de sécurité, 17 décembre",
+          "url": "https://www.un.org/fr/l%E2%80%99adieu-du-conseil-de-s%C3%A9curit%C3%A9-%C3%A0-guterres-un-rare-moment-d%E2%80%99unit%C3%A9"
+        },
+        {
+          "label": "ONU — 10303e séance du Conseil de sécurité",
+          "url": "https://transcripts.un.org/en/sc/10303"
+        },
+        {
+          "label": "Associated Press — Onzième scrutin informel, 16 décembre",
+          "url": "https://apnews.com/article/un-secretary-general-guterres-us-russia-china-c99b2dee827c08803284a4cc6e8f31fc"
+        }
+      ]
     }
   ]
 }
