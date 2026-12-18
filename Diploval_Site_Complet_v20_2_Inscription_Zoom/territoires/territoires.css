@@ -307,3 +307,13 @@ html{scroll-padding-top:72px}
  .t-records{gap:10px}.t-record{padding:12px}.t-record h3{font-size:20px}.t-record p{margin:6px 0}.t-record-meta{margin-bottom:5px}
  .t-pagination{flex-wrap:wrap}
 }
+
+/* Sur deux colonnes, ne pas centrer la carte selon la hauteur des filtres. */
+@media (min-width:821px){
+ .t-explore-grid{align-items:start}
+ .t-explore-grid > .t-map{align-self:start}
+}
+@media (min-width:1101px){
+ .t-map svg{width:min(100%,520px)}
+ .t-map-toolbar,.t-map-help,.t-cluster-panel,.t-map figcaption{max-width:520px}
+}
