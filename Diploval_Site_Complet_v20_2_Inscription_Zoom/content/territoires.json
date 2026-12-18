@@ -237,6 +237,60 @@
         }
       ],
       "origin": "Veille publique"
+    },
+    {
+      "id": "luzille-cour-ecole-redimensionnement-2026",
+      "publication_date": "2026-12-18",
+      "commune": "Luzillé",
+      "department": "Indre-et-Loire",
+      "region": "Centre-Val de Loire",
+      "region_code": "24",
+      "lat": 47.26222,
+      "lon": 1.06028,
+      "geo_url": "https://www.geonames.org/6433046/luzille.html",
+      "category": "problematique",
+      "theme": "Éducation, aménagement et financement communal",
+      "title": "Cour d’école : abandon du projet initial et redimensionnement",
+      "status": "Dossier historique — projet redimensionné en 2026 ; état actuel non confirmé",
+      "facts": "Le conseil municipal du 22 mai 2026 a renoncé à la version initiale de l’aménagement de la cour de l’école, estimée à 151 914,02 € HT, en raison de difficultés de financement exposées dans son procès-verbal. Le 19 juin, il a approuvé un programme réduit, centré sur la démolition d’un préfabriqué avec désamiantage et la réfection d’un muret, afin de préserver une aide départementale notifiée de 14 447 €. Le relevé du 28 août mentionne une décision de démolition et d’évacuation du préfabriqué et d’une cuve à fioul avec désamiantage, pour 34 687,26 € TTC. Il ne prouve pas l’achèvement des travaux. Il s’agit d’un réexamen historique, non d’une nouvelle décision de décembre.",
+      "analysis": "Ce dossier montre comment une petite commune peut distinguer les travaux prioritaires de l’aménagement complet lorsque le plan de financement initial ne tient plus. Le redimensionnement constitue une option, mais il convient de vérifier ses effets sur les usages scolaires, la qualité environnementale et les coûts futurs. Il ne faut ni présumer que le projet initial doit être rétabli, ni confondre une économie immédiate avec la satisfaction durable du besoin.",
+      "followup": "Dernière décision de travaux documentée dans les procès-verbaux consultés : 28 août 2026. Vérifier la réception des travaux, les aménagements effectivement réalisés, le versement des aides et l’éventuel nouveau projet de cour. L’état d’ensemble en décembre n’est pas confirmé.",
+      "sources": [
+        {
+          "label": "Commune de Luzillé — procès-verbal du conseil municipal du 22 mai, délibération 22-2026",
+          "url": "https://www.luzille.fr/wp-content/uploads/2026/06/PV-CM-22.05.2026.pdf",
+          "date": "2026-05-22"
+        },
+        {
+          "label": "Commune de Luzillé — procès-verbal du 19 juin, délibération 32-2026",
+          "url": "https://www.luzille.fr/wp-content/uploads/2026/08/PV-CM-19.06.2026.pdf",
+          "date": "2026-06-19"
+        },
+        {
+          "label": "Commune de Luzillé — procès-verbal du 28 août, relevé de décisions",
+          "url": "https://www.luzille.fr/wp-content/uploads/2026/11/PV-CM-28.08.2026-1.pdf",
+          "date": "2026-08-28"
+        },
+        {
+          "label": "Commune de Luzillé — registre des comptes rendus municipaux",
+          "url": "https://www.luzille.fr/mairie-comptes-rendus-municipaux/",
+          "consulted_date": "2026-12-18"
+        }
+      ],
+      "origin": "Veille publique",
+      "project": {
+        "state": "unknown",
+        "as_of": "2026-08-28",
+        "historical": true,
+        "obstacles": [
+          "financial"
+        ],
+        "need": "Améliorer l’aménagement de la cour de l’école et retirer un bâtiment préfabriqué.",
+        "history": "Projet présenté le 12 décembre 2025, financement ajusté le 2 mars 2026, version initiale abandonnée le 22 mai, programme réduit approuvé le 19 juin et décision de démolition relevée le 28 août.",
+        "constraints": "Le procès-verbal du 22 mai rapporte des difficultés de cumul et d’éligibilité des aides, ainsi qu’une information indirecte de réponse défavorable à la demande de DETR. Ces éléments sont attribués à la commune, sans généralisation juridique.",
+        "funding": "Budget initial prévisionnel de 151 914,02 € HT ; le procès-verbal du 19 juin indique une aide départementale notifiée de 14 447 € et un seuil de travaux de 28 894 € HT pour son maintien. La décision du 28 août porte sur 34 687,26 € TTC de démolition et d’évacuation avec désamiantage, non sur un coût final constaté.",
+        "alternatives": "Étudier un phasage des aménagements selon les besoins scolaires, le coût d’entretien et des financements effectivement mobilisables ; réévaluer les usages après la première phase."
+      }
     }
   ]
 }
