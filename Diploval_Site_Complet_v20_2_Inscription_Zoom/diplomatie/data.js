@@ -24,7 +24,7 @@ const documents = [
     "date": "20 novembre 2026",
     "kind": "Publication",
     "version": "V01",
-    "status": "Publié",
+    "status": "Archive publique",
     "summary": "Première édition publique de la proposition indépendante de Diploval pour une cessation durable des hostilités et la prévention de la reprise du conflit.",
     "area": "paix",
     "url": "https://diploval.fr/assets/uploads/diploval-accord-cadre-ukraine-russie-v01.pdf"
