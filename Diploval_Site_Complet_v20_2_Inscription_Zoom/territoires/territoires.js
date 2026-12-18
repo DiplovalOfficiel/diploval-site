@@ -345,10 +345,11 @@ for(const trigger of dialogTriggers){
 }
 for(const button of document.querySelectorAll('[data-share-record]')){
   button.addEventListener('click',async()=>{
-    const url=new URL('/territoires/#fiche-'+encodeURIComponent(button.dataset.shareRecord),location.origin).href;
+    const url=new URL((document.documentElement.lang==='en'?'/en/territoires/':'/territoires/')+'#fiche-'+encodeURIComponent(button.dataset.shareRecord),location.origin).href;
     const status=button.parentElement.querySelector('.t-record-share-status');
     try{await navigator.clipboard.writeText(url);status.textContent='Lien de la fiche copié.';}
     catch{status.textContent='Lien à copier : '+url;}
   });
 }
+
 
