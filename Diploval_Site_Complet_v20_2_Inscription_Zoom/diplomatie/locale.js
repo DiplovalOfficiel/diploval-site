@@ -30,7 +30,7 @@ const translationsEvents=[
 ["France–Iran: fundamental rights","Statement on the need for consistency in the application of fundamental rights."],
 ["Charter of the Fundamentals of the Living World","Foundation of findings and principles guiding Diploval’s work, under consolidation."]
 ];
-const typeEN={"Publication":"Publication","Communiqué":"Statement","Travaux":"Research","Transmission":"Submission","Réception":"Acknowledgement of receipt","Coopération":"Formalised cooperation","Publié":"Published","En consolidation":"Under consolidation","Version consolidée 0.2":"Consolidated version 0.2","Édition de juin 2026":"June 2026 edition"};
+const typeEN={"Projet non négocié":"Unnegotiated draft","Archive publique":"Public archive","Publication":"Publication","Communiqué":"Statement","Travaux":"Research","Transmission":"Submission","Réception":"Acknowledgement of receipt","Coopération":"Formalised cooperation","Publié":"Published","En consolidation":"Under consolidation","Version consolidée 0.2":"Consolidated version 0.2","Édition de juin 2026":"June 2026 edition"};
 const localLabel=x=>EN?(typeEN[x]||x):x;
 const months={"janvier":"January","février":"February","mars":"March","avril":"April","mai":"May","juin":"June","juillet":"July","août":"August","septembre":"September","octobre":"October","novembre":"November","décembre":"December"};
 const localDate=d=>EN?d.replace(/janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre/gi,x=>months[x.toLowerCase()]):d;
