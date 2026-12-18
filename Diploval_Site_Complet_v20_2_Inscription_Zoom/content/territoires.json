@@ -291,6 +291,93 @@
         "funding": "Budget initial prévisionnel de 151 914,02 € HT ; le procès-verbal du 19 juin indique une aide départementale notifiée de 14 447 € et un seuil de travaux de 28 894 € HT pour son maintien. La décision du 28 août porte sur 34 687,26 € TTC de démolition et d’évacuation avec désamiantage, non sur un coût final constaté.",
         "alternatives": "Étudier un phasage des aménagements selon les besoins scolaires, le coût d’entretien et des financements effectivement mobilisables ; réévaluer les usages après la première phase."
       }
+    },
+    {
+      "id": "cercie-maison-sante-marche-travaux-2026",
+      "publication_date": "2026-12-18",
+      "commune": "Cercié",
+      "department": "Rhône",
+      "region": "Auvergne-Rhône-Alpes",
+      "region_code": "84",
+      "lat": 46.12595,
+      "lon": 4.66718,
+      "geo_url": "https://www.geonames.org/6450725/cerci.html",
+      "category": "initiative",
+      "origin": "Veille publique",
+      "theme": "Santé rurale et services de proximité",
+      "title": "Une maison de santé intégrée au réaménagement du cœur de village",
+      "status": "Appel d’offres ouvert ; livraison envisagée en 2028",
+      "facts": "Le 17 décembre 2026, la communauté de communes Saône Beaujolais a envoyé à la publication un marché de travaux pour construire une maison de santé à Cercié, aménager un stationnement mutualisé et un espace public. Le marché, divisé en douze lots, est estimé à 2 732 000 € HT ; les offres sont attendues jusqu’au 29 janvier 2027. La livraison est envisagée en 2028. Il s’agit d’une consultation d’entreprises, non d’une attribution ni d’une ouverture effective de la maison de santé.",
+      "analysis": "L’intérêt territorial est de penser conjointement l’offre de soins, l’accessibilité et l’activité du centre-bourg. La mutualisation du stationnement peut contribuer à un usage plus efficace des espaces ; le succès du projet dépendra aussi de l’installation effective de professionnels et de l’accès pour les personnes sans voiture.",
+      "followup": "Vérifier l’attribution des lots, le calendrier des travaux, le plan de financement effectivement arrêté et les engagements des professionnels de santé. Le montant indiqué est une estimation du marché, non le coût définitif ou une subvention acquise.",
+      "sources": [
+        {
+          "label": "Avis de marché BOAMP nº 26-122419 — reproduit par Veillio",
+          "url": "https://veillio.fr/marche-public/marche-de-travaux-construction-dune-maison-de-sante-et-69-26-122419",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Avis de marché de la communauté de communes Saône Beaujolais — reproduit par Marches-publics.com",
+          "url": "https://marches-publics.com/appel-offre/auvergne-rhone-alpes/rhone/belleville/2466806",
+          "date": "2026-12-17"
+        }
+      ],
+      "project": {
+        "state": "planned",
+        "as_of": "2026-12-17"
+      },
+      "translation_ready": true,
+      "title_en": "A health centre as part of the village-centre redevelopment",
+      "status_en": "Tender open; delivery envisaged in 2028",
+      "facts_en": "On 17 December 2026, the Saône Beaujolais intermunicipal authority submitted a tender notice for the construction of a health centre in Cercié, shared parking and a public space. The contract, divided into twelve lots, is estimated at €2,732,000 excluding VAT; bids are due on 29 January 2027. Delivery is envisaged in 2028. This is a call for tenders, not a contract award or the actual opening of the health centre.",
+      "analysis_en": "The territorial value lies in addressing healthcare provision, accessibility and village-centre activity together. Shared parking could support more efficient land use; success will also depend on healthcare professionals actually practising there and accessibility for people without a car.",
+      "followup_en": "Check contract awards, the construction timetable, the confirmed financing plan and healthcare professionals’ commitments. The amount is a contract estimate, not the final cost or guaranteed funding."
+    },
+    {
+      "id": "moelan-sur-mer-nichoirs-proposition-citoyenne-2026",
+      "publication_date": "2026-12-18",
+      "commune": "Moëlan-sur-Mer",
+      "department": "Finistère",
+      "region": "Bretagne",
+      "region_code": "53",
+      "lat": 47.81417,
+      "lon": -3.62806,
+      "geo_url": "https://www.geonames.org/6430975/mo-lan-sur-mer.html",
+      "category": "proposition",
+      "origin": "Veille publique",
+      "theme": "Biodiversité et démocratie participative",
+      "title": "Des nichoirs proposés par les habitants, à fabriquer avec les jeunes",
+      "status": "Proposition citoyenne annoncée lauréate ; réalisation prévue en 2027",
+      "facts": "Dans le cadre de la troisième édition du budget participatif de Moëlan-sur-Mer, une proposition publique d’habitants prévoit la fabrication de trente nichoirs avec les jeunes de l’Espace Jeunes, à installer dans l’espace public pour les hirondelles, les martinets et les chauves-souris. Le 14 octobre, la mairie a présenté ce projet chiffré à 600 € parmi dix propositions soumises au vote. La page municipale de résultats le présente parmi quatre projets lauréats et indique une validation au conseil municipal du 16 décembre ; son horodatage de mise à jour affiche cependant le 11 décembre. Le procès-verbal de validation reste à confirmer. Aucune installation effective n’est attestée.",
+      "analysis": "Cette proposition associe biodiversité, transmission intergénérationnelle et participation citoyenne avec un coût prévisionnel modeste. L’intérêt est de relier la décision collective à la mise en œuvre et au suivi écologique, notamment l’adaptation des abris aux espèces et leur entretien.",
+      "followup": "Vérifier la délibération définitive, puis les modalités de fabrication, les espèces ciblées, l’emplacement des nichoirs et leur suivi en 2027. La proposition provient du dispositif municipal, pas d’une contribution reçue par Diploval.",
+      "sources": [
+        {
+          "label": "Ville de Moëlan-sur-Mer — proposition publique de nichoirs",
+          "url": "https://www.moelan-sur-mer.bzh/contributions/des-nichoirs-pour-les-hirondelles-martinets-et-chauves-souris/",
+          "consulted_date": "2026-12-18"
+        },
+        {
+          "label": "Ville de Moëlan-sur-Mer — projets soumis au vote du budget participatif 2026",
+          "url": "https://www.moelan-sur-mer.bzh/actualites/votes-bp26/",
+          "date": "2026-10-14"
+        },
+        {
+          "label": "Ville de Moëlan-sur-Mer — résultats annoncés (date de mise à jour contradictoire)",
+          "url": "https://www.moelan-sur-mer.bzh/actualites/budget-participatif-2026-les-quatre-projets-laureats/",
+          "consulted_date": "2026-12-18"
+        }
+      ],
+      "project": {
+        "state": "planned",
+        "as_of": "2026-12-16"
+      },
+      "translation_ready": true,
+      "title_en": "Nest boxes proposed by residents, to be made with young people",
+      "status_en": "Residents’ proposal announced as a winner; implementation planned for 2027",
+      "facts_en": "As part of the third edition of Moëlan-sur-Mer’s participatory budget, a public proposal from residents envisages making thirty nesting boxes with young people from Espace Jeunes and installing them in public spaces for swallows, swifts and bats. On 14 October, the municipality presented the €600 project among ten proposals put to a vote. The municipal results page lists it among four winners and states that the council approved them on 16 December, but its update timestamp reads 11 December. The minutes confirming the decision remain to be verified. No installation has yet been documented.",
+      "analysis_en": "The proposal combines biodiversity, intergenerational learning and citizen participation at a modest estimated cost. Its value lies in linking collective decision-making to implementation and ecological monitoring, including suitability for the target species and maintenance.",
+      "followup_en": "Verify the final resolution, then the arrangements for making and installing the boxes, the target species and monitoring in 2027. The proposal is from the municipal participatory programme, not a submission received by Diploval."
     }
   ]
 }

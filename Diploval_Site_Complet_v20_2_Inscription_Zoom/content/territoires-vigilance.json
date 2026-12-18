@@ -4,14 +4,13 @@
     {
       "id": "annay-collecte-solidaire-decembre-2026",
       "kind": "solidarite",
-      "status": "active",
+      "status": "closed",
       "area": "Annay-sous-Lens · Pas-de-Calais",
       "region_code": "32",
       "title": "Collecte de produits de première nécessité",
       "description": "La commune et l’association Brisons les silences, Osons organisent une collecte de denrées non périssables et de produits d’hygiène du 16 novembre au 18 décembre 2026 pour constituer des paniers destinés aux personnes en difficulté.",
       "first_published": "2026-12-16",
-      "last_verified_at": "2026-12-18T07:08:53Z",
-      "valid_until": "2026-12-18T16:00:00Z",
+      "last_verified_at": "2026-12-18T19:56:27Z",
       "ends_at": "2026-12-18T16:00:00Z",
       "sources": [
         {
@@ -20,13 +19,15 @@
           "consulted_date": "2026-12-18"
         }
       ],
-      "help": {
-        "text": "Remettre des produits d’hygiène ou des aliments non périssables au point de collecte de la mairie pendant ses heures d’ouverture. Vérifier les modalités avant le déplacement.",
-        "url": "https://www.annaysouslens.fr/actualites/appel-a-la-solidarite/"
-      },
       "lat": 50.4628,
       "lon": 2.8855,
-      "geo_url": "https://mapcarta.com/fr/18420774"
+      "geo_url": "https://mapcarta.com/fr/18420774",
+      "status_note": "La période de collecte annoncée par la mairie a pris fin le 18 décembre 2026 à 17 h (heure de Paris). Aucune prolongation n’est annoncée sur la page municipale consultée. Le bilan de la collecte et la remise effective des produits ne sont pas confirmés.",
+      "valid_until": "2026-12-18T16:00:00Z",
+      "help": {
+        "text": "Modalités historiques : les produits étaient à remettre au point de collecte de la mairie durant ses heures d’ouverture. La période annoncée est terminée.",
+        "url": "https://www.annaysouslens.fr/actualites/appel-a-la-solidarite/"
+      }
     },
     {
       "id": "lyon-pollution-atmospherique-decembre-2026",
@@ -55,14 +56,14 @@
       "area": "Centre et sud de Mayotte · secteurs concernés par la présence excessive de manganèse",
       "region_code": "06",
       "title": "Présence excessive de manganèse dans l’eau du réseau",
-      "description": "La Société mahoraise des eaux (SMAE) signale une présence de manganèse dans l’eau distribuée dans les secteurs du centre et du sud. Son communiqué du 17 décembre fait état d’opérations de nettoyage et de contrôles renforcés, avec des concentrations en baisse mais sans retour à la conformité annoncé. Le site de l’opérateur indique la distribution d’eau potable par citernes le 18 décembre. Consulter les consignes sanitaires et les points de distribution actualisés auprès de la SMAE et des autorités ; cette notice ne constitue pas un suivi en temps réel.",
+      "description": "La présence excessive de manganèse dans l’eau du réseau reste documentée dans les secteurs du centre et du sud. Le 18 décembre, la Société mahoraise des eaux (SMAE) a annoncé des points de distribution d’eau potable par citernes pour le 19 décembre dans plusieurs villages de huit communes. Les opérations de nettoyage et les contrôles se poursuivent ; aucun retour général à la conformité n’a été annoncé dans les communiqués consultés. Consulter les consignes et les points de distribution actualisés auprès de l’opérateur et des autorités. Cette notice ne constitue pas un suivi en temps réel.",
       "first_published": "2026-12-18",
-      "last_verified_at": "2026-12-18T07:08:53Z",
-      "source_date": "2026-12-17",
-      "valid_until": "2026-12-18T19:08:53Z",
+      "last_verified_at": "2026-12-18T19:56:27Z",
+      "source_date": "2026-12-18",
+      "valid_until": "2026-12-19T07:56:27Z",
       "sources": [
         {
-          "label": "SMAE — communiqués urgents, notamment localisation des cuves le 18 décembre",
+          "label": "SMAE — communiqué du 18 décembre, localisation des cuves le 19 décembre",
           "url": "https://www.mahoraisedeseaux.com/",
           "consulted_date": "2026-12-18"
         },
@@ -70,6 +71,11 @@
           "label": "SMAE — point sur les actions engagées le 17 décembre",
           "url": "https://www.mahoraisedeseaux.com/uploads/Coupures%20d%20eau/2026/CP%2020261217.jpg",
           "date": "2026-12-17"
+        },
+        {
+          "label": "SMAE — tableau des citernes prévues le 19 décembre",
+          "url": "https://www.mahoraisedeseaux.com/uploads/Coupures%20d%20eau/2026/20261219%20citernes.jpg",
+          "date": "2026-12-18"
         }
       ],
       "lat": null,
