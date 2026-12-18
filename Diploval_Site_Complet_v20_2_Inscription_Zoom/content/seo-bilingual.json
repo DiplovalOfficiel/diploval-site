@@ -1,0 +1,20 @@
+{
+  "portal": {
+    "title_fr": "Diploval — Analyse, aide à la décision et ingénierie institutionnelle",
+    "description_fr": "Diploval propose conseil stratégique, analyses, études et ingénierie institutionnelle aux collectivités, institutions, entreprises et associations. Travaux publics, lois modèles et outils d’aide à la décision.",
+    "title_en": "Diploval — Analysis, decision support and institutional engineering",
+    "description_en": "Independent analysis, decision support, institutional dialogue and work for the living world."
+  },
+  "territories": {
+    "title_fr": "Diploval — Territoires | Partir du local pour agir en global",
+    "description_fr": "Découvrez l’espace territorial de Diploval : initiatives locales, parole aux élus, participation citoyenne et veille des territoires français.",
+    "title_en": "Diploval Territories — From local action to global impact",
+    "description_en": "Local initiatives, territorial monitoring, municipal projects and civic participation."
+  },
+  "diplomacy": {
+    "title_fr": "Diploval – Espace diplomatique",
+    "description_fr": "Espace diplomatique de Diploval : travaux, dialogue institutionnel et diplomatie du vivant.",
+    "title_en": "Diploval – Diplomatic Space",
+    "description_en": "Diploval Diplomatic Space: research, institutional dialogue and diplomacy of the living world."
+  }
+}

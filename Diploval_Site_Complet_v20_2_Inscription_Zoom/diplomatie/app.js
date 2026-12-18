@@ -89,7 +89,7 @@ function route(){
  if(page==="vivant"){const axis=new URLSearchParams(query).get("axe"),valid=["droit","dialogue","cooperation"].includes(axis);$("#living-dashboard").hidden=valid;["droit","dialogue","cooperation"].forEach(item=>{$("#topic-"+item).hidden=!valid||item!==axis;});}
  if(page==="paix"){showDossierTab(dossierTabs[0]);renderPeace("peace-documents",documents,docHTML);renderPeace("peace-timeline",events,eventHTML);}
  if(page==="rendez-vous"){const scope=new URLSearchParams(query).get("domaine");$("#rendez-vous").dataset.scope=scope==="vivant"?"living":scope==="institutions"?"institutional":"all"; const list=$("#appointment-form").querySelector("select[name=subject]");if(scope==="vivant")list.selectedIndex=2;else if(scope==="institutions")list.selectedIndex=0;if(scope){$("#draft-panel").hidden=true;$("#appointment-message").textContent="";}}
- const h=document.getElementById(page).querySelector("h1");const brandName=tr("Diploval – Espace diplomatique","Diploval – Diplomatic Space");document.title=page==="accueil"?brandName:h.textContent.trim()+" | "+brandName;updateLanguageLink();window.scrollTo({top:0,behavior:"instant"});
+ const h=document.getElementById(page).querySelector("h1");const brandName=tr("Diploval – Espace diplomatique","Diploval – Diplomatic Space");document.title=page==="accueil"?(document.querySelector('meta[name="dv-home-title"]')?.content||brandName):h.textContent.trim()+" | "+brandName;updateLanguageLink();window.scrollTo({top:0,behavior:"instant"});
 }
 window.addEventListener("hashchange",route);
 $$('a[href^="#"]').forEach(a=>a.addEventListener("click",()=>{if(a.hash===location.hash)route()}));
