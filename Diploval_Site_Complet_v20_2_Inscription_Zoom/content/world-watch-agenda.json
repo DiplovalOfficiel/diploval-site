@@ -927,6 +927,34 @@
         "url": "https://iran.un.org/en/327680-un-secretary-general-message-international-migrants-day-2026"
       },
       "dossiers": []
+    },
+    {
+      "id": "onu-guterres-fin-mandat-20261231",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "title": "ONU — Fin du second mandat d’António Guterres",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Échéance officielle du mandat, non démission anticipée. Le processus de sélection du successeur reste à suivre ; aucune nomination confirmée dans les sources examinées le 18 décembre.",
+      "source": {
+        "label": "ONU — Bilan du mandat, 14 décembre 2026",
+        "url": "https://www.un.org/fr/desa/imperfect-yes-but-indispensable-guterres-reflects-on-a-decade-leading-the-un"
+      },
+      "dossiers": []
+    },
+    {
+      "id": "onu-transition-20270101",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "title": "ONU — Échéance prévue de la transition au Secrétariat général",
+      "where": "New York, États-Unis",
+      "status": "annoncee",
+      "focus": "Date prévue de prise de fonctions du successeur. Une direction provisoire a été évoquée en cas d’impasse ; ni nomination ni dispositif intérimaire confirmés. Surveiller les décisions officielles et la continuité des missions.",
+      "source": {
+        "label": "ONU — Bilan du mandat, 14 décembre 2026",
+        "url": "https://www.un.org/fr/desa/imperfect-yes-but-indispensable-guterres-reflects-on-a-decade-leading-the-un"
+      },
+      "dossiers": []
     }
   ]
 }
