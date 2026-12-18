@@ -20,6 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/territoires/territoires.css?v=11">
   <script src="/territoires/territoires.js?v=8" defer></script>
+  <link rel="stylesheet" href="/territoires/observatoire.css?v=1">
+  <script src="/territoires/observatoire.js?v=1" defer></script>
   <script src="/dico-links.js?v=2" defer></script>
   <script src="/share-page.js?v=3" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Diploval — Territoires","url":"https://diploval.fr/territoires/","description":"Initiatives locales, parole aux élus, participation citoyenne et veille territoriale.","inLanguage":"fr","isPartOf":{"@type":"WebSite","name":"Diploval","url":"https://diploval.fr/"},"publisher":{"@type":"Organization","name":"Diploval","url":"https://diploval.fr/"}}</script>
@@ -37,6 +39,7 @@
       <a href="#initiatives">Initiatives locales</a>
       <a href="#elus">Parole aux élus</a>
       <a href="#participation">Participation citoyenne</a>
+      <a href="#dt-observatoire">Projets des communes</a>
       <a href="#registre-territorial" data-registry-all>Veille territoriale</a>
     </div>
   </nav>
@@ -113,6 +116,7 @@
       </div>
     </div>
   </section>
+  <section id="dt-observatoire" class="t-container t-section" aria-labelledby="dt-title"><div id="dt-listview"><h2 id="dt-title">Les projets des territoires</h2><p class="dt-lead">Découvrez des initiatives locales et des projets confrontés à des obstacles. Chaque fiche distingue les faits documentés, leur date et les montants connus.</p><div class="dt-cats" id="dt-cats" aria-label="Catégories de projets"></div><div class="dt-filters"><label>Commune ou projet<input id="dt-search" type="search" placeholder="Ex. eau, Colomieu…"></label><label>Région<select id="dt-region"><option value="">Toutes les régions</option></select></label><label>Thème<select id="dt-theme"><option value="">Tous les thèmes</option></select></label><button class="dt-button" id="dt-reset" type="button">Réinitialiser</button></div><div class="dt-results"><strong role="status" id="dt-count"></strong><button class="dt-button" id="dt-all" type="button">Toutes les catégories</button></div><div class="dt-grid" id="dt-grid"></div><div class="dt-pagination" id="dt-pagination" hidden><button class="dt-button" id="dt-prev" type="button">← Précédent</button><span id="dt-page" aria-live="polite"></span><button class="dt-button" id="dt-next" type="button">Suivant →</button></div><noscript><p>Activez JavaScript pour consulter les dossiers. La veille territoriale reste accessible ci-dessous.</p></noscript></div><div id="dt-detailview" hidden><button type="button" class="dt-button dt-back" id="dt-back">← Retour aux projets</button><article class="dt-detail" id="dt-detail"></article></div><p class="dt-separate">Sélection documentaire distincte de la veille quotidienne, vérifiée le 18 décembre 2026. Ces catégories décrivent les projets, non les codes de vigilance. Les informations sont issues de sources publiques et ne constituent pas des contributions reçues par Diploval. Un état historique n’est pas une confirmation de la situation actuelle.</p></section>
   <section class="t-container t-section" id="registre-territorial" aria-labelledby="registry-title">
     <div class="t-registry-header"><h2 class="t-heading" id="registry-title" tabindex="-1">Le registre territorial</h2><div class="t-registry-actions"><a class="t-text-link" href="#explorer">Modifier les filtres</a><button type="button" class="t-registry-close" id="registry-close" hidden>Replier les fiches <span aria-hidden="true">↑</span></button></div></div>
     <p class="t-registry-intro">Une veille quotidienne pour comprendre les réalités locales, les projets réalisés ou en devenir, mais aussi les difficultés, suspensions et abandons. Les états des projets correspondent à la date documentée, pas nécessairement à leur situation actuelle. Les fiches issues de sources publiques ne sont pas des contributions reçues par Diploval. Les collectivités non représentées sur la carte restent consultables par les filtres.</p>
