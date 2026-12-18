@@ -43,8 +43,8 @@ export function unifyPublicLayout(root){
     // Nouveau monogramme : conserver l'ancien favicon PNG en secours.
     html=html.replace(/<link\b[^>]*href=["']\/assets\/diploval-embleme-v2\.webp[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<\/head>/i,'<link rel="icon" type="image/webp" sizes="96x96" href="/assets/diploval-embleme-v2.webp">\n</head>');
-    if(!/src=["']\/site\.js\b/.test(html))html=html.replace(/<\/body>/i,'<script src="/site.js?v=37" defer></script>\n</body>');
-    html=html.replace(/(["'])\/site\.js(?:\?[^"']*)?\1/g,'"/site.js?v=37"');
+    if(!/src=["']\/site\.js\b/.test(html))html=html.replace(/<\/body>/i,'<script src="/site.js?v=38" defer></script>\n</body>');
+    html=html.replace(/(["'])\/site\.js(?:\?[^"']*)?\1/g,'"/site.js?v=38"');
     html=html.replace(/<main\b([^>]*)>/i,(m,attrs)=>/\bid=/.test(attrs)?m:`<main${attrs} id="main">`);
     const missing=dialogs.filter(dialog=>{const id=dialog.match(/\bid="([^"]+)"/)[1];return !html.includes(`id="${id}"`);});
     // Dialog markup must precede site.js because that script binds on evaluation.
