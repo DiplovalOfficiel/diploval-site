@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import articleState from '../article-state.js';
+import articleFormat from '../article-format.js';
 import {isPublic,publicationId} from './consultations.mjs';
 const SITE='https://diploval.fr';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,7 +13,7 @@ const slug=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const sig=x=>{let h=2166136261;for(const ch of JSON.stringify(x))h=Math.imul(h^ch.charCodeAt(0),16777619);return (h>>>0).toString(16)};
 const alternate=(fr,en)=>'<link rel="alternate" hreflang="fr" href="'+SITE+fr+'"><link rel="alternate" hreflang="en" href="'+SITE+en+'"><link rel="alternate" hreflang="x-default" href="'+SITE+fr+'">';
 const cleanAlt=h=>h.replace(/<link[^>]*hreflang="(?:fr(?:-FR)?|en(?:-GB)?|x-default)"[^>]*>\s*/gi,'');
-const translateHref=(v,routes)=>{const m=String(v).match(/^(\/[^?#]*)([?#][\s\S]*)?$/);if(!m)return v;const p=m[1],suffix=m[2]||'',target=routes[p]||routes[p.endsWith('/')?p:p+'/'];return target?target+suffix:v};
+const translateHref=(v,routes)=>{const m=String(v).replace(/^https:\/\/diploval\.fr(?=\/)/,'').match(/^(\/[^?#]*)([?#][\s\S]*)?$/);if(!m)return v;const p=m[1],suffix=m[2]||'',target=routes[p]||routes[p.endsWith('/')?p:p+'/'];return target?target+suffix:v};
 function translateMarkup(html,dict,routes){
   return html.split(/(<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>)/gi).map((part,i)=>{
     if(i%2)return part;
@@ -33,6 +35,7 @@ export function generateEnglish(root,{addMap}){
  const put=(f,e)=>{if(f&&e)dict[key(f)]=e};
  const pubs=read('content/publications.json').publications.filter(isPublic);
  const comms=read('content/communiques.json').communiques.filter(x=>x.visible!==false&&x.status!=='Brouillon');
+ const articles=read('content/articles.json').articles.filter(x=>articleState.isPublic(x));
  const records=read('content/territoires.json').entries;
  const projects=read('content/territoires-projets.json').projects;
  const seo=read('content/seo-bilingual.json');
@@ -41,21 +44,31 @@ export function generateEnglish(root,{addMap}){
   const edited=x.translation_ready===true&&x.title_en&&x.summary_en;
   if(!edited&&!ok)return;
   const title=edited?x.title_en:t.title,summary=edited?x.summary_en:t.summary;
+  const body=t?.body_source===sig([x.body||''])&&typeof t.body==='string'?t.body:null;
   if(!title||!summary)return;
   put(x.title,title);
   for(const field of ['date_label','format','scope','status','version'])if(x[field])put(x[field],metaEnglish(x[field],dict));
   const parts=[x.status,x.version,x.date_label,x.scope,x.format].filter(Boolean).join(' · ');if(parts)put(parts,metaEnglish(parts,dict));
   if(x.date&&/^\d{4}-\d{2}-\d{2}/.test(x.date)){const d=new Date(x.date.slice(0,10)+'T12:00:00Z');if(!Number.isNaN(+d))put(new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'UTC'}).format(d),new Intl.DateTimeFormat('en-GB',{dateStyle:'long',timeZone:'UTC'}).format(d));}
-  put(collection==='publications'?x.short_summary||x.summary:x.summary,summary);
+  put(collection==='publications'?x.short_summary||x.summary:collection==='actualites'?x.intro:x.summary,summary);
+  if(collection==='actualites')put(articleFormat.excerpt(x.intro||x.body),articleFormat.excerpt(summary));
   const fr='/'+collection+'/'+encodeURIComponent(id)+'/',en='/en'+fr,rel=collection+'/'+id+'/index.html';
   if(!fs.existsSync(path.join(root,rel)))return;
   routes[fr]=en;
-  pages.push([rel,fr,en,(edited&&x.seo_title_en)||title+' — Diploval',(edited&&x.seo_description_en)||summary,{title,summary,collection}]);
+  pages.push([rel,fr,en,(edited&&x.seo_title_en)||title+' — Diploval',(edited&&x.seo_description_en)||summary,{title,summary,collection,body,automatic:t?.automatic===true&&!edited}]);
  }
  for(const x of pubs){const t=tr.publications[publicationId(x)],ok=t?.source===sig([x.title,x.short_summary||x.summary]);addDetail(x,'publications',publicationId(x),t,ok);}
  for(const x of comms){const t=tr.communiques[x.id||slug(x.title)],ok=t?.source===sig([x.title,x.summary]);addDetail(x,'communiques',x.id||slug(x.title),t,ok);}
+ for(const x of articles){const id=articleState.id(x),t=tr.articles?.[id],ok=t?.source===sig([x.title,x.intro||'']);addDetail(x,'actualites',id,t,ok);}
  for(const x of records){const t=tr.territoires[x.id],ok=t?.source===sig([x.title,x.facts,x.status,x.followup]);if(x.translation_ready===true&&x.title_en&&x.facts_en){put(x.title,x.title_en);put(x.facts,x.facts_en);put(x.analysis,x.analysis_en);put(x.followup,x.followup_en);put(x.status,x.status_en)}else if(ok){put(x.title,t.title);put(x.facts,t.full_facts||t.summary);put(x.followup,t.followup);if(t.analysis_source===x.analysis)put(x.analysis,t.analysis)}}
  for(const x of projects)if(x.translation_ready===true){put(x.project,x.project_en);put(x.status,x.status_en);put(x.facts,x.facts_en);put(x.need,x.need_en);put(x.basis,x.basis_en);put(x.participationNote,x.participationNote_en)}
+ for(const collection of ['publications','communiques','actualites']){
+  const dir=path.join(root,'en',collection);if(!fs.existsSync(dir))continue;
+  for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+   const f=path.join(dir,entry.name,'index.html');const route='/'+collection+'/'+entry.name+'/';
+   if(entry.isDirectory()&&!routes[route]&&fs.existsSync(f)&&fs.readFileSync(f,'utf8').includes('dv-translation-note'))fs.unlinkSync(f);
+  }
+ }
  // One copy of the authoritative public data; translation lookup includes only authorised content.
  fs.writeFileSync(path.join(root,'en-ui-data.js'),'window.DIPLOVAL_EN='+JSON.stringify(dict).replace(/</g,'\\u003c')+';\nwindow.DIPLOVAL_EN_ROUTES='+JSON.stringify(routes)+';\n');
  for(const [rel,fr,en,title,desc,detail] of [
@@ -75,8 +88,16 @@ export function generateEnglish(root,{addMap}){
   if(detail){
    english=english.replace(/<p class="seo-detail-lead">[\s\S]*?<\/p>/,'<p class="seo-detail-lead">'+esc(detail.summary)+'</p>');
    english=english.replace('<article class="seo-detail-body">','<article class="seo-detail-body"><p class="dv-translation-note"><strong>Original text and document:</strong> French. The English title and overview above are provided for reference.</p>');
-   // The original statement remains French unless a full translation has been authorised.
-   english=english.replace('class="article-prose communique-prose"','class="article-prose communique-prose" lang="fr"');
+   if(detail.body&&(detail.collection==='actualites'||detail.collection==='communiques')){
+    const marker=detail.collection==='actualites'?'article-prose':'article-prose communique-prose';
+    const rendered=articleFormat.render(detail.body);
+    // The article renderer only emits allowlisted markup; preserve the surrounding source links and reader.
+    english=english.replace(new RegExp('<div class="'+marker+'">[\\s\\S]*?<\\/div>'),()=>'<div class="'+marker+'" lang="en">'+translateMarkup(rendered,{},routes)+'</div>');
+    english=english.replace('Original text and document:</strong> French. The English title and overview above are provided for reference.','Original text and document:</strong> French. An English translation of the article is provided for reference; the original takes precedence.');
+   }
+   if(detail.automatic)english=english.replace('<article class="seo-detail-body">','<article class="seo-detail-body"><p class="dv-translation-note"><strong>AI-assisted translation.</strong> For information only; the French original takes precedence.</p>');
+   // The original statement remains French unless a full translation has been provided.
+   if(!detail.body)english=english.replace('class="article-prose communique-prose"','class="article-prose communique-prose" lang="fr"').replace('class="article-prose"','class="article-prose" lang="fr"');
    if(detail.collection==='publications')english=english.replace(/(<h2 id="resume-publication">[\s\S]*?<\/h2>)(<p>)([\s\S]*?<\/p>)/,(m,h,tag,body)=>h+(key(body)===key(detail.summary)?'<p>':'<p lang="fr">')+body);
   }
   const graph={'@context':'https://schema.org','@type':'WebPage','@id':SITE+en+'#webpage',url:SITE+en,name:title,description:desc,inLanguage:'en',isBasedOn:SITE+fr,isPartOf:{'@id':SITE+'/#website'}};
@@ -84,7 +105,7 @@ export function generateEnglish(root,{addMap}){
   english=addBefore(english,'</head>','<script type="application/ld+json" id="seo-jsonld">'+JSON.stringify(graph).replace(/</g,'\\u003c')+'</script>');
   english=english.replace(/<a\b(?=[^>]*\bclass="[^"]*\bdv-language\b)[^>]*>[\s\S]*?<\/a>/i,'<a class="dv-language" href="'+fr+'" hreflang="fr" lang="fr" aria-label="Version française">FR</a>');
   english=english.replace('</header>','</header><p class="dv-translation-note" role="note">English edition · Some detailed records and original documents remain in French.</p>');
-  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=96"></script><script src="/language-mirror.js?v=96" defer></script>');
+  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=97"></script><script src="/language-mirror.js?v=96" defer></script>');
   if(detail)english=english.replace(/data-share-title="[^"]*"/g,'data-share-title="'+esc(detail.title)+'"');
   english=english.replace(/(data-share-url=")https:\/\/diploval\.fr[^"]*"/g,'$1'+SITE+en+'"');
   english=english.replace(/<a\b([^>]*href="\/(?!en\/)(?:dico|points-information|communiques(?:\.html)?|propositions-contributions|actualites)(?:[\/#?][^"]*)?"[^>]*)>/gi,(m)=>/hreflang=/.test(m)?m:m.replace(/>$/,' hreflang="fr">'));
