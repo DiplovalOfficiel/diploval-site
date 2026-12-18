@@ -1,3 +1,4 @@
+import {generateEnglish} from './generate-english.mjs';
 import {generateTerritoires} from './generate-territoires.mjs';
 import {generateWorldWatch} from './generate-world-watch.mjs';
 import {generateArticles} from './articles.mjs';
@@ -172,6 +173,7 @@ try{const p=path.join(root,'index.html');let h=fs.readFileSync(p,'utf8');const o
 
 generateWorldWatch(root,{head,header,footer,org,website,breadcrumb,addMap});
 generateTerritoires(root);
+generateEnglish(root,{addMap});
 const xml=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map(x=>`  <url><loc>${x.url.replace(/&/g,'&amp;')}</loc>${x.lastmod?`<lastmod>${x.lastmod}</lastmod>`:''}</url>`).join('\n')}\n</urlset>\n`;fs.writeFileSync(path.join(root,'sitemap.xml'),xml);
 console.log(`SEO pages generated: ${sitemap.length} URLs`);
 

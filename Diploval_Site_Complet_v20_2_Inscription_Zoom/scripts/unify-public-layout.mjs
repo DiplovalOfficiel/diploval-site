@@ -15,7 +15,7 @@ export function unifyPublicLayout(root){
   walk(root);
   for(const file of files){
     // Territoires et Diplomatie sont des espaces autonomes : conserver son en-tête, ses styles et sa navigation propres.
-    if(path.relative(root,file).split(path.sep).join('/').match(/^(territoires|diplomatie)\//))continue;
+    if(path.relative(root,file).split(path.sep).join('/').match(/^(territoires|diplomatie|en)\//))continue;
     let html=fs.readFileSync(file,'utf8');
     html=html.replace(/<body\b([^>]*)>/i,(_,attrs)=>{
       if(/\bclass=["']/.test(attrs))attrs=attrs.replace(/\bclass=(["'])(.*?)\1/i,(_,q,classes)=>`class=${q}${[...new Set([...classes.split(/\s+/),'institutional-site'])].join(' ')}${q}`);
@@ -33,7 +33,7 @@ export function unifyPublicLayout(root){
     html=html.replace(/<link\b[^>]*href=["']\/institutional\.css[^"']*["'][^>]*>\s*/gi,'');
     if(!/href=["']\/styles\.css\b/.test(html))html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/styles.css?v=38">\n</head>');
     html=html.replace(/(["'])\/styles\.css(?:\?[^"']*)?\1/g,'"/styles.css?v=38"');
-    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/institutional.css?v=21">\n</head>');
+    html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/institutional.css?v=21"><link rel="stylesheet" href="/english.css?v=1">\n</head>');
     // Charte publique, puis surcouche temporaire isolée par le calendrier.
     html=html.replace(/<link\b[^>]*href=["']\/charte-v21\.css[^"']*["'][^>]*>\s*/gi,'');
     html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="/charte-v21.css?v=8">\n</head>');
