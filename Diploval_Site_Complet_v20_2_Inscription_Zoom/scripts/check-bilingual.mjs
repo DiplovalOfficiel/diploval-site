@@ -9,7 +9,7 @@ export function checkBilingual(root){
  const read=route=>fs.readFileSync(path.join(root,route.endsWith('/')?route+'index.html':route),'utf8');
  const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
  const routes=[['/','/en/'],['/territoires/','/en/territoires/'],['/diplomatie/','/diplomatie/en.html']];
- for(const m of sitemap.matchAll(/<loc>https:\/\/diploval\.fr(\/en\/(?:publications|communiques)\/[^<]+)<\/loc>/g))routes.push([m[1].slice(3),m[1]]);
+ for(const m of sitemap.matchAll(/<loc>https:\/\/diploval\.fr(\/en\/(?:publications|communiques|actualites)\/[^<]+)<\/loc>/g))routes.push([m[1].slice(3),m[1]]);
  for(const [fr,en] of routes){
   const f=read(fr),e=read(en);
   for(const [route,h,lang] of [[fr,f,'fr'],[en,e,'en']]){
@@ -19,7 +19,7 @@ export function checkBilingual(root){
    if(!sitemap.includes('<loc>'+site+route+'</loc>'))errors.push(route+' sitemap');
   }
   if(!fr.startsWith('/diplomatie')&&JSON.stringify(ids(f))!==JSON.stringify(ids(e)))errors.push(en+' structure IDs differ');
-  if(en.includes('/publications/')||en.includes('/communiques/')){
+  if(en.includes('/publications/')||en.includes('/communiques/')||en.includes('/actualites/')){
    if(!e.includes('Original text and document:'))errors.push(en+' source-language note');
    if(!e.includes('data-share-url="'+site+en+'"'))errors.push(en+' sharing URL');
   }
