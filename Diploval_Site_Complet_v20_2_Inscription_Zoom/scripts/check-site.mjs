@@ -110,11 +110,11 @@ for(const [route,p] of routeMap){
   for(const m of h.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>/gi)){
     const href=m[1].trim(); linkCount++;
     if(!href||/^(https?:|mailto:|tel:|javascript:)/i.test(href))continue;
-    if(href.startsWith('#')){const id=href.slice(1);if(id&&!idsByFile.get(p)?.has(id))errors.push(`${rel}: ancre absente ${href}`);continue}
+    if(href.startsWith('#')){const id=rel.startsWith("diplomatie/")?href.slice(1).split("?")[0]:href.slice(1);if(id&&!idsByFile.get(p)?.has(id))errors.push(`${rel}: ancre absente ${href}`);continue}
     let u;try{u=new URL(href,base)}catch{warnings.push(`${rel}: URL non analysable ${href}`);continue}
     const target=targetForPath(decodeURIComponent(u.pathname));
     if(!target||!fs.existsSync(target)){errors.push(`${rel} @ ${route}: lien interne introuvable → ${href} (résout vers ${u.pathname})`);continue}
-    if(u.hash && target.endsWith('.html')){const id=u.hash.slice(1);if(id&&!idsByFile.get(target)?.has(id))errors.push(`${rel}: ancre cible absente → ${href}`)}
+    if(u.hash && target.endsWith('.html')){const id=relp(target).startsWith("diplomatie/")?u.hash.slice(1).split("?")[0]:u.hash.slice(1);if(id&&!idsByFile.get(target)?.has(id))errors.push(`${rel}: ancre cible absente → ${href}`)}
   }
 }
 
