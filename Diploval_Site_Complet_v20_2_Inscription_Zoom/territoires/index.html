@@ -18,10 +18,10 @@
   <meta property="og:url" content="https://diploval.fr/territoires/">
   <meta property="og:image" content="https://diploval.fr/assets/territoires/banniere.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/territoires/territoires.css?v=11">
-  <script src="/territoires/territoires.js?v=8" defer></script>
-  <link rel="stylesheet" href="/territoires/observatoire.css?v=2">
-  <script src="/territoires/observatoire.js?v=2" defer></script>
+  <link rel="stylesheet" href="/territoires/territoires.css?v=12">
+  <script src="/territoires/territoires.js?v=9" defer></script>
+  <link rel="stylesheet" href="/territoires/observatoire.css?v=3">
+  <script src="/territoires/observatoire.js?v=3" defer></script>
   <script src="/dico-links.js?v=2" defer></script>
   <script src="/share-page.js?v=3" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Diploval — Territoires","url":"https://diploval.fr/territoires/","description":"Initiatives locales, parole aux élus, participation citoyenne et veille territoriale.","inLanguage":"fr","isPartOf":{"@type":"WebSite","name":"Diploval","url":"https://diploval.fr/"},"publisher":{"@type":"Organization","name":"Diploval","url":"https://diploval.fr/"}}</script>
@@ -65,6 +65,15 @@
       <a class="t-card" href="#registre-territorial" data-registry-all><img src="/assets/territoires/veille.webp" alt="Illustration d’un échange entre habitants" width="334" height="165"><span>Veille territoriale <b aria-hidden="true">›</b></span></a>
     </div>
   </section>
+  <nav class="t-quick" aria-label="Accès rapide aux territoires">
+    <div class="t-container t-quick-inner">
+      <a href="#explorer"><span aria-hidden="true">🗺</span> Carte</a>
+      <a href="#dt-observatoire"><span aria-hidden="true">📁</span> Projets</a>
+      <a href="#registre-territorial"><span aria-hidden="true">▤</span> Veille</a>
+      <a href="#vigilance-territoriale"><span aria-hidden="true">⚑</span> Vigilance</a>
+      <button id="territory-reading-return" type="button" hidden aria-label="Retour à la position de lecture"><span aria-hidden="true">↶</span> Lecture</button>
+    </div>
+  </nav>
   <section class="t-explore" id="explorer" aria-labelledby="explore-title">
     <div class="t-container t-section">
       <h2 class="t-heading" id="explore-title">Explorer les territoires</h2>
@@ -87,10 +96,11 @@
               <option value="COM-BL">Saint-Barthélemy</option><option value="COM-MF">Saint-Martin</option><option value="COM-PM">Saint-Pierre-et-Miquelon</option><option value="COM-PF">Polynésie française</option><option value="COM-WF">Wallis-et-Futuna</option><option value="NC">Nouvelle-Calédonie</option>
             </optgroup>
           </select>
-          <div class="t-filter"><label for="category-choice">Type de fiche</label><select id="category-choice"><option value="">Toutes les catégories</option><option value="initiative">Initiative locale</option><option value="elu">Contribution d’un élu</option><option value="proposition">Proposition citoyenne</option><option value="problematique">Problématique territoriale</option></select></div>
+          <details class="t-advanced-filters" id="territory-advanced" open><summary id="territory-filter-summary">Filtres de la veille</summary><div class="t-advanced-body"><div class="t-filter"><label for="category-choice">Type de fiche</label><select id="category-choice"><option value="">Toutes les catégories</option><option value="initiative">Initiative locale</option><option value="elu">Contribution d’un élu</option><option value="proposition">Proposition citoyenne</option><option value="problematique">Problématique territoriale</option></select></div>
           <div class="t-filter"><label for="edition-choice">Édition de la veille</label><select id="edition-choice"><option value="">Toutes les éditions</option><!--territory-editions:start--><!--territory-editions:end--></select></div>
           <div class="t-filter"><label for="project-state-choice">État du projet</label><select id="project-state-choice"><option value="">Tous les dossiers</option><option value="blocked">Projets en difficulté, suspendus, abandonnés ou refusés</option><option value="study">À l’étude</option><option value="planned">Programmé / annoncé</option><option value="ongoing">En cours</option><option value="difficulty">En difficulté</option><option value="suspended">Suspendu</option><option value="abandoned">Abandonné</option><option value="refused">Refusé</option><option value="restarted">Relancé</option><option value="completed">Réalisé</option><option value="unknown">État actuel non confirmé</option><option value="none">Fiches sans état de projet renseigné</option></select></div>
           <div class="t-filter"><label for="project-obstacle-choice">Nature des obstacles</label><select id="project-obstacle-choice"><option value="">Tous les dossiers</option><option value="financial">Financier</option><option value="administrative">Administratif</option><option value="legal">Juridique</option><option value="technical">Technique</option><option value="human">Humain et social</option><option value="environmental">Environnemental</option></select></div>
+          </div></details>
           <ul class="t-legend" aria-label="Légende des catégories"><li><span class="t-dot" data-category="initiative"></span>Initiative locale</li><li><span class="t-dot" data-category="elu"></span>Contribution d’un élu</li><li><span class="t-dot" data-category="proposition"></span>Proposition citoyenne</li><li><span class="t-dot" data-category="problematique"></span>Problématique territoriale</li></ul>
           <p class="t-filter-note">Ces couleurs désignent les catégories des fiches. Les pictogrammes distincts correspondent aux situations et appels documentés.</p>
           <div class="t-report" id="region-result" role="status" aria-live="polite">
@@ -116,7 +126,7 @@
       </div>
     </div>
   </section>
-  <section id="dt-observatoire" class="t-container t-section" aria-labelledby="dt-title"><div id="dt-listview"><h2 id="dt-title">Les projets des territoires</h2><p class="dt-lead">Découvrez des initiatives locales et des projets confrontés à des obstacles. Chaque fiche distingue les faits documentés, leur date et les montants connus.</p><div class="dt-cats" id="dt-cats" aria-label="Catégories de projets"></div><div class="dt-filters"><label>Commune ou projet<input id="dt-search" type="search" placeholder="Ex. eau, Colomieu…"></label><label>Région<select id="dt-region"><option value="">Toutes les régions</option></select></label><label>Thème<select id="dt-theme"><option value="">Tous les thèmes</option></select></label><label>Participation et gouvernance<select id="dt-participation"><option value="">Toutes les démarches</option></select></label><button class="dt-button" id="dt-reset" type="button">Réinitialiser</button></div><div class="dt-results"><strong role="status" id="dt-count"></strong><button class="dt-button" id="dt-all" type="button">Toutes les catégories</button></div><div class="dt-grid" id="dt-grid"></div><div class="dt-pagination" id="dt-pagination" hidden><button class="dt-button" id="dt-prev" type="button">← Précédent</button><span id="dt-page" aria-live="polite"></span><button class="dt-button" id="dt-next" type="button">Suivant →</button></div><noscript><p>Activez JavaScript pour consulter les dossiers. La veille territoriale reste accessible ci-dessous.</p></noscript></div><div id="dt-detailview" hidden><button type="button" class="dt-button dt-back" id="dt-back">← Retour aux projets</button><article class="dt-detail" id="dt-detail"></article></div><p class="dt-separate">Sélection documentaire distincte de la veille quotidienne, vérifiée le 18 décembre 2026. Ces catégories décrivent les projets, non les codes de vigilance. Les informations sont issues de sources publiques et ne constituent pas des contributions reçues par Diploval. Un état historique n’est pas une confirmation de la situation actuelle.</p></section>
+  <section id="dt-observatoire" class="t-container t-section" aria-labelledby="dt-title"><div id="dt-listview"><h2 id="dt-title">Les projets des territoires</h2><p class="dt-lead">Découvrez des initiatives locales et des projets confrontés à des obstacles. Chaque fiche distingue les faits documentés, leur date et les montants connus.</p><div class="dt-cats" id="dt-cats" aria-label="Catégories de projets"></div><div class="dt-filters"><label>Commune ou projet<input id="dt-search" type="search" placeholder="Ex. eau, Colomieu…"></label><label>Région<select id="dt-region"><option value="">Toutes les régions</option></select></label><details class="dt-advanced" id="dt-advanced" open><summary id="dt-filter-summary">Filtres complémentaires</summary><div class="dt-advanced-body"><label>Thème<select id="dt-theme"><option value="">Tous les thèmes</option></select></label><label>Participation et gouvernance<select id="dt-participation"><option value="">Toutes les démarches</option></select></label></div></details><button class="dt-button" id="dt-reset" type="button">Réinitialiser</button></div><div class="dt-results"><div><strong role="status" id="dt-count"></strong><small class="dt-shown" id="dt-shown"></small></div><button class="dt-button" id="dt-all" type="button">Toutes les catégories</button></div><div class="dt-grid" id="dt-grid"></div><div class="dt-pagination" id="dt-pagination" hidden><button class="dt-button" id="dt-prev" type="button">← Précédent</button><span id="dt-page" aria-live="polite"></span><button class="dt-button" id="dt-next" type="button">Suivant →</button></div><noscript><p>Activez JavaScript pour consulter les dossiers. La veille territoriale reste accessible ci-dessous.</p></noscript></div><div id="dt-detailview" hidden><button type="button" class="dt-button dt-back" id="dt-back">← Retour aux projets</button><article class="dt-detail" id="dt-detail"></article><button type="button" class="dt-button dt-back-bottom" id="dt-back-bottom">← Retour aux projets</button></div><p class="dt-separate">Sélection documentaire distincte de la veille quotidienne, vérifiée le 18 décembre 2026. Ces catégories décrivent les projets, non les codes de vigilance. Les informations sont issues de sources publiques et ne constituent pas des contributions reçues par Diploval. Un état historique n’est pas une confirmation de la situation actuelle.</p></section>
   <section class="t-container t-section" id="registre-territorial" aria-labelledby="registry-title">
     <div class="t-registry-header"><h2 class="t-heading" id="registry-title" tabindex="-1">Le registre territorial</h2><div class="t-registry-actions"><a class="t-text-link" href="#explorer">Modifier les filtres</a><button type="button" class="t-registry-close" id="registry-close" hidden>Replier les fiches <span aria-hidden="true">↑</span></button></div></div>
     <p class="t-registry-intro">Une veille quotidienne pour comprendre les réalités locales, les projets réalisés ou en devenir, mais aussi les difficultés, suspensions et abandons. Les états des projets correspondent à la date documentée, pas nécessairement à leur situation actuelle. Les fiches issues de sources publiques ne sont pas des contributions reçues par Diploval. Les collectivités non représentées sur la carte restent consultables par les filtres.</p>
@@ -185,4 +195,5 @@
 </dialog>
 </body>
 </html>
+
 

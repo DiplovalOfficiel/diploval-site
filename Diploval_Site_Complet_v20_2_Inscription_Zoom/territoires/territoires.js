@@ -30,7 +30,10 @@ const previous=document.getElementById('registry-prev');
 const next=document.getElementById('registry-next');
 const pageLabel=document.getElementById('registry-page');
 const registryLinks=Array.from(document.querySelectorAll('a[href="#registre-territorial"]'));
-const PAGE_SIZE=12;
+const registryPageSize=()=>window.matchMedia('(max-width: 700px)').matches?4:window.matchMedia('(max-width: 1024px)').matches?6:12;
+let PAGE_SIZE=registryPageSize();
+const territoryAdvanced=document.getElementById('territory-advanced');
+if(territoryAdvanced)territoryAdvanced.open=!window.matchMedia('(max-width: 700px)').matches;
 const vigilanceToggle=document.getElementById('vigilance-map-toggle');
 const vigilancePanel=document.getElementById('vigilance-panel');
 const vigilanceArchive=document.getElementById('vigilance-archive');
@@ -204,6 +207,8 @@ function filterRecords(){
   visiblePoints=coords.filter(p=>p.marker.dataset.alertId?vigilanceToggle.checked&&(!code||p.marker.dataset.regionCode===code)&&alertState(p.marker.dataset)==='active':matches(p.marker.dataset));
   const count=matchingRecords.length;
   filterReset.hidden=!(select.value||category.value||edition.value||projectState.value||projectObstacle.value);
+  const extraFilters=[category.value,edition.value,projectState.value,projectObstacle.value].filter(Boolean).length;
+  const summary=document.getElementById('territory-filter-summary');if(summary)summary.textContent='Filtres de la veille'+(extraFilters?' ('+extraFilters+' actif'+(extraFilters===1?'':'s')+')':'');
   message.textContent=count? count+' fiche'+(count===1?'':'s')+' documentée'+(count===1?'':'s')+' — cliquez sur un point ou consultez le registre.':'Aucune fiche pour cette sélection.';
   updateMapView();
 }
@@ -231,7 +236,7 @@ function revealRecord(record,updateHash=false){
   record.focus({preventScroll:true});
   record.scrollIntoView({block:'start',behavior:'auto'});
 }
-function openRecord(marker){if(marker.dataset.alertId){revealVigilance(document.getElementById('vigilance-'+marker.dataset.alertId),true);return;}revealRecord(document.getElementById('fiche-'+marker.dataset.entry),true);}
+function openRecord(marker){rememberTerritoryReading();if(marker.dataset.alertId){revealVigilance(document.getElementById('vigilance-'+marker.dataset.alertId),true);return;}revealRecord(document.getElementById('fiche-'+marker.dataset.entry),true);}
 markers.forEach(marker=>{
   marker.addEventListener('click',event=>{event.stopPropagation();openRecord(marker);});
   marker.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openRecord(marker);}});
@@ -265,9 +270,9 @@ hideRegistry();
 filterRecords();lastAlertStates=vigilanceCards.map(card=>alertState(card.dataset)).join('|');
 if('ResizeObserver' in window)new ResizeObserver(renderClusters).observe(map);
 else window.addEventListener('resize',renderClusters);
-const navigation=Array.from(document.querySelectorAll('.t-nav a'));
+const navigation=Array.from(document.querySelectorAll('.t-nav a,.t-quick a'));
 function updateNavigation(){
-  const hash=location.hash.startsWith('#fiche-')?'#registre-territorial':(location.hash||'#accueil');
+  const hash=location.hash.startsWith('#fiche-')?'#registre-territorial':location.hash.startsWith('#dt-fiche-')?'#dt-observatoire':location.hash.startsWith('#vigilance-')?'#vigilance-territoriale':(location.hash||'#accueil');
   navigation.forEach(link=>{
     if(link.getAttribute('href')===hash)link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
@@ -289,6 +294,36 @@ function followHash(){
 }
 window.addEventListener('hashchange',followHash);
 followHash();
+
+/* Navigation de lecture : un seul retour contextuel, sans bouton fixe superposé. */
+const territoryReturn=document.getElementById('territory-reading-return');
+let readingState=null;
+function rememberTerritoryReading(){
+  if(!territoryReturn)return;
+  readingState={scroll:window.scrollY,hash:location.hash,focus:document.activeElement,
+    filters:[select,category,edition,projectState,projectObstacle].map(el=>el.value),
+    vigilance:vigilanceToggle.checked,vigilanceOpen:vigilancePanel.open,archiveOpen:vigilanceArchive.open,
+    advanced:territoryAdvanced?.open,registryVisible:!registry.hidden,first:currentPage*PAGE_SIZE};
+  document.dispatchEvent(new CustomEvent('dt-capture-reading',{detail:readingState}));
+  territoryReturn.hidden=false;
+}
+for(const link of document.querySelectorAll('.t-quick a,#dt-map-link,#registry-open')){
+ link.addEventListener('click',event=>{if(!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey)rememberTerritoryReading();},true);
+}
+territoryReturn?.addEventListener('click',()=>{
+ if(!readingState)return;
+ const st=readingState;readingState=null;territoryReturn.hidden=true;
+ [select,category,edition,projectState,projectObstacle].forEach((el,i)=>el.value=st.filters[i]);
+ vigilanceToggle.checked=st.vigilance;vigilancePanel.open=st.vigilanceOpen;vigilanceArchive.open=st.archiveOpen;
+ if(territoryAdvanced)territoryAdvanced.open=st.advanced;
+ filterRecords();currentPage=Math.floor(st.first/PAGE_SIZE);renderRecordPage();
+ if(st.registryVisible)showRegistry();else hideRegistry();
+ history.replaceState(null,'',st.hash||location.pathname+location.search);
+ document.dispatchEvent(new CustomEvent('dt-restore-reading',{detail:st}));
+ updateNavigation();
+ requestAnimationFrame(()=>{if(st.focus?.isConnected&&!st.focus.closest('[hidden]'))st.focus.focus({preventScroll:true});window.scrollTo({top:st.scroll,behavior:'instant'});});
+});
+window.addEventListener('resize',()=>{const size=registryPageSize();if(size!==PAGE_SIZE){const first=currentPage*PAGE_SIZE;PAGE_SIZE=size;currentPage=Math.floor(first/PAGE_SIZE);renderRecordPage();}});
 
 /* Les mêmes informations institutionnelles que sur le site principal, sans activer de formulaires. */
 const territoryYear=document.getElementById('territory-year');
@@ -316,3 +351,4 @@ for(const button of document.querySelectorAll('[data-share-record]')){
     catch{status.textContent='Lien à copier : '+url;}
   });
 }
+
