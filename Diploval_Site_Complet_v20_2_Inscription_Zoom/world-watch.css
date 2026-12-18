@@ -168,3 +168,7 @@
 .ww .ww-map-help{font-size:.85rem;margin:.5rem 0}
 @media(min-width:1000px){.ww .ww-hero{padding-right:290px}.ww .ww-hero img{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);width:240px;max-height:none}.ww .ww-quick-nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:650px){.ww .ww-hero img{display:none}.ww .ww-quick-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.ww .ww-quick-nav a{padding:.5rem;min-height:44px}.ww .ww-dock{bottom:0;width:100%;border-radius:.7rem .7rem 0 0;padding-bottom:calc(.35rem + env(safe-area-inset-bottom,0px))}.ww .ww-dock a,.ww .ww-dock button{font-size:.68rem}.ww .ww-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ww .ww-controls label:first-child{grid-column:1/-1}.ww .ww-controls button{align-self:end}}
+
+/* Le dock ne doit pas masquer les cibles de navigation ou les champs en fin de fenêtre. */
+html:has(main.ww){scroll-padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+@media(max-width:650px){.ww .ww-controls{grid-template-columns:minmax(0,1fr)}.ww .ww-controls button{justify-self:end;width:auto;min-width:9rem}.ww .ww-controls label{width:100%}.ww .ww-controls select{width:100%}}
