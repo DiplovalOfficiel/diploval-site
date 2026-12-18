@@ -1,0 +1,103 @@
+name: Validation de la veille mondiale du 18 décembre
+on:
+  push:
+    branches:
+      - veille-monde-2026-12-18
+permissions:
+  contents: read
+jobs:
+  recette:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests et génération réelle du site
+        run: node --test tests/dialogue-model.test.mjs tests/dialogue-storage.test.mjs tests/dialogue-author-access.test.mjs tests/dialogue-encrypted-store.test.mjs tests/dialogue-b2-integration.test.mjs tests/dialogue-service-v03.test.mjs tests/site-notice-admin.test.mjs tests/dialogue-reference-recovery.test.mjs tests/dialogue-moderator-access.test.mjs tests/dialogue-contact-index.test.mjs tests/dialogue-moderation-queue.test.mjs tests/dialogue-appeals.test.mjs tests/dialogue-b5-service.test.mjs tests/dialogue-appeal-queue.test.mjs tests/dialogue-b5-preview.test.mjs tests/dialogue-followup.test.mjs tests/dialogue-contributor-responses.test.mjs tests/dialogue-b6-service.test.mjs tests/dialogue-b6-preview.test.mjs && node --test tests/dico.test.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/generate-seo-pages.mjs && node Diploval_Site_Complet_v20_2_Inscription_Zoom/scripts/check-site.mjs
+      - name: Installer Chromium et Firefox
+        run: |
+          python -m pip install --disable-pip-version-check 'playwright>=1.55,<2'
+          python -m playwright install chromium firefox
+      - name: Carte, agenda, recherche, navigation et accueil
+        run: |
+          mkdir -p layout-screenshots
+          python -m http.server 8765 --bind 127.0.0.1 --directory Diploval_Site_Complet_v20_2_Inscription_Zoom > /tmp/ww-http.log 2>&1 &
+          sleep 2
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          root=Path("Diploval_Site_Complet_v20_2_Inscription_Zoom")
+          raw=json.loads((root/"content/world-watch-analyses.json").read_text())
+          expect={a["id"]:a["level"] for a in raw["analyses"] if a["level"]}
+          expect["EUR-01"]="1"
+          levels={k:sum(l==k for l in expect.values()) for k in ("1","2","3")}
+          assert levels=={"1":6,"2":16,"3":7}, levels
+          history=json.loads((root/"content/world-watch-history.json").read_text())
+          assert len({r["dossier_id"] for r in history["reviews"] if r["reviewed_on"]=="2026-12-18"})==57
+          base="http://127.0.0.1:8765"
+          with sync_playwright() as pw:
+              for engine in (pw.chromium,pw.firefox):
+                  browser=engine.launch(headless=True)
+                  try:
+                      for width in (320,390,768,1280):
+                          page=browser.new_page(viewport={"width":width,"height":850},has_touch=width<=768)
+                          page.add_init_script("sessionStorage.setItem('diploval-opening-v1','1')")
+                          page.goto(base+"/points-information/monde/",wait_until="domcontentloaded",timeout=30000)
+                          page.locator("#ww-map").wait_for()
+                          pins=page.locator("[data-world-pin]")
+                          cards=page.locator("[data-world-entry]")
+                          assert pins.count()==cards.count()==57
+                          actual=pins.evaluate_all("els=>Object.fromEntries(els.filter(e=>e.dataset.worldLevel!=='none').map(e=>[e.dataset.worldPin,e.dataset.worldLevel]))")
+                          assert actual==expect, actual
+                          assert page.evaluate("""() => [...document.querySelectorAll('[data-world-pin]')].every(p => {const k=document.querySelector('[data-ww-map-filter="'+p.dataset.worldLevel+'"]');const d=p.querySelector('.ww-dot');return k && getComputedStyle(d).fill===getComputedStyle(k,'::before').backgroundColor && getComputedStyle(d).visibility==='visible' && getComputedStyle(d).opacity!=='0';})""")
+                          for k,n in [("1",6),("2",16),("3",7),("none",28),("all",57)]:
+                              control=page.locator('[data-ww-map-filter="'+k+'"]')
+                              control.click()
+                              assert control.get_attribute("aria-pressed")=="true"
+                              assert page.locator("[data-world-pin]:not(.ww-pin-hidden)").count()==n
+                              assert page.locator('[data-ww-filter-count="'+k+'"]').inner_text()==str(n)
+                              assert cards.filter(visible=True).count()==min(6,n)
+                          page.locator("#world-query").fill("AFR-10")
+                          assert page.locator("[data-world-pin]:not(.ww-pin-hidden)").count()==1
+                          card=page.locator("#ww-AFR-10")
+                          assert card.is_visible()
+                          card.locator(".ww-dossier-detail > summary").click()
+                          assert card.locator(".ww-assessment").is_visible()
+                          assert card.locator(".ww-level-1").count()==1
+                          assert card.locator(".ww-assessment a[href^='https://']").count()>=3
+                          page.locator("#world-reset").click()
+                          assert page.locator("#ww-agenda").count()==1
+                          assert "18/12/2026" in page.locator("#ww-agenda").inner_text()
+                          assert page.locator("[data-ww-agenda-group]").count()==3
+                          assert page.locator(".ww-dock").is_visible()
+                          assert page.locator("[data-ww-update='ww-ormuz-critique-20261218']").count()==1
+                          assert page.locator("[data-ww-update='ww-migrants-2026-20261218']").count()==1
+                          assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+2")
+                          page.locator("#ww-map-heading").scroll_into_view_if_needed()
+                          page.screenshot(path=f"layout-screenshots/{engine.name}-{width}.png",animations="disabled")
+                          page.goto(base+"/",wait_until="domcontentloaded",timeout=30000)
+                          page.locator(".strategic-watch__item").first.wait_for(timeout=15000)
+                          watch=page.locator("#strategic-watch")
+                          assert watch.locator(".strategic-watch__item").count()==7
+                          for ident in [i for i,l in expect.items() if l=="1"]:
+                              assert watch.locator(f'a.strategic-watch__main[href="/points-information/monde#ww-{ident}"]').count()==1, ident
+                          assert watch.locator('a.strategic-watch__main[href="/points-information/proche-orient-israel-palestine-iran-escalade-regionale/"]').count()==1
+                          page.close()
+                          print(engine.name,width,"OK: 57 repères, palette, filtres, dossier, agenda et accueil",flush=True)
+                  finally:
+                      browser.close()
+          PY
+      - name: Captures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: carte-controles
+          path: layout-screenshots/
+          retention-days: 5
+          if-no-files-found: ignore
