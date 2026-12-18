@@ -147,3 +147,28 @@
 .ww .ww-map-legend-label{margin:.45rem 0 .2rem;font-weight:650;font-size:.85rem}
 .ww .ww-map-key-note{margin:.35rem 0 .5rem;font-size:.8rem;color:#3d5164}
 @media(max-width:550px){.ww .ww-legend{grid-template-columns:repeat(2,minmax(0,1fr));font-size:.77rem}.ww .ww-key{padding:.35rem .4rem}.ww .ww-key[aria-pressed="true"]{padding:calc(.35rem - 1px) calc(.4rem - 1px)}}
+
+/* World watch only: short overview, progressive reading, permanent navigation. */
+.ww{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+.ww .ww-hero{position:relative;padding:clamp(1rem,3vw,2rem)}
+.ww .ww-hero p{margin:.5rem 0}
+.ww .ww-hero img{max-width:250px;max-height:125px;object-fit:contain}
+.ww .ww-quick-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ww .ww-quick-nav a{justify-content:flex-start;min-width:0;padding:.65rem}
+.ww .ww-dock{position:fixed;z-index:90;bottom:max(.5rem,env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(calc(100% - 1rem),690px);display:flex;align-items:stretch;justify-content:space-around;gap:.15rem;padding:.3rem;background:#142b43;border:1px solid #536a80;border-radius:.85rem;box-shadow:0 6px 24px #0a274544}
+.ww .ww-dock a,.ww .ww-dock button{flex:1 1 0;min-width:0;min-height:48px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.1rem;padding:.25rem .1rem;border:0;background:transparent;color:#fff;text-decoration:none;font:inherit;font-weight:650;font-size:.72rem;line-height:1.2;text-align:center;cursor:pointer;border-radius:.45rem}
+.ww .ww-dock span{font-size:1.15rem;line-height:1.1}
+.ww .ww-dock a:hover,.ww .ww-dock button:hover{background:#304d67}
+.ww .ww-dock :focus-visible{outline:2px solid #e3c39b;outline-offset:-2px}
+.ww #ww-home,.ww #ww-sections,.ww #ww-explorer,.ww #ww-dossiers{scroll-margin-top:7rem}
+.ww .ww-register .ww-level-2{border-color:#a95400}
+.ww .ww-dossier-detail{margin:.65rem 0}
+.ww .ww-map-disclosure .ww-map-section{margin:.25rem 0}
+.ww .ww-map-section h3{margin:.5rem 0}
+.ww .ww-map-help{font-size:.85rem;margin:.5rem 0}
+@media(min-width:1000px){.ww .ww-hero{padding-right:290px}.ww .ww-hero img{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);width:240px;max-height:none}.ww .ww-quick-nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:650px){.ww .ww-hero img{display:none}.ww .ww-quick-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.ww .ww-quick-nav a{padding:.5rem;min-height:44px}.ww .ww-dock{bottom:0;width:100%;border-radius:.7rem .7rem 0 0;padding-bottom:calc(.35rem + env(safe-area-inset-bottom,0px))}.ww .ww-dock a,.ww .ww-dock button{font-size:.68rem}.ww .ww-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ww .ww-controls label:first-child{grid-column:1/-1}.ww .ww-controls button{align-self:end}}
+
+/* Le dock ne doit pas masquer les cibles de navigation ou les champs en fin de fenêtre. */
+html:has(main.ww){scroll-padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+@media(max-width:650px){.ww .ww-controls{grid-template-columns:minmax(0,1fr)}.ww .ww-controls button{justify-self:end;width:auto;min-width:9rem}.ww .ww-controls label{width:100%}.ww .ww-controls select{width:100%}}
