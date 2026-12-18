@@ -1,0 +1,42 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {execFileSync} from "node:child_process";
+import {mkdtemp,writeFile,readFile,rm} from "node:fs/promises";
+import {tmpdir} from "node:os";
+import {join} from "node:path";
+import {randomBytes,randomUUID,X509Certificate} from "node:crypto";
+import {createEncryptedStore} from "../../../netlify/lib/dialogue-encrypted-store.mjs";
+import {seal,recover} from "./offline-backup.mjs";
+
+test("archives CMS hors Netlify : source retirée, refus du registre ancien, restauration du témoin",async t=>{
+ const keys=await mkdtemp(join(tmpdir(),"dip-keys-"));
+ const disk=await mkdtemp(join(process.cwd(),".dip-archive-"));
+ const source=await mkdtemp(join(tmpdir(),"dip-source-"));
+ t.after(async()=>{for(const path of [keys,disk,source])await rm(path,{recursive:true,force:true});});
+ const recoveryKey=join(keys,"recovery.pem"),cert=join(keys,"cert.pem");
+ execFileSync("openssl",["req","-x509","-newkey","rsa:3072","-keyout",recoveryKey,"-out",cert,"-nodes","-subj","/CN=fixture","-days","1"],{stdio:"ignore"});
+ const fingerprint=new X509Certificate(await readFile(cert)).fingerprint256;
+ const key=randomBytes(32), keyFile=join(keys,"app"), checkpoint=join(keys,"checkpoint");
+ await writeFile(keyFile,key.toString("base64"),{mode:0o600});
+ const prefix="modular-v1/le-pouvoir-face-au-droit/droit-modulaire-v1/";
+ const ids=[randomUUID(),randomUUID()],records=new Map();
+ const raw={async set(k,v){records.set(k,JSON.parse(v))},async getWithMetadata(k){return {data:records.get(k),etag:"fictif"}}};
+ const encrypted=createEncryptedStore({store:raw,key});
+ for(const id of ids)await encrypted.set(prefix+id,JSON.stringify({id,schemaVersion:1,contribution:{dossierId:"le-pouvoir-face-au-droit",questionnaireVersion:"droit-modulaire-v1",answers:{texte:"FICTIF"}}}));
+ const archive=join(disk,"snapshot.gpg"),journal=join(disk,"retraits.gpg"),stale=join(disk,"ancien.gpg");
+ async function pack(name,values,target){const input=join(source,name);await writeFile(input,JSON.stringify(values));return seal(input,target,cert,fingerprint);}
+ const snapshot=await pack("snapshot",ids.map(id=>({id,envelope:records.get(prefix+id)})),archive);
+ await pack("vide",[],stale);
+ await encrypted.set(prefix+ids[0],JSON.stringify({schemaVersion:2,id:ids[0],withdrawn:true,withdrawnAt:new Date().toISOString(),withdrawalHash:randomBytes(32).toString("hex")}));
+ const withdrawals=await pack("retraits",[{id:ids[0],envelope:records.get(prefix+ids[0])}],journal);
+ await writeFile(checkpoint,JSON.stringify({snapshot,withdrawals}));
+ await rm(source,{recursive:true});records.clear();
+ const args={archive,journal,checkpoint,keyFile,recoveryKey,parent:disk};
+ await assert.rejects(recover({...args,journal:stale}),/périmé/);
+ const result=await recover(args);
+ const restored=createEncryptedStore({key,store:{set:raw.set,async getWithMetadata(k){return {etag:"lu",data:JSON.parse(await readFile(join(result.path,encodeURIComponent(k))))}}}});
+ const removed=await restored.getWithMetadata(prefix+ids[0]);
+ assert.equal(removed.data.withdrawn,true);assert.equal(removed.data.contribution,undefined);
+ assert.equal((await restored.getWithMetadata(prefix+ids[1])).data.contribution.answers.texte,"FICTIF");
+ assert.equal(result.verifiedObjects,2);
+});

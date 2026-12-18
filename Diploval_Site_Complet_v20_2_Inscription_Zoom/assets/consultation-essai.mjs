@@ -1,6 +1,5 @@
 import {evaluate} from "./consultation-essai-engine.mjs";
-const root=document.querySelector("#modular-preview");
-if(root){
+export function mountQuestionnaire(root, onRecap){
  const config=JSON.parse(root.querySelector("#mp-config").textContent);
  const paths=root.querySelector("#mp-paths"),stage=root.querySelector("#mp-stage");
  let selected=null,index=0,answers=Object.create(null);
@@ -48,7 +47,17 @@ if(root){
   const h=make("h3","Vérifier mes réponses");stage.append(h);focus(h);
   const dl=make("dl");for(const q of qs){const a=r.answers[q.id];let value="Non renseigné";if(a!==undefined)value=q.type==="text"?a:(Array.isArray(a)?a:[a]).map(id=>q.options.find(o=>o.id===id)?.label).join(" · ");dl.append(make("dt",q.theme? q.theme+" — "+q.label:q.label),make("dd",value))}stage.append(dl);
   if(!r.valid)stage.append(make("p","Aucune contribution complète à ce stade. Vous pouvez revenir aux questions."));
+  if(onRecap){
+   stage.append(button("Modifier mes réponses",()=>{index=0;draw()}));
+   if(r.valid)onRecap(stage,{config,pathId:selected,answers:r.answers,
+    lock:section=>{for(const b of paths.querySelectorAll("button"))b.disabled=true;stage.replaceChildren(section)},
+    finish:()=>{answers=Object.create(null);selected=null}});
+   return;
+  }
   const nav=make("div","","dp-actions");nav.append(button("Modifier mes réponses",()=>{index=0;draw()}),button("Terminer l’essai",()=>{answers=Object.create(null);selected=null;index=0;stage.replaceChildren(make("p","Essai terminé. Aucune réponse n’a été transmise ni enregistrée par Diploval."));paths.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed","false"))}));stage.append(nav);
  }
  for(const p of config.paths){const b=button(p.label,()=>{if(selected&&selected!==p.id&&!window.confirm("Changer de parcours effacera les réponses de cet essai. Continuer ?"))return;if(selected!==p.id){selected=p.id;answers=Object.create(null);index=0}paths.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));draw()},"dp-entry");b.setAttribute("aria-pressed","false");paths.append(b)}
 }
+
+const demo=document.querySelector("#modular-preview");
+if(demo)mountQuestionnaire(demo);

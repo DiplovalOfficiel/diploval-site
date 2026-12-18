@@ -14,10 +14,13 @@ export function admitDraft({config,policy,payload,today}={}){
  validateConfig(config);
  if(policy.dossierId!==config.dossierId||policy.questionnaireVersion!==config.questionnaireVersion||policy.referenceVersion!==config.referenceVersion)reject("policy-version");
  if(typeof policy.noticeVersion!=="string"||!policy.noticeVersion.trim())reject("notice");
- if(!plain(payload)||Object.keys(payload).some(k=>!["questionnaireVersion","pathId","answers","noticeVersion","noticeRead"].includes(k)))reject("fields");
+ const strict=policy.requireExplicitConsent===true;
+ const allowed=["questionnaireVersion","pathId","answers","noticeVersion","noticeRead",...(strict?["consentVersion","explicitConsent","withdrawalHash"]:[])];
+ if(!plain(payload)||Object.keys(payload).some(k=>!allowed.includes(k)))reject("fields");
+ if(strict&&(typeof policy.consentVersion!=="string"||!policy.consentVersion.trim()||payload.consentVersion!==policy.consentVersion||payload.explicitConsent!==true||typeof payload.withdrawalHash!=="string"||!/^[a-f0-9]{64}$/.test(payload.withdrawalHash)))reject("consent");
  if(payload.questionnaireVersion!==config.questionnaireVersion||payload.noticeVersion!==policy.noticeVersion||payload.noticeRead!==true)reject("notice-or-version");
  if(!plain(payload.answers)||JSON.stringify(payload).length>30000)reject("size");
  let result;try{result=prepareContribution(config,payload.pathId,payload.answers)}catch{reject("answers")}
  if(Object.keys(payload.answers).some(k=>!own(result.answers,k)))reject("hidden-or-empty-answer");
- return {...result,noticeVersion:policy.noticeVersion,noticeRead:true};
+ return {...result,noticeVersion:policy.noticeVersion,noticeRead:true,...(strict?{privacy:{consentVersion:policy.consentVersion,explicitConsent:true,withdrawalHash:payload.withdrawalHash}}:{})};
 }

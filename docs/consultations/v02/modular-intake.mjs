@@ -15,13 +15,14 @@ export function createModularIntake({enabled=false,privateStore,now}={}){
   const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(stamp);
   const part=k=>parts.find(p=>p.type===k).value;
   const today=part("year")+"-"+part("month")+"-"+part("day");
-  const contribution=admitDraft({config,policy,payload,today});
+  const admitted=admitDraft({config,policy,payload,today});
+  const {privacy,...contribution}=admitted;
   const key="modular-v1/"+contribution.dossierId+"/"+contribution.questionnaireVersion+"/"+requestId;
-  const record={schemaVersion:1,id:requestId,receivedAt:stamp.toISOString(),analysisState:"pending",contribution};
+  const record={schemaVersion:1,id:requestId,receivedAt:stamp.toISOString(),analysisState:"pending",contribution,...(privacy?{privacy:{...privacy,grantedAt:stamp.toISOString()}}:{})};
   const confirm=async()=>{
    let existing;try{existing=await privateStore.getWithMetadata(key,{type:"json",consistency:"strong"})}catch{fail("storage-unconfirmed")}
    if(!existing||!existing.etag)fail("storage-unconfirmed");
-   if(existing.data?.schemaVersion!==1||existing.data.id!==requestId||!equal(existing.data.contribution,contribution))fail("request-conflict");
+   if(existing.data?.schemaVersion!==1||existing.data.id!==requestId||!equal(existing.data.contribution,contribution)||!equal(existing.data.privacy?{consentVersion:existing.data.privacy.consentVersion,explicitConsent:existing.data.privacy.explicitConsent,withdrawalHash:existing.data.privacy.withdrawalHash}:undefined,privacy))fail("request-conflict");
    return {accepted:true,receipt:requestId};
   };
   // Ecriture conditionnelle : aucune modification d'un dossier existant.
