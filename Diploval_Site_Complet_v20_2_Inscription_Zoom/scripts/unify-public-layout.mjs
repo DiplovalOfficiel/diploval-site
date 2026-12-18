@@ -14,8 +14,8 @@ export function unifyPublicLayout(root){
   }}
   walk(root);
   for(const file of files){
-    // Territoires est un espace autonome : conserver son en-tête, ses styles et sa navigation propres.
-    if(path.relative(root,file).split(path.sep).join('/').startsWith('territoires/'))continue;
+    // Territoires et Diplomatie sont des espaces autonomes : conserver son en-tête, ses styles et sa navigation propres.
+    if(path.relative(root,file).split(path.sep).join('/').match(/^(territoires|diplomatie)\//))continue;
     let html=fs.readFileSync(file,'utf8');
     html=html.replace(/<body\b([^>]*)>/i,(_,attrs)=>{
       if(/\bclass=["']/.test(attrs))attrs=attrs.replace(/\bclass=(["'])(.*?)\1/i,(_,q,classes)=>`class=${q}${[...new Set([...classes.split(/\s+/),'institutional-site'])].join(' ')}${q}`);
