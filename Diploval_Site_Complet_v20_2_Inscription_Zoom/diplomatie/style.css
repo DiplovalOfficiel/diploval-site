@@ -448,3 +448,14 @@ html{scroll-padding-bottom:85px}
  .portal-hero.domain-hero.institutional-hero .portal-hero-inner{grid-template-columns:minmax(0,1fr) 60px}
  .portal-brand-visual .domain-emblem{width:60px;height:60px}
 }
+
+/* Un emblème commun ; deux univers éditoriaux. Les signatures transparentes
+   comportent un texte bleu foncé : fond ivoire pour assurer sa lisibilité. */
+.brand-banner{background:#f8faf8;padding:clamp(7px,1vw,14px);border-color:#d5b66e99}
+.living-banner{background:#f6faf3;border-color:#a2b998}
+.brand-lockup{background:#f8faf8;color:#06324a;border-color:#d5b66e99}
+.living-lockup{background:#f6faf3;border-color:#a2b998}
+.lockup-copy strong{color:#06324a;font-family:Arial,sans-serif;font-style:italic;font-weight:800;letter-spacing:.015em}
+.lockup-copy span{color:#18536b}
+.living-lockup .lockup-copy span{color:#365e19}
+.lockup-copy small{color:#234351}
