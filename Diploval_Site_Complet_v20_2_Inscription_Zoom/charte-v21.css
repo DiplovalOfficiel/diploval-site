@@ -391,3 +391,10 @@ body.institutional-site{background:var(--dv-ivory);color:var(--text)}
   .institutional-home .dv-mobile-pager button[hidden]{display:none!important}
   .institutional-home .dv-mobile-pager button:focus-visible{outline:3px solid #326ea0;outline-offset:2px}
 }
+
+/* DIPLOVAL — emblème commun et signature typographique sans D redondant. */
+.institutional-site .brand{gap:4px}
+.institutional-site .site-footer a.dv-footer-wordmark{display:flex;align-items:center;gap:4px;padding:4px 0;background:transparent;overflow:visible}
+.institutional-site .site-footer .dv-footer-wordmark img{width:64px;height:64px;object-fit:contain;flex:0 0 64px}
+.institutional-site .site-footer .dv-footer-wordmark span{font:500 clamp(1.3rem,2.1vw,1.8rem)/1 Georgia,"Times New Roman",serif;letter-spacing:.04em;color:#183953;white-space:nowrap}
+@media(max-width:520px){.institutional-site .site-footer .dv-footer-wordmark img{width:48px;height:48px;flex-basis:48px}}

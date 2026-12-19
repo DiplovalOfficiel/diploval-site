@@ -57,3 +57,9 @@
 @keyframes dv-opening-exit{0%,88%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){#dv-opening[open]{display:none!important}}
 @media(max-height:430px){#dv-opening .dv-opening-emblem{width:138px;height:138px;margin-bottom:6px}#dv-opening .dv-opening-name{font-size:2rem}#dv-opening .dv-opening-line{margin:8px 0}#dv-opening .dv-opening-signature{font-size:1rem}}
+
+/* Le symbole D constitue la première lettre de la signature. */
+#dv-opening .dv-opening-wordmark{display:flex;align-items:center;justify-content:center;gap:clamp(3px,1vw,10px);max-width:100%}
+#dv-opening .dv-opening-wordmark .dv-opening-emblem{width:clamp(74px,24vw,180px);height:clamp(74px,24vw,180px);margin:0;flex:none}
+#dv-opening .dv-opening-wordmark .dv-opening-emblem img{width:94%;height:94%;border-radius:0;box-shadow:none;filter:drop-shadow(0 0 15px #8cd8bd40)}
+#dv-opening .dv-opening-wordmark .dv-opening-name{font-size:clamp(1.8rem,6.6vw,4.2rem);letter-spacing:.055em;text-indent:0;white-space:nowrap}

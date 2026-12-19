@@ -2,7 +2,7 @@
 <header class="site-header" id="top">
 <div class="header-inner">
 <a aria-label="Diploval, retour à l’accueil" class="brand" href="/#accueil">
-<img alt="" decoding="async" height="96" src="/assets/diploval-embleme-bleu-or.webp" width="96"><span class="dv-brand-name">DIPLOVAL</span>
+<img alt="" decoding="async" height="96" src="/assets/diploval-d-commun.webp" width="96"><span class="dv-brand-name" aria-hidden="true">IPLOVAL</span>
 </a><span class="institutional-brandline">L’intelligence institutionnelle au service du vivant</span>
 <div class="header-actions"><a class="dv-language" href="/en/" lang="en" hreflang="en" aria-label="English portal (this page may only be available in French)" title="English portal">EN</a>
 <a class="header-contact" href="mailto:contact@diploval.fr?subject=Prise%20de%20contact%20avec%20Diploval">Nous contacter</a>
