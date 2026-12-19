@@ -56,16 +56,16 @@
       "area": "Centre et sud de Mayotte · secteurs concernés par la présence excessive de manganèse",
       "region_code": "06",
       "title": "Présence excessive de manganèse dans l’eau du réseau",
-      "description": "La présence excessive de manganèse dans l’eau du réseau reste documentée dans les secteurs du centre et du sud. Le 18 décembre, la Société mahoraise des eaux (SMAE) a annoncé des points de distribution d’eau potable par citernes pour le 19 décembre dans plusieurs villages de huit communes. Les opérations de nettoyage et les contrôles se poursuivent ; aucun retour général à la conformité n’a été annoncé dans les communiqués consultés. Consulter les consignes et les points de distribution actualisés auprès de l’opérateur et des autorités. Cette notice ne constitue pas un suivi en temps réel.",
+      "description": "Le site de la Société mahoraise des eaux (SMAE), consulté le 19 décembre, maintient son communiqué du 18 décembre annonçant des points de distribution d’eau potable par citernes pour le 19 décembre dans les secteurs du centre et du sud concernés par la présence excessive de manganèse. Ce dispositif est annoncé pour aujourd’hui ; sa disponibilité effective sur chaque site n’est pas confirmée en temps réel. Aucun retour général à la conformité n’a été annoncé dans les communiqués consultés. Consulter les consignes et les points de distribution actualisés auprès de l’opérateur et des autorités.",
       "first_published": "2026-12-18",
-      "last_verified_at": "2026-12-18T19:56:27Z",
+      "last_verified_at": "2026-12-19T07:47:39Z",
       "source_date": "2026-12-18",
-      "valid_until": "2026-12-19T07:56:27Z",
+      "valid_until": "2026-12-19T13:47:39Z",
       "sources": [
         {
           "label": "SMAE — communiqué du 18 décembre, localisation des cuves le 19 décembre",
           "url": "https://www.mahoraisedeseaux.com/",
-          "consulted_date": "2026-12-18"
+          "consulted_date": "2026-12-19"
         },
         {
           "label": "SMAE — point sur les actions engagées le 17 décembre",

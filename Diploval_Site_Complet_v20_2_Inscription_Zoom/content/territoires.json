@@ -378,6 +378,97 @@
       "facts_en": "As part of the third edition of Moëlan-sur-Mer’s participatory budget, a public proposal from residents envisages making thirty nesting boxes with young people from Espace Jeunes and installing them in public spaces for swallows, swifts and bats. On 14 October, the municipality presented the €600 project among ten proposals put to a vote. The municipal results page lists it among four winners and states that the council approved them on 16 December, but its update timestamp reads 11 December. The minutes confirming the decision remain to be verified. No installation has yet been documented.",
       "analysis_en": "The proposal combines biodiversity, intergenerational learning and citizen participation at a modest estimated cost. Its value lies in linking collective decision-making to implementation and ecological monitoring, including suitability for the target species and maintenance.",
       "followup_en": "Verify the final resolution, then the arrangements for making and installing the boxes, the target species and monitoring in 2027. The proposal is from the municipal participatory programme, not a submission received by Diploval."
+    },
+    {
+      "id": "jaujac-calade-budget-participatif-2026",
+      "publication_date": "2026-12-19",
+      "commune": "Jaujac",
+      "department": "Ardèche",
+      "region": "Auvergne-Rhône-Alpes",
+      "region_code": "84",
+      "lat": 44.63694,
+      "lon": 4.25639,
+      "geo_url": "https://www.geonames.org/6425707/jaujac.html",
+      "category": "proposition",
+      "origin": "Veille publique",
+      "theme": "Démocratie locale et patrimoine",
+      "title": "Un projet choisi par les habitants avance malgré un retard ; le budget participatif est reconduit",
+      "status": "Travaux en cours au 6 décembre ; nouvel appel à projets annoncé",
+      "facts": "Le 8 novembre 2026, la mairie de Jaujac a annoncé le démarrage de la restauration de la calade du chemin du Monteil, premier projet lauréat de son budget participatif, pour un investissement annoncé de 20 000 €. Le 6 décembre, elle a confirmé la poursuite du chantier après un retard lié, selon elle, à la défaillance de l’entreprise initialement sollicitée. Le 5 décembre, la commune a annoncé une nouvelle enveloppe de 20 000 € d’investissement participatif. Les habitants et les commerçants ou artisans locaux peuvent proposer des projets ; une commission extra-municipale examine leur conformité et leur coût, puis les participants choisissent les projets admissibles par vote. Le vote est prévu le 30 mai 2027 ; la mise en œuvre relève du conseil municipal.",
+      "analysis": "Ce cas montre l’intérêt d’évaluer la participation au-delà du vote : capacité de réalisation, gestion des imprévus et continuité entre deux cycles. Il s’agit d’un pouvoir de choix encadré par une enveloppe et des critères municipaux, non d’une gouvernance collégiale générale. Une information publique régulière sur les calendriers et les coûts pourrait renforcer la confiance.",
+      "followup": "Vérifier l’achèvement et le coût final de la calade ; suivre la réunion publique annoncée le 8 février 2027, l’instruction des nouveaux projets, le vote du 30 mai et la mise en œuvre des choix. La proposition lauréate est issue du budget participatif municipal et non d’un courriel adressé à Diploval.",
+      "sources": [
+        {
+          "label": "Mairie de Jaujac — démarrage de la restauration de la calade",
+          "url": "https://www.jaujac.fr/vivre-a-jaujac/actus/actu/le-budget-participatif-prend-vie-a-jaujac-une-renovation-de-calade",
+          "date": "2026-11-08"
+        },
+        {
+          "label": "Mairie de Jaujac — poursuite du chantier lauréat",
+          "url": "https://www.jaujac.fr/vivre-a-jaujac/actus/actu/le-budget-participatif-prend-vie-a-jaujac-avec-la-poursuite-de-la-renovation-d-une-calade",
+          "date": "2026-12-06"
+        },
+        {
+          "label": "Mairie de Jaujac — reconduction du budget participatif",
+          "url": "https://www.jaujac.fr/vivre-a-jaujac/actus/actu/le-budget-participatif-de-jaujac-de-20-000-est-relance",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "Mairie de Jaujac — règles de participation et instruction",
+          "url": "https://www.jaujac.fr/vie-municipale/budget-participatif",
+          "consulted_date": "2026-12-19"
+        }
+      ],
+      "project": {
+        "state": "ongoing",
+        "as_of": "2026-12-06"
+      },
+      "translation_ready": true,
+      "title_en": "A residents’ chosen project progresses despite a delay; the participatory budget is renewed",
+      "status_en": "Works underway as of 6 December; new call for projects announced",
+      "facts_en": "On 8 November 2026, Jaujac municipality announced the start of restoration works on the paved Monteil path, the first winning project of its participatory budget, with an announced investment of €20,000. On 6 December, it confirmed that works were continuing after a delay which it attributed to the initial contractor failing to deliver. On 5 December, the municipality announced a new €20,000 participatory investment budget. Residents and local shopkeepers or craftspeople can propose projects; an extra-municipal committee examines compliance and costs, then participants choose eligible projects by vote. Voting is planned for 30 May 2027; implementation remains the municipal council’s responsibility.",
+      "analysis_en": "This case illustrates the value of assessing participation beyond the vote: delivery capacity, management of unexpected difficulties and continuity between cycles. It provides bounded decision-making within a budget and municipal eligibility criteria, not collective governance of the municipality as a whole. Regular public reporting on schedules and costs could strengthen trust.",
+      "followup_en": "Verify completion and the final cost of the paved path; monitor the public meeting announced for 8 February 2027, assessment of new projects, the vote on 30 May and implementation. The winning proposal comes from the municipal participatory budget, not an email submission to Diploval."
+    },
+    {
+      "id": "ledenon-sernhac-securisation-eau-potable-2026",
+      "publication_date": "2026-12-19",
+      "commune": "Lédenon et Sernhac",
+      "department": "Gard",
+      "region": "Occitanie",
+      "region_code": "76",
+      "lat": null,
+      "lon": null,
+      "category": "problematique",
+      "origin": "Veille publique",
+      "theme": "Eau potable et protection des captages",
+      "title": "Nitrates récurrents : un programme de sécurisation de l’eau potable pour deux communes",
+      "status": "Travaux décidés ; lancement envisagé au premier trimestre 2027",
+      "facts": "Le 3 décembre 2026, Eau de Nîmes Métropole a signalé un dépassement du seuil réglementaire de nitrates de 50 mg/L dans le captage commun à Lédenon et Sernhac. Une restriction de consommation a alors été instaurée pour certains publics sensibles. Dans son communiqué du 15 décembre, Nîmes Métropole indique avoir organisé une distribution d’eau en bouteille et décidé de renforcer l’approvisionnement par une ressource issue de son site de production en bordure du Rhône. Le projet prévoit près de six kilomètres de conduite et une station de pompage, pour un coût prévisionnel de 4,38 millions d’euros TTC. Le chantier est envisagé au premier trimestre 2027 pour environ 18 mois. Une démarche de protection des captages est menée depuis 2011 avec l’EPTB Vistre Vistrenque.",
+      "analysis": "La sécurisation de l’alimentation et la réduction des pollutions à la source sont complémentaires : diversifier les ressources peut améliorer la résilience, mais ne résout pas à elle seule les atteintes aux nappes. Le suivi des résultats de la protection des captages, des coûts et des effets des travaux est essentiel pour évaluer la réponse territoriale.",
+      "followup": "Vérifier le plan de financement, le lancement effectif et la réception des travaux, ainsi que l’évolution des concentrations et des mesures sanitaires. Le communiqué du 15 décembre atteste la décision de travaux, pas leur réalisation. La restriction signalée le 3 décembre n’est pas présentée ici comme une alerte actuelle ; consulter l’opérateur et les autorités pour les consignes en vigueur.",
+      "sources": [
+        {
+          "label": "Mairie de Sernhac — information d’Eau de Nîmes Métropole sur les nitrates",
+          "url": "https://www.mairie-sernhac.com/actualites/ledenon-sernhac-alerte-nitrates-restriction-dusage-aep-03-12-2026/",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "Nîmes Métropole — communiqué officiel sur la qualité de l’eau et le programme de travaux",
+          "url": "https://www.e-agora.fr/php/ouvert/publication_pdf.php?id=18596",
+          "date": "2026-12-15"
+        }
+      ],
+      "project": {
+        "state": "planned",
+        "as_of": "2026-12-15"
+      },
+      "translation_ready": true,
+      "title_en": "Recurring nitrate exceedances: a drinking water security programme for two municipalities",
+      "status_en": "Works approved in principle; start envisaged in the first quarter of 2027",
+      "facts_en": "On 3 December 2026, Eau de Nîmes Métropole reported nitrate levels above the regulatory limit of 50 mg/L in the shared water source serving Lédenon and Sernhac. A drinking water restriction was put in place for certain vulnerable groups. In its 15 December statement, Nîmes Métropole reported that bottled water distribution had been organised and that it had decided to reinforce supplies using water from its production site near the Rhône. The project includes almost six kilometres of pipeline and a pumping station, at an estimated cost of €4.38 million including VAT. Construction is envisaged to start in the first quarter of 2027 and last around 18 months. A catchment protection programme has been under way since 2011 with EPTB Vistre Vistrenque.",
+      "analysis_en": "Securing supplies and reducing pollution at source are complementary: diversifying water sources may improve resilience, but does not in itself restore groundwater quality. Monitoring catchment protection outcomes, costs and the effects of the works is essential to evaluate the territorial response.",
+      "followup_en": "Verify the funding plan, actual start and completion of works, trends in concentrations and public health measures. The 15 December statement documents a decision to undertake works, not their delivery. The restriction reported on 3 December is not presented here as a current alert; consult the operator and authorities for current advice."
     }
   ]
 }
