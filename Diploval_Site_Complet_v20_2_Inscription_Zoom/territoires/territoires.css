@@ -317,3 +317,11 @@ html{scroll-padding-top:72px}
  .t-map svg{width:min(100%,520px)}
  .t-map-toolbar,.t-map-help,.t-cluster-panel,.t-map figcaption{max-width:520px}
 }
+
+/* La même marque Diploval, avec la typographie et les verts de Territoires. */
+.t-wordmark{display:flex;align-items:center;gap:4px;max-width:100%;text-align:left}
+.t-brand .t-wordmark img,.t-footer-brand .t-wordmark img{width:64px;height:64px;max-width:38%;object-fit:contain;mix-blend-mode:normal;flex:none}
+.t-wordmark-copy{display:grid;min-width:0;gap:3px}
+.t-wordmark-copy strong{font:600 clamp(1.4rem,2.1vw,2rem)/1 var(--serif);color:var(--navy);letter-spacing:.035em;white-space:nowrap}
+.t-wordmark-copy small{color:#42664e;font-size:.81rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.2}
+@media(max-width:520px){.t-brand .t-wordmark img{width:46px;height:46px}.t-wordmark-copy strong{font-size:1.4rem}.t-wordmark-copy small{font-size:.65rem;letter-spacing:.04em}}
