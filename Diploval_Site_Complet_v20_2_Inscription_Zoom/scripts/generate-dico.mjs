@@ -79,7 +79,7 @@ export function generateDico(root, {head,layout,org,website,breadcrumb,addMap}) 
   const side = '<div class="seo-detail-card"><h2>Comment utiliser le Dico ?</h2><p>Chaque fiche présente le sens de référence d’un terme et, lorsque c’est utile, la manière dont Diploval l’aborde.</p><p>Une interprétation propre à Diploval ne remplace jamais une définition juridique, scientifique ou institutionnelle établie.</p><p>Les références sont indiquées lorsque des textes précis peuvent être identifiés.</p></div>';
   let indexHtml = head({title:'Le Dico Diploval — mots et expressions expliqués',desc:'Comprendre les mots du droit, de la diplomatie, des institutions, de l’économie et du vivant. Définitions classées de A à Z et recherche.',url:indexUrl,image:webImage,jsonld:indexGraph}) +
     layout({back:['Accueil','/'],eyebrow:'Ressources pour comprendre',title:'Le Dico Diploval',lead:'Des définitions accessibles, des références et, lorsque c’est pertinent, le regard de Diploval sur les conditions du vivant.',body,side});
-  indexHtml = extra(indexHtml).replace('</body>', '<script src="/dico.js?v=1" defer></script></body>');
+  indexHtml = extra(indexHtml).replace('</body>', '<script src="/dico.js?v=2" defer></script></body>');
   write('dico/index.html',indexHtml);
   addMap(indexUrl);
   for (const entry of entries) {
