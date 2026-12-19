@@ -459,3 +459,34 @@ html{scroll-padding-bottom:85px}
 .lockup-copy span{color:#18536b}
 .living-lockup .lockup-copy span{color:#365e19}
 .lockup-copy small{color:#234351}
+
+/* Bilingual wordmark: the D is part of the word, not a separate illustration. */
+.portal-hero.domain-hero.institutional-hero .portal-hero-inner{grid-template-columns:minmax(0,1fr);gap:0}
+.institutional-hero .portal-hero-copy{max-width:760px}
+.brand-lockup{display:grid;justify-items:center;gap:6px;text-align:center;padding:clamp(10px,1.3vw,18px)}
+.lockup-wordmark{display:flex;align-items:center;justify-content:center;gap:5px;max-width:100%;min-width:0}
+.lockup-wordmark .lockup-emblem{width:clamp(52px,6vw,84px);height:auto;max-width:26%;flex-shrink:0}
+.lockup-wordmark strong{font:italic 800 clamp(1.8rem,3.8vw,3.2rem)/1 Arial,sans-serif;letter-spacing:.015em;color:#06324a;white-space:nowrap;min-width:0}
+.lockup-copy{max-width:100%;gap:3px;text-align:center;justify-items:center}
+.lockup-copy span{line-height:1.2;white-space:normal;overflow-wrap:normal}
+.lockup-copy small{max-width:100%;line-height:1.3}
+@media(max-width:760px){
+ .brand-lockup{padding:9px 10px;gap:4px}
+ .lockup-wordmark .lockup-emblem{width:54px}
+ .lockup-wordmark strong{font-size:clamp(1.75rem,7.1vw,2.4rem)}
+ .lockup-copy span{font-size:.69rem;letter-spacing:.025em}
+ .lockup-copy small{font-size:.67rem}
+ .institutional-hero .portal-hero-inner{padding-bottom:30px}
+ .institutional-hero .portal-hero-copy p{max-width:100%}
+ .mobile-dock{gap:1px}
+ .mobile-dock a{min-width:0;white-space:normal;overflow-wrap:normal;font-size:clamp(.62rem,2.75vw,.72rem);line-height:1.15;padding-inline:1px}
+ .mobile-dock a span{display:block;max-width:100%;text-align:center}
+}
+@media(min-width:351px) and (max-width:440px){
+ .portal-tile{display:grid;grid-template-columns:30px minmax(0,1fr);align-content:start;align-items:center;gap:6px 7px;min-height:90px;padding:9px 8px}
+ .portal-tile .tile-icon,.portal-tile.area .identity-tile-emblem{width:30px;height:30px;grid-column:1;grid-row:1}
+ .tile-icon .pictogram{width:20px;height:20px}
+ .portal-tile .tile-label{display:contents}
+ .tile-label strong,.domain-primary .tile-label strong{grid-column:2;grid-row:1;font-size:.84rem;line-height:1.18;overflow-wrap:normal;hyphens:auto}
+ .tile-label small{grid-column:1/-1;grid-row:2;font-size:.76rem;line-height:1.3;overflow-wrap:break-word}
+}
