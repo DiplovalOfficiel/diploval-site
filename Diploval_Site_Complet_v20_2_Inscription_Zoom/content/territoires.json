@@ -48,9 +48,14 @@
       "followup": "Vérifier la tenue du chantier, les surfaces réellement aménagées et les effets observés dans la durée.",
       "sources": [
         {
-          "label": "Mairie de Vernioz — annonce des chantiers participatifs",
-          "url": "https://vernioz.fr/2026/11/03/chantiers-participatifs-de-plantation-mobilisons-nous-pour-leau-et-la-biodiversite/",
-          "date": "2026-11-03"
+          "label": "Tous Paysans — chantier d’hydrologie régénérative à Agnin, calendrier de l’organisateur",
+          "url": "https://www.touspaysans.fr/chantiers/hydrologie-regenerative-a-agnin/",
+          "consulted_date": "2026-12-19"
+        },
+        {
+          "label": "Entre Bièvre et Rhône — annonce officielle de la communauté de communes (LinkedIn)",
+          "url": "https://fr.linkedin.com/posts/entrebievreetrhone_accompagner-les-agriculteurs-pr%C3%A9server-activity-7525814539364286464-ZVi7",
+          "consulted_date": "2026-12-19"
         }
       ],
       "project": {
@@ -110,15 +115,15 @@
       "followup": "Consulter les modalités officielles de participation et suivre la suite de l’enquête ainsi que les décisions sur le projet.",
       "sources": [
         {
+          "label": "Notre-territoire — avis d’enquête publique reproduit",
+          "url": "https://www.notre-territoire.com/enquete/414644",
+          "date": "2026-11-27"
+        },
+        {
           "label": "Préfecture de La Réunion — avis d’enquête publique",
           "url": "https://www.reunion.gouv.fr/Publications/Participation-du-public/Avis-d-ouverture-d-enquete-publique/Projet-de-realisation-d-une-canalisation-d-eau-potable-sur-le-secteur-Bras-Pistolet2",
           "date": null,
           "consulted_date": "2026-12-16"
-        },
-        {
-          "label": "Sooyoos — avis d’enquête reproduit",
-          "url": "https://sooyoos.org/enquete/414644",
-          "date": "2026-11-27"
         }
       ],
       "project": {
@@ -201,6 +206,11 @@
       "followup": "Suivre les conclusions de l’enquête, la réponse aux observations formulées et la décision sur la demande de permis.",
       "sources": [
         {
+          "label": "Notre-territoire — avis préfectoral d’enquête publique reproduit",
+          "url": "https://www.notre-territoire.com/enquete/414089",
+          "date": "2026-11-21"
+        },
+        {
           "label": "Préfecture des Landes — arrêté d’ouverture de l’enquête publique",
           "url": "https://www.landes.gouv.fr/sites/default/files/contenu/telechargement/43330/349545/file/Arr%C3%AAt%C3%A9%20ouverture%20EP%20MAZEROLLES..pdf#page=2",
           "date": "2026-11-16"
@@ -245,9 +255,9 @@
       "department": "Indre-et-Loire",
       "region": "Centre-Val de Loire",
       "region_code": "24",
-      "lat": 47.26222,
-      "lon": 1.06028,
-      "geo_url": "https://www.geonames.org/6433046/luzille.html",
+      "lat": 47.2616,
+      "lon": 1.059,
+      "geo_url": "https://www.voldoiseau.com/commune/luzille/",
       "category": "problematique",
       "theme": "Éducation, aménagement et financement communal",
       "title": "Cour d’école : abandon du projet initial et redimensionnement",
@@ -256,6 +266,11 @@
       "analysis": "Ce dossier montre comment une petite commune peut distinguer les travaux prioritaires de l’aménagement complet lorsque le plan de financement initial ne tient plus. Le redimensionnement constitue une option, mais il convient de vérifier ses effets sur les usages scolaires, la qualité environnementale et les coûts futurs. Il ne faut ni présumer que le projet initial doit être rétabli, ni confondre une économie immédiate avec la satisfaction durable du besoin.",
       "followup": "Dernière décision de travaux documentée dans les procès-verbaux consultés : 28 août 2026. Vérifier la réception des travaux, les aménagements effectivement réalisés, le versement des aides et l’éventuel nouveau projet de cour. L’état d’ensemble en décembre n’est pas confirmé.",
       "sources": [
+        {
+          "label": "Commune de Luzillé — registre des comptes rendus municipaux",
+          "url": "https://www.luzille.fr/mairie-comptes-rendus-municipaux/",
+          "consulted_date": "2026-12-18"
+        },
         {
           "label": "Commune de Luzillé — procès-verbal du conseil municipal du 22 mai, délibération 22-2026",
           "url": "https://www.luzille.fr/wp-content/uploads/2026/06/PV-CM-22.05.2026.pdf",
@@ -272,9 +287,14 @@
           "date": "2026-08-28"
         },
         {
-          "label": "Commune de Luzillé — registre des comptes rendus municipaux",
-          "url": "https://www.luzille.fr/mairie-comptes-rendus-municipaux/",
-          "consulted_date": "2026-12-18"
+          "label": "Procès-verbal communal du 22 mai — copie consultable sur Pappers",
+          "url": "https://politique.pappers.fr/commune/document/fd75d779fbc91eb383ab2f5ddbef67a8",
+          "date": "2026-05-22"
+        },
+        {
+          "label": "Procès-verbal communal du 19 juin — copie consultable sur Pappers",
+          "url": "https://politique.pappers.fr/commune/document/95c75c2e14cd944295bd6cd0172fe894",
+          "date": "2026-06-19"
         }
       ],
       "origin": "Veille publique",
