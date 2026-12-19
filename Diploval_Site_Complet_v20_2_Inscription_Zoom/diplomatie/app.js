@@ -3,11 +3,13 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const escapeHTML=(v)=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const extLink=(url,label,classes="text-link")=>url?'<a class="'+classes+'" href="'+escapeHTML(encodeURI(url))+'" target="_blank" rel="noopener">'+label+'</a>':"";
 const normalize=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[–—-]/g," ");
-const pdfUrl=d=>d[LANG+"Url"]||(EN&&d.enUrl?d.enUrl:d.url);
+const charterUrl=d=>LANG!=="fr"&&["en","es","pt"].includes(LANG)&& d.url==="https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2.pdf"?d.url.replace(".pdf","-"+LANG+".pdf"):"";
+const localizedPdf=d=>d[LANG+"Url"]||charterUrl(d);
+const pdfUrl=d=>localizedPdf(d)||(EN&&d.enUrl?d.enUrl:d.url);
 const pdfLabels={fr:"Lire le PDF",en:"Read PDF (English)",es:"Leer PDF (español)",pt:"Ler PDF (português)"};
-const pdfLabel=d=>d[LANG+"Url"]?pdfLabels[LANG]:tr("Lire le PDF",d.enUrl?"Read PDF (English)":"Read PDF (French)");
+const pdfLabel=d=>localizedPdf(d)?pdfLabels[LANG]:tr("Lire le PDF",d.enUrl?"Read PDF (English)":"Read PDF (French)");
 function docHTML(d){return '<article class="document"><div><div class="meta">'+escapeHTML(localLabel(d.kind))+' · '+escapeHTML(localDate(d.date))+(d.version?" · "+escapeHTML(localLabel(d.version)):"")+' · '+escapeHTML(localLabel(d.status))+'</div><h3>'+escapeHTML(tr(d.title,d.enTitle))+'</h3><details><summary>'+tr("Résumé","Summary")+'</summary><p>'+escapeHTML(tr(d.summary,d.enSummary))+'</p></details></div>'+extLink(pdfUrl(d),pdfLabel(d),"button secondary")+'</article>'}
-function eventHTML(e){return '<article class="event"><div class="event-date">'+escapeHTML(localDate(e.date))+'</div><div class="event-content"><span class="tag">'+escapeHTML(localLabel(e.type))+'</span><h3>'+escapeHTML(tr(e.title,e.enTitle))+'</h3><details><summary>'+tr("Consulter le détail","View details")+'</summary><p>'+escapeHTML(tr(e.summary,e.enSummary))+'</p>'+extLink(e[LANG+"Url"]||e.url,e[LANG+"Url"]?pdfLabels[LANG]:tr("Source publique (PDF)","Public source (original PDF)"))+'</details></div></article>'}
+function eventHTML(e){return '<article class="event"><div class="event-date">'+escapeHTML(localDate(e.date))+'</div><div class="event-content"><span class="tag">'+escapeHTML(localLabel(e.type))+'</span><h3>'+escapeHTML(tr(e.title,e.enTitle))+'</h3><details><summary>'+tr("Consulter le détail","View details")+'</summary><p>'+escapeHTML(tr(e.summary,e.enSummary))+'</p>'+extLink(localizedPdf(e)||e.url,localizedPdf(e)?pdfLabels[LANG]:tr("Source publique (PDF)","Public source (original PDF)"))+'</details></div></article>'}
 const pageSize=5;
 const monthsFr=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 function dateOrder(value){

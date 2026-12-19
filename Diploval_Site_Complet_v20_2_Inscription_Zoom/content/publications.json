@@ -189,6 +189,7 @@
       "featured": true,
       "visible": true,
       "pdf": "assets/documents/charte-fondamentaux-vivant-v0.2.pdf",
+      "pdf_translations": [{"lang":"en","label":"English","pdf":"assets/documents/charte-fondamentaux-vivant-v0.2-en.pdf"},{"lang":"es","label":"Español","pdf":"assets/documents/charte-fondamentaux-vivant-v0.2-es.pdf"},{"lang":"pt","label":"Português","pdf":"assets/documents/charte-fondamentaux-vivant-v0.2-pt.pdf"}],
       "status": "En consolidation",
       "scope": "Multi-échelles",
       "cover": "assets/covers/charte.jpg",
