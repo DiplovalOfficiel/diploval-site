@@ -178,7 +178,7 @@ export function generateEnglish(root,{addMap,publicPages=[]}){
   english=addBefore(english,'</head>','<script type="application/ld+json" id="seo-jsonld">'+JSON.stringify(graph).replace(/</g,'\\u003c')+'</script>');
   english=english.replace(/<a\b(?=[^>]*\bclass="[^"]*\bdv-language\b)[^>]*>[\s\S]*?<\/a>/i,'<a class="dv-language" href="'+fr+'" hreflang="fr" lang="fr" aria-label="Version française">FR</a>');
   english=english.replace('</header>','</header><p class="dv-translation-note" role="note">English edition · Some detailed records and original documents remain in French.</p>');
-  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=101"></script><script src="/language-mirror.js?v=101" defer></script>');
+  english=addBefore(english,'</head>','<link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=102"></script><script src="/language-mirror.js?v=101" defer></script>');
   if(detail)english=english.replace(/data-share-title="[^"]*"/g,'data-share-title="'+esc(detail.title)+'"');
   english=english.replace(/(data-share-url=")https:\/\/diploval\.fr[^"]*"/g,'$1'+SITE+en+'"');
   english=english.replace(/<a\b([^>]*href="\/(?!en\/)(?:dico|points-information|communiques(?:\.html)?|propositions-contributions|actualites)(?:[\/#?][^"]*)?"[^>]*)>/gi,(m)=>/hreflang=/.test(m)?m:m.replace(/>$/,' hreflang="fr">'));
@@ -222,7 +222,7 @@ export function generateEnglish(root,{addMap,publicPages=[]}){
   english=english.replace(/data-share-url="[^"]*"/g,'data-share-url="'+SITE+en+'"');
   english=english.replace(switchRE,switchTag(fr,'fr','Version française'));
   english=english.replace('</header>','</header><p class="dv-translation-note" role="note">English navigation and available translations · Detailed records and original documents may still be in French. The French original takes precedence.</p>');
-  english=addBefore(english,'</head>','<meta name="robots" content="noindex,follow"><link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=101"></script><script src="/language-mirror.js?v=101" defer></script>');
+  english=addBefore(english,'</head>','<meta name="robots" content="noindex,follow"><link rel="stylesheet" href="/language-mirror.css?v=1"><script src="/en-ui-data.js?v=102"></script><script src="/language-mirror.js?v=101" defer></script>');
   english=english.replace(/(data-share-url=")https:\/\/diploval\.fr[^"]*"/g,'$1'+SITE+en+'"');
   const target=path.join(root,en,'index.html');
   fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,english);
@@ -231,7 +231,7 @@ export function generateEnglish(root,{addMap,publicPages=[]}){
  const diplomatic=path.join(root,'diplomatie/en.html');
  if(fs.existsSync(diplomatic)){
    let h=fs.readFileSync(diplomatic,'utf8').replace(/<script[^>]+src="\/(?:en-ui-data|language-mirror)\.js[^"]*"[^>]*><\/script>/g,'');
-   h=addBefore(h,'</head>','<script src="/en-ui-data.js?v=101"></script><script src="/language-mirror.js?v=101" defer></script>');
+   h=addBefore(h,'</head>','<script src="/en-ui-data.js?v=102"></script><script src="/language-mirror.js?v=101" defer></script>');
    fs.writeFileSync(diplomatic,h);
  }
 
