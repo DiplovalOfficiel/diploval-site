@@ -60,6 +60,9 @@ const documents = [
     "date": "27 juillet 2026",
     "area": "vivant",
     "url": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2.pdf",
+    "enUrl": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2-en.pdf",
+    "esUrl": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2-es.pdf",
+    "ptUrl": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2-pt.pdf",
     "kind": "Publication",
     "version": "Version consolidée 0.2",
     "status": "En consolidation"
@@ -314,6 +317,9 @@ const events = [
     "date": "27 juillet 2026",
     "area": "vivant",
     "url": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2.pdf",
+    "enUrl": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2-en.pdf",
+    "esUrl": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2-es.pdf",
+    "ptUrl": "https://diploval.fr/assets/documents/charte-fondamentaux-vivant-v0.2-pt.pdf",
     "type": "Publication"
   }
 ];
