@@ -400,3 +400,51 @@ html{scroll-padding-bottom:85px}
  .tile-label small{font-size:.82rem}
  .mobile-dock a{font-size:.69rem}
 }
+
+
+/* Diploval diplomatic identity — supplied emblems, two distinct domains. */
+.brand{gap:4px}
+.brand .brand-emblem{width:58px;height:58px;object-fit:contain}
+.brand strong{letter-spacing:.045em}
+.footer-brand .footer-emblem{width:54px;height:54px;object-fit:contain;background:transparent}
+.portal-hero .portal-hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(16px,3vw,42px)}
+.portal-hero-copy,.portal-brand-visual{min-width:0}
+.portal-brand-visual{display:flex;align-items:center;justify-content:center;max-width:100%}
+.brand-banner{display:block;width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:8px;box-shadow:0 12px 30px #05142365;border:1px solid #d5b66e66}
+.living-banner{background:#f9faf7;border-color:#a2b998;box-shadow:0 12px 30px #041e1a65}
+.portal-brand-visual .domain-emblem{height:clamp(108px,17vw,184px);width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 18px #04132380)}
+.brand-lockup{width:100%;display:flex;align-items:center;gap:12px;padding:clamp(12px,2vw,24px);border:1px solid #d8b36b99;background:linear-gradient(125deg,#0b2238ed,#133751e8);border-radius:8px;box-shadow:0 12px 30px #06182855;color:white}
+.brand-lockup .lockup-emblem{height:auto;max-width:32%;width:112px;object-fit:contain;flex:0 0 auto}
+.lockup-copy{min-width:0;display:grid;gap:5px}
+.lockup-copy strong{font:500 clamp(1.6rem,3.2vw,3rem)/1 var(--serif);letter-spacing:.035em}
+.lockup-copy span{font-size:clamp(.65rem,1.2vw,.92rem);font-weight:750;color:#efd58f;letter-spacing:.05em}
+.lockup-copy small{color:#e5edf2;font-size:clamp(.67rem,1vw,.86rem);line-height:1.35}
+.living-lockup{background:linear-gradient(125deg,#153f38f5,#12332ee9);border-color:#99b47a}
+.living-lockup .lockup-copy span{color:#d7e8a4}
+.portal-tile.area .identity-tile-emblem{width:62px;height:62px;background:#f9fafc;border:1px solid #d4dfe8;padding:4px}
+.portal-tile.area .identity-tile-emblem img{width:100%;height:100%;object-fit:contain}
+.portal-tile.living-tile .identity-tile-emblem{background:#f5f9f1;border-color:#dbe8d6}
+@media(min-width:761px) and (max-width:1024px){
+ .portal-hero .portal-hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:18px}
+ .portal-tile.area .identity-tile-emblem{width:48px;height:48px}
+}
+@media(max-width:760px){
+ .brand .brand-emblem{width:44px;height:44px}
+ .portal-hero .portal-hero-inner{grid-template-columns:minmax(0,1fr);gap:12px;padding-block:17px}
+ .portal-brand-visual{justify-content:flex-start}
+ .brand-banner{max-width:520px;max-height:134px;object-fit:contain;box-shadow:none}
+ .portal-hero.domain-hero.institutional-hero .portal-hero-inner{grid-template-columns:minmax(0,1fr) 78px;gap:10px}
+ .portal-brand-visual .domain-emblem{width:78px;height:78px}
+ .brand-lockup{max-width:520px;padding:9px 14px;gap:8px}
+ .brand-lockup .lockup-emblem{width:69px;max-width:26%}
+ .lockup-copy strong{font-size:1.7rem}
+ .lockup-copy span{font-size:.68rem}
+ .lockup-copy small{font-size:.65rem}
+ .portal-tile.area .identity-tile-emblem{width:42px;height:42px;padding:2px}
+}
+@media(max-width:375px){
+ .brand .brand-emblem{width:36px;height:36px}
+ .portal-tile.area .identity-tile-emblem{width:36px;height:36px}
+ .portal-hero.domain-hero.institutional-hero .portal-hero-inner{grid-template-columns:minmax(0,1fr) 60px}
+ .portal-brand-visual .domain-emblem{width:60px;height:60px}
+}
