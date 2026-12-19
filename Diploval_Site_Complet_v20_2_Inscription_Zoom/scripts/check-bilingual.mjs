@@ -42,6 +42,8 @@ export function checkBilingual(root){
   if(!en||!source){errors.push('Missing matching route '+fr);continue;}
   const f=fs.readFileSync(source,'utf8'),e=read(en);
   if(sw(f)!==en||sw(e)!==fr)errors.push('Non-reciprocal language links '+fr+' ↔ '+en);
+  for(const [,share] of e.matchAll(/data-share-url="([^"]+)"/g))if(share!==site+en&&share!==en)errors.push('English share points elsewhere '+en+' -> '+share);
+
   if(!sitemap.includes('<loc>'+site+en+'</loc>')&&(!e.includes('noindex,follow')||!e.includes('Detailed records and original documents may still be in French')))errors.push('Incomplete edition must be clearly labelled '+en);
   for(const [,href] of e.matchAll(/<a\b(?![^>]*\bdv-language\b)[^>]*href="([^"]+)"/gi)){
    const target=href.replace(/^https:\/\/diploval\.fr(?=\/)/,'').split(/[?#]/)[0];
@@ -49,6 +51,16 @@ export function checkBilingual(root){
   }
  }
  console.log('Public language navigation: '+(publicCount+1)+' canonical FR pages with matching EN destinations.');
+ const world=JSON.parse(fs.readFileSync(path.join(root,'content/world-watch.json'),'utf8')).dossiers;
+ const translations=JSON.parse(fs.readFileSync(path.join(root,'content/public-text-en.json'),'utf8'));
+ const worldEN=read('/en/points-information/monde/'),worldFR=fs.readFileSync(path.join(root,'points-information/monde/index.html'),'utf8');
+ for(const item of world){
+  if(!translations[item.title])console.warn('English world dossier title pending: '+item.id);
+  if(!worldFR.includes('data-world-entry="'+item.id+'"')||!worldEN.includes('data-world-entry="'+item.id+'"'))errors.push('Missing world dossier in both versions '+item.id);
+ }
+ if(!worldEN.includes('data-world-search="Soudan Sudan Afrique Africa"'))errors.push('Bilingual map search missing');
+ if(!worldEN.includes('aria-label="Sudan — Individual Code One"')&&!worldEN.includes('aria-label="Sudan —'))errors.push('World map accessible English labels missing');
+ if(!worldEN.includes('<title>Global conflicts and tensions — Diploval</title>'))errors.push('World watch English browser title missing');
  if(errors.length)throw Error('Bilingual check: '+errors.join('; '));
  console.log('Bilingual check OK: '+routes.length+' FR/EN pairs; canonicals, alternates, sitemap, structure and sharing verified.');
 }
