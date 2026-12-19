@@ -53,6 +53,8 @@ export function checkBilingual(root){
  console.log('Public language navigation: '+(publicCount+1)+' canonical FR pages with matching EN destinations.');
  const world=JSON.parse(fs.readFileSync(path.join(root,'content/world-watch.json'),'utf8')).dossiers;
  const translations=JSON.parse(fs.readFileSync(path.join(root,'content/public-text-en.json'),'utf8'));
+ const history=JSON.parse(fs.readFileSync(path.join(root,'content/world-watch-history.json'),'utf8'));
+ for(const item of [...history.events,...history.thematic_events])if(translations[item.summary]&&!translations[item.title])errors.push('Translated world update missing its English title: '+item.uid);
  const worldEN=read('/en/points-information/monde/'),worldFR=fs.readFileSync(path.join(root,'points-information/monde/index.html'),'utf8');
  for(const item of world){
   if(!translations[item.title])console.warn('English world dossier title pending: '+item.id);
