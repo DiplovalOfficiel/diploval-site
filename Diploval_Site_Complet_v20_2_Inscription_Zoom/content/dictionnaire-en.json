@@ -1,0 +1,622 @@
+{
+  "accord-multilateral": {
+    "source": "7bb1e4ed41792ceb048e1194047a82d0e547d12eca71418fde0ec0f38d95d5b8",
+    "term": "Multilateral agreement",
+    "definition": "An agreement concluded between more than two parties, often states or international organisations."
+  },
+  "accord-cadre": {
+    "source": "f1bc7ec9762f5611b878fc33d94a0dca0a82d3b080f3aec2c10d6c483ed827f2",
+    "term": "Framework agreement",
+    "definition": "A text establishing general principles, objectives and mechanisms with a view to a more specific agreement."
+  },
+  "adaptation-climatique": {
+    "source": "24369ed5c5eb22f57857b2cf8ce5d8838db74b6b2f37f80006c348d77675be97",
+    "term": "Climate adaptation",
+    "definition": "Adjustments intended to reduce the consequences of current or expected climate change."
+  },
+  "agriculture-biologique": {
+    "source": "5894ee4be50e90f6da03f31cfbad1d447621ebcc76d936ed533709f75ceb58a0",
+    "term": "Organic farming",
+    "definition": "A method of agricultural production subject to regulated standards, including rules on inputs and livestock practices."
+  },
+  "agriculture-regenerative": {
+    "source": "03fd4925f520fd1d86a938f75bda5b7a096d7d8081f3587be0a12b3e8a139725",
+    "term": "Regenerative agriculture",
+    "definition": "Agricultural approaches seeking to restore or improve soil and ecosystem functions."
+  },
+  "agriculture-syntropique": {
+    "source": "3a9c98422cdbff4360cad409d4aa3d61bae6921ce9a4283634c3e093ac9d2410",
+    "term": "Syntropic agriculture",
+    "definition": "An agroforestry practice that organises crops and trees according to their interactions and succession over time."
+  },
+  "agroecologie": {
+    "source": "93b0a8bd5c0cb28b237a493d38ad1d20dc94bf28d9ad6b413a704ccf31d92f5d",
+    "term": "Agroecology",
+    "definition": "An approach applying ecological principles to the design and development of agricultural systems."
+  },
+  "agroforesterie": {
+    "source": "2d26615395ec419b39a8ba90261d35f3dfaefb834503c26112821872adbd92f7",
+    "term": "Agroforestry",
+    "definition": "The deliberate combination of trees with crops or livestock activities on the same production area."
+  },
+  "algorithme": {
+    "source": "e21e8100ce0876a34abfccdd56871a4ee10780951e41989dadf733da2207a1b3",
+    "term": "Algorithm",
+    "definition": "A sequence of instructions designed to solve a problem or produce a result in defined steps."
+  },
+  "anonymisation": {
+    "source": "b1147d24b9eda430ed01607ffd37c016a2e8ce99d7eb995158097dde8d5cbc81",
+    "term": "Anonymisation",
+    "definition": "Transformation of data to make identifying a person impossible by means reasonably likely to be used."
+  },
+  "arbitrage": {
+    "source": "600bfe0f62ee6a85d6cc07d384ceb92b1add22e55d1478d6a897b4fe22df1740",
+    "term": "Arbitration",
+    "definition": "A method of resolving a dispute through one or more persons chosen to decide it under agreed rules."
+  },
+  "artificialisation-des-sols": {
+    "source": "5ccb7482376f849873031afecdb8c03146bd727923cbe8dc089b88304677fd47",
+    "term": "Land artificialisation",
+    "definition": "Long-term alteration of the ecological functions of soil, notably through its occupation or use."
+  },
+  "assemblee-nationale": {
+    "source": "27eaa8c92516043a8216ba63ddc2902e76b0c641c7bd91784b2273d18306e8dc",
+    "term": "National Assembly (France)",
+    "definition": "The chamber of the French Parliament composed of deputies elected by direct universal suffrage."
+  },
+  "attenuation-climatique": {
+    "source": "4233146bcedebe960c66476acfd0288d49e1be232d5945bddea2fb8427c03249",
+    "term": "Climate change mitigation",
+    "definition": "Actions intended to reduce greenhouse gas emissions or increase their absorption."
+  },
+  "base-legale-rgpd": {
+    "source": "db63b9db960abf866286abe1d6b15f7f3e338748ff952d8b3c7ff0ceec12c114",
+    "term": "Lawful basis for processing (GDPR)",
+    "definition": "A legal basis authorising personal data processing under the conditions laid down in the GDPR."
+  },
+  "bassin-versant": {
+    "source": "62c8656ed229d00fc2955753e1c724819d395683f66167f563c40325e511fa45",
+    "term": "Catchment area",
+    "definition": "An area whose surface waters converge into the same watercourse, lake or outlet."
+  },
+  "biocapacite": {
+    "source": "e42708c5f9010625ca57ce4cd48f6e787ed415e45f0293fdab20bacd45af51a8",
+    "term": "Biocapacity",
+    "definition": "The capacity of biologically productive areas to provide renewable resources and absorb certain waste, under an ecological accounting method."
+  },
+  "biodiversite": {
+    "source": "6a14f24bae3f069a4196cc0c4dac4b2b21e3c1bc83fc848d805dbb5b89a88889",
+    "term": "Biodiversity",
+    "definition": "Biological diversity encompasses variability among living organisms, including within species, between species and between ecosystems."
+  },
+  "biosecurite": {
+    "source": "3c29b211d68be9b3dcf2ecf13d9ce1f374cd18516d689b502349f79c1e635f31",
+    "term": "Biosecurity",
+    "definition": "Measures designed to prevent or limit biological risks to people, animals, plants or ecosystems."
+  },
+  "cadmium": {
+    "source": "bb17d77209182b147c091b49e152ccb8f467f486ec522a172e6d419d5c131a1b",
+    "term": "Cadmium",
+    "definition": "A toxic metallic chemical element for which certain exposures pose health risks."
+  },
+  "cessez-le-feu": {
+    "source": "27dc8ee68e81a462e69cff1a29b01cdc1347f1fe35fce91b999ca8c5a57399c3",
+    "term": "Ceasefire",
+    "definition": "An agreed or imposed cessation of hostilities for a fixed or indefinite period."
+  },
+  "changement-climatique": {
+    "source": "9f25855b0dbb755024afa23593209dd8adc9ef92ea9429d0a20f23d0323ac8a4",
+    "term": "Climate change",
+    "definition": "A lasting change in climate characteristics at regional or planetary scale."
+  },
+  "charte-environnement": {
+    "source": "0add9f29394baad75442f42e75f876276500bc61788d605a46287bd0b1e8baf6",
+    "term": "Charter for the Environment (France)",
+    "definition": "A text of constitutional status in France setting out rights and duties concerning environmental protection."
+  },
+  "conflit-arme": {
+    "source": "27aae8d704a4d128f6cfe33b22532a9ea38f60db2a3992c94b8799395f406974",
+    "term": "Armed conflict",
+    "definition": "A situation of confrontation falling under international humanitarian law due to the involvement of state forces or armed groups, according to legal criteria."
+  },
+  "consentement-rgpd": {
+    "source": "218e300313e362305586eb4b3b9c2bab14c4b0312fe95bd07b094462c0995cd3",
+    "term": "Consent (GDPR)",
+    "definition": "A freely given, specific, informed and unambiguous indication of wishes by which a person agrees to specified processing of their data."
+  },
+  "consultation-citoyenne": {
+    "source": "b2aee2218c3b4a36768bc0a97696985c98ec2fd807c19639318266eb8f5f3d7c",
+    "term": "Citizen consultation",
+    "definition": "A process inviting citizens to express opinions, arguments or proposals on a defined question."
+  },
+  "continuite-services-essentiels": {
+    "source": "491a7afa8828665727e8c60f3b45a0cd75d422617caa8526b36df08a8311684d",
+    "term": "Continuity of essential services",
+    "definition": "The ability to maintain or restore essential services during disruption."
+  },
+  "continuite-ecologique": {
+    "source": "9221688f604a560a8b1e9d3b6a8afb9c880ea88f1a2b7a172f0edc0a039e6435",
+    "term": "Ecological connectivity",
+    "definition": "The ability of species, sediments and certain natural processes to move or function between connected environments."
+  },
+  "contradiction-des-arguments": {
+    "source": "bfb6d094939ae1af1ed5148554f324aee4c399b169e63b8cf44996bc4cefce2a",
+    "term": "Examination of opposing arguments",
+    "definition": "Examining different or opposing arguments to verify facts, test hypotheses and clarify disagreements."
+  },
+  "controle-parlementaire": {
+    "source": "d3423c09a63b29835248f70bc036ed2aa8b4167cf6578d169abf7c3a4de56618",
+    "term": "Parliamentary oversight",
+    "definition": "The means by which Parliament examines government action and holds it accountable."
+  },
+  "cour-internationale-justice": {
+    "source": "4c632f5faa78e983dfffb3d94b525dedefb78c59277904b263d0fe6bc8dd30ee",
+    "term": "International Court of Justice (ICJ)",
+    "definition": "The principal judicial organ of the United Nations, responsible for settling certain legal disputes between states and giving advisory opinions."
+  },
+  "cour-penale-internationale": {
+    "source": "145cb9b7351d2d0ee3c1518a2295ae7984adc4d43ec242b97f58a9f0f2a96b6b",
+    "term": "International Criminal Court (ICC)",
+    "definition": "A permanent international criminal court able to try individuals for certain international crimes within its jurisdiction."
+  },
+  "crime-de-guerre": {
+    "source": "60e281742341dcc508913b4e1c43df3986f83e4a5c90cbe6f3581006edaa5da4",
+    "term": "War crime",
+    "definition": "A serious violation of certain rules of international humanitarian law giving rise to individual criminal responsibility when the legal elements are met."
+  },
+  "cybersecurite": {
+    "source": "47695f1912220649f64c3d0da4412e5971525d22503ac7b622ec34211db35a5e",
+    "term": "Cybersecurity",
+    "definition": "Practices and means intended to protect computer systems, networks and data against incidents or attacks."
+  },
+  "cycle-de-leau": {
+    "source": "7fbd1140c0beeef561886d53ae0a323fd1db620cbf30cbdb3d539acf12e8d4c4",
+    "term": "Water cycle",
+    "definition": "The circulation and transformation of water between the atmosphere, soils, watercourses, oceans and living organisms."
+  },
+  "decentralisation": {
+    "source": "9a964595621b752ee0495f381e52cb875d4e6fab93ddf53fabc9453eb7ef3a7d",
+    "term": "Decentralisation",
+    "definition": "An arrangement whereby the state entrusts powers to local or regional authorities with their own legal personality and governing bodies."
+  },
+  "decision-publique": {
+    "source": "c2115bd5ded669eb5591a419c52c1ce409f9ceb373053acf72c957abbf60be86",
+    "term": "Public decision",
+    "definition": "A choice adopted by a public authority in exercising its powers."
+  },
+  "deconcentration": {
+    "source": "a85763975b3c088fa6608ecdc23d45b3bc6b63505694ca096e83e8af3f7c2f66",
+    "term": "Administrative deconcentration",
+    "definition": "An administrative arrangement whereby the state entrusts responsibilities to its territorial representatives or services."
+  },
+  "decret": {
+    "source": "b06af62c018e52a06b9436754337bf8a96ff4b718ca7fe56f27e8e95769f4996",
+    "term": "Decree (France)",
+    "definition": "A regulatory or individual act issued by the President of the Republic or the Prime Minister according to powers provided by French law."
+  },
+  "defaillance-en-cascade": {
+    "source": "7c8ef7c3b8ef21b6c851f2069d67f35de672b94211d7e497a9da546b7938d86b",
+    "term": "Cascading failure",
+    "definition": "A chain of malfunctions in which the failure of one component causes or worsens others."
+  },
+  "deficit-public": {
+    "source": "3d31b6ce41700080b6da8f03065eb41b70cb9ffc702e0eb6582b4410ac9eeb6e",
+    "term": "Public deficit",
+    "definition": "A situation in which general government expenditure exceeds revenue over a given period."
+  },
+  "deliberation": {
+    "source": "46808e431ccb315aed5fae035e1f1fd3ea1d9eb6f31b34390b34305bd473cf42",
+    "term": "Deliberation",
+    "definition": "A process of discussion and examination of options before a decision, or a decision formally adopted by a collegiate body."
+  },
+  "desescalade": {
+    "source": "87a86e34bff92921b13c41bf4365e298f9d499682af6bc53c149e31fc49e9570",
+    "term": "De-escalation",
+    "definition": "Measures intended to reduce the intensity of a confrontation or the risk of a conflict worsening."
+  },
+  "dette-publique": {
+    "source": "6b0dbf0e824709037f71b6e66139297e4906f845ea1a413b65098e7794e83a00",
+    "term": "Public debt",
+    "definition": "Borrowing and other financial commitments recorded as general government debt under the relevant statistical rules."
+  },
+  "diplomatie": {
+    "source": "54b75fc97db47220e2b09ea556a6d1bd5937696696ef0f9fd46ef3c9347c3c7f",
+    "term": "Diplomacy",
+    "definition": "The conduct of relations between states and other international actors through representation, dialogue and negotiation."
+  },
+  "donnees-personnelles": {
+    "source": "ffdac905994a66fbb161633fc9c801c130c12fc262248cbda3f632a2a79ab7c2",
+    "term": "Personal data",
+    "definition": "Information relating to an identified or identifiable natural person, directly or indirectly."
+  },
+  "donnees-sensibles": {
+    "source": "97bdb8e69c3bce7511e6fba2d106494018cd880857a6386bce0d3a50ec2aa4ed",
+    "term": "Sensitive data (GDPR)",
+    "definition": "Special categories of personal data whose processing is subject to enhanced protections under Article 9 of the GDPR."
+  },
+  "droit-constitutionnel": {
+    "source": "62529a3c7e367657a516bf02d32f9364deb0149c05546a218cac87c559f97efe",
+    "term": "Constitutional law",
+    "definition": "The branch of law concerned with the organisation and powers of public authorities and the constitutional rules governing them."
+  },
+  "droit-d-usage-vital": {
+    "source": "dc14b67aee983bd5454928ddd8d61342fac3b5f0ccf65cc5d9812608486a3bba",
+    "term": "Right of vital use",
+    "definition": "An expression used to discuss minimum access to resources essential to existence, including water, food and shelter."
+  },
+  "droit-de-recours": {
+    "source": "91a3ba666d6cd949cef5f4de55f7a632cebaa0211c62d4e4dec6c68017d69ad4",
+    "term": "Right to challenge a decision",
+    "definition": "The ability to challenge a decision or apply to an authority or court through procedures provided by law."
+  },
+  "droit-international": {
+    "source": "5dc84145eca600391cedc1147432ec78d9d4bc6abdc36acfc5cbaa0448613e24",
+    "term": "International law",
+    "definition": "Rules governing primarily relations between states and other subjects of international law."
+  },
+  "droit-international-humanitaire": {
+    "source": "1dc66398d68a85a713b80799b6c1e7aed63770c5206bb9ab38f974878b3700c7",
+    "term": "International humanitarian law",
+    "definition": "Rules applicable during armed conflicts that seek to limit suffering and protect people who do not, or no longer, take part in hostilities."
+  },
+  "ecocide": {
+    "source": "8de792e3e03ca3b5e90303081d6ef6394ba0db21486072de84d872c30919c80b",
+    "term": "Ecocide",
+    "definition": "A term used to describe particularly serious harm to the environment; its definition and criminal-law scope vary across legal systems."
+  },
+  "ecosysteme": {
+    "source": "b9dbbf44981c19fae7f1fcc680cf6f6c18c37aa23813e9e66ae2bf903d50ccf2",
+    "term": "Ecosystem",
+    "definition": "A system comprising living organisms, their environment and the interactions between them."
+  },
+  "el-nino": {
+    "source": "1e7ee10f657e9e03a44b4839893d9b94757bccb20a08b3d0133454e0ee233cdf",
+    "term": "El Niño",
+    "definition": "A phase of a natural phenomenon coupling the ocean and atmosphere of the equatorial Pacific, notably characterised by abnormal warming of surface waters in certain regions."
+  },
+  "empreinte-carbone": {
+    "source": "5669c850a3eaec622971cb5f51c38d1cd1eec0ba2e5a8a10add1299b18e2d9fb",
+    "term": "Carbon footprint",
+    "definition": "An estimate of greenhouse gas emissions associated with an activity, product, organisation or consumption."
+  },
+  "empreinte-ecologique": {
+    "source": "1d169d730035843e14048b5249f9114e7ddb21d15e77fc40848cc6979eff3b89",
+    "term": "Ecological footprint",
+    "definition": "An indicator estimating the biologically productive area needed to support certain human consumption and absorb its carbon emissions, under a given methodology."
+  },
+  "engagement-electoral": {
+    "source": "0b783eedcb1d155d039fa0f20eaaad0b8ad2256ad09d9248bab06d6570d7c826",
+    "term": "Electoral commitment",
+    "definition": "A promise or policy direction publicly announced by a candidate or political group contesting an election."
+  },
+  "engrais-phosphates": {
+    "source": "687b881ca2f3de7e6b92419078aa6a76938566e73d60d92911668492038bfbcc",
+    "term": "Phosphate fertilisers",
+    "definition": "Fertilisers supplying plants with phosphorus, an element essential to their growth."
+  },
+  "especes-exotiques-envahissantes": {
+    "source": "fed1e6870c42d62b70884cce951a734e13180c3fef7d7af1691a1adab031a5b9",
+    "term": "Invasive alien species",
+    "definition": "Species introduced outside their natural range whose establishment and spread threaten, among other things, local biodiversity."
+  },
+  "etat-de-droit": {
+    "source": "f22940c80ccb20f299dc7b36bef447583c43d4bc5c840d2460baba8c8ec6f5bf",
+    "term": "Rule of law",
+    "definition": "A principle of political organisation whereby public authorities are subject to law and can be scrutinised by independent courts."
+  },
+  "ethique": {
+    "source": "ce07d78f02346b53bdc30e3ca0eaa6a3cd2441c583564456692eda98cd8b1ff5",
+    "term": "Ethics",
+    "definition": "Reflection on choices, values and consequences of actions, aimed at determining what it is justified to do."
+  },
+  "evaluation-politiques-publiques": {
+    "source": "a9b568627f78979095f1a93b9a341fd7ac52ad31e22a6d00fca2be0a6a228f15",
+    "term": "Public policy evaluation",
+    "definition": "A process examining the results, effects, costs and limitations of public action."
+  },
+  "externalite": {
+    "source": "b0d63c7ae645cec285bb7e1974fa4e38009a802d5368e29da380c27d6bea81c6",
+    "term": "Externality",
+    "definition": "An effect of economic activity on people or environments that is not fully accounted for in the decision or market price."
+  },
+  "facturation-electronique": {
+    "source": "0b0c189709a8f0bd61de515f091b697c3c49422fcffe1002671d1757ef88358c",
+    "term": "Electronic invoicing",
+    "definition": "Issuing, transmitting and receiving invoices electronically using appropriate formats and procedures."
+  },
+  "faune-sauvage": {
+    "source": "1fae9aa3756bdbf2753245e8290fe267e6afc2d19ce410d10b0f50eee5244e3a",
+    "term": "Wild fauna",
+    "definition": "Animals living in the wild in an environment, not defined by a relationship of domestic custody."
+  },
+  "fiscalite": {
+    "source": "573e15cbdc05fdbce02702eea8560831d67db8d1261ffa9f542040489a76127d",
+    "term": "Taxation",
+    "definition": "Rules and levies relating to taxes and other public contributions."
+  },
+  "generations-futures": {
+    "source": "ae4e2aea2395b82e81f57b44ed3d9454dfed4a9ed8106bb696a5a1f7d61fc79b",
+    "term": "Future generations",
+    "definition": "People who will live after the present generations and whose living conditions may be affected by decisions made today."
+  },
+  "gestion-integree-eau": {
+    "source": "aa60e4bb4eb60388436c789e9ed899468efb53822ca647b41cd0aff90e96c0c6",
+    "term": "Integrated water management",
+    "definition": "An approach coordinating water uses and environmental protection at territorial or catchment scale."
+  },
+  "hydrologie": {
+    "source": "7ac3c00730f385e44c7d3b5d48a4f1190ac65b69827403687719db3ddb8f6b9b",
+    "term": "Hydrology",
+    "definition": "The science studying the presence, circulation, distribution and properties of water on Earth."
+  },
+  "indicateur": {
+    "source": "88f9dec43cdcb995edac568810390934e03083c07b1abcc5f0ad65d10be388b7",
+    "term": "Indicator",
+    "definition": "A measure or item of information chosen to describe a condition, monitor change or assess an outcome."
+  },
+  "infiltration": {
+    "source": "8f13d1532b6980755294000528deda622f1d73d773c601a8697509aa320d33f3",
+    "term": "Water infiltration",
+    "definition": "The penetration of water through the soil surface and its movement into deeper layers."
+  },
+  "inflation": {
+    "source": "b564f1a30973f3ec977f7e2d98e8259ed99ae0c72083b235e36b6d6df9d1a403",
+    "term": "Inflation",
+    "definition": "A general and sustained rise in the price level of an economy."
+  },
+  "institution-publique": {
+    "source": "79ecc7dd8dac706ef298243055b42435db75f209f776097504e8c75a8192f0f3",
+    "term": "Public institution",
+    "definition": "A body or authority involved in organising and exercising collective functions or public powers."
+  },
+  "intelligence-artificielle": {
+    "source": "53e45a190eaaf3ebc251ea265c56d2796e1ad329fb301e04765a1534b6c82755",
+    "term": "Artificial intelligence (AI)",
+    "definition": "Computer techniques enabling systems to perform certain tasks usually requiring human capabilities, such as classification, generation or prediction."
+  },
+  "intrants-agricoles": {
+    "source": "72fc437794f803ac6a88b1e4a76b79b1107ef9206c74111089d020ff6c78c99d",
+    "term": "Agricultural inputs",
+    "definition": "Products or resources used in an agricultural production system, such as seeds, fertilisers or crop protection products."
+  },
+  "jour-du-depassement": {
+    "source": "316f8578d3dc1182d70b5973de7144b2cec551c276cb8851614b7311a7057f2c",
+    "term": "Earth Overshoot Day",
+    "definition": "A date calculated from ecological footprint and biocapacity, when estimated annual consumption of ecological resources and services exceeds estimated regeneration for the year."
+  },
+  "jurisprudence": {
+    "source": "7283296afd55cefcb879d806acc58a9a84ea126ff2c250277592cf6968095374",
+    "term": "Case law",
+    "definition": "Court decisions and the legal principles emerging from them for interpreting and applying the law."
+  },
+  "etiquette-ecologique": {
+    "source": "d6bbc1576b0a39b029b2cb1e07d7fc54cec1832e2cf6b90eaddac233bd8cdd1e",
+    "term": "Environmental label",
+    "definition": "A sign or information mechanism certifying, against a given standard, certain environmental characteristics of a product or service."
+  },
+  "limites-planetaires": {
+    "source": "3caebb83cbe6e44c746e2c9bab9381c672a64576ca322ebf4be01dcd02a6a11c",
+    "term": "Planetary boundaries",
+    "definition": "A scientific framework identifying major Earth-system processes and pressures that could compromise their stability."
+  },
+  "mandat": {
+    "source": "a711260ad539343c0bb3e6313319bd164e29997e65a2d324eabce2ca2c1d0f4d",
+    "term": "Mandate",
+    "definition": "A mission or authority entrusted to a person or body to act within a defined framework."
+  },
+  "mediation": {
+    "source": "0503bf577637a40a54638302b8fedaf180bbc0baa4c436306ed0727f28553763",
+    "term": "Mediation",
+    "definition": "A process in which a third party helps disagreeing parties engage in dialogue and seek an acceptable outcome."
+  },
+  "migrations-contraintes": {
+    "source": "cf489d1d4c253a57120a0448f04686070813ea8e54001c0f1f68c58ba292ff30",
+    "term": "Forced migration",
+    "definition": "Movement of people made necessary or strongly driven by threats, violence, deprivation or untenable living conditions."
+  },
+  "mission-de-verification": {
+    "source": "ff2c261ddc9fb0dbf8bd6cdfc141f814845b463c996a76b7b6cfe87949ed37d5",
+    "term": "Verification mission",
+    "definition": "A mechanism tasked with observing and monitoring implementation of certain commitments under a defined mandate."
+  },
+  "moderation-prealable": {
+    "source": "e21980a9f7b3e4a1d028c2be69c40ad53065f24ab1c5eefafb1c9be32f87c663",
+    "term": "Pre-publication moderation",
+    "definition": "Review of a contribution before it is published in a publicly accessible space."
+  },
+  "nappes-souterraines": {
+    "source": "e71673a3b1ca5d276366df94c9ca2bbd0758d531520530318a53ed01ab2db065",
+    "term": "Groundwater",
+    "definition": "Volumes of water present in the pores and fractures of underground geological formations."
+  },
+  "organisation-nations-unies": {
+    "source": "970b3b9bcfedc9af1cad42ef0e6e6f0ac5af2fa3f376d6b611a95b747c9ddef5",
+    "term": "United Nations (UN)",
+    "definition": "An international organisation established in 1945 to promote peace, cooperation and respect for the principles enshrined in its Charter."
+  },
+  "politique-agricole-commune": {
+    "source": "6de9da9cf76dc65be0ec5c4551c5fdde937a928d973246128f97ff41a71fbe6c",
+    "term": "Common Agricultural Policy (CAP)",
+    "definition": "EU policy organising support, rules and objectives relating to agriculture and rural areas."
+  },
+  "politique-publique": {
+    "source": "5212d70e16894183a9d955bc8609d82d27ddc8a6071542a14bb6fd04f7461278",
+    "term": "Public policy",
+    "definition": "Decisions, resources and actions undertaken by public authorities to address a collective problem."
+  },
+  "pouvoir-achat": {
+    "source": "75e209cee51e0431639f2a5004358b8e699578a51d726d24c270cbea4a5a553f",
+    "term": "Purchasing power",
+    "definition": "The quantity of goods and services that an income can buy given the price level."
+  },
+  "principe-de-precaution": {
+    "source": "b0b27adf9af5900755a757a952c76f1136bdb06c386199300490acf88368bde5",
+    "term": "Precautionary principle",
+    "definition": "A principle allowing measures to be taken under conditions laid down by law in the face of a risk of serious damage despite scientific uncertainty."
+  },
+  "principe-de-prevention": {
+    "source": "ab7c6e21d11ad1327803d3940cffc435654daa134e4c8fdd690a26e7eb360588",
+    "term": "Prevention principle",
+    "definition": "A principle prioritising action to avoid or reduce harm whose risks are known."
+  },
+  "principe-pollueur-payeur": {
+    "source": "ecd73849cfe1b7b5acf20bcbfa29a165cbd2413ee91e715d78476e5d7298f7ae",
+    "term": "Polluter pays principle",
+    "definition": "A principle under which the costs of preventing, reducing and combating pollution are borne by its originator under conditions laid down by law."
+  },
+  "produit-interieur-brut": {
+    "source": "d9ad403b30ef854d80b7a9dc3886d6c247b0da6e2c56d24f4b22cbf80ed931c5",
+    "term": "Gross domestic product (GDP)",
+    "definition": "An indicator measuring wealth created by the production of goods and services within an economy over a period."
+  },
+  "proportionnalite": {
+    "source": "69a9e60a0b8923d5fb45591c97f13fcced7ab6403a0899c3051dd4b008e63ff0",
+    "term": "Proportionality",
+    "definition": "A principle requiring a measure to be appropriately related to its objective and not exceed what is necessary under the applicable framework."
+  },
+  "protocole": {
+    "source": "9ea08671de864f03dab50a749e0c6390f6d2f3acbc5b638abbe5d75ebb44a06b",
+    "term": "Protocol",
+    "definition": "An organised set of rules, steps or practical arrangements agreed for an action or agreement."
+  },
+  "pseudonymisation": {
+    "source": "c9f3179e128cb837cfbbde1e0a3bca8c84a7a8b9978fd05dd7cab65a38c50157",
+    "term": "Pseudonymisation",
+    "definition": "Processing personal data so they can no longer be attributed to a specific person without additional information kept separately."
+  },
+  "recours-effectif": {
+    "source": "dbf7d4e0a45e4bc2b09fc4d42f0fb8579668e53f301bd0187ce2ca1de44402e7",
+    "term": "Effective remedy",
+    "definition": "The real ability to apply to a competent authority, notably a court, to have an alleged infringement of a right examined."
+  },
+  "reglement-general-protection-donnees": {
+    "source": "d6da9cdd6d23b60c24e8e989ebb6c3f73fc0f18cc4bfd4fcf21a8241ccf2423a",
+    "term": "General Data Protection Regulation (GDPR)",
+    "definition": "An EU regulation governing personal data processing and the rights of data subjects."
+  },
+  "renaturation": {
+    "source": "ba23acd5026ecb4c2cc29e2b10b0420273b6f4a31162d8b7f44aff21e12226ad",
+    "term": "Renaturation",
+    "definition": "Actions intended to restore ecological functions or a dynamic closer to natural functioning in a transformed environment."
+  },
+  "resilience": {
+    "source": "ae9466a3ce96f2e22bd9bcfd620038c487a613f49e16e37ec09d68ffcccfd526",
+    "term": "Resilience",
+    "definition": "The ability of a person, system or territory to cope with disruption, adapt and maintain or recover essential functions."
+  },
+  "responsabilite-internationale": {
+    "source": "8222c51fb9d315da97674c2bbabc60241bd1e9c8e4fdccb9eced19ec5537a760",
+    "term": "International responsibility",
+    "definition": "A legal regime examining the consequences of an internationally wrongful act attributable to a state or other subject of international law."
+  },
+  "responsabilite-politique": {
+    "source": "a8f5d0182e1707d5cfb6c63254c22084a71ec6d5da4158325b333619baa7b361",
+    "term": "Political accountability",
+    "definition": "The obligation of an officeholder or institution to account for choices and, depending on the system, bear their political consequences."
+  },
+  "restauration-ecologique": {
+    "source": "a3d240c235f24b69d84960fe1fa324cf1892213186cf508001dcf18bf80479ba",
+    "term": "Ecological restoration",
+    "definition": "A process intended to assist the recovery of a degraded, damaged or destroyed ecosystem."
+  },
+  "restitution-publique": {
+    "source": "7816400b16bb79a9c049373bbd32df03c02e0148a990da97582accc4cc7aadf2",
+    "term": "Public reporting of findings",
+    "definition": "Accessible presentation to the public of the results of a study, inquiry or consultation."
+  },
+  "secheresse": {
+    "source": "40344df5316070dc3b3b2fd85c37a1457b928ad019a4359aed65cc303d296b9c",
+    "term": "Drought",
+    "definition": "A situation characterised by a prolonged water deficit relative to the usual conditions of a place."
+  },
+  "securite-alimentaire": {
+    "source": "6c49f0bd0a84cbf62531d512d898a6981d058d119cf6e8e1db4ec1413fcf3f9a",
+    "term": "Food security",
+    "definition": "A situation in which people have physical, social and economic access to sufficient, safe and nutritious food."
+  },
+  "securite-civile": {
+    "source": "cec507ca5cd00aa7c81374b2af9e093471946a497b3372eda5b52ae27e5f76a3",
+    "term": "Civil protection",
+    "definition": "Means and actions intended to prevent risks, protect populations and provide assistance in emergencies."
+  },
+  "services-ecosystemiques": {
+    "source": "3f3c48c99dfcdc3cf096ec9cce0dacf4e0da7b75edc997fe558ba310620b0f40",
+    "term": "Ecosystem services",
+    "definition": "Contributions of ecosystems to human well-being and activities, such as pollination, water regulation or certain resources."
+  },
+  "sol-vivant": {
+    "source": "c3364d344404ec563646e46a165405d175f428bf0cc09906235dba622b209921",
+    "term": "Living soil",
+    "definition": "Soil hosting organisms and biological interactions that contribute to its functioning."
+  },
+  "source-primaire": {
+    "source": "86186bd82b94948cbdb6c63d73e1d8c579d2ca11342cd489690cf6ac53b063f8",
+    "term": "Primary source",
+    "definition": "A document, data item or testimony produced directly by an actor or institution involved in the events under study."
+  },
+  "souverainete": {
+    "source": "4e336ff6c5426afc35e1522289a1013db32de0d23803b464e9d66f31e5b46212",
+    "term": "Sovereignty",
+    "definition": "Supreme authority exercised within a political order, notably by a state over its territory, subject to its applicable legal obligations."
+  },
+  "souverainete-alimentaire": {
+    "source": "dbf75efdce456aaee4266a9a19e1ef88ac91cfc96c058abf3e2087672b04ebc6",
+    "term": "Food sovereignty",
+    "definition": "An approach emphasising people's ability to define agricultural and food policies and control the conditions of their food supply."
+  },
+  "souverainete-energetique": {
+    "source": "81ef84e55ff9c3c1629bc52fd465e00efdb1489c47dbead5518205f87c0230ef",
+    "term": "Energy sovereignty",
+    "definition": "The ability of a state or territory to direct its energy choices and reduce dependencies deemed critical."
+  },
+  "stress-hydrique": {
+    "source": "9af55597b30fe746af5d5f4054c639bc83fa6b38eebd5d060cb2ae582374970c",
+    "term": "Water stress",
+    "definition": "A situation of pressure when water needs exceed available resources, or access to water of adequate quality becomes insufficient."
+  },
+  "subsidiarite": {
+    "source": "bb115e9ae6d19b7b68788c1c05008fb931203c9a19951856ec28f748bb511585",
+    "term": "Subsidiarity",
+    "definition": "A principle under which a higher decision-making level intervenes only when a lower level cannot sufficiently achieve the objectives concerned."
+  },
+  "tracabilite": {
+    "source": "6f8fac0dec9f7fd837997efa71f21ac0358277e13c6a06909d7f5a177a5d8a19",
+    "term": "Traceability",
+    "definition": "The ability to identify the stages, origins or modifications of an object, decision or information."
+  },
+  "traite-de-paix": {
+    "source": "b52af007f11f0ef4edbbcabf1d35503f436aa722f9067d4f21e0cd669c378f94",
+    "term": "Peace treaty",
+    "definition": "An international agreement intended to end a conflict legally or settle certain consequences."
+  },
+  "traitement-donnees-personnelles": {
+    "source": "21f9381b3c21926576599d019774072a4a0150b75c77cfcff9ce0006ea3a754b",
+    "term": "Personal data processing",
+    "definition": "An operation or set of operations performed on personal data, including collection, storage, consultation, use or deletion."
+  },
+  "transparence": {
+    "source": "cbcce184c6ab142e7f4720c6f6c2f8a0d955fee426a005000566566ac17710d0",
+    "term": "Public transparency",
+    "definition": "A principle under which certain information about public authorities' actions and decisions must be accessible and understandable."
+  },
+  "verification-faits": {
+    "source": "9e3aa5b1686ef4b6ecb4078e9d6e53b64ff40453e41d626126d0abf3e42dc052",
+    "term": "Fact-checking",
+    "definition": "A process of comparing a claim with reliable sources, documents and verifiable evidence."
+  },
+  "zero-artificialisation-nette": {
+    "source": "564214c50c2b1e766d55a29c5b285533df447e391aae53188abf667bfdda3188",
+    "term": "Zero net land artificialisation (ZAN)",
+    "definition": "An objective of limiting land artificialisation, seeking to compensate for residual artificialisation through renaturation."
+  },
+  "zone-demilitarisee": {
+    "source": "a8b71717c74a39f41b198fee423acaea68a32f3b3eac7fd51ccafd9c165a16f3",
+    "term": "Demilitarised zone",
+    "definition": "An area in which certain military activities or presences are prohibited or restricted under an agreement or legal regime."
+  },
+  "zones-humides": {
+    "source": "1c172df62723c300c423db883570ce7d1812ff387989969a7d4846796d80da1a",
+    "term": "Wetlands",
+    "definition": "Environments where water is present permanently or temporarily and shapes soils, vegetation and ecological functions."
+  }
+}
