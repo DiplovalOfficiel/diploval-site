@@ -34,14 +34,14 @@ function updateLanguageLink(){
  const params=new URLSearchParams(query);
  if(page==="publications"){params.set("filtre",$("#filter").value);params.set("kind",$("#kind").value);if($("#search").value)params.set("recherche",$("#search").value);else params.delete("recherche");}
  if(page==="actions"){params.set("domaine",$("#action-domain").value);params.set("type",$("#action-filter").value);}
- const queryString=params.toString();$("#lang-switch").href=tr("/diplomatie/en.html","/diplomatie/")+"#"+page+(queryString?"?"+queryString:"");
+ const queryString=params.toString();$(".language-menu a[hreflang]").forEach(a=>{const lang=a.hreflang;const path=lang==="fr"?"/diplomatie/":"/diplomatie/"+lang+".html";a.href=path+"#"+page+(queryString?"?"+queryString:"");});
 }
 function renderDocs(){
  const search=normalize($("#search").value.trim()), filter=$("#filter").value, kind=$("#kind").value;
- const found=documents.filter(d=>matchesArea(d,filter)&&(kind==="all"||d.kind===kind)&&(!search||normalize(d.title+" "+d.summary+" "+d.enTitle+" "+d.enSummary).includes(search)));
+ const found=documents.filter(d=>matchesArea(d,filter)&&(kind==="all"||d.kind===kind)&&(!search||normalize(d.title+" "+d.summary+" "+d.enTitle+" "+d.enSummary+" "+tr(d.title,d.enTitle)+" "+tr(d.summary,d.enSummary)).includes(search)));
  scopeBar("docs",filter);
  docPage=Math.max(1,Math.min(docPage,Math.ceil(found.length/pageSize)||1));
- $("#count").textContent=found.length+" document"+(found.length===1?"":"s")+(found.length>pageSize?" · "+((docPage-1)*pageSize+1)+"–"+Math.min(docPage*pageSize,found.length):"");
+ $("#count").textContent=found.length+" "+tr(found.length===1?"document":"documents",found.length===1?"document":"documents")+(found.length>pageSize?" · "+((docPage-1)*pageSize+1)+"–"+Math.min(docPage*pageSize,found.length):"");
  $("#publication-list").innerHTML=found.length?found.slice((docPage-1)*pageSize,docPage*pageSize).map(docHTML).join(""):'<div class="callout">'+tr("Aucun document ne correspond. Essayez un autre mot-clé ou modifiez les filtres.","No matching documents. Try another keyword or change the filters.")+'</div>';
  pager($("#docs-pager"),docPage,found.length,n=>{docPage=n;renderDocs()},$("#publication-list"));updateLanguageLink();
 }
@@ -51,7 +51,7 @@ function renderEvents(){
  const relevant=events.filter(e=>matchesArea(e,domain));
  $$("[data-register-count]").forEach(el=>{el.textContent=relevant.filter(e=>e.type===el.dataset.registerCount).length;});
  $$("[data-action-type]").forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.actionType===t)));
- $("#action-count").textContent=EN?found.length+(found.length===1?" activity":" activities"):found.length+" démarche"+(found.length===1?"":"s");
+ $("#action-count").textContent=found.length+" "+tr(found.length===1?"démarche":"démarches",found.length===1?"activity":"activities");
  eventPage=Math.max(1,Math.min(eventPage,Math.ceil(found.length/pageSize)||1));
  $("#actions-timeline").innerHTML=found.length?found.slice((eventPage-1)*pageSize,eventPage*pageSize).map(eventHTML).join(""):'<div class="callout">'+tr("Aucune action publique ne correspond à ces filtres.","No publicly documented activity matches these filters.")+'</div>';
  pager($("#events-pager"),eventPage,found.length,n=>{eventPage=n;renderEvents()},$("#actions-timeline"));updateLanguageLink();
