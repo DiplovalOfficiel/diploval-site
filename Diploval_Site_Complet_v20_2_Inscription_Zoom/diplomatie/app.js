@@ -34,7 +34,7 @@ function updateLanguageLink(){
  const params=new URLSearchParams(query);
  if(page==="publications"){params.set("filtre",$("#filter").value);params.set("kind",$("#kind").value);if($("#search").value)params.set("recherche",$("#search").value);else params.delete("recherche");}
  if(page==="actions"){params.set("domaine",$("#action-domain").value);params.set("type",$("#action-filter").value);}
- const queryString=params.toString();$(".language-menu a[hreflang]").forEach(a=>{const lang=a.hreflang;const path=lang==="fr"?"/diplomatie/":"/diplomatie/"+lang+".html";a.href=path+"#"+page+(queryString?"?"+queryString:"");});
+ const queryString=params.toString();$$(".language-menu a[hreflang]").forEach(a=>{const lang=a.hreflang;const path=lang==="fr"?"/diplomatie/":"/diplomatie/"+lang+".html";a.href=path+"#"+page+(queryString?"?"+queryString:"");});
 }
 function renderDocs(){
  const search=normalize($("#search").value.trim()), filter=$("#filter").value, kind=$("#kind").value;
