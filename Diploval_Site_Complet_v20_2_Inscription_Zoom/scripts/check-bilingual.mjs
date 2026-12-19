@@ -29,6 +29,26 @@ export function checkBilingual(root){
  if(!read('/en/').includes('href="/en/dico/"'))errors.push('English homepage glossary link');
  if(!read('/dico/').includes('href="/en/dico/" hreflang="en"'))errors.push('French glossary switch');
  if(!read('/en/dico/').includes('href="/dico/" hreflang="fr"'))errors.push('English glossary switch');
+ // Every canonical public URL must have a reciprocal language switch. Untranslated
+ // sources remain explicitly marked and noindex rather than masquerading as translations.
+ const mapping=JSON.parse(fs.readFileSync(path.join(root,'en-ui-data.js'),'utf8').match(/window\.DIPLOVAL_EN_ROUTES=(.*);/)[1]);
+ const resolveFR=fr=>{const candidates=[fr.endsWith('/')?fr+'index.html':fr+'/index.html',fr+'.html',fr,'/'+Object.keys(mapping).find(k=>k.endsWith('.html')&&mapping[k]===mapping[fr])?.slice(1)];return candidates.map(p=>path.join(root,p)).find(p=>fs.existsSync(p)&&fs.statSync(p).isFile());};
+ const sw=h=>h.match(/<a\b(?=[^>]*\bclass="[^"]*\bdv-language\b)[^>]*href="([^"]+)"/i)?.[1];
+ let publicCount=0;
+ for(const [,fr] of sitemap.matchAll(/<loc>https:\/\/diploval\.fr([^<]*)<\/loc>/g)){
+  if(fr.startsWith('/en/')||fr.startsWith('/diplomatie'))continue;
+  publicCount++;
+  const en=mapping[fr],source=resolveFR(fr);
+  if(!en||!source){errors.push('Missing matching route '+fr);continue;}
+  const f=fs.readFileSync(source,'utf8'),e=read(en);
+  if(sw(f)!==en||sw(e)!==fr)errors.push('Non-reciprocal language links '+fr+' ↔ '+en);
+  if(!sitemap.includes('<loc>'+site+en+'</loc>')&&(!e.includes('noindex,follow')||!e.includes('Detailed records and original documents may still be in French')))errors.push('Incomplete edition must be clearly labelled '+en);
+  for(const [,href] of e.matchAll(/<a\b(?![^>]*\bdv-language\b)[^>]*href="([^"]+)"/gi)){
+   const target=href.replace(/^https:\/\/diploval\.fr(?=\/)/,'').split(/[?#]/)[0];
+   if(mapping[target]&&mapping[target]!==target)errors.push(en+' links to French route '+target);
+  }
+ }
+ console.log('Public language navigation: '+(publicCount+1)+' canonical FR pages with matching EN destinations.');
  if(errors.length)throw Error('Bilingual check: '+errors.join('; '));
  console.log('Bilingual check OK: '+routes.length+' FR/EN pairs; canonicals, alternates, sitemap, structure and sharing verified.');
 }
