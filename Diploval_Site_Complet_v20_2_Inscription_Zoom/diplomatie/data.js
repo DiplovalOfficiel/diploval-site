@@ -26,19 +26,6 @@ const documents = [
     "status": "Publié"
   },
   {
-    "id": "accord-cadre-entre-l-ukraine-et-la-federation-de-russie-3",
-    "title": "Accord-cadre entre l’Ukraine et la Fédération de Russie",
-    "enTitle": "Framework agreement between Ukraine and the Russian Federation",
-    "summary": "Première édition publique de la proposition indépendante de Diploval pour une cessation durable des hostilités et la prévention de la reprise du conflit.",
-    "enSummary": "First public edition of Diploval’s independent proposal for a lasting cessation of hostilities and prevention of renewed conflict.",
-    "date": "20 novembre 2026",
-    "area": "paix",
-    "url": "https://diploval.fr/assets/uploads/diploval-accord-cadre-ukraine-russie-v01.pdf",
-    "kind": "Publication",
-    "version": "V01",
-    "status": "Archive publique"
-  },
-  {
     "id": "france-ukraine-russie-presence-militaire-francaise-renseignement-et-responsabilites-democratiques-4",
     "title": "France – Ukraine – Russie : présence militaire française, renseignement et responsabilités démocratiques",
     "enTitle": "France–Ukraine–Russia: French military presence, intelligence and democratic responsibilities",
@@ -283,7 +270,6 @@ const events = [
     "enSummary": "Independent 25-article proposal in the form of a non-negotiated draft.",
     "date": "20 novembre 2026",
     "area": "paix",
-    "url": "https://diploval.fr/assets/uploads/diploval-accord-cadre-ukraine-russie-v01.pdf",
     "type": "Publication"
   },
   {

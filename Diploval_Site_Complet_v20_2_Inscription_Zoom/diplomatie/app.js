@@ -17,6 +17,10 @@ function dateOrder(value){
  const parts=value.toLowerCase().split(" "), day=parts.length===3?parts[0]:"01", month=monthsFr.indexOf(parts.at(-2))+1;
  return parts.at(-1)+"-"+String(month).padStart(2,"0")+"-"+String(day).padStart(2,"0");
 }
+// The unfinished V01 is retained as a chronological milestone, not as a downloadable portal document.
+const withdrawnArchiveUrl="https://diploval.fr/assets/uploads/diploval-accord-cadre-ukraine-russie-v01.pdf";
+for(let i=documents.length-1;i>=0;i--)if(documents[i].url===withdrawnArchiveUrl)documents.splice(i,1);
+for(const event of events)if(event.url===withdrawnArchiveUrl)delete event.url;
 documents.sort((a,b)=>dateOrder(b.date).localeCompare(dateOrder(a.date)));
 function scopeBar(group,area){
  const living=area==="vivant", scoped=area!=="all", view=group==="docs"?"publications":"actions";
